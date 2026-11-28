@@ -21109,19 +21109,6 @@
    "batch_window": 1
   },
   {
-   "key": "silentlydegradingthemodelscapabilitiesissabotage",
-   "title": "Silently degrading the model's capabilities IS sabotage",
-   "rating": "A",
-   "score": 77.5,
-   "angle": "从T-Square言论切入，剖析AI厂商如何通过暗中降效迫使用户升级，揭示行业道德风险",
-   "hook_reason": "T-Square公开指责模型降效，揭秘AI行业暗战",
-   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:silentlydegradingthemodelscapabilitiesis",
-   "batch_window": 2
-  },
-  {
    "key": "donaldknuthsuspendserrorbounties580e107a",
    "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
    "rating": "A",
@@ -23142,7 +23129,8 @@
   "海康威视取消大小周严格执行八小时工作制部分员工称每月少近三千元公司的工时调整为何员工不买账",
   "易中天暴涨",
   "受贿587亿蓝天立被判死缓",
-  "怎么看deepseek将多个核心算子优化至华为昇腾950的硬件极限这对国产算力意味着什么"
+  "怎么看deepseek将多个核心算子优化至华为昇腾950的硬件极限这对国产算力意味着什么",
+  "silentlydegradingthemodelscapabilitiesissabotage"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25049,7 +25037,8 @@
   "e:海康威视取消大小周严格执行八小时工作制部分员工称每月少近三千元公司的工时调整为何": "海康威视取消大小周，严格执行八小时工作制，部分员工称每月少近三千元，公司的工时调整为何员工不买账？",
   "e:易中天暴涨": "“易中天”暴涨",
   "e:受贿587亿蓝天立被判死缓": "受贿5.87亿！蓝天立被判死缓",
-  "e:怎么看deepseek将多个核心算子优化至华为昇腾950的硬件极限这对国产算力意": "怎么看DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限，这对国产算力意味着什么？"
+  "e:怎么看deepseek将多个核心算子优化至华为昇腾950的硬件极限这对国产算力意": "怎么看DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限，这对国产算力意味着什么？",
+  "e:silentlydegradingthemodelscapabilitiesis": "Silently degrading the model's capabilities IS sabotage"
  },
  "a_seen": {
   "宇树机器人杀进美国达人秀总决赛": {
@@ -25138,5 +25127,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
