@@ -15012,19 +15012,6 @@
    "batch_window": 19
   },
   {
-   "key": "baidureleasedernie55flashbase",
-   "title": "Baidu released ERNIE 5.5 Flash Base",
-   "rating": "A",
-   "score": 77.0,
-   "angle": "百度ERNIE 5.5 Flash Base性能解析+国产大模型格局影响，对标竞品GPT/ Claude",
-   "hook_reason": "百度再推AI大模型，国产大模型竞争白热化，性能对比引关注",
-   "url": "https://ernie.baidu.com/release/ernie-5-5-flash-base/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:baidureleasedernie55flashbase",
-   "batch_window": 20
-  },
-  {
    "key": "多地禁用电动车挡风被系误读",
    "title": "“多地禁用电动车挡风被”系误读",
    "rating": "A",
@@ -23137,7 +23124,8 @@
   "fixingtoolcallaccuracyinvllm",
   "microsoftoffersmassbuyoutsforrou77a5a9e4",
   "leakexposes41000homelandsecurity3f3a0ed6",
-  "theastracanreadandwriteweightsto5cd953f1"
+  "theastracanreadandwriteweightsto5cd953f1",
+  "baidureleasedernie55flashbase"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25078,7 +25066,8 @@
   "e:fixingtoolcallaccuracyinvllm": "Fixing Tool-Call Accuracy in vLLM",
   "e:microsoftoffersmassbuyoutsforroughlyaqua": "Microsoft offers mass buyouts for roughly a quarter of its workforce",
   "e:leakexposes41000homelandsecurityworkersi": "Leak Exposes 41,000 Homeland Security Workers–Including Undercover ICE Agents",
-  "e:theastracanreadandwriteweightstoimproveq": "The 'Astra can read and write weights to improve Qwen' post is misleading"
+  "e:theastracanreadandwriteweightstoimproveq": "The 'Astra can read and write weights to improve Qwen' post is misleading",
+  "e:baidureleasedernie55flashbase": "Baidu released ERNIE 5.5 Flash Base"
  },
  "a_seen": {
   "国常会明确稳市子弹不限量": {
@@ -25119,5 +25108,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
