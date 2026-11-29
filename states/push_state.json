@@ -21185,6 +21185,32 @@
    "breaking": true,
    "event_id": "e:巴航天员见证中国空间站换班",
    "batch_window": 8
+  },
+  {
+   "key": "小红书药盒价差二十倍",
+   "title": "小红书药盒价差二十倍",
+   "rating": "A",
+   "score": 86.75,
+   "angle": "揭秘医药电商与线下渠道成本差异，拆解中间商暴利逻辑",
+   "hook_reason": "药品价差20倍，直击打药钱痛点，引发对流通成本的质疑",
+   "url": "https://s.weibo.com/weibo?q=小红书药盒价差二十倍",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:小红书药盒价差二十倍",
+   "batch_window": 8
+  },
+  {
+   "key": "张凯丽删除92岁母亲肾摘除手术视频",
+   "title": "张凯丽删除92岁母亲肾摘除手术视频",
+   "rating": "A",
+   "score": 79.7,
+   "angle": "从代际赡养与医疗伦理切入，解析明星家事背后的社会痛点与舆论反噬",
+   "hook_reason": "92岁母亲肾摘除引发伦理争议，张凯丽删视频回应引热议",
+   "url": "https://s.weibo.com/weibo?q=张凯丽删除92岁母亲肾摘除手术视频",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:张凯丽删除92岁母亲肾摘除手术视频",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -25188,6 +25214,30 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:巴航天员见证中国空间站换班"
+  },
+  "小红书药盒价差二十倍": {
+   "key": "小红书药盒价差二十倍",
+   "title": "小红书药盒价差二十倍",
+   "rating": "A",
+   "score": 86.75,
+   "angle": "揭秘医药电商与线下渠道成本差异，拆解中间商暴利逻辑",
+   "hook_reason": "药品价差20倍，直击打药钱痛点，引发对流通成本的质疑",
+   "url": "https://s.weibo.com/weibo?q=小红书药盒价差二十倍",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:小红书药盒价差二十倍"
+  },
+  "张凯丽删除92岁母亲肾摘除手术视频": {
+   "key": "张凯丽删除92岁母亲肾摘除手术视频",
+   "title": "张凯丽删除92岁母亲肾摘除手术视频",
+   "rating": "A",
+   "score": 79.7,
+   "angle": "从代际赡养与医疗伦理切入，解析明星家事背后的社会痛点与舆论反噬",
+   "hook_reason": "92岁母亲肾摘除引发伦理争议，张凯丽删视频回应引热议",
+   "url": "https://s.weibo.com/weibo?q=张凯丽删除92岁母亲肾摘除手术视频",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:张凯丽删除92岁母亲肾摘除手术视频"
   }
  },
  "breaking_count": 10,
