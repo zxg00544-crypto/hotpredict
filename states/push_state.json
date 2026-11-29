@@ -21213,19 +21213,6 @@
    "batch_window": 10
   },
   {
-   "key": "避风塘炸味精",
-   "title": "避风塘 炸味精",
-   "rating": "A",
-   "score": 82.0,
-   "angle": "聚焦“连锁餐饮品控漏洞”与“食品安全监管盲区”，探讨信任危机下的行业洗牌。",
-   "hook_reason": "知名餐饮爆出食品安全问题，触及全民健康与消费信任底线。",
-   "url": "https://s.weibo.com/weibo?q=避风塘 炸味精",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:避风塘炸味精",
-   "batch_window": 11
-  },
-  {
    "key": "前openai研究员看好明年anthropic市值登顶预测大量天外黄金将冲击金价",
    "title": "前OpenAI研究员看好明年Anthropic市值登顶 预测大量“天外黄金”将冲击金价",
    "rating": "A",
@@ -21237,6 +21224,32 @@
    "breaking": true,
    "event_id": "e:前openai研究员看好明年anthropic市值登顶预测大量天外黄金将冲击金价",
    "batch_window": 11
+  },
+  {
+   "key": "iphoneduo直播中爆屏",
+   "title": "iPhoneDuo直播中爆屏",
+   "rating": "A",
+   "score": 81.0,
+   "angle": "深度解析iPhone Duo屏幕故障技术成因及苹果品控危机对高端市场信任度的冲击。",
+   "hook_reason": "iPhone Duo直播爆屏，突发事故引发现象级讨论。",
+   "url": "https://s.weibo.com/weibo?q=iPhoneDuo直播中爆屏",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:iphoneduo直播中爆屏",
+   "batch_window": 12
+  },
+  {
+   "key": "ai发展会催生出新岗位吗",
+   "title": "AI发展会催生出新岗位吗",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "拆解AI替代与增量的双向逻辑，预测未来三年高薪新职业版图",
+   "hook_reason": "AI焦虑下，新岗位能否保饭碗，关乎职业生存",
+   "url": "https://search.bilibili.com/all?keyword=AI发展会催生出新岗位吗",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:ai发展会催生出新岗位吗",
+   "batch_window": 12
   }
  ],
  "pushed": [
@@ -23212,7 +23225,8 @@
   "6个看似节俭实则致癌的习惯",
   "小红书药盒价差二十倍",
   "国资版闲鱼引热议",
-  "马斯克再画大饼"
+  "马斯克再画大饼",
+  "避风塘炸味精"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25124,7 +25138,8 @@
   "e:6个看似节俭实则致癌的习惯": "6个看似节俭实则致癌的习惯",
   "e:小红书药盒价差二十倍": "小红书药盒价差二十倍",
   "e:国资版闲鱼引热议": "“国资版闲鱼”引热议",
-  "e:马斯克再画大饼": "马斯克再“画大饼”"
+  "e:马斯克再画大饼": "马斯克再“画大饼”",
+  "e:避风塘炸味精": "避风塘 炸味精"
  },
  "a_seen": {
   "宇树机器人杀进美国达人秀总决赛": {
@@ -25330,8 +25345,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:前openai研究员看好明年anthropic市值登顶预测大量天外黄金将冲击金价"
+  },
+  "iphoneduo直播中爆屏": {
+   "key": "iphoneduo直播中爆屏",
+   "title": "iPhoneDuo直播中爆屏",
+   "rating": "A",
+   "score": 81.0,
+   "angle": "深度解析iPhone Duo屏幕故障技术成因及苹果品控危机对高端市场信任度的冲击。",
+   "hook_reason": "iPhone Duo直播爆屏，突发事故引发现象级讨论。",
+   "url": "https://s.weibo.com/weibo?q=iPhoneDuo直播中爆屏",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:iphoneduo直播中爆屏"
+  },
+  "ai发展会催生出新岗位吗": {
+   "key": "ai发展会催生出新岗位吗",
+   "title": "AI发展会催生出新岗位吗",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "拆解AI替代与增量的双向逻辑，预测未来三年高薪新职业版图",
+   "hook_reason": "AI焦虑下，新岗位能否保饭碗，关乎职业生存",
+   "url": "https://search.bilibili.com/all?keyword=AI发展会催生出新岗位吗",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:ai发展会催生出新岗位吗"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
