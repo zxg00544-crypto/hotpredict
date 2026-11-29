@@ -21226,19 +21226,6 @@
    "batch_window": 11
   },
   {
-   "key": "iphoneduo直播中爆屏",
-   "title": "iPhoneDuo直播中爆屏",
-   "rating": "A",
-   "score": 81.0,
-   "angle": "深度解析iPhone Duo屏幕故障技术成因及苹果品控危机对高端市场信任度的冲击。",
-   "hook_reason": "iPhone Duo直播爆屏，突发事故引发现象级讨论。",
-   "url": "https://s.weibo.com/weibo?q=iPhoneDuo直播中爆屏",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:iphoneduo直播中爆屏",
-   "batch_window": 12
-  },
-  {
    "key": "ai发展会催生出新岗位吗",
    "title": "AI发展会催生出新岗位吗",
    "rating": "A",
@@ -21250,6 +21237,19 @@
    "breaking": true,
    "event_id": "e:ai发展会催生出新岗位吗",
    "batch_window": 12
+  },
+  {
+   "key": "日本前首相为日本侵略历史道歉",
+   "title": "日本前首相为日本侵略历史道歉",
+   "rating": "A",
+   "score": 83.7,
+   "angle": "深度解读：这句道歉背后的政治算计与外交信号，为何此时抛出？",
+   "hook_reason": "前首相罕见道歉，中日关系重大信号，引发民族情感共鸣",
+   "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%89%8D%E9%A6%96%E7%9B%B8%E4%B8%BA%E6%97%A5%E6%9C%AC%E4%BE%B5%E7%95%A5%E5%8E%86%E5%8F%B2%E9%81%93%E6%AD%89&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:日本前首相为日本侵略历史道歉",
+   "batch_window": 13
   }
  ],
  "pushed": [
@@ -23226,7 +23226,8 @@
   "小红书药盒价差二十倍",
   "国资版闲鱼引热议",
   "马斯克再画大饼",
-  "避风塘炸味精"
+  "避风塘炸味精",
+  "iphoneduo直播中爆屏"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25139,7 +25140,8 @@
   "e:小红书药盒价差二十倍": "小红书药盒价差二十倍",
   "e:国资版闲鱼引热议": "“国资版闲鱼”引热议",
   "e:马斯克再画大饼": "马斯克再“画大饼”",
-  "e:避风塘炸味精": "避风塘 炸味精"
+  "e:避风塘炸味精": "避风塘 炸味精",
+  "e:iphoneduo直播中爆屏": "iPhoneDuo直播中爆屏"
  },
  "a_seen": {
   "宇树机器人杀进美国达人秀总决赛": {
@@ -25369,8 +25371,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:ai发展会催生出新岗位吗"
+  },
+  "日本前首相为日本侵略历史道歉": {
+   "key": "日本前首相为日本侵略历史道歉",
+   "title": "日本前首相为日本侵略历史道歉",
+   "rating": "A",
+   "score": 83.7,
+   "angle": "深度解读：这句道歉背后的政治算计与外交信号，为何此时抛出？",
+   "hook_reason": "前首相罕见道歉，中日关系重大信号，引发民族情感共鸣",
+   "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%89%8D%E9%A6%96%E7%9B%B8%E4%B8%BA%E6%97%A5%E6%9C%AC%E4%BE%B5%E7%95%A5%E5%8E%86%E5%8F%B2%E9%81%93%E6%AD%89&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:日本前首相为日本侵略历史道歉"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
