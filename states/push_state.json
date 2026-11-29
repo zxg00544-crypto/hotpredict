@@ -10397,19 +10397,6 @@
    "batch_window": 9
   },
   {
-   "key": "电动自行车保暖与安全如何两全",
-   "title": "电动自行车保暖与安全如何两全",
-   "rating": "A",
-   "score": 77.0,
-   "angle": "从冬季骑行人群的保暖需求出发，结合安全事故案例，探讨行业规范与用户需求平衡",
-   "hook_reason": "冬季民生痛点，电动车用户共鸣强，话题有温度",
-   "url": "https://www.toutiao.com/trending/7700056130378432554/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:电动自行车保暖与安全如何两全",
-   "batch_window": 10
-  },
-  {
    "key": "港股大模型双雄双双下跌minimaxw00100hk跌超10智",
    "title": "港股大模型“双雄”双双下跌，MINIMAX-W(00100.HK)跌超10%，智",
    "rating": "A",
@@ -21198,6 +21185,19 @@
    "breaking": true,
    "event_id": "e:央行26年来首次大修存贷款利率",
    "batch_window": 22
+  },
+  {
+   "key": "spacex就华盛顿邮报报道回应我们内部和五角大楼均无证据表明星链被伊朗军",
+   "title": "SpaceX就《华盛顿邮报》报道回应：我们内部和五角大楼均无证据表明星链被伊朗军",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "深扒SpaceX公关策略，分析星链地缘政治价值与美股映射",
+   "hook_reason": "SpaceX否认星链涉伊朗，军工科技大瓜",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkamrhc0339589.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:spacex就华盛顿邮报报道回应我们几周前就告知华盛顿邮报他们的报道",
+   "batch_window": 1
   }
  ],
  "pushed": [
@@ -23196,7 +23196,8 @@
   "yourfamilyshouldhaveasharedtwofa3c0bc330",
   "王子璇评论区",
   "美股科技股暗盘多数拉升",
-  "stealmybitcoin"
+  "stealmybitcoin",
+  "电动自行车保暖与安全如何两全"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25131,16 +25132,17 @@
   "e:yourfamilyshouldhaveasharedtwofactorauth": "Your family should have a shared two-factor authentication code",
   "e:王子璇评论区": "王子璇评论区",
   "e:美股科技股暗盘多数拉升": "美股科技股暗盘多数拉升",
-  "e:stealmybitcoin": "Steal My Bitcoin"
+  "e:stealmybitcoin": "Steal My Bitcoin",
+  "e:电动自行车保暖与安全如何两全": "电动自行车保暖与安全如何两全"
  },
  "a_seen": {
   "国常会明确稳市子弹不限量": {
    "key": "国常会明确稳市子弹不限量",
    "title": "国常会明确稳市“子弹不限量”",
    "rating": "A",
-   "score": 94.82,
-   "angle": "解读‘子弹不限量’背后三大主力进场信号，散户如何借势布局？",
-   "hook_reason": "国常会定调稳市，资金入市预期爆棚，散户最关心的钱袋子话题。",
+   "score": 84.72,
+   "angle": "解读“子弹不限量”政策含义，预判央行后续降准降息节奏及资金流向",
+   "hook_reason": "国常会定调稳市，资金入场预期拉满",
    "url": "https://www.toutiao.com/trending/7713597453089377846/",
    "track": "财经",
    "breaking": true,
@@ -25157,8 +25159,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:花2800万元建饮水工程却没水喝"
+  },
+  "spacex就华盛顿邮报报道回应我们内部和五角大楼均无证据表明星链被伊朗军": {
+   "key": "spacex就华盛顿邮报报道回应我们内部和五角大楼均无证据表明星链被伊朗军",
+   "title": "SpaceX就《华盛顿邮报》报道回应：我们内部和五角大楼均无证据表明星链被伊朗军",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "深扒SpaceX公关策略，分析星链地缘政治价值与美股映射",
+   "hook_reason": "SpaceX否认星链涉伊朗，军工科技大瓜",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkamrhc0339589.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:spacex就华盛顿邮报报道回应我们几周前就告知华盛顿邮报他们的报道"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
