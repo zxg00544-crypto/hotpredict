@@ -21200,19 +21200,6 @@
    "batch_window": 8
   },
   {
-   "key": "马斯克再画大饼",
-   "title": "马斯克再“画大饼”",
-   "rating": "A",
-   "score": 93.5,
-   "angle": "结合特斯拉股价波动与行业技术落地难度，深度拆解'画大饼'背后的商业逻辑与市场预期管理。",
-   "hook_reason": "马斯克又立新Flag，是成真还是画饼？全网围观打脸现场",
-   "url": "https://www.toutiao.com/trending/7713249937474981430/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:马斯克再画大饼",
-   "batch_window": 9
-  },
-  {
    "key": "成都34米人行横道绿灯仅12秒4级残疾男子加速通过被撞亡法院判双方同责依据是什么",
    "title": "成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？",
    "rating": "A",
@@ -21224,6 +21211,32 @@
    "breaking": true,
    "event_id": "e:成都34米人行横道绿灯仅12秒4级残疾男子加速通过被撞亡法院判双方同责依据是什么",
    "batch_window": 10
+  },
+  {
+   "key": "避风塘炸味精",
+   "title": "避风塘 炸味精",
+   "rating": "A",
+   "score": 82.0,
+   "angle": "聚焦“连锁餐饮品控漏洞”与“食品安全监管盲区”，探讨信任危机下的行业洗牌。",
+   "hook_reason": "知名餐饮爆出食品安全问题，触及全民健康与消费信任底线。",
+   "url": "https://s.weibo.com/weibo?q=避风塘 炸味精",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:避风塘炸味精",
+   "batch_window": 11
+  },
+  {
+   "key": "前openai研究员看好明年anthropic市值登顶预测大量天外黄金将冲击金价",
+   "title": "前OpenAI研究员看好明年Anthropic市值登顶 预测大量“天外黄金”将冲击金价",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "解读前OpenAI研究员双重预判：AI巨头洗牌与资源通胀逻辑",
+   "hook_reason": "前OpenAI研究员预言AI格局反转与黄金暴跌，跨界预测极具颠覆性",
+   "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinf0024278.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:前openai研究员看好明年anthropic市值登顶预测大量天外黄金将冲击金价",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -23198,7 +23211,8 @@
   "silentlydegradingthemodelscapabilitiesissabotage",
   "6个看似节俭实则致癌的习惯",
   "小红书药盒价差二十倍",
-  "国资版闲鱼引热议"
+  "国资版闲鱼引热议",
+  "马斯克再画大饼"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25109,7 +25123,8 @@
   "e:silentlydegradingthemodelscapabilitiesis": "Silently degrading the model's capabilities IS sabotage",
   "e:6个看似节俭实则致癌的习惯": "6个看似节俭实则致癌的习惯",
   "e:小红书药盒价差二十倍": "小红书药盒价差二十倍",
-  "e:国资版闲鱼引热议": "“国资版闲鱼”引热议"
+  "e:国资版闲鱼引热议": "“国资版闲鱼”引热议",
+  "e:马斯克再画大饼": "马斯克再“画大饼”"
  },
  "a_seen": {
   "宇树机器人杀进美国达人秀总决赛": {
@@ -25291,8 +25306,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:成都34米人行横道绿灯仅12秒4级残疾男子加速通过被撞亡法院判双方同责依据是什么"
+  },
+  "避风塘炸味精": {
+   "key": "避风塘炸味精",
+   "title": "避风塘 炸味精",
+   "rating": "A",
+   "score": 82.0,
+   "angle": "聚焦“连锁餐饮品控漏洞”与“食品安全监管盲区”，探讨信任危机下的行业洗牌。",
+   "hook_reason": "知名餐饮爆出食品安全问题，触及全民健康与消费信任底线。",
+   "url": "https://s.weibo.com/weibo?q=避风塘 炸味精",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:避风塘炸味精"
+  },
+  "前openai研究员看好明年anthropic市值登顶预测大量天外黄金将冲击金价": {
+   "key": "前openai研究员看好明年anthropic市值登顶预测大量天外黄金将冲击金价",
+   "title": "前OpenAI研究员看好明年Anthropic市值登顶 预测大量“天外黄金”将冲击金价",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "解读前OpenAI研究员双重预判：AI巨头洗牌与资源通胀逻辑",
+   "hook_reason": "前OpenAI研究员预言AI格局反转与黄金暴跌，跨界预测极具颠覆性",
+   "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinf0024278.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:前openai研究员看好明年anthropic市值登顶预测大量天外黄金将冲击金价"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
