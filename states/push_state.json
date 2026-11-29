@@ -10462,19 +10462,6 @@
    "batch_window": 14
   },
   {
-   "key": "cognitivemercantilismaipanicresec1e9a244",
-   "title": "Cognitive Mercantilism: AI panic resembles fears of early capitalism",
-   "rating": "A",
-   "score": 77.0,
-   "angle": "以Cognitive Mercantilism为切口，拆解AI监管叙事与历史资本恐慌的深层映射",
-   "hook_reason": "用早期资本主义恐惧类比AI恐慌，认知反差强，引发科技从业者共鸣",
-   "url": "https://contraptions.venkateshrao.com/p/cognitive-mercantilism",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:cognitivemercantilismaipanicresemblesfea",
-   "batch_window": 15
-  },
-  {
    "key": "机构a股有望持续1个月上涨",
    "title": "机构：A股有望持续1个月上涨",
    "rating": "A",
@@ -23197,7 +23184,8 @@
   "王子璇评论区",
   "美股科技股暗盘多数拉升",
   "stealmybitcoin",
-  "电动自行车保暖与安全如何两全"
+  "电动自行车保暖与安全如何两全",
+  "cognitivemercantilismaipanicresec1e9a244"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25133,7 +25121,8 @@
   "e:王子璇评论区": "王子璇评论区",
   "e:美股科技股暗盘多数拉升": "美股科技股暗盘多数拉升",
   "e:stealmybitcoin": "Steal My Bitcoin",
-  "e:电动自行车保暖与安全如何两全": "电动自行车保暖与安全如何两全"
+  "e:电动自行车保暖与安全如何两全": "电动自行车保暖与安全如何两全",
+  "e:cognitivemercantilismaipanicresemblesfea": "Cognitive Mercantilism: AI panic resembles fears of early capitalism"
  },
  "a_seen": {
   "国常会明确稳市子弹不限量": {
@@ -25174,5 +25163,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
