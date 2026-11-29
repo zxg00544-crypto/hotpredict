@@ -25400,6 +25400,18 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:国考多岗位无人报名"
+  },
+  "ai解决了黎曼猜想为什么室温超导还没被ai解决": {
+   "key": "ai解决了黎曼猜想为什么室温超导还没被ai解决",
+   "title": "AI解决了黎曼猜想，为什么室温超导还没被AI解决？",
+   "rating": "A",
+   "score": 84.5,
+   "angle": "解析AI在纯数学与物理实验中的能力差异，解读技术落地瓶颈",
+   "hook_reason": "AI破解数学难题与室温超导失败的反差，揭示技术边界",
+   "url": "https://www.zhihu.com/question/2107816491156517669",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:数学家称用ai证明了黎曼猜想"
   }
  },
  "breaking_count": 10,
