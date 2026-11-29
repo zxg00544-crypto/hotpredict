@@ -11580,19 +11580,6 @@
    "batch_window": 6
   },
   {
-   "key": "leakexposes41000homelandsecurity3f3a0ed6",
-   "title": "Leak Exposes 41,000 Homeland Security Workers–Including Undercover ICE Agents",
-   "rating": "A",
-   "score": 77.0,
-   "angle": "从卧底特工生命安全的极致角度切入，对比普通公民数据裸奔的普遍焦虑，揭示政府数据管理漏洞",
-   "hook_reason": "4.1万人身份泄露，卧底特工有生命危险，政府最大规模数据泄露之一",
-   "url": "https://www.wired.com/story/massive-leak-exposes-41000-homeland-security-workers-including-undercover-ice-agents/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:leakexposes41000homelandsecurityworkersi",
-   "batch_window": 7
-  },
-  {
    "key": "alphabet财报不及预期美联储维持利率不变美国股指期货下跌",
    "title": "Alphabet财报不及预期、美联储维持利率不变，美国股指期货下跌",
    "rating": "A",
@@ -23161,7 +23148,8 @@
   "电动自行车保暖与安全如何两全",
   "cognitivemercantilismaipanicresec1e9a244",
   "fixingtoolcallaccuracyinvllm",
-  "microsoftoffersmassbuyoutsforrou77a5a9e4"
+  "microsoftoffersmassbuyoutsforrou77a5a9e4",
+  "leakexposes41000homelandsecurity3f3a0ed6"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25100,7 +25088,8 @@
   "e:电动自行车保暖与安全如何两全": "电动自行车保暖与安全如何两全",
   "e:cognitivemercantilismaipanicresemblesfea": "Cognitive Mercantilism: AI panic resembles fears of early capitalism",
   "e:fixingtoolcallaccuracyinvllm": "Fixing Tool-Call Accuracy in vLLM",
-  "e:microsoftoffersmassbuyoutsforroughlyaqua": "Microsoft offers mass buyouts for roughly a quarter of its workforce"
+  "e:microsoftoffersmassbuyoutsforroughlyaqua": "Microsoft offers mass buyouts for roughly a quarter of its workforce",
+  "e:leakexposes41000homelandsecurityworkersi": "Leak Exposes 41,000 Homeland Security Workers–Including Undercover ICE Agents"
  },
  "a_seen": {
   "国常会明确稳市子弹不限量": {
@@ -25141,5 +25130,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
