@@ -21120,6 +21120,32 @@
    "breaking": true,
    "event_id": "e:spacex就华盛顿邮报报道回应我们几周前就告知华盛顿邮报他们的报道",
    "batch_window": 1
+  },
+  {
+   "key": "巴基斯坦航天员出舱了",
+   "title": "巴基斯坦航天员出舱了",
+   "rating": "A",
+   "score": 83.5,
+   "angle": "借巴基斯坦航天员出舱，解读中国航天国际合作的里程碑意义",
+   "hook_reason": "巴基斯坦首人出舱，中国航天助力他国突破，民族自豪感拉满",
+   "url": "https://s.weibo.com/weibo?q=巴基斯坦航天员出舱了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:巴基斯坦航天员出舱了",
+   "batch_window": 7
+  },
+  {
+   "key": "针对有一家前沿ai实验室攻破了rsa2048的传闻马斯克在x上回复称从好几个人那里听说过这件事",
+   "title": "针对“有一家前沿AI实验室攻破了RSA-2048”的传闻，马斯克在X上回复称：从好几个人那里听说过这件事",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "马斯克暗示RSA失效，比特币等数字资产安全逻辑崩塌？紧急分析影响",
+   "hook_reason": "马斯克证实RSA被破，加密资产安全根基动摇，恐慌情绪拉满",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0118982.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:针对有一家前沿ai实验室攻破了rsa2048的传闻马斯克在x上回复称从好几个人那",
+   "batch_window": 7
   }
  ],
  "pushed": [
@@ -25105,6 +25131,42 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:spacex就华盛顿邮报报道回应我们几周前就告知华盛顿邮报他们的报道"
+  },
+  "巴基斯坦航天员出舱了": {
+   "key": "巴基斯坦航天员出舱了",
+   "title": "巴基斯坦航天员出舱了",
+   "rating": "A",
+   "score": 83.5,
+   "angle": "借巴基斯坦航天员出舱，解读中国航天国际合作的里程碑意义",
+   "hook_reason": "巴基斯坦首人出舱，中国航天助力他国突破，民族自豪感拉满",
+   "url": "https://s.weibo.com/weibo?q=巴基斯坦航天员出舱了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:巴基斯坦航天员出舱了"
+  },
+  "针对有一家前沿ai实验室攻破了rsa2048的传闻马斯克在x上回复称从好几个人那里听说过这件事": {
+   "key": "针对有一家前沿ai实验室攻破了rsa2048的传闻马斯克在x上回复称从好几个人那里听说过这件事",
+   "title": "针对“有一家前沿AI实验室攻破了RSA-2048”的传闻，马斯克在X上回复称：从好几个人那里听说过这件事",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "马斯克暗示RSA失效，比特币等数字资产安全逻辑崩塌？紧急分析影响",
+   "hook_reason": "马斯克证实RSA被破，加密资产安全根基动摇，恐慌情绪拉满",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0118982.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:针对有一家前沿ai实验室攻破了rsa2048的传闻马斯克在x上回复称从好几个人那"
+  },
+  "针对有一家前沿ai实验室攻破了rsa2048的传闻马斯克在x上回复称其": {
+   "key": "针对有一家前沿ai实验室攻破了rsa2048的传闻马斯克在x上回复称其",
+   "title": "针对“有一家前沿AI实验室攻破了RSA-2048”的传闻，马斯克在X上回复称，其",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "辟谣AI破解RSA传闻，解读马斯克发言背后的加密安全焦虑与科技圈舆论场",
+   "hook_reason": "马斯克否认RSA被攻破？AI安全谣言与科技巨头的博弈",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcv0115907.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:针对有一家前沿ai实验室攻破了rsa2048的传闻马斯克在x上回复称从好几个人那"
   }
  },
  "breaking_count": 10,
