@@ -21187,19 +21187,6 @@
    "batch_window": 8
   },
   {
-   "key": "小红书药盒价差二十倍",
-   "title": "小红书药盒价差二十倍",
-   "rating": "A",
-   "score": 86.75,
-   "angle": "揭秘医药电商与线下渠道成本差异，拆解中间商暴利逻辑",
-   "hook_reason": "药品价差20倍，直击打药钱痛点，引发对流通成本的质疑",
-   "url": "https://s.weibo.com/weibo?q=小红书药盒价差二十倍",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:小红书药盒价差二十倍",
-   "batch_window": 8
-  },
-  {
    "key": "张凯丽删除92岁母亲肾摘除手术视频",
    "title": "张凯丽删除92岁母亲肾摘除手术视频",
    "rating": "A",
@@ -21211,6 +21198,32 @@
    "breaking": true,
    "event_id": "e:张凯丽删除92岁母亲肾摘除手术视频",
    "batch_window": 8
+  },
+  {
+   "key": "马斯克再画大饼",
+   "title": "马斯克再“画大饼”",
+   "rating": "A",
+   "score": 93.5,
+   "angle": "结合特斯拉股价波动与行业技术落地难度，深度拆解'画大饼'背后的商业逻辑与市场预期管理。",
+   "hook_reason": "马斯克又立新Flag，是成真还是画饼？全网围观打脸现场",
+   "url": "https://www.toutiao.com/trending/7713249937474981430/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克再画大饼",
+   "batch_window": 9
+  },
+  {
+   "key": "国资版闲鱼引热议",
+   "title": "“国资版闲鱼”引热议",
+   "rating": "A",
+   "score": 98.0,
+   "angle": "解析国资入局闲置经济背后的资产盘活与金融新玩法",
+   "hook_reason": "国企下场做二手平台，打破认知，揭秘背后资本逻辑与利益博弈",
+   "url": "https://www.toutiao.com/trending/7712873587597689354/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:国资版闲鱼引热议",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -23183,7 +23196,8 @@
   "受贿587亿蓝天立被判死缓",
   "怎么看deepseek将多个核心算子优化至华为昇腾950的硬件极限这对国产算力意味着什么",
   "silentlydegradingthemodelscapabilitiesissabotage",
-  "6个看似节俭实则致癌的习惯"
+  "6个看似节俭实则致癌的习惯",
+  "小红书药盒价差二十倍"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25092,7 +25106,8 @@
   "e:受贿587亿蓝天立被判死缓": "受贿5.87亿！蓝天立被判死缓",
   "e:怎么看deepseek将多个核心算子优化至华为昇腾950的硬件极限这对国产算力意": "怎么看DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限，这对国产算力意味着什么？",
   "e:silentlydegradingthemodelscapabilitiesis": "Silently degrading the model's capabilities IS sabotage",
-  "e:6个看似节俭实则致癌的习惯": "6个看似节俭实则致癌的习惯"
+  "e:6个看似节俭实则致癌的习惯": "6个看似节俭实则致癌的习惯",
+  "e:小红书药盒价差二十倍": "小红书药盒价差二十倍"
  },
  "a_seen": {
   "宇树机器人杀进美国达人秀总决赛": {
@@ -25219,11 +25234,11 @@
    "key": "小红书药盒价差二十倍",
    "title": "小红书药盒价差二十倍",
    "rating": "A",
-   "score": 86.75,
-   "angle": "揭秘医药电商与线下渠道成本差异，拆解中间商暴利逻辑",
-   "hook_reason": "药品价差20倍，直击打药钱痛点，引发对流通成本的质疑",
+   "score": 90.5,
+   "angle": "揭秘小红书药盒价差20倍背后，是信息差还是市场乱价？",
+   "hook_reason": "药价相差20倍，直击百姓看病贵痛点，情绪共鸣极强",
    "url": "https://s.weibo.com/weibo?q=小红书药盒价差二十倍",
-   "track": "财经",
+   "track": "社会热点",
    "breaking": true,
    "event_id": "e:小红书药盒价差二十倍"
   },
@@ -25238,8 +25253,32 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:张凯丽删除92岁母亲肾摘除手术视频"
+  },
+  "马斯克再画大饼": {
+   "key": "马斯克再画大饼",
+   "title": "马斯克再“画大饼”",
+   "rating": "A",
+   "score": 93.5,
+   "angle": "结合特斯拉股价波动与行业技术落地难度，深度拆解'画大饼'背后的商业逻辑与市场预期管理。",
+   "hook_reason": "马斯克又立新Flag，是成真还是画饼？全网围观打脸现场",
+   "url": "https://www.toutiao.com/trending/7713249937474981430/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克再画大饼"
+  },
+  "国资版闲鱼引热议": {
+   "key": "国资版闲鱼引热议",
+   "title": "“国资版闲鱼”引热议",
+   "rating": "A",
+   "score": 98.0,
+   "angle": "解析国资入局闲置经济背后的资产盘活与金融新玩法",
+   "hook_reason": "国企下场做二手平台，打破认知，揭秘背后资本逻辑与利益博弈",
+   "url": "https://www.toutiao.com/trending/7712873587597689354/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:国资版闲鱼引热议"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
