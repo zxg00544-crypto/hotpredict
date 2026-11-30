@@ -19744,19 +19744,6 @@
    "batch_window": 10
   },
   {
-   "key": "法院回应34米路绿灯12秒行人被撞亡",
-   "title": "法院回应34米路绿灯12秒行人被撞亡",
-   "rating": "A",
-   "score": 76.98,
-   "angle": "分析绿灯时长与行人死亡关系的司法逻辑及城市道路设计隐患",
-   "hook_reason": "34米路绿灯12秒被杀，质疑交通设计公平性",
-   "url": "https://s.weibo.com/weibo?q=法院回应34米路绿灯12秒行人被撞亡",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:法院回应34米路绿灯12秒行人被撞亡",
-   "batch_window": 11
-  },
-  {
    "key": "a股爆发了",
    "title": "A股爆发了",
    "rating": "A",
@@ -21146,6 +21133,58 @@
    "breaking": true,
    "event_id": "e:a股半导体设备etf批量涨停",
    "batch_window": 12
+  },
+  {
+   "key": "红果ai短剧已经进化到这种水平了",
+   "title": "红果AI短剧已经进化到这种水平了",
+   "rating": "A",
+   "score": 80.24,
+   "angle": "拆解红果AI短剧技术突破，探讨AIGC内容工业化边界",
+   "hook_reason": "AI短剧进化到何种水平，挑战创作认知",
+   "url": "https://s.weibo.com/weibo?q=红果AI短剧已经进化到这种水平了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:红果ai短剧已经进化到这种水平了",
+   "batch_window": 14
+  },
+  {
+   "key": "半导体设备板块持续走高北方华创涨停",
+   "title": "半导体设备板块持续走高，北方华创涨停",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "深度拆解北方华创涨停逻辑：设备国产化率突破临界点，资金正从概念转向业绩兑现。",
+   "hook_reason": "涨停背后藏着国产替代的财富密码，散户最关心的行情信号。",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzp0070283.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:半导体设备板块持续走高北方华创涨停",
+   "batch_window": 14
+  },
+  {
+   "key": "马斯克黄仁勋等被曝利用漏洞避税",
+   "title": "马斯克黄仁勋等被曝利用漏洞避税",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "揭露科技巨头利用漏洞避税内幕，对比普通打工人税负",
+   "hook_reason": "马斯克黄仁勋避税，亿万富翁偷税太吸睛",
+   "url": "https://www.toutiao.com/trending/7713821354281143817/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:马斯克黄仁勋等被曝利用漏洞避税",
+   "batch_window": 14
+  },
+  {
+   "key": "a股继续爆发大涨",
+   "title": "A股继续爆发大涨",
+   "rating": "A",
+   "score": 44.4,
+   "angle": "解读暴涨背后的量化资金逻辑与散户追高风险，提供冷静避坑指南",
+   "hook_reason": "A股爆发大涨，散户焦虑赚钱焦虑，关乎钱包与阶层跃迁",
+   "url": "https://s.weibo.com/weibo?q=A股继续爆发大涨",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股继续爆发大涨",
+   "batch_window": 14
   }
  ],
  "pushed": [
@@ -23157,7 +23196,8 @@
   "whyaiwantstobelocalwithpetewardebbe8a19b",
   "机器人万亿大市场要来了",
   "glm54towardgeneralizedcodingwith15f69679",
-  "05后女大学生反向代购月入6万多"
+  "05后女大学生反向代购月入6万多",
+  "法院回应34米路绿灯12秒行人被撞亡"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25105,7 +25145,8 @@
   "e:whyaiwantstobelocalwithpetewardencreator": "Why AI Wants to Be Local – With Pete Warden (Creator of Moonshine Voice)",
   "e:机器人万亿大市场要来了": "机器人万亿大市场要来了",
   "e:glm54towardgeneralizedcodingwithourfirst": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-  "e:05后女大学生反向代购月入6万多": "05后女大学生反向代购月入6万多"
+  "e:05后女大学生反向代购月入6万多": "05后女大学生反向代购月入6万多",
+  "e:法院回应34米路绿灯12秒行人被撞亡": "法院回应34米路绿灯12秒行人被撞亡"
  },
  "a_seen": {
   "国常会明确稳市子弹不限量": {
@@ -25263,8 +25304,56 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:a股半导体设备etf批量涨停"
+  },
+  "红果ai短剧已经进化到这种水平了": {
+   "key": "红果ai短剧已经进化到这种水平了",
+   "title": "红果AI短剧已经进化到这种水平了",
+   "rating": "A",
+   "score": 80.24,
+   "angle": "拆解红果AI短剧技术突破，探讨AIGC内容工业化边界",
+   "hook_reason": "AI短剧进化到何种水平，挑战创作认知",
+   "url": "https://s.weibo.com/weibo?q=红果AI短剧已经进化到这种水平了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:红果ai短剧已经进化到这种水平了"
+  },
+  "半导体设备板块持续走高北方华创涨停": {
+   "key": "半导体设备板块持续走高北方华创涨停",
+   "title": "半导体设备板块持续走高，北方华创涨停",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "深度拆解北方华创涨停逻辑：设备国产化率突破临界点，资金正从概念转向业绩兑现。",
+   "hook_reason": "涨停背后藏着国产替代的财富密码，散户最关心的行情信号。",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzp0070283.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:半导体设备板块持续走高北方华创涨停"
+  },
+  "马斯克黄仁勋等被曝利用漏洞避税": {
+   "key": "马斯克黄仁勋等被曝利用漏洞避税",
+   "title": "马斯克黄仁勋等被曝利用漏洞避税",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "揭露科技巨头利用漏洞避税内幕，对比普通打工人税负",
+   "hook_reason": "马斯克黄仁勋避税，亿万富翁偷税太吸睛",
+   "url": "https://www.toutiao.com/trending/7713821354281143817/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:马斯克黄仁勋等被曝利用漏洞避税"
+  },
+  "a股继续爆发大涨": {
+   "key": "a股继续爆发大涨",
+   "title": "A股继续爆发大涨",
+   "rating": "A",
+   "score": 44.4,
+   "angle": "解读暴涨背后的量化资金逻辑与散户追高风险，提供冷静避坑指南",
+   "hook_reason": "A股爆发大涨，散户焦虑赚钱焦虑，关乎钱包与阶层跃迁",
+   "url": "https://s.weibo.com/weibo?q=A股继续爆发大涨",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股继续爆发大涨"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 13
+ "a_pushed_window": 14
 }
