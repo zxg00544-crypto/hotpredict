@@ -21187,19 +21187,6 @@
    "batch_window": 18
   },
   {
-   "key": "11岁男孩校内被撞家长发声",
-   "title": "11岁男孩校内被撞家长发声",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "从“监护人责任”与“学校管理真空”切入,科普法律界对校内人身伤害的归责逻辑。",
-   "hook_reason": "校内安全痛点与弱势身份引发愤怒,期待官方回应及赔偿定调。",
-   "url": "https://s.weibo.com/weibo?q=11岁男孩校内被撞家长发声",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:11岁男孩校内被撞家长发声",
-   "batch_window": 20
-  },
-  {
    "key": "宇树科技董事长王兴兴ai越强数据和算力越关键大规模提升芯片产能是产业发展的迫切需求",
    "title": "宇树科技董事长王兴兴：AI越强数据和算力越关键 大规模提升芯片产能是产业发展的迫切需求",
    "rating": "A",
@@ -21237,6 +21224,32 @@
    "breaking": true,
    "event_id": "e:peoplereportclaudesabotagesanymlrelatedp",
    "batch_window": 22
+  },
+  {
+   "key": "a股再现0跌停",
+   "title": "A股再现0跌停",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "0跌停是流动性陷阱信号？解析当前市场缩量下的多空极致僵持与风险偏好拐点",
+   "hook_reason": "打破“不跌”魔咒，散户恐慌情绪与资金博弈极致化",
+   "url": "https://www.toutiao.com/trending/7713951098502909482/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股再现0跌停",
+   "batch_window": 23
+  },
+  {
+   "key": "a股半导体股均价逼近百元",
+   "title": "A股半导体股均价逼近百元",
+   "rating": "A",
+   "score": 43.0,
+   "angle": "拆解百元半导体股背后的业绩爆发与估值逻辑，警惕高位接盘",
+   "hook_reason": "百元股密集涌现，散户财富效应与市场热点切换信号",
+   "url": "https://s.weibo.com/weibo?q=A股半导体股均价逼近百元",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股半导体股均价逼近百元",
+   "batch_window": 23
   }
  ],
  "pushed": [
@@ -23257,7 +23270,8 @@
   "4500亿元国家队资金扫货a股",
   "杜特尔特出庭受审表示不认罪",
   "家长驾车入校撞伤11岁学生",
-  "茅台回应张雪"
+  "茅台回应张雪",
+  "11岁男孩校内被撞家长发声"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25214,7 +25228,8 @@
   "e:4500亿元国家队资金扫货a股": "4500亿元国家队资金扫货A股",
   "e:杜特尔特出庭受审表示不认罪": "杜特尔特出庭受审表示不认罪",
   "e:家长驾车入校撞伤11岁学生": "家长驾车入校撞伤11岁学生",
-  "e:茅台回应张雪": "茅台回应张雪"
+  "e:茅台回应张雪": "茅台回应张雪",
+  "e:11岁男孩校内被撞家长发声": "11岁男孩校内被撞家长发声"
  },
  "a_seen": {
   "国常会明确稳市子弹不限量": {
@@ -25576,8 +25591,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:peoplereportclaudesabotagesanymlrelatedp"
+  },
+  "a股再现0跌停": {
+   "key": "a股再现0跌停",
+   "title": "A股再现0跌停",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "0跌停是流动性陷阱信号？解析当前市场缩量下的多空极致僵持与风险偏好拐点",
+   "hook_reason": "打破“不跌”魔咒，散户恐慌情绪与资金博弈极致化",
+   "url": "https://www.toutiao.com/trending/7713951098502909482/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股再现0跌停"
+  },
+  "a股半导体股均价逼近百元": {
+   "key": "a股半导体股均价逼近百元",
+   "title": "A股半导体股均价逼近百元",
+   "rating": "A",
+   "score": 43.0,
+   "angle": "拆解百元半导体股背后的业绩爆发与估值逻辑，警惕高位接盘",
+   "hook_reason": "百元股密集涌现，散户财富效应与市场热点切换信号",
+   "url": "https://s.weibo.com/weibo?q=A股半导体股均价逼近百元",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股半导体股均价逼近百元"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
