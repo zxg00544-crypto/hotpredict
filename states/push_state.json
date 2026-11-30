@@ -21109,19 +21109,6 @@
    "batch_window": 7
   },
   {
-   "key": "机器人万亿大市场要来了",
-   "title": "机器人万亿大市场要来了",
-   "rating": "A",
-   "score": 87.0,
-   "angle": "深度解析机器人量产背后的经济逻辑，探讨普通人在AI浪潮中的新定位",
-   "hook_reason": "万亿市场爆发，颠覆性技术带来职业与经济冲击，焦虑与机遇并存",
-   "url": "https://s.weibo.com/weibo?q=机器人万亿大市场要来了",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:机器人万亿大市场要来了",
-   "batch_window": 10
-  },
-  {
    "key": "新易盛成交额超120亿元",
    "title": "新易盛成交额超120亿元",
    "rating": "A",
@@ -21133,6 +21120,32 @@
    "breaking": true,
    "event_id": "e:新易盛成交额超120亿元",
    "batch_window": 10
+  },
+  {
+   "key": "神舟二十三号载人飞船返回舱成功着陆航天员张志远黎家盈阿里顺利出舱本次返回任务哪些信息值得关注",
+   "title": "神舟二十三号载人飞船返回舱成功着陆，航天员张志远、黎家盈、阿里顺利出舱，本次返回任务哪些信息值得关注？",
+   "rating": "A",
+   "score": 70.62,
+   "angle": "揭秘神舟二十三号背后的关键技术突破与航天员选拔背后的行业意义，解读中国航天对商业航天产业链的带动。",
+   "hook_reason": "中国航天最新成就，航天员平安出舱，民族自豪感与科技硬核双重吸引。",
+   "url": "https://www.zhihu.com/question/2109991650999248515",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:神舟二十三号载人飞船返回舱成功着陆航天员张志远黎家盈阿里顺利出舱本次返回任务哪些",
+   "batch_window": 11
+  },
+  {
+   "key": "阿斯麦ceo提出对华出售老一代设备保代差延缓中国自研这一逻辑站得住脚吗",
+   "title": "阿斯麦 CEO 提出对华出售老一代设备保代差延缓中国自研，这一逻辑站得住脚吗？",
+   "rating": "A",
+   "score": 56.85,
+   "angle": "拆解ASML“延缓自研”逻辑漏洞，揭示其地缘政治投名状本质",
+   "hook_reason": "ASML CEO“卖旧保新”论引发争议，直击半导体脱钩核心矛盾",
+   "url": "https://www.zhihu.com/question/2110045059974426625",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:阿斯麦ceo提出对华出售老一代设备保代差延缓中国自研这一逻辑站得住脚吗",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -23141,7 +23154,8 @@
   "baidureleasedernie55flashbase",
   "巴基斯坦航天员出舱了",
   "softwareisbreakingdownatasystemiclevel",
-  "whyaiwantstobelocalwithpetewardebbe8a19b"
+  "whyaiwantstobelocalwithpetewardebbe8a19b",
+  "机器人万亿大市场要来了"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25086,7 +25100,8 @@
   "e:baidureleasedernie55flashbase": "Baidu released ERNIE 5.5 Flash Base",
   "e:巴基斯坦航天员出舱了": "巴基斯坦航天员出舱了",
   "e:softwareisbreakingdownatasystemiclevel": "Software is breaking down at a systemic level",
-  "e:whyaiwantstobelocalwithpetewardencreator": "Why AI Wants to Be Local – With Pete Warden (Creator of Moonshine Voice)"
+  "e:whyaiwantstobelocalwithpetewardencreator": "Why AI Wants to Be Local – With Pete Warden (Creator of Moonshine Voice)",
+  "e:机器人万亿大市场要来了": "机器人万亿大市场要来了"
  },
  "a_seen": {
   "国常会明确稳市子弹不限量": {
@@ -25196,8 +25211,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:新易盛成交额超120亿元"
+  },
+  "神舟二十三号载人飞船返回舱成功着陆航天员张志远黎家盈阿里顺利出舱本次返回任务哪些信息值得关注": {
+   "key": "神舟二十三号载人飞船返回舱成功着陆航天员张志远黎家盈阿里顺利出舱本次返回任务哪些信息值得关注",
+   "title": "神舟二十三号载人飞船返回舱成功着陆，航天员张志远、黎家盈、阿里顺利出舱，本次返回任务哪些信息值得关注？",
+   "rating": "A",
+   "score": 70.62,
+   "angle": "揭秘神舟二十三号背后的关键技术突破与航天员选拔背后的行业意义，解读中国航天对商业航天产业链的带动。",
+   "hook_reason": "中国航天最新成就，航天员平安出舱，民族自豪感与科技硬核双重吸引。",
+   "url": "https://www.zhihu.com/question/2109991650999248515",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:神舟二十三号载人飞船返回舱成功着陆航天员张志远黎家盈阿里顺利出舱本次返回任务哪些"
+  },
+  "阿斯麦ceo提出对华出售老一代设备保代差延缓中国自研这一逻辑站得住脚吗": {
+   "key": "阿斯麦ceo提出对华出售老一代设备保代差延缓中国自研这一逻辑站得住脚吗",
+   "title": "阿斯麦 CEO 提出对华出售老一代设备保代差延缓中国自研，这一逻辑站得住脚吗？",
+   "rating": "A",
+   "score": 56.85,
+   "angle": "拆解ASML“延缓自研”逻辑漏洞，揭示其地缘政治投名状本质",
+   "hook_reason": "ASML CEO“卖旧保新”论引发争议，直击半导体脱钩核心矛盾",
+   "url": "https://www.zhihu.com/question/2110045059974426625",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:阿斯麦ceo提出对华出售老一代设备保代差延缓中国自研这一逻辑站得住脚吗"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
