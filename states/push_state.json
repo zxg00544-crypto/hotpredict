@@ -21237,6 +21237,19 @@
    "breaking": true,
    "event_id": "e:ibuiltanllmwheregemini4wrotetheinitialwe",
    "batch_window": 4
+  },
+  {
+   "key": "cryptanalyticresultfromanthropicpapertitleleaked",
+   "title": "Cryptanalytic result from Anthropic: paper title leaked",
+   "rating": "A",
+   "score": 75.85,
+   "angle": "深挖泄露内容，分析对大模型安全合规及行业竞争格局的潜在影响",
+   "hook_reason": "Anthropic内部文件泄露，AI巨头安全边界受冲击",
+   "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:cryptanalyticresultfromanthropicpapertit",
+   "batch_window": 5
   }
  ],
  "pushed": [
@@ -25315,9 +25328,9 @@
    "key": "对部分腿式机器人相关物项实施出口管制",
    "title": "对部分腿式机器人相关物项实施出口管制",
    "rating": "A",
-   "score": 43.85,
-   "angle": "出口管制下的供应链重构：谁受益谁受损及国产替代紧迫性",
-   "hook_reason": "硬科技出口管制落地，国产机器人命运悬一线",
+   "score": 43.15,
+   "angle": "解读出口管制清单细节，分析对国内人形机器人产业链及全球供应链的影响。",
+   "hook_reason": "人形机器人被限出口，中美科技博弈升级",
    "url": "https://s.weibo.com/weibo?q=对部分腿式机器人相关物项实施出口管制",
    "track": "科技",
    "breaking": true,
@@ -25327,13 +25340,25 @@
    "key": "ibuiltanllmwheregemini4wrotetheib967f347",
    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
    "rating": "A",
-   "score": 42.44,
-   "angle": "解析LLM权重即代码：AI自我生成架构的奇点时刻",
-   "hook_reason": "Gemini写权重代码，颠覆传统模型构建认知",
+   "score": 43.39,
+   "angle": "深度解析LLM权重代码化实验，探讨AI底层逻辑是否正在被大模型重写。",
+   "hook_reason": "用Gemini写权重代码？颠覆认知的AI新玩法，好奇点极高。",
    "url": "https://weights-as-code.pages.dev/",
    "track": "科技",
    "breaking": true,
    "event_id": "e:ibuiltanllmwheregemini4wrotetheinitialwe"
+  },
+  "cryptanalyticresultfromanthropicpapertitleleaked": {
+   "key": "cryptanalyticresultfromanthropicpapertitleleaked",
+   "title": "Cryptanalytic result from Anthropic: paper title leaked",
+   "rating": "A",
+   "score": 75.85,
+   "angle": "深挖泄露内容，分析对大模型安全合规及行业竞争格局的潜在影响",
+   "hook_reason": "Anthropic内部文件泄露，AI巨头安全边界受冲击",
+   "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:cryptanalyticresultfromanthropicpapertit"
   }
  },
  "breaking_count": 10,
