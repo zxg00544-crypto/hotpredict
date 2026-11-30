@@ -19822,19 +19822,6 @@
    "batch_window": 15
   },
   {
-   "key": "胡锡进说今天所有a股股民都失望了",
-   "title": "胡锡进说今天所有A股股民都失望了",
-   "rating": "A",
-   "score": 76.97,
-   "angle": "解析胡锡进言论背后的政策信号与散户心理，预判短期市场情绪拐点",
-   "hook_reason": "权威媒体人罕见直斥市场，情绪共鸣强，股民急于看风向",
-   "url": "https://s.weibo.com/weibo?q=胡锡进说今天所有A股股民都失望了",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:胡锡进说今天所有a股股民都失望了",
-   "batch_window": 17
-  },
-  {
    "key": "胡锡进呼吁把a股认真搞好吧",
    "title": "胡锡进呼吁把A股认真搞好吧",
    "rating": "A",
@@ -21198,6 +21185,19 @@
    "breaking": true,
    "event_id": "e:特朗普发声力挺黄仁勋",
    "batch_window": 15
+  },
+  {
+   "key": "网传rsa已被openai与anthropic攻破该传闻可信度如何",
+   "title": "网传 RSA 已被 OpenAI 与 Anthropic 攻破，该传闻可信度如何？",
+   "rating": "A",
+   "score": 51.86,
+   "angle": "深度辨析：是技术突破还是AI炒作？专家怎么看",
+   "hook_reason": "AI巨头破解加密？颠覆性传闻引热议",
+   "url": "https://www.zhihu.com/question/2109395585832858299",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:网传rsa已被openai与anthropic攻破该传闻可信度如何",
+   "batch_window": 16
   }
  ],
  "pushed": [
@@ -23211,7 +23211,8 @@
   "glm54towardgeneralizedcodingwith15f69679",
   "05后女大学生反向代购月入6万多",
   "法院回应34米路绿灯12秒行人被撞亡",
-  "红果ai短剧已经进化到这种水平了"
+  "红果ai短剧已经进化到这种水平了",
+  "胡锡进说今天所有a股股民都失望了"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25161,7 +25162,8 @@
   "e:glm54towardgeneralizedcodingwithourfirst": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
   "e:05后女大学生反向代购月入6万多": "05后女大学生反向代购月入6万多",
   "e:法院回应34米路绿灯12秒行人被撞亡": "法院回应34米路绿灯12秒行人被撞亡",
-  "e:红果ai短剧已经进化到这种水平了": "红果AI短剧已经进化到这种水平了"
+  "e:红果ai短剧已经进化到这种水平了": "红果AI短剧已经进化到这种水平了",
+  "e:胡锡进说今天所有a股股民都失望了": "胡锡进说今天所有A股股民都失望了"
  },
  "a_seen": {
   "国常会明确稳市子弹不限量": {
@@ -25391,8 +25393,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:特朗普发声力挺黄仁勋"
+  },
+  "网传rsa已被openai与anthropic攻破该传闻可信度如何": {
+   "key": "网传rsa已被openai与anthropic攻破该传闻可信度如何",
+   "title": "网传 RSA 已被 OpenAI 与 Anthropic 攻破，该传闻可信度如何？",
+   "rating": "A",
+   "score": 51.86,
+   "angle": "深度辨析：是技术突破还是AI炒作？专家怎么看",
+   "hook_reason": "AI巨头破解加密？颠覆性传闻引热议",
+   "url": "https://www.zhihu.com/question/2109395585832858299",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:网传rsa已被openai与anthropic攻破该传闻可信度如何"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 15
+ "a_pushed_window": 16
 }
