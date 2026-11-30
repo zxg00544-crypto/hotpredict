@@ -18392,19 +18392,6 @@
    "batch_window": 23
   },
   {
-   "key": "whyaiwantstobelocalwithpetewardebbe8a19b",
-   "title": "Why AI Wants to Be Local – With Pete Warden (Creator of Moonshine Voice)",
-   "rating": "A",
-   "score": 77.0,
-   "angle": "深度解读Moonshine技术突破，揭示AI去中心化趋势对硬件及隐私保护的革命性影响",
-   "hook_reason": "AI巨头转向本地化，打破云端垄断，隐私与性能双重利好",
-   "url": "https://thedataexchange.media/pete-warden-moonshine/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:whyaiwantstobelocalwithpetewardencreator",
-   "batch_window": 1
-  },
-  {
    "key": "马斯克从深圳飞到了上海",
    "title": "马斯克从深圳飞到了上海",
    "rating": "A",
@@ -21120,6 +21107,32 @@
    "breaking": true,
    "event_id": "e:针对有一家前沿ai实验室攻破了rsa2048的传闻马斯克在x上回复称从好几个人那",
    "batch_window": 7
+  },
+  {
+   "key": "机器人万亿大市场要来了",
+   "title": "机器人万亿大市场要来了",
+   "rating": "A",
+   "score": 87.0,
+   "angle": "深度解析机器人量产背后的经济逻辑，探讨普通人在AI浪潮中的新定位",
+   "hook_reason": "万亿市场爆发，颠覆性技术带来职业与经济冲击，焦虑与机遇并存",
+   "url": "https://s.weibo.com/weibo?q=机器人万亿大市场要来了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:机器人万亿大市场要来了",
+   "batch_window": 10
+  },
+  {
+   "key": "新易盛成交额超120亿元",
+   "title": "新易盛成交额超120亿元",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "新易盛120亿成交背后的CPO产业链量价齐升逻辑",
+   "hook_reason": "单票成交破120亿，CPO龙头异动引爆散户焦虑",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkannmn8105366.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:新易盛成交额超120亿元",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -23127,7 +23140,8 @@
   "theastracanreadandwriteweightsto5cd953f1",
   "baidureleasedernie55flashbase",
   "巴基斯坦航天员出舱了",
-  "softwareisbreakingdownatasystemiclevel"
+  "softwareisbreakingdownatasystemiclevel",
+  "whyaiwantstobelocalwithpetewardebbe8a19b"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25071,7 +25085,8 @@
   "e:theastracanreadandwriteweightstoimproveq": "The 'Astra can read and write weights to improve Qwen' post is misleading",
   "e:baidureleasedernie55flashbase": "Baidu released ERNIE 5.5 Flash Base",
   "e:巴基斯坦航天员出舱了": "巴基斯坦航天员出舱了",
-  "e:softwareisbreakingdownatasystemiclevel": "Software is breaking down at a systemic level"
+  "e:softwareisbreakingdownatasystemiclevel": "Software is breaking down at a systemic level",
+  "e:whyaiwantstobelocalwithpetewardencreator": "Why AI Wants to Be Local – With Pete Warden (Creator of Moonshine Voice)"
  },
  "a_seen": {
   "国常会明确稳市子弹不限量": {
@@ -25157,8 +25172,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:祝贺中国成功发射一箭六星"
+  },
+  "机器人万亿大市场要来了": {
+   "key": "机器人万亿大市场要来了",
+   "title": "机器人万亿大市场要来了",
+   "rating": "A",
+   "score": 87.0,
+   "angle": "深度解析机器人量产背后的经济逻辑，探讨普通人在AI浪潮中的新定位",
+   "hook_reason": "万亿市场爆发，颠覆性技术带来职业与经济冲击，焦虑与机遇并存",
+   "url": "https://s.weibo.com/weibo?q=机器人万亿大市场要来了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:机器人万亿大市场要来了"
+  },
+  "新易盛成交额超120亿元": {
+   "key": "新易盛成交额超120亿元",
+   "title": "新易盛成交额超120亿元",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "新易盛120亿成交背后的CPO产业链量价齐升逻辑",
+   "hook_reason": "单票成交破120亿，CPO龙头异动引爆散户焦虑",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkannmn8105366.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:新易盛成交额超120亿元"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
