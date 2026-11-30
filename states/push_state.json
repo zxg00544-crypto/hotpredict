@@ -19471,19 +19471,6 @@
    "batch_window": 17
   },
   {
-   "key": "glm54towardgeneralizedcodingwith15f69679",
-   "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-   "rating": "A",
-   "score": 77.0,
-   "angle": "解析GLM-5.4的Loop Transformer如何重构代码生成逻辑，探讨其对通用编程范式的颠覆意义",
-   "hook_reason": "智谱发布Loop Transformer，架构创新打破算力限制",
-   "url": "https://z.ai/blog/glm-5.4",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:glm54towardgeneralizedcodingwithourfirst",
-   "batch_window": 20
-  },
-  {
    "key": "央视网评遇事就举报",
    "title": "央视网评“遇事就举报”",
    "rating": "A",
@@ -21146,6 +21133,32 @@
    "breaking": true,
    "event_id": "e:阿斯麦ceo提出对华出售老一代设备保代差延缓中国自研这一逻辑站得住脚吗",
    "batch_window": 11
+  },
+  {
+   "key": "05后女大学生反向代购月入6万多",
+   "title": "05后女大学生反向代购月入6万多",
+   "rating": "A",
+   "score": 96.5,
+   "angle": "拆解'反向代购'商业模式，探讨大学生财富观与轻创业趋势",
+   "hook_reason": "05后月入6万，反差感极强，戳中打工人与学生党焦虑",
+   "url": "https://s.weibo.com/weibo?q=05后女大学生反向代购月入6万多",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:05后女大学生反向代购月入6万多",
+   "batch_window": 12
+  },
+  {
+   "key": "a股半导体设备etf批量涨停",
+   "title": "A股半导体设备ETF批量涨停",
+   "rating": "A",
+   "score": 43.1,
+   "angle": "解析半导体设备ETF批量涨停背后的国产替代逻辑与资金情绪",
+   "hook_reason": "ETF集体涨停，散户追涨恐高，揭秘资金逻辑",
+   "url": "https://s.weibo.com/weibo?q=A股半导体设备ETF批量涨停",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股半导体设备etf批量涨停",
+   "batch_window": 12
   }
  ],
  "pushed": [
@@ -23155,7 +23168,8 @@
   "巴基斯坦航天员出舱了",
   "softwareisbreakingdownatasystemiclevel",
   "whyaiwantstobelocalwithpetewardebbe8a19b",
-  "机器人万亿大市场要来了"
+  "机器人万亿大市场要来了",
+  "glm54towardgeneralizedcodingwith15f69679"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25101,7 +25115,8 @@
   "e:巴基斯坦航天员出舱了": "巴基斯坦航天员出舱了",
   "e:softwareisbreakingdownatasystemiclevel": "Software is breaking down at a systemic level",
   "e:whyaiwantstobelocalwithpetewardencreator": "Why AI Wants to Be Local – With Pete Warden (Creator of Moonshine Voice)",
-  "e:机器人万亿大市场要来了": "机器人万亿大市场要来了"
+  "e:机器人万亿大市场要来了": "机器人万亿大市场要来了",
+  "e:glm54towardgeneralizedcodingwithourfirst": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer"
  },
  "a_seen": {
   "国常会明确稳市子弹不限量": {
@@ -25235,8 +25250,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:阿斯麦ceo提出对华出售老一代设备保代差延缓中国自研这一逻辑站得住脚吗"
+  },
+  "05后女大学生反向代购月入6万多": {
+   "key": "05后女大学生反向代购月入6万多",
+   "title": "05后女大学生反向代购月入6万多",
+   "rating": "A",
+   "score": 96.5,
+   "angle": "拆解'反向代购'商业模式，探讨大学生财富观与轻创业趋势",
+   "hook_reason": "05后月入6万，反差感极强，戳中打工人与学生党焦虑",
+   "url": "https://s.weibo.com/weibo?q=05后女大学生反向代购月入6万多",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:05后女大学生反向代购月入6万多"
+  },
+  "a股半导体设备etf批量涨停": {
+   "key": "a股半导体设备etf批量涨停",
+   "title": "A股半导体设备ETF批量涨停",
+   "rating": "A",
+   "score": 43.1,
+   "angle": "解析半导体设备ETF批量涨停背后的国产替代逻辑与资金情绪",
+   "hook_reason": "ETF集体涨停，散户追涨恐高，揭秘资金逻辑",
+   "url": "https://s.weibo.com/weibo?q=A股半导体设备ETF批量涨停",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股半导体设备etf批量涨停"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
