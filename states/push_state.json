@@ -17612,19 +17612,6 @@
    "batch_window": 1
   },
   {
-   "key": "softwareisbreakingdownatasystemiclevel",
-   "title": "Software is breaking down at a systemic level",
-   "rating": "A",
-   "score": 77.0,
-   "angle": "深度拆解Breck McKye观点：AI时代软件架构脆弱性如何倒逼工程范式重构",
-   "hook_reason": "软件系统性崩溃预警，直击科技从业者生存危机",
-   "url": "https://www.breck-mckye.com/blog/2026/11/software-is-breaking-down-at-a-systemic-level/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:softwareisbreakingdownatasystemiclevel",
-   "batch_window": 4
-  },
-  {
    "key": "outagesreportedatbankofamericach815433b5",
    "title": "Outages reported at Bank of America, Chase, U.S. Bank, Wells Fargo and Zelle",
    "rating": "A",
@@ -23139,7 +23126,8 @@
   "leakexposes41000homelandsecurity3f3a0ed6",
   "theastracanreadandwriteweightsto5cd953f1",
   "baidureleasedernie55flashbase",
-  "巴基斯坦航天员出舱了"
+  "巴基斯坦航天员出舱了",
+  "softwareisbreakingdownatasystemiclevel"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25082,7 +25070,8 @@
   "e:leakexposes41000homelandsecurityworkersi": "Leak Exposes 41,000 Homeland Security Workers–Including Undercover ICE Agents",
   "e:theastracanreadandwriteweightstoimproveq": "The 'Astra can read and write weights to improve Qwen' post is misleading",
   "e:baidureleasedernie55flashbase": "Baidu released ERNIE 5.5 Flash Base",
-  "e:巴基斯坦航天员出舱了": "巴基斯坦航天员出舱了"
+  "e:巴基斯坦航天员出舱了": "巴基斯坦航天员出舱了",
+  "e:softwareisbreakingdownatasystemiclevel": "Software is breaking down at a systemic level"
  },
  "a_seen": {
   "国常会明确稳市子弹不限量": {
@@ -25156,8 +25145,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:针对有一家前沿ai实验室攻破了rsa2048的传闻马斯克在x上回复称从好几个人那"
+  },
+  "一觉醒来中国航天又一个圆满成功": {
+   "key": "一觉醒来中国航天又一个圆满成功",
+   "title": "一觉醒来中国航天又一个圆满成功",
+   "rating": "A",
+   "score": 84.5,
+   "angle": "解读此次成功的技术突破意义及对国产商业航天产业链的催化效应。",
+   "hook_reason": "凌晨突发，情绪极盛，全民自豪感",
+   "url": "https://s.weibo.com/weibo?q=一觉醒来中国航天又一个圆满成功",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:祝贺中国成功发射一箭六星"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
