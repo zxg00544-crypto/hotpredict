@@ -6367,19 +6367,6 @@
    "batch_window": 17
   },
   {
-   "key": "deepseekdeepseekv41flash1017",
-   "title": "DeepSeek: DeepSeek v4.1 Flash 1017",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "DeepSeek v4.1参数/性能解析，对比竞品差距，分析对开发者和产业的影响",
-   "hook_reason": "DeepSeek突然发布v4.1，中国AI模型再次领跑，全球开发者关注",
-   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:deepseekdeepseekv41flash1017",
-   "batch_window": 18
-  },
-  {
    "key": "ai刚刚制出不老药一场科学革命正在发生ai创造营热搜ai创作激励大赛红衣大",
    "title": "AI刚刚制出“不老药”？一场科学革命正在发生！ #ai创造营# #热搜AI创作激励大赛# 红衣大",
    "rating": "A",
@@ -21237,6 +21224,19 @@
    "breaking": true,
    "event_id": "e:cryptanalyticresultfromanthropicpapertit",
    "batch_window": 5
+  },
+  {
+   "key": "如何看待刘炽平称腾讯ai没有达到预期会降低开支姚顺雨等ai程序员会被裁员降薪吗",
+   "title": "如何看待刘炽平称腾讯ai没有达到预期会降低开支，姚顺雨等ai程序员会被裁员/降薪吗？",
+   "rating": "A",
+   "score": 43.75,
+   "angle": "深挖刘炽平表态背后的成本逻辑，解析AI团队“降薪裁员”传闻真实性及大厂技术人才流动趋势",
+   "hook_reason": "腾讯AI战略转向引关注，头部大厂程序员命运牵动从业者",
+   "url": "https://www.zhihu.com/question/2107405929532736941",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:如何看待刘炽平称腾讯ai没有达到预期会降低开支姚顺雨等ai程序员会被裁员降薪吗",
+   "batch_window": 7
   }
  ],
  "pushed": [
@@ -23275,7 +23275,8 @@
   "黄仁勋辞职或影响史上最大ipo",
   "于东来称若早知租约纠纷不会开店",
   "鼓励支持灵活就业人员参加职工养老险",
-  "内娱来了五位ai艺人"
+  "内娱来了五位ai艺人",
+  "deepseekdeepseekv41flash1017"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25250,7 +25251,8 @@
   "e:黄仁勋辞职或影响史上最大ipo": "黄仁勋辞职或影响史上最大IPO",
   "e:于东来称若早知租约纠纷不会开店": "于东来称若早知租约纠纷不会开店",
   "e:鼓励支持灵活就业人员参加职工养老险": "鼓励支持灵活就业人员参加职工养老险",
-  "e:内娱来了五位ai艺人": "内娱来了五位AI艺人"
+  "e:内娱来了五位ai艺人": "内娱来了五位AI艺人",
+  "e:deepseekdeepseekv41flash1017": "DeepSeek: DeepSeek v4.1 Flash 1017"
  },
  "a_seen": {
   "a股放量大涨行情能延续吗": {
@@ -25348,8 +25350,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:cryptanalyticresultfromanthropicpapertit"
+  },
+  "如何看待刘炽平称腾讯ai没有达到预期会降低开支姚顺雨等ai程序员会被裁员降薪吗": {
+   "key": "如何看待刘炽平称腾讯ai没有达到预期会降低开支姚顺雨等ai程序员会被裁员降薪吗",
+   "title": "如何看待刘炽平称腾讯ai没有达到预期会降低开支，姚顺雨等ai程序员会被裁员/降薪吗？",
+   "rating": "A",
+   "score": 43.75,
+   "angle": "深挖刘炽平表态背后的成本逻辑，解析AI团队“降薪裁员”传闻真实性及大厂技术人才流动趋势",
+   "hook_reason": "腾讯AI战略转向引关注，头部大厂程序员命运牵动从业者",
+   "url": "https://www.zhihu.com/question/2107405929532736941",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:如何看待刘炽平称腾讯ai没有达到预期会降低开支姚顺雨等ai程序员会被裁员降薪吗"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
