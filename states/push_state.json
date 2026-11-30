@@ -16988,19 +16988,6 @@
    "batch_window": 8
   },
   {
-   "key": "黄仁勋辞职或影响史上最大ipo",
-   "title": "黄仁勋辞职或影响史上最大IPO",
-   "rating": "A",
-   "score": 76.68,
-   "angle": "辟谣+深度：NVIDIA财报在即，CEO更迭传闻对AI芯片垄断格局的冲击。",
-   "hook_reason": "黄仁勋辞职？史上最大IPO受创？突发反转震惊AI圈。",
-   "url": "https://s.weibo.com/weibo?q=黄仁勋辞职或影响史上最大IPO",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:黄仁勋辞职或影响史上最大ipo",
-   "batch_window": 10
-  },
-  {
    "key": "spacex星舰第15次试飞发射升空助推器回收失败改为海上溅落目前进展如何",
    "title": "SpaceX 星舰第 15 次试飞发射升空，助推器回收失败改为海上溅落，目前进展如何？",
    "rating": "A",
@@ -21224,6 +21211,32 @@
    "breaking": true,
    "event_id": "e:腿式机器人出口管制",
    "batch_window": 1
+  },
+  {
+   "key": "anthropic或将宣布破解抗量子计算机加密算法",
+   "title": "Anthropic或将宣布破解抗量子计算机加密算法",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "科普量子计算对现代金融体系的颠覆性打击，解析为何这不仅是技术突破更是社会安全危机。",
+   "hook_reason": "量子计算将瞬间摧毁现有银行密码，普通人的数字资产面临清零风险。",
+   "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqeuv3048160.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic或将宣布破解抗量子计算机加密算法",
+   "batch_window": 3
+  },
+  {
+   "key": "doordashreducedllmsearchcostsby932c8bb8d",
+   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+   "rating": "A",
+   "score": 40.75,
+   "angle": "深度解析Doorash如何实现LLM搜索成本降98%，技术路径与行业启示",
+   "hook_reason": "降本98%且不降质，直击AI落地痛点",
+   "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:doordashreducedllmsearchcostsby98without",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -23258,7 +23271,8 @@
   "a股再现0跌停",
   "亚马逊aws宣布bigc将智能体ai拓展至泰国线下门店",
   "国家队加仓a股都买了什么",
-  "一元人民币上66岁贵州女子回应"
+  "一元人民币上66岁贵州女子回应",
+  "黄仁勋辞职或影响史上最大ipo"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25229,7 +25243,8 @@
   "e:a股再现0跌停": "A股再现0跌停",
   "e:亚马逊aws宣布bigc将智能体ai拓展至泰国线下门店": "亚马逊 AWS 宣布，Big C 将智能体 AI 拓展至泰国线下门店。",
   "e:国家队加仓a股都买了什么": "国家队加仓A股都买了什么",
-  "e:一元人民币上66岁贵州女子回应": "一元人民币上66岁贵州女子回应"
+  "e:一元人民币上66岁贵州女子回应": "一元人民币上66岁贵州女子回应",
+  "e:黄仁勋辞职或影响史上最大ipo": "黄仁勋辞职或影响史上最大IPO"
  },
  "a_seen": {
   "a股放量大涨行情能延续吗": {
@@ -25267,8 +25282,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:腿式机器人出口管制"
+  },
+  "anthropic或将宣布破解抗量子计算机加密算法": {
+   "key": "anthropic或将宣布破解抗量子计算机加密算法",
+   "title": "Anthropic或将宣布破解抗量子计算机加密算法",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "科普量子计算对现代金融体系的颠覆性打击，解析为何这不仅是技术突破更是社会安全危机。",
+   "hook_reason": "量子计算将瞬间摧毁现有银行密码，普通人的数字资产面临清零风险。",
+   "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqeuv3048160.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic或将宣布破解抗量子计算机加密算法"
+  },
+  "doordashreducedllmsearchcostsby932c8bb8d": {
+   "key": "doordashreducedllmsearchcostsby932c8bb8d",
+   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+   "rating": "A",
+   "score": 40.75,
+   "angle": "深度解析Doorash如何实现LLM搜索成本降98%，技术路径与行业启示",
+   "hook_reason": "降本98%且不降质，直击AI落地痛点",
+   "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:doordashreducedllmsearchcostsby98without"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
