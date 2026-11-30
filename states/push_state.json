@@ -21122,19 +21122,6 @@
    "batch_window": 1
   },
   {
-   "key": "巴基斯坦航天员出舱了",
-   "title": "巴基斯坦航天员出舱了",
-   "rating": "A",
-   "score": 83.5,
-   "angle": "借巴基斯坦航天员出舱，解读中国航天国际合作的里程碑意义",
-   "hook_reason": "巴基斯坦首人出舱，中国航天助力他国突破，民族自豪感拉满",
-   "url": "https://s.weibo.com/weibo?q=巴基斯坦航天员出舱了",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:巴基斯坦航天员出舱了",
-   "batch_window": 7
-  },
-  {
    "key": "针对有一家前沿ai实验室攻破了rsa2048的传闻马斯克在x上回复称从好几个人那里听说过这件事",
    "title": "针对“有一家前沿AI实验室攻破了RSA-2048”的传闻，马斯克在X上回复称：从好几个人那里听说过这件事",
    "rating": "A",
@@ -23151,7 +23138,8 @@
   "microsoftoffersmassbuyoutsforrou77a5a9e4",
   "leakexposes41000homelandsecurity3f3a0ed6",
   "theastracanreadandwriteweightsto5cd953f1",
-  "baidureleasedernie55flashbase"
+  "baidureleasedernie55flashbase",
+  "巴基斯坦航天员出舱了"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25093,7 +25081,8 @@
   "e:microsoftoffersmassbuyoutsforroughlyaqua": "Microsoft offers mass buyouts for roughly a quarter of its workforce",
   "e:leakexposes41000homelandsecurityworkersi": "Leak Exposes 41,000 Homeland Security Workers–Including Undercover ICE Agents",
   "e:theastracanreadandwriteweightstoimproveq": "The 'Astra can read and write weights to improve Qwen' post is misleading",
-  "e:baidureleasedernie55flashbase": "Baidu released ERNIE 5.5 Flash Base"
+  "e:baidureleasedernie55flashbase": "Baidu released ERNIE 5.5 Flash Base",
+  "e:巴基斯坦航天员出舱了": "巴基斯坦航天员出舱了"
  },
  "a_seen": {
   "国常会明确稳市子弹不限量": {
@@ -25170,5 +25159,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
