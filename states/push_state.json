@@ -21135,19 +21135,6 @@
    "batch_window": 11
   },
   {
-   "key": "05后女大学生反向代购月入6万多",
-   "title": "05后女大学生反向代购月入6万多",
-   "rating": "A",
-   "score": 96.5,
-   "angle": "拆解'反向代购'商业模式，探讨大学生财富观与轻创业趋势",
-   "hook_reason": "05后月入6万，反差感极强，戳中打工人与学生党焦虑",
-   "url": "https://s.weibo.com/weibo?q=05后女大学生反向代购月入6万多",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:05后女大学生反向代购月入6万多",
-   "batch_window": 12
-  },
-  {
    "key": "a股半导体设备etf批量涨停",
    "title": "A股半导体设备ETF批量涨停",
    "rating": "A",
@@ -23169,7 +23156,8 @@
   "softwareisbreakingdownatasystemiclevel",
   "whyaiwantstobelocalwithpetewardebbe8a19b",
   "机器人万亿大市场要来了",
-  "glm54towardgeneralizedcodingwith15f69679"
+  "glm54towardgeneralizedcodingwith15f69679",
+  "05后女大学生反向代购月入6万多"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25116,7 +25104,8 @@
   "e:softwareisbreakingdownatasystemiclevel": "Software is breaking down at a systemic level",
   "e:whyaiwantstobelocalwithpetewardencreator": "Why AI Wants to Be Local – With Pete Warden (Creator of Moonshine Voice)",
   "e:机器人万亿大市场要来了": "机器人万亿大市场要来了",
-  "e:glm54towardgeneralizedcodingwithourfirst": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer"
+  "e:glm54towardgeneralizedcodingwithourfirst": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+  "e:05后女大学生反向代购月入6万多": "05后女大学生反向代购月入6万多"
  },
  "a_seen": {
   "国常会明确稳市子弹不限量": {
@@ -25277,5 +25266,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
