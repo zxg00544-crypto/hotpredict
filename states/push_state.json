@@ -8499,19 +8499,6 @@
    "batch_window": 20
   },
   {
-   "key": "jailbreakingtheswitch2",
-   "title": "Jailbreaking the Switch 2",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "首发24h内被破，任天堂安全神话终结，玩家能干什么",
-   "hook_reason": "Switch 2刚发布就遭越狱，任天堂护甲秒破",
-   "url": "https://pepsipu.com/blog/2026-10-switch2-jailbreak-ns2jb/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:jailbreakingtheswitch2",
-   "batch_window": 21
-  },
-  {
    "key": "留美在读女博士答辩失利向实验室同门咖啡机投毒丙烯酰胺如何看待这一事件",
    "title": "留美在读女博士答辩失利，向实验室同门咖啡机投毒「丙烯酰胺」，如何看待这一事件？",
    "rating": "A",
@@ -23515,7 +23502,8 @@
   "metaorderedtopay25bpenaltyinnewm5faddef5",
   "青年学生每年新发艾滋超3000例",
   "openaicli",
-  "亚马逊将部署速度更快的ai芯片与cerebras展开竞争"
+  "亚马逊将部署速度更快的ai芯片与cerebras展开竞争",
+  "jailbreakingtheswitch2"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25522,7 +25510,8 @@
   "e:metaorderedtopay25bpenaltyinnewmexicocam": "Meta ordered to pay $25B penalty in New Mexico Cambridge Analytica case",
   "e:青年学生每年新发艾滋超3000例": "青年学生每年新发艾滋超3000例",
   "e:openaicli": "OpenAI CLI",
-  "e:亚马逊将部署速度更快的ai芯片与cerebras展开竞争": "亚马逊将部署速度更快的AI芯片 与Cerebras展开竞争"
+  "e:亚马逊将部署速度更快的ai芯片与cerebras展开竞争": "亚马逊将部署速度更快的AI芯片 与Cerebras展开竞争",
+  "e:jailbreakingtheswitch2": "Jailbreaking the Switch 2"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25623,5 +25612,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
