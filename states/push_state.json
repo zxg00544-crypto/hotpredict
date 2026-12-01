@@ -21278,19 +21278,6 @@
    "batch_window": 10
   },
   {
-   "key": "小米汽车",
-   "title": "小米汽车",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "从雷军个人IP与小米生态链切入，分析汽车业务对估值逻辑的重塑",
-   "hook_reason": "小米汽车热度登顶，雷军流量护城河，科技财经双圈层爆发",
-   "url": "https://s.weibo.com/weibo?q=小米汽车",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:小米汽车",
-   "batch_window": 11
-  },
-  {
    "key": "美国想卡中国芯片华尔街却看到了另一种结果",
    "title": "美国想卡中国芯片，华尔街却看到了另一种结果",
    "rating": "A",
@@ -21328,6 +21315,32 @@
    "breaking": true,
    "event_id": "e:a股大妖股跌停",
    "batch_window": 12
+  },
+  {
+   "key": "唐飞虎入职anthropic",
+   "title": "唐飞虎入职Anthropic",
+   "rating": "A",
+   "score": 82.0,
+   "angle": "解读Anthropic抢人背后的技术押注与AI行业竞争格局变化",
+   "hook_reason": "大模型顶流实验室挖角，AI人才战升级，职场风口风向标",
+   "url": "https://s.weibo.com/weibo?q=唐飞虎入职Anthropic",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:唐飞虎入职anthropic",
+   "batch_window": 13
+  },
+  {
+   "key": "杨利伟首飞26秒以为要牺牲",
+   "title": "杨利伟首飞26秒以为要牺牲",
+   "rating": "A",
+   "score": 80.05,
+   "angle": "杨利伟自述首飞26秒濒临死亡的生死边缘体验",
+   "hook_reason": "中国首飞英雄罕见吐露生死瞬间，极具故事张力",
+   "url": "https://s.weibo.com/weibo?q=杨利伟首飞26秒以为要牺牲",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:杨利伟首飞26秒以为要牺牲",
+   "batch_window": 13
   }
  ],
  "pushed": [
@@ -23372,7 +23385,8 @@
   "白小纯去新疆做公益了",
   "猪场夫妇被羁押获国家赔偿41万",
   "官方通报12名师范生被口头解聘",
-  "金店经理涨价时反而买的人多"
+  "金店经理涨价时反而买的人多",
+  "小米汽车"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25353,7 +25367,8 @@
   "e:白小纯去新疆做公益了": "白小纯去新疆做公益了",
   "e:猪场夫妇被羁押获国家赔偿41万": "猪场夫妇被羁押获国家赔偿41万",
   "e:官方通报12名师范生被口头解聘": "官方通报12名师范生被口头解聘",
-  "e:金店经理涨价时反而买的人多": "金店经理：涨价时反而买的人多"
+  "e:金店经理涨价时反而买的人多": "金店经理：涨价时反而买的人多",
+  "e:小米汽车": "小米汽车"
  },
  "a_seen": {
   "a股放量大涨行情能延续吗": {
@@ -25600,15 +25615,39 @@
    "key": "a股大妖股跌停",
    "title": "A股大妖股跌停",
    "rating": "A",
-   "score": 44.5,
-   "angle": "解析妖股跌停背后的监管信号与散户情绪陷阱，给出当前仓位管理策略",
-   "hook_reason": "A股大妖股突发跌停，散户恐慌，揭秘资金博弈真相",
+   "score": 90.5,
+   "angle": "解析妖股跌停背后的资金博弈与监管动向，警示追高者风险。",
+   "hook_reason": "大妖股突发跌停，散户盈亏生死时刻，极具情绪张力。",
    "url": "https://s.weibo.com/weibo?q=A股大妖股跌停",
    "track": "财经",
    "breaking": true,
    "event_id": "e:a股大妖股跌停"
+  },
+  "唐飞虎入职anthropic": {
+   "key": "唐飞虎入职anthropic",
+   "title": "唐飞虎入职Anthropic",
+   "rating": "A",
+   "score": 82.0,
+   "angle": "解读Anthropic抢人背后的技术押注与AI行业竞争格局变化",
+   "hook_reason": "大模型顶流实验室挖角，AI人才战升级，职场风口风向标",
+   "url": "https://s.weibo.com/weibo?q=唐飞虎入职Anthropic",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:唐飞虎入职anthropic"
+  },
+  "杨利伟首飞26秒以为要牺牲": {
+   "key": "杨利伟首飞26秒以为要牺牲",
+   "title": "杨利伟首飞26秒以为要牺牲",
+   "rating": "A",
+   "score": 80.05,
+   "angle": "杨利伟自述首飞26秒濒临死亡的生死边缘体验",
+   "hook_reason": "中国首飞英雄罕见吐露生死瞬间，极具故事张力",
+   "url": "https://s.weibo.com/weibo?q=杨利伟首飞26秒以为要牺牲",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:杨利伟首飞26秒以为要牺牲"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
