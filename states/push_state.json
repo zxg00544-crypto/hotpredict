@@ -21226,19 +21226,6 @@
    "batch_window": 7
   },
   {
-   "key": "白小纯去新疆做公益了",
-   "title": "白小纯去新疆做公益了",
-   "rating": "A",
-   "score": 86.5,
-   "angle": "拆解白小纯新疆公益背后的流量转化逻辑与公众形象管理策略",
-   "hook_reason": "顶流明星跨界公益，地域敏感与身份反差引发强烈好奇",
-   "url": "https://s.weibo.com/weibo?q=白小纯去新疆做公益了",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:白小纯去新疆做公益了",
-   "batch_window": 8
-  },
-  {
    "key": "伊朗遭遇历史性货币贬值",
    "title": "伊朗遭遇历史性货币贬值",
    "rating": "A",
@@ -21276,6 +21263,19 @@
    "breaking": true,
    "event_id": "e:ai漫剧裁掉最会用ai的人",
    "batch_window": 8
+  },
+  {
+   "key": "猪场夫妇被羁押获国家赔偿41万",
+   "title": "猪场夫妇被羁押获国家赔偿41万",
+   "rating": "A",
+   "score": 89.0,
+   "angle": "深度解析41万国家赔偿案例，揭示司法公正与民生保障的深层逻辑，引发读者对权利维权的思考。",
+   "hook_reason": "41万赔偿引热议，揭秘司法赔偿真相，普通人必看",
+   "url": "https://s.weibo.com/weibo?q=猪场夫妇被羁押获国家赔偿41万",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:猪场夫妇被羁押获国家赔偿41万",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -23316,7 +23316,8 @@
   "鼓励支持灵活就业人员参加职工养老险",
   "内娱来了五位ai艺人",
   "deepseekdeepseekv41flash1017",
-  "openbsd80releasewillhaveinteldrme21849c7"
+  "openbsd80releasewillhaveinteldrme21849c7",
+  "白小纯去新疆做公益了"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25293,7 +25294,8 @@
   "e:鼓励支持灵活就业人员参加职工养老险": "鼓励支持灵活就业人员参加职工养老险",
   "e:内娱来了五位ai艺人": "内娱来了五位AI艺人",
   "e:deepseekdeepseekv41flash1017": "DeepSeek: DeepSeek v4.1 Flash 1017",
-  "e:openbsd80releasewillhaveinteldrmradeondr": "OpenBSD 8.0 release will have inteldrm/radeondrm/amdgpu drivers from Linux 6.18"
+  "e:openbsd80releasewillhaveinteldrmradeondr": "OpenBSD 8.0 release will have inteldrm/radeondrm/amdgpu drivers from Linux 6.18",
+  "e:白小纯去新疆做公益了": "白小纯去新疆做公益了"
  },
  "a_seen": {
   "a股放量大涨行情能延续吗": {
@@ -25420,9 +25422,9 @@
    "key": "伊朗遭遇历史性货币贬值",
    "title": "伊朗遭遇历史性货币贬值",
    "rating": "A",
-   "score": 44.75,
-   "angle": "伊朗货币崩盘对原油定价及全球通胀预期的传导路径分析",
-   "hook_reason": "历史性货币崩溃，关联全球通胀与避险资产，引发财富焦虑。",
+   "score": 58.29,
+   "angle": "伊朗货币崩盘背后：地缘政治下的金融避险逻辑与全球供应链潜在震荡",
+   "hook_reason": "历史性贬值冲击全球，关联地缘政治与大宗商品波动，避险情绪升温",
    "url": "https://s.weibo.com/weibo?q=伊朗遭遇历史性货币贬值",
    "track": "财经",
    "breaking": true,
@@ -25432,9 +25434,9 @@
    "key": "黄仁勋被质询",
    "title": "黄仁勋被质询",
    "rating": "A",
-   "score": 43.1,
-   "angle": "从被质询细节切入，解读其回应背后的行业风向标意义",
-   "hook_reason": "芯片教父罕见被质问，打破技术精英完美人设",
+   "score": 90.5,
+   "angle": "深度解析黄仁勋被质询的深层原因：从AI算力垄断到地缘政治博弈，NVIDIA面临的监管悬崖与企业应对策略",
+   "hook_reason": "芯片巨头遭国会质询，AI监管风暴中心，行业命运未卜",
    "url": "https://s.weibo.com/weibo?q=黄仁勋被质询",
    "track": "科技",
    "breaking": true,
@@ -25444,15 +25446,27 @@
    "key": "ai漫剧裁掉最会用ai的人",
    "title": "AI漫剧裁掉最会用AI的人",
    "rating": "A",
-   "score": 44.2,
-   "angle": "解构“AI杀死AI使用者”的悖论：为何最熟练者被裁？探讨工具依赖与核心竞争力的错位。",
-   "hook_reason": "AI工具反噬人类？裁员悖论引发职业焦虑，冲击力强。",
+   "score": 82.5,
+   "angle": "解析“工具依赖”风险：当AI成为基础设施，核心壁垒是创意与审美而非操作技能",
+   "hook_reason": "反直觉：AI越强，精通AI的人越易被替代，引发职业焦虑",
    "url": "https://s.weibo.com/weibo?q=AI漫剧裁掉最会用AI的人",
-   "track": "科技",
+   "track": "行业趋势",
    "breaking": true,
    "event_id": "e:ai漫剧裁掉最会用ai的人"
+  },
+  "猪场夫妇被羁押获国家赔偿41万": {
+   "key": "猪场夫妇被羁押获国家赔偿41万",
+   "title": "猪场夫妇被羁押获国家赔偿41万",
+   "rating": "A",
+   "score": 89.0,
+   "angle": "深度解析41万国家赔偿案例，揭示司法公正与民生保障的深层逻辑，引发读者对权利维权的思考。",
+   "hook_reason": "41万赔偿引热议，揭秘司法赔偿真相，普通人必看",
+   "url": "https://s.weibo.com/weibo?q=猪场夫妇被羁押获国家赔偿41万",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:猪场夫妇被羁押获国家赔偿41万"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
