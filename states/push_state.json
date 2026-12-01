@@ -21304,19 +21304,6 @@
    "batch_window": 12
   },
   {
-   "key": "杨利伟首飞26秒以为要牺牲",
-   "title": "杨利伟首飞26秒以为要牺牲",
-   "rating": "A",
-   "score": 80.05,
-   "angle": "杨利伟自述首飞26秒濒临死亡的生死边缘体验",
-   "hook_reason": "中国首飞英雄罕见吐露生死瞬间，极具故事张力",
-   "url": "https://s.weibo.com/weibo?q=杨利伟首飞26秒以为要牺牲",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:杨利伟首飞26秒以为要牺牲",
-   "batch_window": 13
-  },
-  {
    "key": "小米汽车手机涨价",
    "title": "小米汽车手机涨价",
    "rating": "A",
@@ -21419,6 +21406,19 @@
    "breaking": true,
    "event_id": "e:英伟达芯片租赁价暴跌40",
    "batch_window": 20
+  },
+  {
+   "key": "如何看待deepseek开源生产级昇腾推理代码称国产算力已能按最高标准提供ai推理服务",
+   "title": "如何看待DeepSeek 开源生产级昇腾推理代码，称国产算力已能按最高标准提供 AI 推理服务？",
+   "rating": "A",
+   "score": 71.15,
+   "angle": "解读DeepSeek昇腾适配意义：打破算力垄断，中国AI基础设施独立闭环关键一步。",
+   "hook_reason": "国产算力平替英伟达？DeepSeek开源代码引发行业震动。",
+   "url": "https://www.zhihu.com/question/2111195290569131837",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何看待deepseek开源生产级昇腾推理代码称国产算力已能按最高标准提供ai推",
+   "batch_window": 23
   }
  ],
  "pushed": [
@@ -23473,7 +23473,8 @@
   "唐飞虎入职anthropic",
   "美ai巨头罕见一致同意推迟模型训练",
   "41岁hiv感染者全网征婚想生子",
-  "叶寒冰受贿243亿余元"
+  "叶寒冰受贿243亿余元",
+  "杨利伟首飞26秒以为要牺牲"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25464,7 +25465,8 @@
   "e:唐飞虎入职anthropic": "唐飞虎入职Anthropic",
   "e:美ai巨头罕见一致同意推迟模型训练": "美AI巨头罕见一致同意推迟模型训练",
   "e:41岁hiv感染者全网征婚想生子": "41岁HIV感染者全网征婚想生子",
-  "e:受贿243亿余元叶寒冰一审被判死缓": "叶寒冰受贿2.43亿余元"
+  "e:受贿243亿余元叶寒冰一审被判死缓": "叶寒冰受贿2.43亿余元",
+  "e:杨利伟首飞26秒以为要牺牲": "杨利伟首飞26秒以为要牺牲"
  },
  "a_seen": {
   "a股放量大涨行情能延续吗": {
@@ -25922,8 +25924,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:英伟达芯片租赁价暴跌40"
+  },
+  "如何看待deepseek开源生产级昇腾推理代码称国产算力已能按最高标准提供ai推理服务": {
+   "key": "如何看待deepseek开源生产级昇腾推理代码称国产算力已能按最高标准提供ai推理服务",
+   "title": "如何看待DeepSeek 开源生产级昇腾推理代码，称国产算力已能按最高标准提供 AI 推理服务？",
+   "rating": "A",
+   "score": 71.15,
+   "angle": "解读DeepSeek昇腾适配意义：打破算力垄断，中国AI基础设施独立闭环关键一步。",
+   "hook_reason": "国产算力平替英伟达？DeepSeek开源代码引发行业震动。",
+   "url": "https://www.zhihu.com/question/2111195290569131837",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何看待deepseek开源生产级昇腾推理代码称国产算力已能按最高标准提供ai推"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
