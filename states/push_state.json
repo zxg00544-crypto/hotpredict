@@ -8577,19 +8577,6 @@
    "batch_window": 1
   },
   {
-   "key": "showhnrunfullios165firmwareonandroiddevices",
-   "title": "Show HN: Run full iOS 16.5 firmware on Android Devices",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "从技术实现、行业冲击、用户选择三重角度拆解，引发安卓/iOS粉丝站队讨论",
-   "hook_reason": "安卓跑iOS系统？技术突破还是噱头？",
-   "url": "https://github.com/oosexgang/hackios-xnu-kernel",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:showhnrunfullios165firmwareonandroiddevi",
-   "batch_window": 2
-  },
-  {
    "key": "市场消息美国和乌克兰官员称在特朗普与马斯克通话后不久星链系统于周四恢复了较",
    "title": "市场消息：美国和乌克兰官员称，在特朗普与马斯克通话后不久，星链系统于周四恢复了较",
    "rating": "A",
@@ -23503,7 +23490,8 @@
   "青年学生每年新发艾滋超3000例",
   "openaicli",
   "亚马逊将部署速度更快的ai芯片与cerebras展开竞争",
-  "jailbreakingtheswitch2"
+  "jailbreakingtheswitch2",
+  "showhnrunfullios165firmwareonandroiddevices"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25511,7 +25499,8 @@
   "e:青年学生每年新发艾滋超3000例": "青年学生每年新发艾滋超3000例",
   "e:openaicli": "OpenAI CLI",
   "e:亚马逊将部署速度更快的ai芯片与cerebras展开竞争": "亚马逊将部署速度更快的AI芯片 与Cerebras展开竞争",
-  "e:jailbreakingtheswitch2": "Jailbreaking the Switch 2"
+  "e:jailbreakingtheswitch2": "Jailbreaking the Switch 2",
+  "e:showhnrunfullios165firmwareonandroiddevi": "Show HN: Run full iOS 16.5 firmware on Android Devices"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25612,5 +25601,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
