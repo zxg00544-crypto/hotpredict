@@ -21304,19 +21304,6 @@
    "batch_window": 12
   },
   {
-   "key": "唐飞虎入职anthropic",
-   "title": "唐飞虎入职Anthropic",
-   "rating": "A",
-   "score": 82.0,
-   "angle": "解读Anthropic抢人背后的技术押注与AI行业竞争格局变化",
-   "hook_reason": "大模型顶流实验室挖角，AI人才战升级，职场风口风向标",
-   "url": "https://s.weibo.com/weibo?q=唐飞虎入职Anthropic",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:唐飞虎入职anthropic",
-   "batch_window": 13
-  },
-  {
    "key": "杨利伟首飞26秒以为要牺牲",
    "title": "杨利伟首飞26秒以为要牺牲",
    "rating": "A",
@@ -21406,6 +21393,19 @@
    "breaking": true,
    "event_id": "e:97岁老人被独生女三次送至养老院",
    "batch_window": 18
+  },
+  {
+   "key": "叶寒冰受贿243亿余元",
+   "title": "叶寒冰受贿2.43亿余元",
+   "rating": "A",
+   "score": 80.4,
+   "angle": "拆解2.43亿受贿款流向与行业渗透，揭秘巨贪背后的利益链条",
+   "hook_reason": "2.4亿巨额赃款，巨额贪腐内幕，公众猎奇与正义感强",
+   "url": "https://s.weibo.com/weibo?q=叶寒冰受贿2.43亿余元",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:受贿243亿余元叶寒冰一审被判死缓",
+   "batch_window": 19
   }
  ],
  "pushed": [
@@ -23456,7 +23456,8 @@
   "娃哈哈员工称工资从6000多降到400多",
   "金正恩抵达北京",
   "中餐申遗成功",
-  "潘宏被立案"
+  "潘宏被立案",
+  "唐飞虎入职anthropic"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25443,7 +25444,8 @@
   "e:娃哈哈员工称工资从6000多降到400多": "娃哈哈员工称工资从6000多降到400多",
   "e:金正恩抵达北京": "金正恩抵达北京",
   "e:中餐申遗成功": "“中餐”申遗成功",
-  "e:潘宏被立案": "潘宏被立案"
+  "e:潘宏被立案": "潘宏被立案",
+  "e:唐飞虎入职anthropic": "唐飞虎入职Anthropic"
  },
  "a_seen": {
   "a股放量大涨行情能延续吗": {
@@ -25841,8 +25843,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:97岁老人被独生女三次送至养老院"
+  },
+  "叶寒冰受贿243亿余元": {
+   "key": "叶寒冰受贿243亿余元",
+   "title": "叶寒冰受贿2.43亿余元",
+   "rating": "A",
+   "score": 80.4,
+   "angle": "拆解2.43亿受贿款流向与行业渗透，揭秘巨贪背后的利益链条",
+   "hook_reason": "2.4亿巨额赃款，巨额贪腐内幕，公众猎奇与正义感强",
+   "url": "https://s.weibo.com/weibo?q=叶寒冰受贿2.43亿余元",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:受贿243亿余元叶寒冰一审被判死缓"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 18
+ "a_pushed_window": 19
 }
