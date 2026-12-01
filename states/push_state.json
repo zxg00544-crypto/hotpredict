@@ -21278,19 +21278,6 @@
    "batch_window": 10
   },
   {
-   "key": "金店经理涨价时反而买的人多",
-   "title": "金店经理：涨价时反而买的人多",
-   "rating": "A",
-   "score": 91.5,
-   "angle": "透过金店热销现象，剖析当下“避险储蓄”与“抗通胀焦虑”的民间理财心态",
-   "hook_reason": "反常识：涨价反而更火？揭秘普通人抢购背后的财富焦虑",
-   "url": "https://www.toutiao.com/trending/7713072693683699748/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:金店经理涨价时反而买的人多",
-   "batch_window": 11
-  },
-  {
    "key": "小米汽车",
    "title": "小米汽车",
    "rating": "A",
@@ -21328,6 +21315,19 @@
    "breaking": true,
    "event_id": "e:第一个被ai干掉的竟是演员行业",
    "batch_window": 11
+  },
+  {
+   "key": "a股大妖股跌停",
+   "title": "A股大妖股跌停",
+   "rating": "A",
+   "score": 44.5,
+   "angle": "解析妖股跌停背后的监管信号与散户情绪陷阱，给出当前仓位管理策略",
+   "hook_reason": "A股大妖股突发跌停，散户恐慌，揭秘资金博弈真相",
+   "url": "https://s.weibo.com/weibo?q=A股大妖股跌停",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股大妖股跌停",
+   "batch_window": 12
   }
  ],
  "pushed": [
@@ -23371,7 +23371,8 @@
   "openbsd80releasewillhaveinteldrme21849c7",
   "白小纯去新疆做公益了",
   "猪场夫妇被羁押获国家赔偿41万",
-  "官方通报12名师范生被口头解聘"
+  "官方通报12名师范生被口头解聘",
+  "金店经理涨价时反而买的人多"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25351,7 +25352,8 @@
   "e:openbsd80releasewillhaveinteldrmradeondr": "OpenBSD 8.0 release will have inteldrm/radeondrm/amdgpu drivers from Linux 6.18",
   "e:白小纯去新疆做公益了": "白小纯去新疆做公益了",
   "e:猪场夫妇被羁押获国家赔偿41万": "猪场夫妇被羁押获国家赔偿41万",
-  "e:官方通报12名师范生被口头解聘": "官方通报12名师范生被口头解聘"
+  "e:官方通报12名师范生被口头解聘": "官方通报12名师范生被口头解聘",
+  "e:金店经理涨价时反而买的人多": "金店经理：涨价时反而买的人多"
  },
  "a_seen": {
   "a股放量大涨行情能延续吗": {
@@ -25593,8 +25595,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:第一个被ai干掉的竟是演员行业"
+  },
+  "a股大妖股跌停": {
+   "key": "a股大妖股跌停",
+   "title": "A股大妖股跌停",
+   "rating": "A",
+   "score": 44.5,
+   "angle": "解析妖股跌停背后的监管信号与散户情绪陷阱，给出当前仓位管理策略",
+   "hook_reason": "A股大妖股突发跌停，散户恐慌，揭秘资金博弈真相",
+   "url": "https://s.weibo.com/weibo?q=A股大妖股跌停",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股大妖股跌停"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
