@@ -7212,19 +7212,6 @@
    "batch_window": 5
   },
   {
-   "key": "openbsd80releasewillhaveinteldrme21849c7",
-   "title": "OpenBSD 8.0 release will have inteldrm/radeondrm/amdgpu drivers from Linux 6.18",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "从'拒绝非自由软件'到务实合作，OpenBSD 8.0驱动整合背后的哲学妥协与生态博弈",
-   "hook_reason": "OpenBSD首次集成Linux显卡驱动，开源圈震动的战略转向",
-   "url": "https://bsd.network/@brynet/117407035545900963",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:openbsd80releasewillhaveinteldrmradeondr",
-   "batch_window": 7
-  },
-  {
    "key": "puttinglinuxonmyrtxsparklaptopbeb541a0b7",
    "title": "Putting Linux on my RTX Spark laptop because I don't have a Microsoft account",
    "rating": "A",
@@ -21237,6 +21224,58 @@
    "breaking": true,
    "event_id": "e:如何看待刘炽平称腾讯ai没有达到预期会降低开支姚顺雨等ai程序员会被裁员降薪吗",
    "batch_window": 7
+  },
+  {
+   "key": "白小纯去新疆做公益了",
+   "title": "白小纯去新疆做公益了",
+   "rating": "A",
+   "score": 86.5,
+   "angle": "拆解白小纯新疆公益背后的流量转化逻辑与公众形象管理策略",
+   "hook_reason": "顶流明星跨界公益，地域敏感与身份反差引发强烈好奇",
+   "url": "https://s.weibo.com/weibo?q=白小纯去新疆做公益了",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:白小纯去新疆做公益了",
+   "batch_window": 8
+  },
+  {
+   "key": "伊朗遭遇历史性货币贬值",
+   "title": "伊朗遭遇历史性货币贬值",
+   "rating": "A",
+   "score": 44.75,
+   "angle": "伊朗货币崩盘对原油定价及全球通胀预期的传导路径分析",
+   "hook_reason": "历史性货币崩溃，关联全球通胀与避险资产，引发财富焦虑。",
+   "url": "https://s.weibo.com/weibo?q=伊朗遭遇历史性货币贬值",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:伊朗遭遇历史性货币贬值",
+   "batch_window": 8
+  },
+  {
+   "key": "黄仁勋被质询",
+   "title": "黄仁勋被质询",
+   "rating": "A",
+   "score": 43.1,
+   "angle": "从被质询细节切入，解读其回应背后的行业风向标意义",
+   "hook_reason": "芯片教父罕见被质问，打破技术精英完美人设",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋被质询",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋被质询",
+   "batch_window": 8
+  },
+  {
+   "key": "ai漫剧裁掉最会用ai的人",
+   "title": "AI漫剧裁掉最会用AI的人",
+   "rating": "A",
+   "score": 44.2,
+   "angle": "解构“AI杀死AI使用者”的悖论：为何最熟练者被裁？探讨工具依赖与核心竞争力的错位。",
+   "hook_reason": "AI工具反噬人类？裁员悖论引发职业焦虑，冲击力强。",
+   "url": "https://s.weibo.com/weibo?q=AI漫剧裁掉最会用AI的人",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:ai漫剧裁掉最会用ai的人",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -23276,7 +23315,8 @@
   "于东来称若早知租约纠纷不会开店",
   "鼓励支持灵活就业人员参加职工养老险",
   "内娱来了五位ai艺人",
-  "deepseekdeepseekv41flash1017"
+  "deepseekdeepseekv41flash1017",
+  "openbsd80releasewillhaveinteldrme21849c7"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25252,7 +25292,8 @@
   "e:于东来称若早知租约纠纷不会开店": "于东来称若早知租约纠纷不会开店",
   "e:鼓励支持灵活就业人员参加职工养老险": "鼓励支持灵活就业人员参加职工养老险",
   "e:内娱来了五位ai艺人": "内娱来了五位AI艺人",
-  "e:deepseekdeepseekv41flash1017": "DeepSeek: DeepSeek v4.1 Flash 1017"
+  "e:deepseekdeepseekv41flash1017": "DeepSeek: DeepSeek v4.1 Flash 1017",
+  "e:openbsd80releasewillhaveinteldrmradeondr": "OpenBSD 8.0 release will have inteldrm/radeondrm/amdgpu drivers from Linux 6.18"
  },
  "a_seen": {
   "a股放量大涨行情能延续吗": {
@@ -25362,8 +25403,56 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:如何看待刘炽平称腾讯ai没有达到预期会降低开支姚顺雨等ai程序员会被裁员降薪吗"
+  },
+  "白小纯去新疆做公益了": {
+   "key": "白小纯去新疆做公益了",
+   "title": "白小纯去新疆做公益了",
+   "rating": "A",
+   "score": 86.5,
+   "angle": "拆解白小纯新疆公益背后的流量转化逻辑与公众形象管理策略",
+   "hook_reason": "顶流明星跨界公益，地域敏感与身份反差引发强烈好奇",
+   "url": "https://s.weibo.com/weibo?q=白小纯去新疆做公益了",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:白小纯去新疆做公益了"
+  },
+  "伊朗遭遇历史性货币贬值": {
+   "key": "伊朗遭遇历史性货币贬值",
+   "title": "伊朗遭遇历史性货币贬值",
+   "rating": "A",
+   "score": 44.75,
+   "angle": "伊朗货币崩盘对原油定价及全球通胀预期的传导路径分析",
+   "hook_reason": "历史性货币崩溃，关联全球通胀与避险资产，引发财富焦虑。",
+   "url": "https://s.weibo.com/weibo?q=伊朗遭遇历史性货币贬值",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:伊朗遭遇历史性货币贬值"
+  },
+  "黄仁勋被质询": {
+   "key": "黄仁勋被质询",
+   "title": "黄仁勋被质询",
+   "rating": "A",
+   "score": 43.1,
+   "angle": "从被质询细节切入，解读其回应背后的行业风向标意义",
+   "hook_reason": "芯片教父罕见被质问，打破技术精英完美人设",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋被质询",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋被质询"
+  },
+  "ai漫剧裁掉最会用ai的人": {
+   "key": "ai漫剧裁掉最会用ai的人",
+   "title": "AI漫剧裁掉最会用AI的人",
+   "rating": "A",
+   "score": 44.2,
+   "angle": "解构“AI杀死AI使用者”的悖论：为何最熟练者被裁？探讨工具依赖与核心竞争力的错位。",
+   "hook_reason": "AI工具反噬人类？裁员悖论引发职业焦虑，冲击力强。",
+   "url": "https://s.weibo.com/weibo?q=AI漫剧裁掉最会用AI的人",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:ai漫剧裁掉最会用ai的人"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
