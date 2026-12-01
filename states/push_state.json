@@ -8044,19 +8044,6 @@
    "batch_window": 6
   },
   {
-   "key": "metaorderedtopay25bpenaltyinnewm5faddef5",
-   "title": "Meta ordered to pay $25B penalty in New Mexico Cambridge Analytica case",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "Meta天价罚单折射科技巨头数据垄断代价，全球监管风向转向",
-   "hook_reason": "250亿美元天价罚单，Cambridge Analytica往事重提，用户隐私集体焦虑",
-   "url": "https://www.cnbc.com/2026/10/21/meta-new-mexico-cambridge-analytica-penalty.html",
-   "track": "科技",
-   "breaking": false,
-   "event_id": "e:metaorderedtopay25bpenaltyinnewmexicocam",
-   "batch_window": 7
-  },
-  {
    "key": "railwaysecuritydisclosure",
    "title": "Railway Security Disclosure",
    "rating": "A",
@@ -21406,6 +21393,45 @@
    "breaking": true,
    "event_id": "e:如何看待deepseek开源生产级昇腾推理代码称国产算力已能按最高标准提供ai推",
    "batch_window": 23
+  },
+  {
+   "key": "青年学生每年新发艾滋超3000例",
+   "title": "青年学生每年新发艾滋超3000例",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "从公共卫生角度分析青年学生HIV风险因素及预防措施",
+   "hook_reason": "青年学生群体感染数据触目惊心，引发健康与行为反思",
+   "url": "https://www.toutiao.com/trending/7713967061341356594/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:青年学生每年新发艾滋超3000例",
+   "batch_window": 1
+  },
+  {
+   "key": "黄仁勋穿西装打领带抵达美国国会",
+   "title": "黄仁勋穿西装打领带抵达美国国会",
+   "rating": "A",
+   "score": 45.2,
+   "angle": "解码黄仁勋国会之行：AI监管与芯片脱钩的博弈信号",
+   "hook_reason": "英伟达掌门人国会作证，西装细节暗示政策风向",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋穿西装打领带抵达美国国会",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:黄仁勋穿西装打领带抵达美国国会",
+   "batch_window": 1
+  },
+  {
+   "key": "谷歌首席人工智能基础设施技术官瓦赫达特在黑客攻击与网络安全领域人工智能为保护",
+   "title": "谷歌首席人工智能基础设施技术官瓦赫达特：在黑客攻击与网络安全领域，人工智能为保护",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "AI不仅是攻击利器更是防御盾，谷歌高官揭秘如何利用大模型实时拦截零日漏洞",
+   "hook_reason": "谷歌高管谈AI防黑客，关乎数字资产安全",
+   "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkascna9974359.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:谷歌首席人工智能基础设施技术官瓦赫达特在黑客攻击与网络安全领域人工智能为保护",
+   "batch_window": 1
   }
  ],
  "pushed": [
@@ -23472,7 +23498,8 @@
   "满身勋章的老兵走了一上午没到检票口",
   "ai虚拟人连说100遍a时突然狂笑怪叫",
   "deepseek开源生产级推理代码",
-  "qwen3coderwriteslesssecurecodewh15f9b7d8"
+  "qwen3coderwriteslesssecurecodewh15f9b7d8",
+  "metaorderedtopay25bpenaltyinnewm5faddef5"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25475,7 +25502,8 @@
   "e:满身勋章的老兵走了一上午没到检票口": "满身勋章的老兵走了一上午没到检票口",
   "e:ai虚拟人连说100遍a时突然狂笑怪叫": "AI虚拟人连说100遍A时突然狂笑怪叫",
   "e:deepseek开源生产级推理代码": "DeepSeek开源生产级推理代码",
-  "e:qwen3coderwriteslesssecurecodewhentoldit": "Qwen3-Coder writes less secure code when told it's for a US persona"
+  "e:qwen3coderwriteslesssecurecodewhentoldit": "Qwen3-Coder writes less secure code when told it's for a US persona",
+  "e:metaorderedtopay25bpenaltyinnewmexicocam": "Meta ordered to pay $25B penalty in New Mexico Cambridge Analytica case"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25489,8 +25517,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:deepseek开源生产级推理代码"
+  },
+  "青年学生每年新发艾滋超3000例": {
+   "key": "青年学生每年新发艾滋超3000例",
+   "title": "青年学生每年新发艾滋超3000例",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "从公共卫生角度分析青年学生HIV风险因素及预防措施",
+   "hook_reason": "青年学生群体感染数据触目惊心，引发健康与行为反思",
+   "url": "https://www.toutiao.com/trending/7713967061341356594/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:青年学生每年新发艾滋超3000例"
+  },
+  "黄仁勋穿西装打领带抵达美国国会": {
+   "key": "黄仁勋穿西装打领带抵达美国国会",
+   "title": "黄仁勋穿西装打领带抵达美国国会",
+   "rating": "A",
+   "score": 45.2,
+   "angle": "解码黄仁勋国会之行：AI监管与芯片脱钩的博弈信号",
+   "hook_reason": "英伟达掌门人国会作证，西装细节暗示政策风向",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋穿西装打领带抵达美国国会",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:黄仁勋穿西装打领带抵达美国国会"
+  },
+  "谷歌首席人工智能基础设施技术官瓦赫达特在黑客攻击与网络安全领域人工智能为保护": {
+   "key": "谷歌首席人工智能基础设施技术官瓦赫达特在黑客攻击与网络安全领域人工智能为保护",
+   "title": "谷歌首席人工智能基础设施技术官瓦赫达特：在黑客攻击与网络安全领域，人工智能为保护",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "AI不仅是攻击利器更是防御盾，谷歌高官揭秘如何利用大模型实时拦截零日漏洞",
+   "hook_reason": "谷歌高管谈AI防黑客，关乎数字资产安全",
+   "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkascna9974359.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:谷歌首席人工智能基础设施技术官瓦赫达特在黑客攻击与网络安全领域人工智能为保护"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
