@@ -21421,19 +21421,6 @@
    "batch_window": 2
   },
   {
-   "key": "亚马逊将部署速度更快的ai芯片与cerebras展开竞争",
-   "title": "亚马逊将部署速度更快的AI芯片 与Cerebras展开竞争",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "深度解析亚马逊自研AI芯片对算力市场及英伟达供应链的冲击",
-   "hook_reason": "AI芯片格局突变，亚马逊硬刚Cerebras",
-   "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasitw9573840.d.html",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:亚马逊将部署速度更快的ai芯片与cerebras展开竞争",
-   "batch_window": 3
-  },
-  {
    "key": "claudes5minutetimeris23ofyourcodingbill",
    "title": "Claude's 5-minute timer is 23% of your coding bill",
    "rating": "A",
@@ -23527,7 +23514,8 @@
   "qwen3coderwriteslesssecurecodewh15f9b7d8",
   "metaorderedtopay25bpenaltyinnewm5faddef5",
   "青年学生每年新发艾滋超3000例",
-  "openaicli"
+  "openaicli",
+  "亚马逊将部署速度更快的ai芯片与cerebras展开竞争"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25533,7 +25521,8 @@
   "e:qwen3coderwriteslesssecurecodewhentoldit": "Qwen3-Coder writes less secure code when told it's for a US persona",
   "e:metaorderedtopay25bpenaltyinnewmexicocam": "Meta ordered to pay $25B penalty in New Mexico Cambridge Analytica case",
   "e:青年学生每年新发艾滋超3000例": "青年学生每年新发艾滋超3000例",
-  "e:openaicli": "OpenAI CLI"
+  "e:openaicli": "OpenAI CLI",
+  "e:亚马逊将部署速度更快的ai芯片与cerebras展开竞争": "亚马逊将部署速度更快的AI芯片 与Cerebras展开竞争"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25634,5 +25623,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
