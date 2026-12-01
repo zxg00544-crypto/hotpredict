@@ -8369,19 +8369,6 @@
    "batch_window": 15
   },
   {
-   "key": "openaicli",
-   "title": "OpenAI CLI",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "OpenAI将AI能力'终端化'，开发者效率革命降临，命令行时代的AI入口争夺战",
-   "hook_reason": "OpenAI官方推出CLI，开发者可直接终端调用GPT，技术民主化信号强烈",
-   "url": "https://github.com/openai/openai-cli",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:openaicli",
-   "batch_window": 15
-  },
-  {
    "key": "曝某明星长期借不到高定自费购买礼服后引该品牌pr暴怒可能会是谁为啥自费购买也会引起高奢品牌不满",
    "title": "曝某明星长期借不到高定，自费购买礼服后引该品牌PR暴怒，可能会是谁？为啥自费购买也会引起高奢品牌不满？",
    "rating": "A",
@@ -21432,6 +21419,45 @@
    "breaking": true,
    "event_id": "e:亚马逊云科技与英伟达联合推出搭载verarubin芯片的ec2p7ultr",
    "batch_window": 2
+  },
+  {
+   "key": "亚马逊将部署速度更快的ai芯片与cerebras展开竞争",
+   "title": "亚马逊将部署速度更快的AI芯片 与Cerebras展开竞争",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "深度解析亚马逊自研AI芯片对算力市场及英伟达供应链的冲击",
+   "hook_reason": "AI芯片格局突变，亚马逊硬刚Cerebras",
+   "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasitw9573840.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:亚马逊将部署速度更快的ai芯片与cerebras展开竞争",
+   "batch_window": 3
+  },
+  {
+   "key": "claudes5minutetimeris23ofyourcodingbill",
+   "title": "Claude's 5-minute timer is 23% of your coding bill",
+   "rating": "A",
+   "score": 76.5,
+   "angle": "深度拆解Claude Prompt Cache机制，教用户如何规避超时计费陷阱，量化节省成本",
+   "hook_reason": "揭秘AI隐形账单，5分钟超时多付23%费用",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:claudes5minutetimeris23ofyourcodingbill",
+   "batch_window": 3
+  },
+  {
+   "key": "anthropicsuspendedusinthemostcrie0cd399d",
+   "title": "Anthropic suspended us in the most critical time of the year",
+   "rating": "A",
+   "score": 75.7,
+   "angle": "分析Anthropic封号背后的合规逻辑，预警AI开发者的依赖风险",
+   "hook_reason": "AI巨头突然封号，开发者遭遇致命打击",
+   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropicsuspendedusinthemostcriticaltim",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -23500,7 +23526,8 @@
   "deepseek开源生产级推理代码",
   "qwen3coderwriteslesssecurecodewh15f9b7d8",
   "metaorderedtopay25bpenaltyinnewm5faddef5",
-  "青年学生每年新发艾滋超3000例"
+  "青年学生每年新发艾滋超3000例",
+  "openaicli"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25505,7 +25532,8 @@
   "e:deepseek开源生产级推理代码": "DeepSeek开源生产级推理代码",
   "e:qwen3coderwriteslesssecurecodewhentoldit": "Qwen3-Coder writes less secure code when told it's for a US persona",
   "e:metaorderedtopay25bpenaltyinnewmexicocam": "Meta ordered to pay $25B penalty in New Mexico Cambridge Analytica case",
-  "e:青年学生每年新发艾滋超3000例": "青年学生每年新发艾滋超3000例"
+  "e:青年学生每年新发艾滋超3000例": "青年学生每年新发艾滋超3000例",
+  "e:openaicli": "OpenAI CLI"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25567,8 +25595,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:亚马逊云科技与英伟达联合推出搭载verarubin芯片的ec2p7ultr"
+  },
+  "亚马逊将部署速度更快的ai芯片与cerebras展开竞争": {
+   "key": "亚马逊将部署速度更快的ai芯片与cerebras展开竞争",
+   "title": "亚马逊将部署速度更快的AI芯片 与Cerebras展开竞争",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "深度解析亚马逊自研AI芯片对算力市场及英伟达供应链的冲击",
+   "hook_reason": "AI芯片格局突变，亚马逊硬刚Cerebras",
+   "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasitw9573840.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:亚马逊将部署速度更快的ai芯片与cerebras展开竞争"
+  },
+  "claudes5minutetimeris23ofyourcodingbill": {
+   "key": "claudes5minutetimeris23ofyourcodingbill",
+   "title": "Claude's 5-minute timer is 23% of your coding bill",
+   "rating": "A",
+   "score": 76.5,
+   "angle": "深度拆解Claude Prompt Cache机制，教用户如何规避超时计费陷阱，量化节省成本",
+   "hook_reason": "揭秘AI隐形账单，5分钟超时多付23%费用",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:claudes5minutetimeris23ofyourcodingbill"
+  },
+  "anthropicsuspendedusinthemostcrie0cd399d": {
+   "key": "anthropicsuspendedusinthemostcrie0cd399d",
+   "title": "Anthropic suspended us in the most critical time of the year",
+   "rating": "A",
+   "score": 75.7,
+   "angle": "分析Anthropic封号背后的合规逻辑，预警AI开发者的依赖风险",
+   "hook_reason": "AI巨头突然封号，开发者遭遇致命打击",
+   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropicsuspendedusinthemostcriticaltim"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
