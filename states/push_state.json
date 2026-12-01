@@ -21356,19 +21356,6 @@
    "batch_window": 15
   },
   {
-   "key": "美ai巨头罕见一致同意推迟模型训练",
-   "title": "美AI巨头罕见一致同意推迟模型训练",
-   "rating": "A",
-   "score": 81.5,
-   "angle": "巨头集体急刹车背后的成本黑洞与合规红线，解读AI竞赛新拐点",
-   "hook_reason": "巨头罕见集体踩刹车，AI狂飙背后隐现生死危机",
-   "url": "https://s.weibo.com/weibo?q=美AI巨头罕见一致同意推迟模型训练",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:美ai巨头罕见一致同意推迟模型训练",
-   "batch_window": 18
-  },
-  {
    "key": "hetznerinferenceapi",
    "title": "Hetzner Inference API",
    "rating": "A",
@@ -21406,6 +21393,58 @@
    "breaking": true,
    "event_id": "e:受贿243亿余元叶寒冰一审被判死缓",
    "batch_window": 19
+  },
+  {
+   "key": "网传槟榔全面禁售",
+   "title": "网传槟榔全面禁售",
+   "rating": "A",
+   "score": 72.76,
+   "angle": "辟谣+产业链分析：从海南禁售到全国传闻，谁在唱空槟榔？",
+   "hook_reason": "千亿市场生死存亡，从业者恐慌感拉满",
+   "url": "https://s.weibo.com/weibo?q=网传槟榔全面禁售",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:网传槟榔全面禁售",
+   "batch_window": 20
+  },
+  {
+   "key": "a股为何集体下挫",
+   "title": "A股为何集体下挫",
+   "rating": "A",
+   "score": 43.65,
+   "angle": "拆解主力资金流向与情绪面指标，判断是流动性危机还是技术性调整，给出短线操作建议。",
+   "hook_reason": "钱袋子波动直接刺痛神经，散户急需知道跌因及后市预判。",
+   "url": "https://s.weibo.com/weibo?q=A股为何集体下挫",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股为何集体下挫",
+   "batch_window": 20
+  },
+  {
+   "key": "腾讯被曝砍亏损业务买芯片",
+   "title": "腾讯被曝砍亏损业务买芯片",
+   "rating": "A",
+   "score": 44.95,
+   "angle": "解析腾讯'断臂求生'逻辑：为何放弃亏损业务豪赌芯片？",
+   "hook_reason": "巨头战略转向：卖血买芯，生死抉择引热议",
+   "url": "https://s.weibo.com/weibo?q=腾讯被曝砍亏损业务买芯片",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:腾讯被曝砍亏损业务买芯片",
+   "batch_window": 20
+  },
+  {
+   "key": "英伟达芯片租赁价暴跌40",
+   "title": "英伟达芯片租赁价暴跌40%",
+   "rating": "A",
+   "score": 43.0,
+   "angle": "分析英伟达芯片租赁价暴跌40%对AI创业公司及算力成本的影响",
+   "hook_reason": "AI算力成本骤降，影响行业格局，读者好奇。",
+   "url": "https://s.weibo.com/weibo?q=英伟达芯片租赁价暴跌40%",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达芯片租赁价暴跌40",
+   "batch_window": 20
   }
  ],
  "pushed": [
@@ -23457,7 +23496,8 @@
   "金正恩抵达北京",
   "中餐申遗成功",
   "潘宏被立案",
-  "唐飞虎入职anthropic"
+  "唐飞虎入职anthropic",
+  "美ai巨头罕见一致同意推迟模型训练"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25445,7 +25485,8 @@
   "e:金正恩抵达北京": "金正恩抵达北京",
   "e:中餐申遗成功": "“中餐”申遗成功",
   "e:潘宏被立案": "潘宏被立案",
-  "e:唐飞虎入职anthropic": "唐飞虎入职Anthropic"
+  "e:唐飞虎入职anthropic": "唐飞虎入职Anthropic",
+  "e:美ai巨头罕见一致同意推迟模型训练": "美AI巨头罕见一致同意推迟模型训练"
  },
  "a_seen": {
   "a股放量大涨行情能延续吗": {
@@ -25855,8 +25896,56 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:受贿243亿余元叶寒冰一审被判死缓"
+  },
+  "网传槟榔全面禁售": {
+   "key": "网传槟榔全面禁售",
+   "title": "网传槟榔全面禁售",
+   "rating": "A",
+   "score": 72.76,
+   "angle": "辟谣+产业链分析：从海南禁售到全国传闻，谁在唱空槟榔？",
+   "hook_reason": "千亿市场生死存亡，从业者恐慌感拉满",
+   "url": "https://s.weibo.com/weibo?q=网传槟榔全面禁售",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:网传槟榔全面禁售"
+  },
+  "a股为何集体下挫": {
+   "key": "a股为何集体下挫",
+   "title": "A股为何集体下挫",
+   "rating": "A",
+   "score": 43.65,
+   "angle": "拆解主力资金流向与情绪面指标，判断是流动性危机还是技术性调整，给出短线操作建议。",
+   "hook_reason": "钱袋子波动直接刺痛神经，散户急需知道跌因及后市预判。",
+   "url": "https://s.weibo.com/weibo?q=A股为何集体下挫",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股为何集体下挫"
+  },
+  "腾讯被曝砍亏损业务买芯片": {
+   "key": "腾讯被曝砍亏损业务买芯片",
+   "title": "腾讯被曝砍亏损业务买芯片",
+   "rating": "A",
+   "score": 44.95,
+   "angle": "解析腾讯'断臂求生'逻辑：为何放弃亏损业务豪赌芯片？",
+   "hook_reason": "巨头战略转向：卖血买芯，生死抉择引热议",
+   "url": "https://s.weibo.com/weibo?q=腾讯被曝砍亏损业务买芯片",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:腾讯被曝砍亏损业务买芯片"
+  },
+  "英伟达芯片租赁价暴跌40": {
+   "key": "英伟达芯片租赁价暴跌40",
+   "title": "英伟达芯片租赁价暴跌40%",
+   "rating": "A",
+   "score": 43.0,
+   "angle": "分析英伟达芯片租赁价暴跌40%对AI创业公司及算力成本的影响",
+   "hook_reason": "AI算力成本骤降，影响行业格局，读者好奇。",
+   "url": "https://s.weibo.com/weibo?q=英伟达芯片租赁价暴跌40%",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达芯片租赁价暴跌40"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
