@@ -21380,6 +21380,32 @@
    "breaking": true,
    "event_id": "e:美ai巨头罕见一致同意推迟模型训练",
    "batch_window": 18
+  },
+  {
+   "key": "hetznerinferenceapi",
+   "title": "Hetzner Inference API",
+   "rating": "A",
+   "score": 75.75,
+   "angle": "Hetzner入场AI推理，欧洲云与欧美巨头定价权博弈，开发者福音",
+   "hook_reason": "欧洲云巨头杀入推理API，开发者成本焦虑被击穿",
+   "url": "https://www.hetzner.com/ai/inference-api/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:hetznerinferenceapi",
+   "batch_window": 18
+  },
+  {
+   "key": "97岁老人被独生女三次送至养老院",
+   "title": "97岁老人被独生女三次送至养老院",
+   "rating": "A",
+   "score": 68.75,
+   "angle": "剖析“三次送养”背后的家庭责任错位，探讨高净值人群的养老伦理争议及养老产业的社会责任",
+   "hook_reason": "97岁老人被独生女三次送养老院，戳中子女赡养与养老困境痛点，情绪浓度极高",
+   "url": "https://s.weibo.com/weibo?q=97岁老人被独生女三次送至养老院",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:97岁老人被独生女三次送至养老院",
+   "batch_window": 18
   }
  ],
  "pushed": [
@@ -25784,13 +25810,37 @@
    "key": "美ai巨头罕见一致同意推迟模型训练",
    "title": "美AI巨头罕见一致同意推迟模型训练",
    "rating": "A",
-   "score": 81.5,
-   "angle": "巨头集体急刹车背后的成本黑洞与合规红线，解读AI竞赛新拐点",
-   "hook_reason": "巨头罕见集体踩刹车，AI狂飙背后隐现生死危机",
+   "score": 78.95,
+   "angle": "巨头同步推迟训练，AI军备竞赛逻辑变了？解读停摆背后的算力与监管博弈",
+   "hook_reason": "巨头罕见同步踩刹车，AI竞赛规则突变",
    "url": "https://s.weibo.com/weibo?q=美AI巨头罕见一致同意推迟模型训练",
    "track": "科技",
    "breaking": true,
    "event_id": "e:美ai巨头罕见一致同意推迟模型训练"
+  },
+  "hetznerinferenceapi": {
+   "key": "hetznerinferenceapi",
+   "title": "Hetzner Inference API",
+   "rating": "A",
+   "score": 75.75,
+   "angle": "Hetzner入场AI推理，欧洲云与欧美巨头定价权博弈，开发者福音",
+   "hook_reason": "欧洲云巨头杀入推理API，开发者成本焦虑被击穿",
+   "url": "https://www.hetzner.com/ai/inference-api/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:hetznerinferenceapi"
+  },
+  "97岁老人被独生女三次送至养老院": {
+   "key": "97岁老人被独生女三次送至养老院",
+   "title": "97岁老人被独生女三次送至养老院",
+   "rating": "A",
+   "score": 68.75,
+   "angle": "剖析“三次送养”背后的家庭责任错位，探讨高净值人群的养老伦理争议及养老产业的社会责任",
+   "hook_reason": "97岁老人被独生女三次送养老院，戳中子女赡养与养老困境痛点，情绪浓度极高",
+   "url": "https://s.weibo.com/weibo?q=97岁老人被独生女三次送至养老院",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:97岁老人被独生女三次送至养老院"
   }
  },
  "breaking_count": 10,
