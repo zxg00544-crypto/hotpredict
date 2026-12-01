@@ -21265,17 +21265,30 @@
    "batch_window": 8
   },
   {
-   "key": "猪场夫妇被羁押获国家赔偿41万",
-   "title": "猪场夫妇被羁押获国家赔偿41万",
+   "key": "官方通报12名师范生被口头解聘",
+   "title": "官方通报12名师范生被口头解聘",
    "rating": "A",
-   "score": 89.0,
-   "angle": "深度解析41万国家赔偿案例，揭示司法公正与民生保障的深层逻辑，引发读者对权利维权的思考。",
-   "hook_reason": "41万赔偿引热议，揭秘司法赔偿真相，普通人必看",
-   "url": "https://s.weibo.com/weibo?q=猪场夫妇被羁押获国家赔偿41万",
+   "score": 87.7,
+   "angle": "剖析‘口头解聘’背后的管理越界与师范生权益保护困境",
+   "hook_reason": "师范生身份敏感，口头解聘违规，官方通报引热议",
+   "url": "https://s.weibo.com/weibo?q=官方通报12名师范生被口头解聘",
    "track": "社会热点",
    "breaking": true,
-   "event_id": "e:猪场夫妇被羁押获国家赔偿41万",
-   "batch_window": 9
+   "event_id": "e:官方通报12名师范生被口头解聘",
+   "batch_window": 10
+  },
+  {
+   "key": "曝奈雪创始人夫妇因离岸信托个税新规面临22亿元潜在补税且资产已无法覆盖公司否认具体是咋回事",
+   "title": "曝奈雪创始人夫妇因离岸信托个税新规，面临22亿元潜在补税且资产已无法覆盖，公司否认，具体是咋回事？",
+   "rating": "A",
+   "score": 83.0,
+   "angle": "深扒离岸信托新规：为何22亿补税令财富隔离失效？",
+   "hook_reason": "22亿天价税单+资产穿帮，揭秘富人离岸信托避税失效",
+   "url": "https://www.zhihu.com/question/2110776703450444456",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:曝奈雪创始人夫妇因离岸信托个税新规面临22亿元潜在补税且资产已无法覆盖公司否认具",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -23317,7 +23330,8 @@
   "内娱来了五位ai艺人",
   "deepseekdeepseekv41flash1017",
   "openbsd80releasewillhaveinteldrme21849c7",
-  "白小纯去新疆做公益了"
+  "白小纯去新疆做公益了",
+  "猪场夫妇被羁押获国家赔偿41万"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25295,7 +25309,8 @@
   "e:内娱来了五位ai艺人": "内娱来了五位AI艺人",
   "e:deepseekdeepseekv41flash1017": "DeepSeek: DeepSeek v4.1 Flash 1017",
   "e:openbsd80releasewillhaveinteldrmradeondr": "OpenBSD 8.0 release will have inteldrm/radeondrm/amdgpu drivers from Linux 6.18",
-  "e:白小纯去新疆做公益了": "白小纯去新疆做公益了"
+  "e:白小纯去新疆做公益了": "白小纯去新疆做公益了",
+  "e:猪场夫妇被羁押获国家赔偿41万": "猪场夫妇被羁押获国家赔偿41万"
  },
  "a_seen": {
   "a股放量大涨行情能延续吗": {
@@ -25465,8 +25480,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:猪场夫妇被羁押获国家赔偿41万"
+  },
+  "官方通报12名师范生被口头解聘": {
+   "key": "官方通报12名师范生被口头解聘",
+   "title": "官方通报12名师范生被口头解聘",
+   "rating": "A",
+   "score": 87.7,
+   "angle": "剖析‘口头解聘’背后的管理越界与师范生权益保护困境",
+   "hook_reason": "师范生身份敏感，口头解聘违规，官方通报引热议",
+   "url": "https://s.weibo.com/weibo?q=官方通报12名师范生被口头解聘",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:官方通报12名师范生被口头解聘"
+  },
+  "曝奈雪创始人夫妇因离岸信托个税新规面临22亿元潜在补税且资产已无法覆盖公司否认具体是咋回事": {
+   "key": "曝奈雪创始人夫妇因离岸信托个税新规面临22亿元潜在补税且资产已无法覆盖公司否认具体是咋回事",
+   "title": "曝奈雪创始人夫妇因离岸信托个税新规，面临22亿元潜在补税且资产已无法覆盖，公司否认，具体是咋回事？",
+   "rating": "A",
+   "score": 83.0,
+   "angle": "深扒离岸信托新规：为何22亿补税令财富隔离失效？",
+   "hook_reason": "22亿天价税单+资产穿帮，揭秘富人离岸信托避税失效",
+   "url": "https://www.zhihu.com/question/2110776703450444456",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:曝奈雪创始人夫妇因离岸信托个税新规面临22亿元潜在补税且资产已无法覆盖公司否认具"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
