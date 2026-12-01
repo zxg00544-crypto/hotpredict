@@ -21395,19 +21395,6 @@
    "batch_window": 23
   },
   {
-   "key": "青年学生每年新发艾滋超3000例",
-   "title": "青年学生每年新发艾滋超3000例",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "从公共卫生角度分析青年学生HIV风险因素及预防措施",
-   "hook_reason": "青年学生群体感染数据触目惊心，引发健康与行为反思",
-   "url": "https://www.toutiao.com/trending/7713967061341356594/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:青年学生每年新发艾滋超3000例",
-   "batch_window": 1
-  },
-  {
    "key": "黄仁勋穿西装打领带抵达美国国会",
    "title": "黄仁勋穿西装打领带抵达美国国会",
    "rating": "A",
@@ -21432,6 +21419,19 @@
    "breaking": true,
    "event_id": "e:谷歌首席人工智能基础设施技术官瓦赫达特在黑客攻击与网络安全领域人工智能为保护",
    "batch_window": 1
+  },
+  {
+   "key": "亚马逊云科技与英伟达联合推出搭载verarubin芯片的ec2p7ultr",
+   "title": "亚马逊云科技与英伟达联合推出搭载Vera Rubin芯片的EC2 P7 Ultr",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "深度解析P7 Ultra对AI算力格局的颠覆，及英伟达软硬闭环战略",
+   "hook_reason": "算力新王炸：AWS联手英伟达，Vera Rubin芯片定义AI新边界",
+   "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasitv2776467.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:亚马逊云科技与英伟达联合推出搭载verarubin芯片的ec2p7ultr",
+   "batch_window": 2
   }
  ],
  "pushed": [
@@ -23499,7 +23499,8 @@
   "ai虚拟人连说100遍a时突然狂笑怪叫",
   "deepseek开源生产级推理代码",
   "qwen3coderwriteslesssecurecodewh15f9b7d8",
-  "metaorderedtopay25bpenaltyinnewm5faddef5"
+  "metaorderedtopay25bpenaltyinnewm5faddef5",
+  "青年学生每年新发艾滋超3000例"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25503,7 +25504,8 @@
   "e:ai虚拟人连说100遍a时突然狂笑怪叫": "AI虚拟人连说100遍A时突然狂笑怪叫",
   "e:deepseek开源生产级推理代码": "DeepSeek开源生产级推理代码",
   "e:qwen3coderwriteslesssecurecodewhentoldit": "Qwen3-Coder writes less secure code when told it's for a US persona",
-  "e:metaorderedtopay25bpenaltyinnewmexicocam": "Meta ordered to pay $25B penalty in New Mexico Cambridge Analytica case"
+  "e:metaorderedtopay25bpenaltyinnewmexicocam": "Meta ordered to pay $25B penalty in New Mexico Cambridge Analytica case",
+  "e:青年学生每年新发艾滋超3000例": "青年学生每年新发艾滋超3000例"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25535,12 +25537,12 @@
    "title": "黄仁勋穿西装打领带抵达美国国会",
    "rating": "A",
    "score": 45.2,
-   "angle": "解码黄仁勋国会之行：AI监管与芯片脱钩的博弈信号",
-   "hook_reason": "英伟达掌门人国会作证，西装细节暗示政策风向",
+   "angle": "从正装细节切入，解读AI巨头在华盛顿政治风向中的隐形影响力与筹码",
+   "hook_reason": "芯片教父赴国会，细节折射科技巨头的地缘政治博弈与身份转变。",
    "url": "https://s.weibo.com/weibo?q=黄仁勋穿西装打领带抵达美国国会",
-   "track": "大咖发言",
+   "track": "科技",
    "breaking": true,
-   "event_id": "e:黄仁勋穿西装打领带抵达美国国会"
+   "event_id": "e:英伟达首席执行官黄仁勋将于12月3日在美国参议院银行委员会作证"
   },
   "谷歌首席人工智能基础设施技术官瓦赫达特在黑客攻击与网络安全领域人工智能为保护": {
    "key": "谷歌首席人工智能基础设施技术官瓦赫达特在黑客攻击与网络安全领域人工智能为保护",
@@ -25553,8 +25555,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:谷歌首席人工智能基础设施技术官瓦赫达特在黑客攻击与网络安全领域人工智能为保护"
+  },
+  "亚马逊云科技与英伟达联合推出搭载verarubin芯片的ec2p7ultr": {
+   "key": "亚马逊云科技与英伟达联合推出搭载verarubin芯片的ec2p7ultr",
+   "title": "亚马逊云科技与英伟达联合推出搭载Vera Rubin芯片的EC2 P7 Ultr",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "深度解析P7 Ultra对AI算力格局的颠覆，及英伟达软硬闭环战略",
+   "hook_reason": "算力新王炸：AWS联手英伟达，Vera Rubin芯片定义AI新边界",
+   "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasitv2776467.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:亚马逊云科技与英伟达联合推出搭载verarubin芯片的ec2p7ultr"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
