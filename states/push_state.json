@@ -11268,19 +11268,6 @@
    "batch_window": 3
   },
   {
-   "key": "whyisthisfingerprintingscriptcreatingbioweapons",
-   "title": "Why Is This Fingerprinting Script Creating Bioweapons?",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "揭秘安全研究工具被恶意改造成生物武器的手段，探讨科技双刃剑伦理边界",
-   "hook_reason": "指纹脚本竟成生物武器？科技黑产新威胁曝光",
-   "url": "https://nullpt.rs/fingerprinting-bioweapons",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:whyisthisfingerprintingscriptcreatingbio",
-   "batch_window": 3
-  },
-  {
    "key": "空客ceo我们已根据将从普惠和cfm获得的发动机数量调整了生产计划",
    "title": "空客CEO：我们已根据将从普惠和CFM获得的发动机数量调整了生产计划。",
    "rating": "A",
@@ -21471,6 +21458,19 @@
    "breaking": true,
    "event_id": "e:由前谷歌ai研究人员创立的discoveryloop融资12亿美元",
    "batch_window": 3
+  },
+  {
+   "key": "theendoffreelancewebdevelopment",
+   "title": "The end of freelance web development",
+   "rating": "A",
+   "score": 75.9,
+   "angle": "AI重构劳动力市场：从“接私活”到“卖判断”，技术从业者的新生存法则",
+   "hook_reason": "AI宣告自由职业死亡，程序员生存焦虑爆发",
+   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:theendoffreelancewebdevelopment",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -23574,7 +23574,8 @@
   "中国机器狼群亮相珠海航展",
   "deepseek交出国产芯片最需要的命脉",
   "杨毅硬刚篮协",
-  "amazontobuysatellitefirmglobalstarin1157bdeal"
+  "amazontobuysatellitefirmglobalstarin1157bdeal",
+  "whyisthisfingerprintingscriptcreatingbioweapons"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25614,7 +25615,8 @@
   "e:中国机器狼群亮相珠海航展": "中国“机器狼群”亮相珠海航展",
   "e:deepseek交出国产芯片最需要的命脉": "DeepSeek交出国产芯片最需要的命脉",
   "e:杨毅硬刚篮协": "杨毅硬刚篮协",
-  "e:amazontobuysatellitefirmglobalstarin1157": "Amazon to buy satellite firm Globalstar in $11.57B deal"
+  "e:amazontobuysatellitefirmglobalstarin1157": "Amazon to buy satellite firm Globalstar in $11.57B deal",
+  "e:whyisthisfingerprintingscriptcreatingbio": "Why Is This Fingerprinting Script Creating Bioweapons?"
  },
  "a_seen": {
   "曝腾讯阿里字节转国产芯片": {
@@ -25712,8 +25714,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:由前谷歌ai研究人员创立的discoveryloop融资12亿美元"
+  },
+  "theendoffreelancewebdevelopment": {
+   "key": "theendoffreelancewebdevelopment",
+   "title": "The end of freelance web development",
+   "rating": "A",
+   "score": 75.9,
+   "angle": "AI重构劳动力市场：从“接私活”到“卖判断”，技术从业者的新生存法则",
+   "hook_reason": "AI宣告自由职业死亡，程序员生存焦虑爆发",
+   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:theendoffreelancewebdevelopment"
+  },
+  "徐直军称昇腾中国份额超英伟达": {
+   "key": "徐直军称昇腾中国份额超英伟达",
+   "title": "徐直军称昇腾中国份额超英伟达",
+   "rating": "A",
+   "score": 43.95,
+   "angle": "徐直军宣言背后的昇腾份额真相：技术突围还是市场策略？深度解析国产替代关键节点。",
+   "hook_reason": "国产算力反超英伟达，打破垄断格局，民族情绪与科技自信双爆点。",
+   "url": "https://s.weibo.com/weibo?q=徐直军称昇腾中国份额超英伟达",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:徐直军华为昇腾已超过英伟达网页链接网页链接"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
