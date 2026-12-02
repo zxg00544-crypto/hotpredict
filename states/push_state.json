@@ -21408,19 +21408,6 @@
    "batch_window": 7
   },
   {
-   "key": "巴菲特曾被曝48年不喝白开水",
-   "title": "巴菲特曾被曝48年不喝白开水",
-   "rating": "A",
-   "score": 95.0,
-   "angle": "深挖巴菲特‘不喝白水’背后的极致纪律性，将其映射至现代投资与创业心态",
-   "hook_reason": "颠覆认知：股神48年不喝白水，揭秘投资铁律背后的性格密码",
-   "url": "https://s.weibo.com/weibo?q=巴菲特曾被曝48年不喝白开水",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:巴菲特曾被曝48年不喝白开水",
-   "batch_window": 9
-  },
-  {
    "key": "warrenbuffetthasdied",
    "title": "Warren Buffett has died",
    "rating": "A",
@@ -21432,6 +21419,19 @@
    "breaking": true,
    "event_id": "e:warrenbuffetthasdied",
    "batch_window": 9
+  },
+  {
+   "key": "巴菲特只买过2家中国公司股票",
+   "title": "巴菲特只买过2家中国公司股票",
+   "rating": "A",
+   "score": 100.0,
+   "angle": "拆解这2家公司的财务护城河，分析巴式价值投资在A股的适用性陷阱",
+   "hook_reason": "巴菲特选A股仅两家，稀缺性引发好奇与财富效应讨论",
+   "url": "https://s.weibo.com/weibo?q=巴菲特只买过2家中国公司股票",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:巴菲特只买过2家中国公司股票",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -23507,7 +23507,8 @@
   "showhnrunfullios165firmwareonandroiddevices",
   "evolvingthreathttp2shellisanrcei4a33a2a6",
   "bacterialinkedtoinflammatorybowea9dd1973",
-  "weshouldbemoreambitiouswiththesoftwarewebuild"
+  "weshouldbemoreambitiouswiththesoftwarewebuild",
+  "巴菲特曾被曝48年不喝白开水"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25519,7 +25520,8 @@
   "e:showhnrunfullios165firmwareonandroiddevi": "Show HN: Run full iOS 16.5 firmware on Android Devices",
   "e:evolvingthreathttp2shellisanrceinnodepyt": "Evolving Threat: http2shell is an RCE in node, Python, and more",
   "e:bacterialinkedtoinflammatoryboweldisease": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-  "e:weshouldbemoreambitiouswiththesoftwarewe": "We should be more ambitious with the software we build"
+  "e:weshouldbemoreambitiouswiththesoftwarewe": "We should be more ambitious with the software we build",
+  "e:巴菲特曾被曝48年不喝白开水": "巴菲特曾被曝48年不喝白开水"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25665,8 +25667,44 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:warrenbuffetthasdied"
+  },
+  "巴菲特只买过2家中国公司股票": {
+   "key": "巴菲特只买过2家中国公司股票",
+   "title": "巴菲特只买过2家中国公司股票",
+   "rating": "A",
+   "score": 100.0,
+   "angle": "拆解这2家公司的财务护城河，分析巴式价值投资在A股的适用性陷阱",
+   "hook_reason": "巴菲特选A股仅两家，稀缺性引发好奇与财富效应讨论",
+   "url": "https://s.weibo.com/weibo?q=巴菲特只买过2家中国公司股票",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:巴菲特只买过2家中国公司股票"
+  },
+  "子女需在巴菲特过世后捐1500亿美元": {
+   "key": "子女需在巴菲特过世后捐1500亿美元",
+   "title": "子女需在巴菲特过世后捐1500亿美元",
+   "rating": "A",
+   "score": 87.15,
+   "angle": "拆解1500亿背后的遗产税与富豪慈善的阶层壁垒",
+   "hook_reason": "天价捐款引发财富传承与阶层固化讨论",
+   "url": "https://s.weibo.com/weibo?q=子女需在巴菲特过世后捐1500亿美元",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:巴菲特只买过2家中国公司股票"
+  },
+  "股神巴菲特去世如何评价他的一生他给这个世界留下了什么": {
+   "key": "股神巴菲特去世如何评价他的一生他给这个世界留下了什么",
+   "title": "股神巴菲特去世，如何评价他的一生？他给这个世界留下了什么？",
+   "rating": "A",
+   "score": 78.7,
+   "angle": "复盘巴菲特最后一单及给普通人的财富启示，告别与传承",
+   "hook_reason": "股神逝世震惊全球，财富传承与传奇落幕引发热议",
+   "url": "https://www.zhihu.com/question/2111361694308081788",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:巴菲特只买过2家中国公司股票"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
