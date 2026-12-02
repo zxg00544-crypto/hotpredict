@@ -21408,17 +21408,17 @@
    "batch_window": 12
   },
   {
-   "key": "小伙血压200没感觉医生开3克盐处方",
-   "title": "小伙血压200没感觉 医生开3克盐处方",
+   "key": "黄仁勋公布5页声明",
+   "title": "黄仁勋公布5页声明",
    "rating": "A",
-   "score": 92.0,
-   "angle": "解读“无症状高血压”的欺骗性，科普限盐的科学依据，打破养生误区",
-   "hook_reason": "200血压无症状引恐慌，3克盐处方打破常识认知",
-   "url": "https://www.toutiao.com/trending/7714531546526450202/",
-   "track": "社会热点",
+   "score": 45.2,
+   "angle": "拆解5页声明中关于CUDA生态护城河与国产替代的真实态度",
+   "hook_reason": "黄仁勋罕见长文回应，揭秘芯片霸权底层逻辑与AI算力焦虑",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋公布5页声明",
+   "track": "科技",
    "breaking": true,
-   "event_id": "e:小伙血压200没感觉医生开3克盐处方",
-   "batch_window": 15
+   "event_id": "e:黄仁勋公布5页声明",
+   "batch_window": 16
   }
  ],
  "pushed": [
@@ -23500,7 +23500,8 @@
   "董明珠痛骂的造车害虫到底是谁",
   "gheistcampaignplantssecretdumpin88524d9f",
   "fzeroxonnintendo3ds",
-  "microsoftannouncestypeserverprot513c5430"
+  "microsoftannouncestypeserverprot513c5430",
+  "小伙血压200没感觉医生开3克盐处方"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25518,7 +25519,8 @@
   "e:董明珠痛骂的造车害虫到底是谁": "董明珠痛骂的“造车害虫”到底是谁",
   "e:gheistcampaignplantssecretdumpingworkflo": "Gheist campaign plants secret-dumping workflows using stolen GitHub tokens",
   "e:fzeroxonnintendo3ds": "F-Zero X on Nintendo 3DS",
-  "e:microsoftannouncestypeserverprotocolexte": "Microsoft Announces Type Server Protocol, Extension of Language Server Protocol"
+  "e:microsoftannouncestypeserverprotocolexte": "Microsoft Announces Type Server Protocol, Extension of Language Server Protocol",
+  "e:小伙血压200没感觉医生开3克盐处方": "小伙血压200没感觉 医生开3克盐处方"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25760,8 +25762,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:黄仁勋内部信致歉"
+  },
+  "黄仁勋公布5页声明": {
+   "key": "黄仁勋公布5页声明",
+   "title": "黄仁勋公布5页声明",
+   "rating": "A",
+   "score": 45.2,
+   "angle": "拆解5页声明中关于CUDA生态护城河与国产替代的真实态度",
+   "hook_reason": "黄仁勋罕见长文回应，揭秘芯片霸权底层逻辑与AI算力焦虑",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋公布5页声明",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋公布5页声明"
+  },
+  "黄仁勋说过度限制芯片出口对美不利": {
+   "key": "黄仁勋说过度限制芯片出口对美不利",
+   "title": "黄仁勋说过度限制芯片出口对美不利",
+   "rating": "A",
+   "score": 43.0,
+   "angle": "黄仁勋罕见发声，芯片出口限制反噬美国科技霸权",
+   "hook_reason": "英伟达老板怼美国政策，芯片博弈新变局",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋说过度限制芯片出口对美不利",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋公布5页声明"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 15
+ "a_pushed_window": 16
 }
