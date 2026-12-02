@@ -21419,6 +21419,19 @@
    "breaking": true,
    "event_id": "e:黄仁勋公布5页声明",
    "batch_window": 16
+  },
+  {
+   "key": "苹果新旗舰销量近华为10倍",
+   "title": "苹果新旗舰销量近华为10倍",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "拆解销量背后的渠道差异与用户画像，深度解析苹果在高端市场的不可替代性及华为突围路径",
+   "hook_reason": "苹果华为销量悬殊对比，引发国货与洋品牌激烈争论",
+   "url": "https://s.weibo.com/weibo?q=苹果新旗舰销量近华为10倍",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:苹果新旗舰销量近华为10倍",
+   "batch_window": 16
   }
  ],
  "pushed": [
@@ -25767,9 +25780,9 @@
    "key": "黄仁勋公布5页声明",
    "title": "黄仁勋公布5页声明",
    "rating": "A",
-   "score": 45.2,
-   "angle": "拆解5页声明中关于CUDA生态护城河与国产替代的真实态度",
-   "hook_reason": "黄仁勋罕见长文回应，揭秘芯片霸权底层逻辑与AI算力焦虑",
+   "score": 67.6,
+   "angle": "深度解读5页声明中的对华供应链表态，预判AI算力格局变局",
+   "hook_reason": "NVIDIA掌门人突然发声，5页重磅声明揭秘芯片霸权内幕",
    "url": "https://s.weibo.com/weibo?q=黄仁勋公布5页声明",
    "track": "科技",
    "breaking": true,
@@ -25786,6 +25799,18 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:黄仁勋公布5页声明"
+  },
+  "苹果新旗舰销量近华为10倍": {
+   "key": "苹果新旗舰销量近华为10倍",
+   "title": "苹果新旗舰销量近华为10倍",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "拆解销量背后的渠道差异与用户画像，深度解析苹果在高端市场的不可替代性及华为突围路径",
+   "hook_reason": "苹果华为销量悬殊对比，引发国货与洋品牌激烈争论",
+   "url": "https://s.weibo.com/weibo?q=苹果新旗舰销量近华为10倍",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:苹果新旗舰销量近华为10倍"
   }
  },
  "breaking_count": 10,
