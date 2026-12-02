@@ -10189,19 +10189,6 @@
    "batch_window": 6
   },
   {
-   "key": "fzeroxonnintendo3ds",
-   "title": "F-Zero X on Nintendo 3DS",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "任天堂复刻经典IP，怀旧游戏市场的下一个增长点",
-   "hook_reason": "经典IP回归+登顶爆款，情怀玩家必点",
-   "url": "https://hypnotize.works/gdx-3ds/postmortem/index.html",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:fzeroxonnintendo3ds",
-   "batch_window": 9
-  },
-  {
    "key": "ai生成视频已经能逃过人脸识别系统",
    "title": "AI生成视频已经能逃过人脸识别系统",
    "rating": "A",
@@ -23511,7 +23498,8 @@
   "巴菲特曾被曝48年不喝白开水",
   "巴菲特只买过2家中国公司股票",
   "董明珠痛骂的造车害虫到底是谁",
-  "gheistcampaignplantssecretdumpin88524d9f"
+  "gheistcampaignplantssecretdumpin88524d9f",
+  "fzeroxonnintendo3ds"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25527,7 +25515,8 @@
   "e:巴菲特曾被曝48年不喝白开水": "巴菲特曾被曝48年不喝白开水",
   "e:巴菲特只买过2家中国公司股票": "巴菲特只买过2家中国公司股票",
   "e:董明珠痛骂的造车害虫到底是谁": "董明珠痛骂的“造车害虫”到底是谁",
-  "e:gheistcampaignplantssecretdumpingworkflo": "Gheist campaign plants secret-dumping workflows using stolen GitHub tokens"
+  "e:gheistcampaignplantssecretdumpingworkflo": "Gheist campaign plants secret-dumping workflows using stolen GitHub tokens",
+  "e:fzeroxonnintendo3ds": "F-Zero X on Nintendo 3DS"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25748,5 +25737,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 13
+ "a_pushed_window": 14
 }
