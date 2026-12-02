@@ -9591,19 +9591,6 @@
    "batch_window": 4
   },
   {
-   "key": "weshouldbemoreambitiouswiththesoftwarewebuild",
-   "title": "We should be more ambitious with the software we build",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "从Dan Luu反思切入，探讨AI时代软件为何趋于保守，以及谁该重燃雄心",
-   "hook_reason": "AI时代软件雄心缺失的危机感，戳中开发者集体焦虑",
-   "url": "https://danluu.com/ambitious/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:weshouldbemoreambitiouswiththesoftwarewe",
-   "batch_window": 8
-  },
-  {
    "key": "americahaslost200kofjobsinmediaf28a1b50c",
    "title": "America Has Lost 200k of Jobs in Media, Film and the Arts. How Much Is AI?",
    "rating": "A",
@@ -21419,6 +21406,32 @@
    "breaking": true,
    "event_id": "e:deepseek开源昇腾推理代码",
    "batch_window": 7
+  },
+  {
+   "key": "巴菲特曾被曝48年不喝白开水",
+   "title": "巴菲特曾被曝48年不喝白开水",
+   "rating": "A",
+   "score": 95.0,
+   "angle": "深挖巴菲特‘不喝白水’背后的极致纪律性，将其映射至现代投资与创业心态",
+   "hook_reason": "颠覆认知：股神48年不喝白水，揭秘投资铁律背后的性格密码",
+   "url": "https://s.weibo.com/weibo?q=巴菲特曾被曝48年不喝白开水",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:巴菲特曾被曝48年不喝白开水",
+   "batch_window": 9
+  },
+  {
+   "key": "warrenbuffetthasdied",
+   "title": "Warren Buffett has died",
+   "rating": "A",
+   "score": 75.75,
+   "angle": "复盘巴菲特最后一笔投资：给后疫情时代普通人的财富传承启示录",
+   "hook_reason": "股神谢幕！96岁巴菲特离世，百年财经传奇落幕",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:warrenbuffetthasdied",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -23493,7 +23506,8 @@
   "jailbreakingtheswitch2",
   "showhnrunfullios165firmwareonandroiddevices",
   "evolvingthreathttp2shellisanrcei4a33a2a6",
-  "bacterialinkedtoinflammatorybowea9dd1973"
+  "bacterialinkedtoinflammatorybowea9dd1973",
+  "weshouldbemoreambitiouswiththesoftwarewebuild"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25504,7 +25518,8 @@
   "e:jailbreakingtheswitch2": "Jailbreaking the Switch 2",
   "e:showhnrunfullios165firmwareonandroiddevi": "Show HN: Run full iOS 16.5 firmware on Android Devices",
   "e:evolvingthreathttp2shellisanrceinnodepyt": "Evolving Threat: http2shell is an RCE in node, Python, and more",
-  "e:bacterialinkedtoinflammatoryboweldisease": "Bacteria linked to inflammatory bowel disease identified with help from gamers"
+  "e:bacterialinkedtoinflammatoryboweldisease": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+  "e:weshouldbemoreambitiouswiththesoftwarewe": "We should be more ambitious with the software we build"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25626,8 +25641,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:deepseek开源昇腾推理代码"
+  },
+  "巴菲特曾被曝48年不喝白开水": {
+   "key": "巴菲特曾被曝48年不喝白开水",
+   "title": "巴菲特曾被曝48年不喝白开水",
+   "rating": "A",
+   "score": 95.0,
+   "angle": "深挖巴菲特‘不喝白水’背后的极致纪律性，将其映射至现代投资与创业心态",
+   "hook_reason": "颠覆认知：股神48年不喝白水，揭秘投资铁律背后的性格密码",
+   "url": "https://s.weibo.com/weibo?q=巴菲特曾被曝48年不喝白开水",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:巴菲特曾被曝48年不喝白开水"
+  },
+  "warrenbuffetthasdied": {
+   "key": "warrenbuffetthasdied",
+   "title": "Warren Buffett has died",
+   "rating": "A",
+   "score": 75.75,
+   "angle": "复盘巴菲特最后一笔投资：给后疫情时代普通人的财富传承启示录",
+   "hook_reason": "股神谢幕！96岁巴菲特离世，百年财经传奇落幕",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:warrenbuffetthasdied"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
