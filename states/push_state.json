@@ -10150,19 +10150,6 @@
    "batch_window": 5
   },
   {
-   "key": "gheistcampaignplantssecretdumpin88524d9f",
-   "title": "Gheist campaign plants secret-dumping workflows using stolen GitHub tokens",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "从开发者安全视角切入，剖析GitHub Actions workflow注入攻击链，给出token防护实操建议",
-   "hook_reason": "GitHub token被盗用于自动化泄露密钥，开发者安全感骤降",
-   "url": "https://www.wiz.io/blog/gheist-attempted-scaled-abuse-of-stolen-github-tokens-stumbles",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:gheistcampaignplantssecretdumpingworkflo",
-   "batch_window": 5
-  },
-  {
    "key": "euniceisalmosthere",
    "title": "Eunice is almost here",
    "rating": "A",
@@ -23523,7 +23510,8 @@
   "weshouldbemoreambitiouswiththesoftwarewebuild",
   "巴菲特曾被曝48年不喝白开水",
   "巴菲特只买过2家中国公司股票",
-  "董明珠痛骂的造车害虫到底是谁"
+  "董明珠痛骂的造车害虫到底是谁",
+  "gheistcampaignplantssecretdumpin88524d9f"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25538,7 +25526,8 @@
   "e:weshouldbemoreambitiouswiththesoftwarewe": "We should be more ambitious with the software we build",
   "e:巴菲特曾被曝48年不喝白开水": "巴菲特曾被曝48年不喝白开水",
   "e:巴菲特只买过2家中国公司股票": "巴菲特只买过2家中国公司股票",
-  "e:董明珠痛骂的造车害虫到底是谁": "董明珠痛骂的“造车害虫”到底是谁"
+  "e:董明珠痛骂的造车害虫到底是谁": "董明珠痛骂的“造车害虫”到底是谁",
+  "e:gheistcampaignplantssecretdumpingworkflo": "Gheist campaign plants secret-dumping workflows using stolen GitHub tokens"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25749,9 +25738,9 @@
    "key": "黄仁勋闭门听证12小时后沉默离场",
    "title": "黄仁勋闭门听证12小时后沉默离场",
    "rating": "A",
-   "score": 52.75,
-   "angle": "深度解读听证细节与AI芯片监管风向，预测英伟达市值波动",
-   "hook_reason": "黄仁勋罕见闭门听证12小时，沉默离场暗示巨大变局",
+   "score": 93.0,
+   "angle": "深度解析黄仁勋沉默背后的地缘政治与芯片管制博弈",
+   "hook_reason": "英伟达CEO闭门12小时沉默，AI芯片供应链遇重大变数",
    "url": "https://s.weibo.com/weibo?q=黄仁勋闭门听证12小时后沉默离场",
    "track": "科技",
    "breaking": true,
@@ -25759,5 +25748,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
