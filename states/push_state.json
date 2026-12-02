@@ -21408,19 +21408,6 @@
    "batch_window": 3
   },
   {
-   "key": "bacterialinkedtoinflammatorybowea9dd1973",
-   "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-   "rating": "A",
-   "score": 81.0,
-   "angle": "解析公民科学如何利用游戏化机制加速医学发现，及其对科技社区的启示",
-   "hook_reason": "游戏玩家众包识别IBD细菌，跨界科普意外感强",
-   "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:bacterialinkedtoinflammatoryboweldisease",
-   "batch_window": 7
-  },
-  {
    "key": "deepseek开源昇腾推理代码",
    "title": "DeepSeek开源昇腾推理代码",
    "rating": "A",
@@ -23505,7 +23492,8 @@
   "亚马逊将部署速度更快的ai芯片与cerebras展开竞争",
   "jailbreakingtheswitch2",
   "showhnrunfullios165firmwareonandroiddevices",
-  "evolvingthreathttp2shellisanrcei4a33a2a6"
+  "evolvingthreathttp2shellisanrcei4a33a2a6",
+  "bacterialinkedtoinflammatorybowea9dd1973"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25515,7 +25503,8 @@
   "e:亚马逊将部署速度更快的ai芯片与cerebras展开竞争": "亚马逊将部署速度更快的AI芯片 与Cerebras展开竞争",
   "e:jailbreakingtheswitch2": "Jailbreaking the Switch 2",
   "e:showhnrunfullios165firmwareonandroiddevi": "Show HN: Run full iOS 16.5 firmware on Android Devices",
-  "e:evolvingthreathttp2shellisanrceinnodepyt": "Evolving Threat: http2shell is an RCE in node, Python, and more"
+  "e:evolvingthreathttp2shellisanrceinnodepyt": "Evolving Threat: http2shell is an RCE in node, Python, and more",
+  "e:bacterialinkedtoinflammatoryboweldisease": "Bacteria linked to inflammatory bowel disease identified with help from gamers"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25630,9 +25619,9 @@
    "key": "deepseek开源昇腾推理代码",
    "title": "DeepSeek开源昇腾推理代码",
    "rating": "A",
-   "score": 44.45,
-   "angle": "解读开源代码对国产昇腾生态的意义及AI自主可控进展",
-   "hook_reason": "国产算力与AI模型关键适配，打破技术封锁预期。",
+   "score": 81.0,
+   "angle": "解读DeepSeek开源昇腾代码对国产AI芯片生态及行业竞争格局的深远影响",
+   "hook_reason": "国产算力去美化，AI底层逻辑重构",
    "url": "https://s.weibo.com/weibo?q=DeepSeek开源昇腾推理代码",
    "track": "科技",
    "breaking": true,
@@ -25640,5 +25629,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
