@@ -21486,19 +21486,6 @@
    "batch_window": 5
   },
   {
-   "key": "男子日本推人事件更多细节披露",
-   "title": "男子日本推人事件更多细节披露",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "深挖推人动机与现场细节，探讨公民海外行为边界与领事保护机制",
-   "hook_reason": "涉及国人海外冲突，民族情绪浓，细节揭秘满足窥私欲",
-   "url": "https://s.weibo.com/weibo?q=男子日本推人事件更多细节披露",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:男子日本推人事件更多细节披露",
-   "batch_window": 6
-  },
-  {
    "key": "巴菲特去世给我们留下了什么",
    "title": "巴菲特去世给我们留下了什么",
    "rating": "A",
@@ -21510,6 +21497,32 @@
    "breaking": true,
    "event_id": "e:巴菲特去世给我们留下了什么",
    "batch_window": 6
+  },
+  {
+   "key": "马斯克称人类或活在模拟中",
+   "title": "马斯克称人类或活在模拟中",
+   "rating": "A",
+   "score": 84.5,
+   "angle": "解析马斯克言论背后的技术隐喻与AI发展瓶颈，探讨人类意识与数字世界的边界。",
+   "hook_reason": "马斯克言论+模拟论哲学冲击，引发人类存在主义焦虑与科技伦理思考。",
+   "url": "https://s.weibo.com/weibo?q=马斯克称人类或活在模拟中",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克称人类或活在模拟中",
+   "batch_window": 7
+  },
+  {
+   "key": "两办发文将探索延长义务教育年限",
+   "title": "两办发文将探索延长义务教育年限",
+   "rating": "A",
+   "score": 44.8,
+   "angle": "解读延长义务教育对普通家庭升学路径及教育公平的实际影响",
+   "hook_reason": "升学政策重大调整，牵动千万家庭神经",
+   "url": "https://s.weibo.com/weibo?q=两办发文将探索延长义务教育年限",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:两办发文将探索延长义务教育年限",
+   "batch_window": 7
   }
  ],
  "pushed": [
@@ -23616,7 +23629,8 @@
   "amazontobuysatellitefirmglobalstarin1157bdeal",
   "whyisthisfingerprintingscriptcreatingbioweapons",
   "weranaiagentswarmsinminecraftandmindustry",
-  "ukgreenpartydropslongstandingopp25064a45"
+  "ukgreenpartydropslongstandingopp25064a45",
+  "男子日本推人事件更多细节披露"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25659,7 +25673,8 @@
   "e:amazontobuysatellitefirmglobalstarin1157": "Amazon to buy satellite firm Globalstar in $11.57B deal",
   "e:whyisthisfingerprintingscriptcreatingbio": "Why Is This Fingerprinting Script Creating Bioweapons?",
   "e:weranaiagentswarmsinminecraftandmindustr": "We ran AI agent swarms in Minecraft and Mindustry",
-  "e:ukgreenpartydropslongstandingoppositiont": "UK Green party drops longstanding opposition to nuclear power"
+  "e:ukgreenpartydropslongstandingoppositiont": "UK Green party drops longstanding opposition to nuclear power",
+  "e:男子日本推人事件更多细节披露": "男子日本推人事件更多细节披露"
  },
  "a_seen": {
   "曝腾讯阿里字节转国产芯片": {
@@ -25841,8 +25856,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:巴菲特去世给我们留下了什么"
+  },
+  "马斯克称人类或活在模拟中": {
+   "key": "马斯克称人类或活在模拟中",
+   "title": "马斯克称人类或活在模拟中",
+   "rating": "A",
+   "score": 84.5,
+   "angle": "解析马斯克言论背后的技术隐喻与AI发展瓶颈，探讨人类意识与数字世界的边界。",
+   "hook_reason": "马斯克言论+模拟论哲学冲击，引发人类存在主义焦虑与科技伦理思考。",
+   "url": "https://s.weibo.com/weibo?q=马斯克称人类或活在模拟中",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克称人类或活在模拟中"
+  },
+  "两办发文将探索延长义务教育年限": {
+   "key": "两办发文将探索延长义务教育年限",
+   "title": "两办发文将探索延长义务教育年限",
+   "rating": "A",
+   "score": 44.8,
+   "angle": "解读延长义务教育对普通家庭升学路径及教育公平的实际影响",
+   "hook_reason": "升学政策重大调整，牵动千万家庭神经",
+   "url": "https://s.weibo.com/weibo?q=两办发文将探索延长义务教育年限",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:两办发文将探索延长义务教育年限"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
