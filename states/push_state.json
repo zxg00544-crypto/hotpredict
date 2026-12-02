@@ -11203,19 +11203,6 @@
    "batch_window": 20
   },
   {
-   "key": "amazontobuysatellitefirmglobalstarin1157bdeal",
-   "title": "Amazon to buy satellite firm Globalstar in $11.57B deal",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "科技主稿：亚马逊卫星野心 vs 马斯克垄断；财经副稿：115亿并购背后的SpaceX竞争压力",
-   "hook_reason": "亚马逊115亿美元收购卫星公司，正面硬刚马斯克Starlink",
-   "url": "https://www.reuters.com/business/media-telecom/amazon-signs-1157-billion-deal-satellite-firm-globalstar-challenge-starlink-2026-04-14/1157-billion-deal-satellite-firm-globalstar-challenge-starlink-2026-04-14/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:amazontobuysatellitefirmglobalstarin1157",
-   "batch_window": 21
-  },
-  {
    "key": "西班牙高铁相撞事故已造成50人死亡有中国公民受伤初步调查显示事故系人为失误所致具体情况如何",
    "title": "西班牙高铁相撞事故已造成 50 人死亡，有中国公民受伤，初步调查显示事故系人为失误所致，具体情况如何？",
    "rating": "A",
@@ -21471,6 +21458,19 @@
    "breaking": true,
    "event_id": "e:aipreppingforthemediumterm",
    "batch_window": 1
+  },
+  {
+   "key": "由前谷歌ai研究人员创立的discoveryloop融资12亿美元",
+   "title": "由前谷歌AI研究人员创立的Discovery Loop融资12亿美元。",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "深度拆解12亿美金背后的AI Agent商业化逻辑，以及前谷歌团队为何选择此时独立创业",
+   "hook_reason": "前谷歌大佬出走创业，单笔融资12亿美元，AI商业变现新标杆",
+   "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9157153.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:由前谷歌ai研究人员创立的discoveryloop融资12亿美元",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -23573,7 +23573,8 @@
   "李靓蕾当年写的文字",
   "中国机器狼群亮相珠海航展",
   "deepseek交出国产芯片最需要的命脉",
-  "杨毅硬刚篮协"
+  "杨毅硬刚篮协",
+  "amazontobuysatellitefirmglobalstarin1157bdeal"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25612,7 +25613,8 @@
   "e:李靓蕾当年写的文字": "李靓蕾当年写的文字",
   "e:中国机器狼群亮相珠海航展": "中国“机器狼群”亮相珠海航展",
   "e:deepseek交出国产芯片最需要的命脉": "DeepSeek交出国产芯片最需要的命脉",
-  "e:杨毅硬刚篮协": "杨毅硬刚篮协"
+  "e:杨毅硬刚篮协": "杨毅硬刚篮协",
+  "e:amazontobuysatellitefirmglobalstarin1157": "Amazon to buy satellite firm Globalstar in $11.57B deal"
  },
  "a_seen": {
   "曝腾讯阿里字节转国产芯片": {
@@ -25698,8 +25700,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:aipreppingforthemediumterm"
+  },
+  "由前谷歌ai研究人员创立的discoveryloop融资12亿美元": {
+   "key": "由前谷歌ai研究人员创立的discoveryloop融资12亿美元",
+   "title": "由前谷歌AI研究人员创立的Discovery Loop融资12亿美元。",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "深度拆解12亿美金背后的AI Agent商业化逻辑，以及前谷歌团队为何选择此时独立创业",
+   "hook_reason": "前谷歌大佬出走创业，单笔融资12亿美元，AI商业变现新标杆",
+   "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9157153.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:由前谷歌ai研究人员创立的discoveryloop融资12亿美元"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
