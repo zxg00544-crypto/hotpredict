@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-02",
  "a_pending": [
   {
@@ -21408,19 +21408,6 @@
    "batch_window": 18
   },
   {
-   "key": "两办全面实行中小学每天一节体育课",
-   "title": "两办：全面实行中小学每天一节体育课",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "深度解读政策背后：双减后续与教育评价改革，学校执行难点与师资缺口。",
-   "hook_reason": "两办发文强制学校每天一节体育课，直击家长与学生减负焦虑。",
-   "url": "https://www.toutiao.com/trending/7714632257503904283/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:两办全面实行中小学每天一节体育课",
-   "batch_window": 20
-  },
-  {
    "key": "杨毅硬刚篮协",
    "title": "杨毅硬刚篮协",
    "rating": "A",
@@ -21432,6 +21419,32 @@
    "breaking": true,
    "event_id": "e:杨毅硬刚篮协",
    "batch_window": 20
+  },
+  {
+   "key": "华为超61万名员工工资升一等",
+   "title": "华为超6.1万名员工工资升一等",
+   "rating": "A",
+   "score": 91.0,
+   "angle": "解析华为全员普涨背后的激励逻辑，探讨科技大厂人力成本与人才保留策略。",
+   "hook_reason": "6.1万人集体涨薪，打工人羡慕，企业薪酬风向标。",
+   "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E8%B6%856.1%E4%B8%87%E5%90%8D%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:华为超61万名员工工资升一等",
+   "batch_window": 21
+  },
+  {
+   "key": "湖南省委原书记沈晓明被查",
+   "title": "湖南省委原书记沈晓明被查",
+   "rating": "A",
+   "score": 87.9,
+   "angle": "深挖沈晓明履历及湖南政商圈子关联，解读地方权力震荡对经济预期的深层影响。",
+   "hook_reason": "省部级高官突然被查，权力更迭引发全网对反腐与政治风向的极度关注。",
+   "url": "https://search.bilibili.com/all?keyword=湖南省委原书记沈晓明被查",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:湖南省委原书记沈晓明被查",
+   "batch_window": 21
   }
  ],
  "pushed": [
@@ -23518,7 +23531,8 @@
   "苹果新旗舰销量近华为10倍",
   "房东房租3千涨2万被拒当街泼粪围车",
   "themythicalmanmonthintheageofai",
-  "aipromisedlessworkiveneverworkedmore"
+  "aipromisedlessworkiveneverworkedmore",
+  "两办全面实行中小学每天一节体育课"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25541,7 +25555,8 @@
   "e:苹果新旗舰销量近华为10倍": "苹果新旗舰销量近华为10倍",
   "e:房东房租3千涨2万被拒当街泼粪围车": "房东房租3千涨2万被拒当街泼粪围车",
   "e:themythicalmanmonthintheageofai": "The Mythical Man-Month in the Age of AI",
-  "e:aipromisedlessworkiveneverworkedmore": "AI promised less work. I've never worked more"
+  "e:aipromisedlessworkiveneverworkedmore": "AI promised less work. I've never worked more",
+  "e:两办全面实行中小学每天一节体育课": "两办：全面实行中小学每天一节体育课"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25879,8 +25894,32 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:杨毅硬刚篮协"
+  },
+  "华为超61万名员工工资升一等": {
+   "key": "华为超61万名员工工资升一等",
+   "title": "华为超6.1万名员工工资升一等",
+   "rating": "A",
+   "score": 91.0,
+   "angle": "解析华为全员普涨背后的激励逻辑，探讨科技大厂人力成本与人才保留策略。",
+   "hook_reason": "6.1万人集体涨薪，打工人羡慕，企业薪酬风向标。",
+   "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E8%B6%856.1%E4%B8%87%E5%90%8D%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:华为超61万名员工工资升一等"
+  },
+  "湖南省委原书记沈晓明被查": {
+   "key": "湖南省委原书记沈晓明被查",
+   "title": "湖南省委原书记沈晓明被查",
+   "rating": "A",
+   "score": 87.9,
+   "angle": "深挖沈晓明履历及湖南政商圈子关联，解读地方权力震荡对经济预期的深层影响。",
+   "hook_reason": "省部级高官突然被查，权力更迭引发全网对反腐与政治风向的极度关注。",
+   "url": "https://search.bilibili.com/all?keyword=湖南省委原书记沈晓明被查",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:湖南省委原书记沈晓明被查"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
