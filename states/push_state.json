@@ -21421,17 +21421,69 @@
    "batch_window": 20
   },
   {
-   "key": "湖南省委原书记沈晓明被查",
-   "title": "湖南省委原书记沈晓明被查",
+   "key": "deepseek交出国产芯片最需要的命脉",
+   "title": "DeepSeek交出国产芯片最需要的命脉",
    "rating": "A",
-   "score": 87.9,
-   "angle": "深挖沈晓明履历及湖南政商圈子关联，解读地方权力震荡对经济预期的深层影响。",
-   "hook_reason": "省部级高官突然被查，权力更迭引发全网对反腐与政治风向的极度关注。",
-   "url": "https://search.bilibili.com/all?keyword=湖南省委原书记沈晓明被查",
-   "track": "社会热点",
+   "score": 91.5,
+   "angle": "深度解析DeepSeek技术逻辑，揭示国产芯片如何通过算法优化降低算力依赖，分析其对半导体行业的重塑",
+   "hook_reason": "国产芯片命脉技术突破，打破国外垄断，情绪极强且与科技自研密切相关",
+   "url": "https://www.toutiao.com/trending/7714661238466154038/",
+   "track": "科技",
    "breaking": true,
-   "event_id": "e:湖南省委原书记沈晓明被查",
-   "batch_window": 21
+   "event_id": "e:deepseek交出国产芯片最需要的命脉",
+   "batch_window": 23
+  },
+  {
+   "key": "中国机器狼群亮相珠海航展",
+   "title": "中国“机器狼群”亮相珠海航展",
+   "rating": "A",
+   "score": 98.0,
+   "angle": "解读“机器狼群”背后的AI集群控制技术，解析国产高端制造新高度",
+   "hook_reason": "中国造狼群亮相，科幻照进现实，民族自豪感拉满",
+   "url": "https://www.toutiao.com/trending/7714668498313265673/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:中国机器狼群亮相珠海航展",
+   "batch_window": 23
+  },
+  {
+   "key": "任正非称芯片终将超越美国",
+   "title": "任正非称芯片终将超越美国",
+   "rating": "A",
+   "score": 43.85,
+   "angle": "解析任正非言论背后的战略自信，探讨中国芯片突围路径与中美科技博弈新常态",
+   "hook_reason": "任正非预言芯片反超美国，极具民族自豪感与冲突感",
+   "url": "https://s.weibo.com/weibo?q=任正非称芯片终将超越美国",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:任正非称芯片终将超越美国",
+   "batch_window": 23
+  },
+  {
+   "key": "张雪峰公司现状曝光",
+   "title": "张雪峰公司现状曝光",
+   "rating": "A",
+   "score": 45.0,
+   "angle": "解析张雪峰公司最新商业布局，透视名师IP背后的资本运作与教育行业变局",
+   "hook_reason": "顶流名师商业版图现况揭秘，直击职业焦虑与财富真相",
+   "url": "https://s.weibo.com/weibo?q=张雪峰公司现状曝光",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:张雪峰公司现状曝光",
+   "batch_window": 23
+  },
+  {
+   "key": "曝腾讯阿里字节转国产芯片",
+   "title": "曝腾讯阿里字节转国产芯片",
+   "rating": "A",
+   "score": 44.1,
+   "angle": "巨头背书效应分析：为何此时集体转向，对国产半导体产业及投资布局意味着什么",
+   "hook_reason": "三大互联网巨头集体转向，国产芯片崛起信号强烈",
+   "url": "https://s.weibo.com/weibo?q=曝腾讯阿里字节转国产芯片",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:曝腾讯阿里字节转国产芯片",
+   "batch_window": 23
   }
  ],
  "pushed": [
@@ -23520,7 +23572,8 @@
   "themythicalmanmonthintheageofai",
   "aipromisedlessworkiveneverworkedmore",
   "两办全面实行中小学每天一节体育课",
-  "华为超61万名员工工资升一等"
+  "华为超61万名员工工资升一等",
+  "湖南省委原书记沈晓明被查"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25545,7 +25598,8 @@
   "e:themythicalmanmonthintheageofai": "The Mythical Man-Month in the Age of AI",
   "e:aipromisedlessworkiveneverworkedmore": "AI promised less work. I've never worked more",
   "e:两办全面实行中小学每天一节体育课": "两办：全面实行中小学每天一节体育课",
-  "e:华为超61万名员工工资升一等": "华为超6.1万名员工工资升一等"
+  "e:华为超61万名员工工资升一等": "华为超6.1万名员工工资升一等",
+  "e:湖南省委原书记沈晓明被查": "湖南省委原书记沈晓明被查"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25907,8 +25961,68 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:湖南省委原书记沈晓明被查"
+  },
+  "deepseek交出国产芯片最需要的命脉": {
+   "key": "deepseek交出国产芯片最需要的命脉",
+   "title": "DeepSeek交出国产芯片最需要的命脉",
+   "rating": "A",
+   "score": 91.5,
+   "angle": "深度解析DeepSeek技术逻辑，揭示国产芯片如何通过算法优化降低算力依赖，分析其对半导体行业的重塑",
+   "hook_reason": "国产芯片命脉技术突破，打破国外垄断，情绪极强且与科技自研密切相关",
+   "url": "https://www.toutiao.com/trending/7714661238466154038/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseek交出国产芯片最需要的命脉"
+  },
+  "中国机器狼群亮相珠海航展": {
+   "key": "中国机器狼群亮相珠海航展",
+   "title": "中国“机器狼群”亮相珠海航展",
+   "rating": "A",
+   "score": 98.0,
+   "angle": "解读“机器狼群”背后的AI集群控制技术，解析国产高端制造新高度",
+   "hook_reason": "中国造狼群亮相，科幻照进现实，民族自豪感拉满",
+   "url": "https://www.toutiao.com/trending/7714668498313265673/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:中国机器狼群亮相珠海航展"
+  },
+  "任正非称芯片终将超越美国": {
+   "key": "任正非称芯片终将超越美国",
+   "title": "任正非称芯片终将超越美国",
+   "rating": "A",
+   "score": 43.85,
+   "angle": "解析任正非言论背后的战略自信，探讨中国芯片突围路径与中美科技博弈新常态",
+   "hook_reason": "任正非预言芯片反超美国，极具民族自豪感与冲突感",
+   "url": "https://s.weibo.com/weibo?q=任正非称芯片终将超越美国",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:任正非称芯片终将超越美国"
+  },
+  "张雪峰公司现状曝光": {
+   "key": "张雪峰公司现状曝光",
+   "title": "张雪峰公司现状曝光",
+   "rating": "A",
+   "score": 45.0,
+   "angle": "解析张雪峰公司最新商业布局，透视名师IP背后的资本运作与教育行业变局",
+   "hook_reason": "顶流名师商业版图现况揭秘，直击职业焦虑与财富真相",
+   "url": "https://s.weibo.com/weibo?q=张雪峰公司现状曝光",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:张雪峰公司现状曝光"
+  },
+  "曝腾讯阿里字节转国产芯片": {
+   "key": "曝腾讯阿里字节转国产芯片",
+   "title": "曝腾讯阿里字节转国产芯片",
+   "rating": "A",
+   "score": 44.1,
+   "angle": "巨头背书效应分析：为何此时集体转向，对国产半导体产业及投资布局意味着什么",
+   "hook_reason": "三大互联网巨头集体转向，国产芯片崛起信号强烈",
+   "url": "https://s.weibo.com/weibo?q=曝腾讯阿里字节转国产芯片",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:曝腾讯阿里字节转国产芯片"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
