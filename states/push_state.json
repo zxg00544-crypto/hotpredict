@@ -10527,19 +10527,6 @@
    "batch_window": 3
   },
   {
-   "key": "microsoftannouncestypeserverprot513c5430",
-   "title": "Microsoft Announces Type Server Protocol, Extension of Language Server Protocol",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "微软正式扩展LSP推出Type Server Protocol（TSP），从'代码补全'进化到'类型感知'的智能协议，开发者工具链迎来质变。可对比LSP的历史演进，解读TSP如何改变AI编程体验。",
-   "hook_reason": "微软发布Type Server Protocol，LSP的下一代形态，开发者工具链迎来重大升级",
-   "url": "https://github.com/microsoft/pylance-release/blob/main/docs/tsp/type-server-protocol.md",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:microsoftannouncestypeserverprotocolexte",
-   "batch_window": 4
-  },
-  {
    "key": "中国地震台网正式测定10月27日04时05分在河北唐山市古冶区北纬3975",
    "title": "中国地震台网正式测定：10月27日04时05分在河北唐山市古冶区（北纬39.75",
    "rating": "A",
@@ -21419,6 +21406,19 @@
    "breaking": true,
    "event_id": "e:黄仁勋闭门听证12小时后沉默离场",
    "batch_window": 12
+  },
+  {
+   "key": "小伙血压200没感觉医生开3克盐处方",
+   "title": "小伙血压200没感觉 医生开3克盐处方",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "解读“无症状高血压”的欺骗性，科普限盐的科学依据，打破养生误区",
+   "hook_reason": "200血压无症状引恐慌，3克盐处方打破常识认知",
+   "url": "https://www.toutiao.com/trending/7714531546526450202/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:小伙血压200没感觉医生开3克盐处方",
+   "batch_window": 15
   }
  ],
  "pushed": [
@@ -23499,7 +23499,8 @@
   "巴菲特只买过2家中国公司股票",
   "董明珠痛骂的造车害虫到底是谁",
   "gheistcampaignplantssecretdumpin88524d9f",
-  "fzeroxonnintendo3ds"
+  "fzeroxonnintendo3ds",
+  "microsoftannouncestypeserverprot513c5430"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25516,7 +25517,8 @@
   "e:巴菲特只买过2家中国公司股票": "巴菲特只买过2家中国公司股票",
   "e:董明珠痛骂的造车害虫到底是谁": "董明珠痛骂的“造车害虫”到底是谁",
   "e:gheistcampaignplantssecretdumpingworkflo": "Gheist campaign plants secret-dumping workflows using stolen GitHub tokens",
-  "e:fzeroxonnintendo3ds": "F-Zero X on Nintendo 3DS"
+  "e:fzeroxonnintendo3ds": "F-Zero X on Nintendo 3DS",
+  "e:microsoftannouncestypeserverprotocolexte": "Microsoft Announces Type Server Protocol, Extension of Language Server Protocol"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25734,8 +25736,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:黄仁勋闭门听证12小时后沉默离场"
+  },
+  "小伙血压200没感觉医生开3克盐处方": {
+   "key": "小伙血压200没感觉医生开3克盐处方",
+   "title": "小伙血压200没感觉 医生开3克盐处方",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "解读“无症状高血压”的欺骗性，科普限盐的科学依据，打破养生误区",
+   "hook_reason": "200血压无症状引恐慌，3克盐处方打破常识认知",
+   "url": "https://www.toutiao.com/trending/7714531546526450202/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:小伙血压200没感觉医生开3克盐处方"
+  },
+  "黄仁勋最新声明": {
+   "key": "黄仁勋最新声明",
+   "title": "黄仁勋最新声明",
+   "rating": "A",
+   "score": 44.7,
+   "angle": "黄仁勋声明背后的AI算力逻辑与英伟达市值支撑",
+   "hook_reason": "芯片教父最新动向，AI算力风向标",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋最新声明",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋内部信致歉"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 14
+ "a_pushed_window": 15
 }
