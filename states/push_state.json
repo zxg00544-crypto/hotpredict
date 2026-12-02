@@ -21421,19 +21421,6 @@
    "batch_window": 20
   },
   {
-   "key": "deepseek交出国产芯片最需要的命脉",
-   "title": "DeepSeek交出国产芯片最需要的命脉",
-   "rating": "A",
-   "score": 91.5,
-   "angle": "深度解析DeepSeek技术逻辑，揭示国产芯片如何通过算法优化降低算力依赖，分析其对半导体行业的重塑",
-   "hook_reason": "国产芯片命脉技术突破，打破国外垄断，情绪极强且与科技自研密切相关",
-   "url": "https://www.toutiao.com/trending/7714661238466154038/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:deepseek交出国产芯片最需要的命脉",
-   "batch_window": 23
-  },
-  {
    "key": "任正非称芯片终将超越美国",
    "title": "任正非称芯片终将超越美国",
    "rating": "A",
@@ -21445,6 +21432,58 @@
    "breaking": true,
    "event_id": "e:任正非称芯片终将超越美国",
    "batch_window": 23
+  },
+  {
+   "key": "nsaadvisesimmediatetransitiontop1d4c8f41",
+   "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "解读NSA紧急通告，科普量子计算如何破解传统密码及影响",
+   "hook_reason": "国家安全局警告量子威胁迫近，关乎所有数字隐私",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:nsaadvisesimmediatetransitiontopostquant",
+   "batch_window": 1
+  },
+  {
+   "key": "任正非特朗普",
+   "title": "任正非 特朗普",
+   "rating": "A",
+   "score": 45.3,
+   "angle": "解析任正非回应特朗普言论背后，华为应对极限施压的战略定力与话语体系转变",
+   "hook_reason": "任正非回应特朗普，中美博弈下企业顶配人物罕见发声",
+   "url": "https://s.weibo.com/weibo?q=任正非 特朗普",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:任正非特朗普",
+   "batch_window": 1
+  },
+  {
+   "key": "黄仁勋被质询超10小时",
+   "title": "黄仁勋被质询超10小时",
+   "rating": "A",
+   "score": 44.05,
+   "angle": "解析10小时质询背后的算力焦虑与AI资本泡沫辩论",
+   "hook_reason": "NVIDIA老黄被盘问10小时，算力与财报真相全曝光",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋被质询超10小时",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋被质询超10小时",
+   "batch_window": 1
+  },
+  {
+   "key": "aipreppingforthemediumterm",
+   "title": "AI 'Prepping' for the Medium Term",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "解读 AI 中期'Prepping'信号，剖析算力、能源与对齐的紧迫性，预判未来 10 年技术临界点。",
+   "hook_reason": "AI 开始'战备'？技术奇点临近，引发生存焦虑与认知颠覆。",
+   "url": "https://anil.recoil.org/notes/ai-prepping",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:aipreppingforthemediumterm",
+   "batch_window": 1
   }
  ],
  "pushed": [
@@ -23545,7 +23584,8 @@
   "张雪峰公司现状曝光",
   "乌克兰称俄无人机袭击德国驻乌使馆",
   "李靓蕾当年写的文字",
-  "中国机器狼群亮相珠海航展"
+  "中国机器狼群亮相珠海航展",
+  "deepseek交出国产芯片最需要的命脉"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25582,7 +25622,8 @@
   "e:张雪峰公司现状曝光": "张雪峰公司现状曝光",
   "e:乌克兰称俄无人机袭击德国驻乌使馆": "乌克兰称俄无人机袭击德国驻乌使馆",
   "e:李靓蕾当年写的文字": "李靓蕾当年写的文字",
-  "e:中国机器狼群亮相珠海航展": "中国“机器狼群”亮相珠海航展"
+  "e:中国机器狼群亮相珠海航展": "中国“机器狼群”亮相珠海航展",
+  "e:deepseek交出国产芯片最需要的命脉": "DeepSeek交出国产芯片最需要的命脉"
  },
  "a_seen": {
   "曝腾讯阿里字节转国产芯片": {
@@ -25620,8 +25661,56 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:张雪峰公司现状曝光"
+  },
+  "nsaadvisesimmediatetransitiontop1d4c8f41": {
+   "key": "nsaadvisesimmediatetransitiontop1d4c8f41",
+   "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "解读NSA紧急通告，科普量子计算如何破解传统密码及影响",
+   "hook_reason": "国家安全局警告量子威胁迫近，关乎所有数字隐私",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:nsaadvisesimmediatetransitiontopostquant"
+  },
+  "任正非特朗普": {
+   "key": "任正非特朗普",
+   "title": "任正非 特朗普",
+   "rating": "A",
+   "score": 45.3,
+   "angle": "解析任正非回应特朗普言论背后，华为应对极限施压的战略定力与话语体系转变",
+   "hook_reason": "任正非回应特朗普，中美博弈下企业顶配人物罕见发声",
+   "url": "https://s.weibo.com/weibo?q=任正非 特朗普",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:任正非特朗普"
+  },
+  "黄仁勋被质询超10小时": {
+   "key": "黄仁勋被质询超10小时",
+   "title": "黄仁勋被质询超10小时",
+   "rating": "A",
+   "score": 44.05,
+   "angle": "解析10小时质询背后的算力焦虑与AI资本泡沫辩论",
+   "hook_reason": "NVIDIA老黄被盘问10小时，算力与财报真相全曝光",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋被质询超10小时",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋被质询超10小时"
+  },
+  "aipreppingforthemediumterm": {
+   "key": "aipreppingforthemediumterm",
+   "title": "AI 'Prepping' for the Medium Term",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "解读 AI 中期'Prepping'信号，剖析算力、能源与对齐的紧迫性，预判未来 10 年技术临界点。",
+   "hook_reason": "AI 开始'战备'？技术奇点临近，引发生存焦虑与认知颠覆。",
+   "url": "https://anil.recoil.org/notes/ai-prepping",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:aipreppingforthemediumterm"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
