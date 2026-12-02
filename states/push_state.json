@@ -11710,19 +11710,6 @@
    "batch_window": 5
   },
   {
-   "key": "weranaiagentswarmsinminecraftandmindustry",
-   "title": "We ran AI agent swarms in Minecraft and Mindustry",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "AI Agent集群实验揭示通用智能路径，游戏成AI沙盒新战场",
-   "hook_reason": "YC Labs用游戏测试AI群体智能，技术前沿+趣味场景",
-   "url": "https://labs.ycombinator.com/projects/games/index.html",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:weranaiagentswarmsinminecraftandmindustr",
-   "batch_window": 7
-  },
-  {
    "key": "光通信易中天集体就业绩预期作出最新回应",
    "title": "光通信“易中天”集体就业绩预期作出最新回应",
    "rating": "A",
@@ -21471,6 +21458,45 @@
    "breaking": true,
    "event_id": "e:theendoffreelancewebdevelopment",
    "batch_window": 4
+  },
+  {
+   "key": "巴菲特a股",
+   "title": "巴菲特 A股",
+   "rating": "A",
+   "score": 43.55,
+   "angle": "解读巴菲特提及A股背后的逻辑：是布局中国核心资产，还是单纯关注市场波动？",
+   "hook_reason": "股神跨界A股，打破'价值投资仅限美股'认知，引发散户强烈好奇",
+   "url": "https://s.weibo.com/weibo?q=巴菲特 A股",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:巴菲特a股",
+   "batch_window": 5
+  },
+  {
+   "key": "段永平拍下巴菲特午餐时带上了黄峥",
+   "title": "段永平拍下巴菲特午餐时带上了黄峥",
+   "rating": "A",
+   "score": 57.95,
+   "angle": "段永平带黄峥见巴菲特，揭秘价值投资‘师徒局’背后的资本布局与价值观传承。",
+   "hook_reason": "段黄师徒罕见同框，巴菲特午餐背后的资本传承与师徒局内幕。",
+   "url": "https://s.weibo.com/weibo?q=段永平拍下巴菲特午餐时带上了黄峥",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:段永平拍下巴菲特午餐时带上了黄峥",
+   "batch_window": 5
+  },
+  {
+   "key": "anthropicandopenaishouldreleasetea255728",
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "rating": "A",
+   "score": 40.8,
+   "angle": "深度解析：为何顶级实验室要隐藏模型？揭秘AI行业‘黑盒’背后的利益博弈",
+   "hook_reason": "AI巨头隐藏内部模型曝光，打破信息差，技术圈炸裂",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropicandopenaishouldreleasetheirsecr",
+   "batch_window": 5
   }
  ],
  "pushed": [
@@ -23575,7 +23601,8 @@
   "deepseek交出国产芯片最需要的命脉",
   "杨毅硬刚篮协",
   "amazontobuysatellitefirmglobalstarin1157bdeal",
-  "whyisthisfingerprintingscriptcreatingbioweapons"
+  "whyisthisfingerprintingscriptcreatingbioweapons",
+  "weranaiagentswarmsinminecraftandmindustry"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25616,7 +25643,8 @@
   "e:deepseek交出国产芯片最需要的命脉": "DeepSeek交出国产芯片最需要的命脉",
   "e:杨毅硬刚篮协": "杨毅硬刚篮协",
   "e:amazontobuysatellitefirmglobalstarin1157": "Amazon to buy satellite firm Globalstar in $11.57B deal",
-  "e:whyisthisfingerprintingscriptcreatingbio": "Why Is This Fingerprinting Script Creating Bioweapons?"
+  "e:whyisthisfingerprintingscriptcreatingbio": "Why Is This Fingerprinting Script Creating Bioweapons?",
+  "e:weranaiagentswarmsinminecraftandmindustr": "We ran AI agent swarms in Minecraft and Mindustry"
  },
  "a_seen": {
   "曝腾讯阿里字节转国产芯片": {
@@ -25738,8 +25766,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:徐直军华为昇腾已超过英伟达网页链接网页链接"
+  },
+  "巴菲特a股": {
+   "key": "巴菲特a股",
+   "title": "巴菲特 A股",
+   "rating": "A",
+   "score": 43.55,
+   "angle": "解读巴菲特提及A股背后的逻辑：是布局中国核心资产，还是单纯关注市场波动？",
+   "hook_reason": "股神跨界A股，打破'价值投资仅限美股'认知，引发散户强烈好奇",
+   "url": "https://s.weibo.com/weibo?q=巴菲特 A股",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:巴菲特a股"
+  },
+  "段永平拍下巴菲特午餐时带上了黄峥": {
+   "key": "段永平拍下巴菲特午餐时带上了黄峥",
+   "title": "段永平拍下巴菲特午餐时带上了黄峥",
+   "rating": "A",
+   "score": 57.95,
+   "angle": "段永平带黄峥见巴菲特，揭秘价值投资‘师徒局’背后的资本布局与价值观传承。",
+   "hook_reason": "段黄师徒罕见同框，巴菲特午餐背后的资本传承与师徒局内幕。",
+   "url": "https://s.weibo.com/weibo?q=段永平拍下巴菲特午餐时带上了黄峥",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:段永平拍下巴菲特午餐时带上了黄峥"
+  },
+  "anthropicandopenaishouldreleasetea255728": {
+   "key": "anthropicandopenaishouldreleasetea255728",
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "rating": "A",
+   "score": 40.8,
+   "angle": "深度解析：为何顶级实验室要隐藏模型？揭秘AI行业‘黑盒’背后的利益博弈",
+   "hook_reason": "AI巨头隐藏内部模型曝光，打破信息差，技术圈炸裂",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropicandopenaishouldreleasetheirsecr"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
