@@ -21421,17 +21421,17 @@
    "batch_window": 16
   },
   {
-   "key": "房东房租3千涨2万被拒当街泼粪围车",
-   "title": "房东房租3千涨2万被拒当街泼粪围车",
+   "key": "黄仁勋带8名律师出席国会听证",
+   "title": "黄仁勋带8名律师出席国会听证",
    "rating": "A",
-   "score": 90.5,
-   "angle": "从“租金泡沫下的租户博弈”切入，解析极端行为背后的阶层焦虑与维权边界失范。",
-   "hook_reason": "极端冲突：房东泼粪维权 vs 租客拒涨租，情绪炸裂，极易引发站队。",
-   "url": "https://s.weibo.com/weibo?q=房东房租3千涨2万被拒当街泼粪围车",
-   "track": "社会热点",
+   "score": 43.7,
+   "angle": "解读黄仁勋带律师出席听证会背后的AI出口管制与合规博弈",
+   "hook_reason": "NVIDIA掌门人带8律师出席国会，硅谷巨头的法律战与合规压力",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋带8名律师出席国会听证",
+   "track": "大咖发言",
    "breaking": true,
-   "event_id": "e:房东房租3千涨2万被拒当街泼粪围车",
-   "batch_window": 17
+   "event_id": "e:黄仁勋带8名律师出席国会听证",
+   "batch_window": 18
   }
  ],
  "pushed": [
@@ -23515,7 +23515,8 @@
   "fzeroxonnintendo3ds",
   "microsoftannouncestypeserverprot513c5430",
   "小伙血压200没感觉医生开3克盐处方",
-  "苹果新旗舰销量近华为10倍"
+  "苹果新旗舰销量近华为10倍",
+  "房东房租3千涨2万被拒当街泼粪围车"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25535,7 +25536,8 @@
   "e:fzeroxonnintendo3ds": "F-Zero X on Nintendo 3DS",
   "e:microsoftannouncestypeserverprotocolexte": "Microsoft Announces Type Server Protocol, Extension of Language Server Protocol",
   "e:小伙血压200没感觉医生开3克盐处方": "小伙血压200没感觉 医生开3克盐处方",
-  "e:苹果新旗舰销量近华为10倍": "苹果新旗舰销量近华为10倍"
+  "e:苹果新旗舰销量近华为10倍": "苹果新旗舰销量近华为10倍",
+  "e:房东房租3千涨2万被拒当街泼粪围车": "房东房租3千涨2万被拒当街泼粪围车"
  },
  "a_seen": {
   "deepseek开源生产级推理代码": {
@@ -25825,8 +25827,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:房东房租3千涨2万被拒当街泼粪围车"
+  },
+  "deepseek宣称开源生产级昇腾推理代码官方放出对比图中的某竞品可能是谁": {
+   "key": "deepseek宣称开源生产级昇腾推理代码官方放出对比图中的某竞品可能是谁",
+   "title": "DeepSeek 宣称开源生产级昇腾推理代码，官方放出对比图中的「某竞品」可能是谁？",
+   "rating": "A",
+   "score": 50.71,
+   "angle": "拆解对比图细节，推测竞品身份，分析国产AI芯片推理效率突破对算力成本的重塑影响。",
+   "hook_reason": "国产算力逆袭，DeepSeek暗指竞品是谁？",
+   "url": "https://www.zhihu.com/question/2111232289988244549",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseek开源生产级推理代码"
+  },
+  "黄仁勋带8名律师出席国会听证": {
+   "key": "黄仁勋带8名律师出席国会听证",
+   "title": "黄仁勋带8名律师出席国会听证",
+   "rating": "A",
+   "score": 43.7,
+   "angle": "解读黄仁勋带律师出席听证会背后的AI出口管制与合规博弈",
+   "hook_reason": "NVIDIA掌门人带8律师出席国会，硅谷巨头的法律战与合规压力",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋带8名律师出席国会听证",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:黄仁勋带8名律师出席国会听证"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 17
+ "a_pushed_window": 18
 }
