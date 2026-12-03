@@ -14219,19 +14219,6 @@
    "batch_window": 19
   },
   {
-   "key": "nvidiartxsparkencryptedfirmwares96a15ccf",
-   "title": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "Nvidia加密固件人为限制Linux推理速度，AI开发者集体破防，厂商为何要锁用户性能？",
-   "hook_reason": "英伟达加密固件锁Linux推理性能至35%，开发者暴怒",
-   "url": "https://www.mindstudio.ai/blog/linux-nvidia-rtx-spark-laptop",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:nvidiartxsparkencryptedfirmwareslowsinfe",
-   "batch_window": 20
-  },
-  {
    "key": "2026年11月4日a股超4600只个股飘红三大指数集体大涨科创50暴涨近10怎样解读",
    "title": "2026年11月4日A股超4600只个股飘红，三大指数集体大涨，科创50暴涨近10%，怎样解读？",
    "rating": "A",
@@ -21549,6 +21536,32 @@
    "breaking": true,
    "event_id": "e:如何看待两支华人社区队伍通过ai和公众协作尝试证明哥德巴赫猜想几乎同时攻克了全体",
    "batch_window": 11
+  },
+  {
+   "key": "小红书公关负责人被指恐吓嘉宾",
+   "title": "小红书公关负责人被指恐吓嘉宾",
+   "rating": "A",
+   "score": 84.75,
+   "angle": "深扒小红书公关操作：为何高管下场恐吓？职场PUA新变种",
+   "hook_reason": "小红书高管恐吓嘉宾？大厂公关内幕太炸裂",
+   "url": "https://s.weibo.com/weibo?q=小红书公关负责人被指恐吓嘉宾",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:小红书公关负责人被指恐吓嘉宾",
+   "batch_window": 15
+  },
+  {
+   "key": "父亲贷款凑15万彩礼儿子订婚14天分手",
+   "title": "父亲贷款凑15万彩礼儿子订婚14天分手",
+   "rating": "A",
+   "score": 73.15,
+   "angle": "从'14天分手'切入，批判彩礼工具化本质，探讨婚姻中经济筹码与情感尊重的博弈",
+   "hook_reason": "14天分手引发彩礼价值观激烈冲突，情绪浓度极高，极易引发全民站队",
+   "url": "https://s.weibo.com/weibo?q=父亲贷款凑15万彩礼儿子订婚14天分手",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:父亲贷款凑15万彩礼儿子订婚14天分手",
+   "batch_window": 15
   }
  ],
  "pushed": [
@@ -23663,7 +23676,8 @@
   "俩儿子拒绝支付母亲赡养费法院判了",
   "anitalianfarmerfoundsomeunknowns08bb6551",
   "qwen3827bonmylaptopcaninterpretmodelweightstoo",
-  "ustechgiantshiddenaidebtswells90to32tin6months"
+  "ustechgiantshiddenaidebtswells90to32tin6months",
+  "nvidiartxsparkencryptedfirmwares96a15ccf"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25714,7 +25728,8 @@
   "e:俩儿子拒绝支付母亲赡养费法院判了": "俩儿子拒绝支付母亲赡养费 法院判了",
   "e:anitalianfarmerfoundsomeunknownseedsinhi": "An Italian farmer found some unknown seeds in his attic and planted them",
   "e:qwen3827bonmylaptopcaninterpretmodelweig": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-  "e:ustechgiantshiddenaidebtswells90to32tin6": "US tech giants' hidden AI debt swells 90% to $3.2T in 6 months"
+  "e:ustechgiantshiddenaidebtswells90to32tin6": "US tech giants' hidden AI debt swells 90% to $3.2T in 6 months",
+  "e:nvidiartxsparkencryptedfirmwareslowsinfe": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux"
  },
  "a_seen": {
   "曝腾讯阿里字节转国产芯片": {
@@ -26028,8 +26043,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:如何看待两支华人社区队伍通过ai和公众协作尝试证明哥德巴赫猜想几乎同时攻克了全体"
+  },
+  "小红书公关负责人被指恐吓嘉宾": {
+   "key": "小红书公关负责人被指恐吓嘉宾",
+   "title": "小红书公关负责人被指恐吓嘉宾",
+   "rating": "A",
+   "score": 84.75,
+   "angle": "深扒小红书公关操作：为何高管下场恐吓？职场PUA新变种",
+   "hook_reason": "小红书高管恐吓嘉宾？大厂公关内幕太炸裂",
+   "url": "https://s.weibo.com/weibo?q=小红书公关负责人被指恐吓嘉宾",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:小红书公关负责人被指恐吓嘉宾"
+  },
+  "父亲贷款凑15万彩礼儿子订婚14天分手": {
+   "key": "父亲贷款凑15万彩礼儿子订婚14天分手",
+   "title": "父亲贷款凑15万彩礼儿子订婚14天分手",
+   "rating": "A",
+   "score": 73.15,
+   "angle": "从'14天分手'切入，批判彩礼工具化本质，探讨婚姻中经济筹码与情感尊重的博弈",
+   "hook_reason": "14天分手引发彩礼价值观激烈冲突，情绪浓度极高，极易引发全民站队",
+   "url": "https://s.weibo.com/weibo?q=父亲贷款凑15万彩礼儿子订婚14天分手",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:父亲贷款凑15万彩礼儿子订婚14天分手"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 14
+ "a_pushed_window": 15
 }
