@@ -13933,19 +13933,6 @@
    "batch_window": 2
   },
   {
-   "key": "qwen3827bonmylaptopcaninterpretmodelweightstoo",
-   "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "从技术门槛降低视角切入，探讨小参数模型的本地推理与可解释性突破",
-   "hook_reason": "个人笔记本跑27B模型还能解释权重，AI能力平民化冲击感强",
-   "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:qwen3827bonmylaptopcaninterpretmodelweig",
-   "batch_window": 3
-  },
-  {
    "key": "googlewillturnoffsearchforschoolsthatrejectai",
    "title": "Google will turn off search for schools that reject AI",
    "rating": "A",
@@ -23687,7 +23674,8 @@
   "英伟达摩尔线程",
   "人形机器兵首次亮相",
   "俩儿子拒绝支付母亲赡养费法院判了",
-  "anitalianfarmerfoundsomeunknowns08bb6551"
+  "anitalianfarmerfoundsomeunknowns08bb6551",
+  "qwen3827bonmylaptopcaninterpretmodelweightstoo"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25736,7 +25724,8 @@
   "e:英伟达摩尔线程": "英伟达 摩尔线程",
   "e:人形机器兵首次亮相": "人形机器兵首次亮相",
   "e:俩儿子拒绝支付母亲赡养费法院判了": "俩儿子拒绝支付母亲赡养费 法院判了",
-  "e:anitalianfarmerfoundsomeunknownseedsinhi": "An Italian farmer found some unknown seeds in his attic and planted them"
+  "e:anitalianfarmerfoundsomeunknownseedsinhi": "An Italian farmer found some unknown seeds in his attic and planted them",
+  "e:qwen3827bonmylaptopcaninterpretmodelweig": "Qwen 3.8 27B on my laptop can interpret model weights, too"
  },
  "a_seen": {
   "曝腾讯阿里字节转国产芯片": {
@@ -26053,5 +26042,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
