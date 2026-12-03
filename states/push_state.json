@@ -13998,19 +13998,6 @@
    "batch_window": 7
   },
   {
-   "key": "ustechgiantshiddenaidebtswells90to32tin6months",
-   "title": "US tech giants' hidden AI debt swells 90% to $3.2T in 6 months",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "从财务风险切入，拆解隐藏债务规模及对科技股估值的潜在冲击",
-   "hook_reason": "3.2万亿AI债务曝光，科技巨头财报或现黑天鹅",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-tech-giants-hidden-ai-debt-swells-90-to-3.2tn-in-6-months",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:ustechgiantshiddenaidebtswells90to32tin6",
-   "batch_window": 9
-  },
-  {
    "key": "广州规定房东不得加收水电费",
    "title": "广州规定房东不得加收水电费",
    "rating": "A",
@@ -23675,7 +23662,8 @@
   "人形机器兵首次亮相",
   "俩儿子拒绝支付母亲赡养费法院判了",
   "anitalianfarmerfoundsomeunknowns08bb6551",
-  "qwen3827bonmylaptopcaninterpretmodelweightstoo"
+  "qwen3827bonmylaptopcaninterpretmodelweightstoo",
+  "ustechgiantshiddenaidebtswells90to32tin6months"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25725,7 +25713,8 @@
   "e:人形机器兵首次亮相": "人形机器兵首次亮相",
   "e:俩儿子拒绝支付母亲赡养费法院判了": "俩儿子拒绝支付母亲赡养费 法院判了",
   "e:anitalianfarmerfoundsomeunknownseedsinhi": "An Italian farmer found some unknown seeds in his attic and planted them",
-  "e:qwen3827bonmylaptopcaninterpretmodelweig": "Qwen 3.8 27B on my laptop can interpret model weights, too"
+  "e:qwen3827bonmylaptopcaninterpretmodelweig": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+  "e:ustechgiantshiddenaidebtswells90to32tin6": "US tech giants' hidden AI debt swells 90% to $3.2T in 6 months"
  },
  "a_seen": {
   "曝腾讯阿里字节转国产芯片": {
@@ -26042,5 +26031,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 13
+ "a_pushed_window": 14
 }
