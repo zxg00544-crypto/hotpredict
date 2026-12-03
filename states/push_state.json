@@ -12542,19 +12542,6 @@
    "batch_window": 5
   },
   {
-   "key": "anitalianfarmerfoundsomeunknowns08bb6551",
-   "title": "An Italian farmer found some unknown seeds in his attic and planted them",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "意大利农民阁楼意外发现未知种子，种出惊人收获，悬念：种子从哪来、为何像圣经叙事",
-   "hook_reason": "阁楼里种出'圣经级奇迹'？种子从何而来引爆好奇心",
-   "url": "https://www.smithsonianmag.com/science-nature/italian-farmer-found-unknown-seeds-attic-with-nothing-lose-planted-them-result-biblical-180989644/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:anitalianfarmerfoundsomeunknownseedsinhi",
-   "batch_window": 8
-  },
-  {
    "key": "高市屡次引导外国领导人向日旗鞠躬",
    "title": "高市屡次引导外国领导人向日旗鞠躬",
    "rating": "A",
@@ -23699,7 +23686,8 @@
   "马斯克称人类或活在模拟中",
   "英伟达摩尔线程",
   "人形机器兵首次亮相",
-  "俩儿子拒绝支付母亲赡养费法院判了"
+  "俩儿子拒绝支付母亲赡养费法院判了",
+  "anitalianfarmerfoundsomeunknowns08bb6551"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25747,7 +25735,8 @@
   "e:马斯克称人类或活在模拟中": "马斯克称人类或活在模拟中",
   "e:英伟达摩尔线程": "英伟达 摩尔线程",
   "e:人形机器兵首次亮相": "人形机器兵首次亮相",
-  "e:俩儿子拒绝支付母亲赡养费法院判了": "俩儿子拒绝支付母亲赡养费 法院判了"
+  "e:俩儿子拒绝支付母亲赡养费法院判了": "俩儿子拒绝支付母亲赡养费 法院判了",
+  "e:anitalianfarmerfoundsomeunknownseedsinhi": "An Italian farmer found some unknown seeds in his attic and planted them"
  },
  "a_seen": {
   "曝腾讯阿里字节转国产芯片": {
@@ -26042,9 +26031,9 @@
    "key": "黄仁勋拿辞职开玩笑",
    "title": "黄仁勋拿辞职开玩笑",
    "rating": "A",
-   "score": 44.4,
-   "angle": "解码黄仁勋‘辞职’言论背后的职场焦虑与AI时代领导力",
-   "hook_reason": "AI教父黄仁勋罕见自黑，打破精英刻板印象",
+   "score": 87.0,
+   "angle": "解析黄仁勋幽默背后的自信与领导风格，探讨科技大佬的人格魅力。",
+   "hook_reason": "英伟达CEO幽默自嘲，展现大佬反差萌，引发职场共鸣。",
    "url": "https://s.weibo.com/weibo?q=黄仁勋拿辞职开玩笑",
    "track": "大咖发言",
    "breaking": true,
@@ -26064,5 +26053,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
