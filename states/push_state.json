@@ -21551,17 +21551,17 @@
    "batch_window": 8
   },
   {
-   "key": "人形机器兵首次亮相",
-   "title": "人形机器兵首次亮相",
+   "key": "俩儿子拒绝支付母亲赡养费法院判了",
+   "title": "俩儿子拒绝支付母亲赡养费 法院判了",
    "rating": "A",
    "score": 90.5,
-   "angle": "深度解析‘机器兵’背后的技术突破与军事变革意义，区分炒作与实感",
-   "hook_reason": "国防科技新物种，硬核且充满未知感，易引发好奇",
-   "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E5%85%B5%E9%A6%96%E6%AC%A1%E4%BA%AE%E7%9B%B8&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "科技",
+   "angle": "深度解析“养不教父之过”在法律面前的无力感，探讨当代代际赡养困境",
+   "hook_reason": "直击家庭矛盾痛点，反转结局引发强烈共鸣与争议",
+   "url": "https://www.toutiao.com/trending/7714267493422957065/",
+   "track": "社会热点",
    "breaking": true,
-   "event_id": "e:人形机器兵首次亮相",
-   "batch_window": 9
+   "event_id": "e:俩儿子拒绝支付母亲赡养费法院判了",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -23671,7 +23671,8 @@
   "ukgreenpartydropslongstandingopp25064a45",
   "男子日本推人事件更多细节披露",
   "马斯克称人类或活在模拟中",
-  "英伟达摩尔线程"
+  "英伟达摩尔线程",
+  "人形机器兵首次亮相"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25717,7 +25718,8 @@
   "e:ukgreenpartydropslongstandingoppositiont": "UK Green party drops longstanding opposition to nuclear power",
   "e:男子日本推人事件更多细节披露": "男子日本推人事件更多细节披露",
   "e:马斯克称人类或活在模拟中": "马斯克称人类或活在模拟中",
-  "e:英伟达摩尔线程": "英伟达 摩尔线程"
+  "e:英伟达摩尔线程": "英伟达 摩尔线程",
+  "e:人形机器兵首次亮相": "人形机器兵首次亮相"
  },
  "a_seen": {
   "曝腾讯阿里字节转国产芯片": {
@@ -25964,9 +25966,9 @@
    "key": "王兴兴人已经打不过机器人了",
    "title": "王兴兴：人已经打不过机器人了",
    "rating": "A",
-   "score": 52.75,
-   "angle": "宇树科技王兴兴断言人类被机器人超越，解析具身智能对劳动与生存的降维打击",
-   "hook_reason": "人机博弈临界点，具身智能颠覆认知",
+   "score": 92.0,
+   "angle": "解析人形机器人性能拐点，探讨AI时代人类核心竞争力的重新定义",
+   "hook_reason": "王兴兴放话人类打不过机器人，颠覆认知的生存危机感。",
    "url": "https://www.toutiao.com/trending/7713937239805526059/",
    "track": "科技",
    "breaking": true,
@@ -25976,15 +25978,27 @@
    "key": "人形机器兵首次亮相",
    "title": "人形机器兵首次亮相",
    "rating": "A",
-   "score": 90.5,
-   "angle": "深度解析‘机器兵’背后的技术突破与军事变革意义，区分炒作与实感",
-   "hook_reason": "国防科技新物种，硬核且充满未知感，易引发好奇",
+   "score": 81.85,
+   "angle": "从'人形'到'武器'：AI如何加速战争形态变革及伦理边界探讨",
+   "hook_reason": "军事AI实战化，颠覆传统战争认知，极具视觉冲击力。",
    "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E5%85%B5%E9%A6%96%E6%AC%A1%E4%BA%AE%E7%9B%B8&sa=fyb_news&rsv_dl=fyb_news",
    "track": "科技",
    "breaking": true,
    "event_id": "e:人形机器兵首次亮相"
+  },
+  "俩儿子拒绝支付母亲赡养费法院判了": {
+   "key": "俩儿子拒绝支付母亲赡养费法院判了",
+   "title": "俩儿子拒绝支付母亲赡养费 法院判了",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "深度解析“养不教父之过”在法律面前的无力感，探讨当代代际赡养困境",
+   "hook_reason": "直击家庭矛盾痛点，反转结局引发强烈共鸣与争议",
+   "url": "https://www.toutiao.com/trending/7714267493422957065/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:俩儿子拒绝支付母亲赡养费法院判了"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
