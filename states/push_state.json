@@ -21564,19 +21564,6 @@
    "batch_window": 19
   },
   {
-   "key": "比特币",
-   "title": "比特币",
-   "rating": "A",
-   "score": 80.25,
-   "angle": "深度解析比特币暴涨背后的宏观逻辑与资金流向，预判下一轮行情关键点。",
-   "hook_reason": "币圈巨震，多空博弈白热化，谁在悄悄抄底？",
-   "url": "https://s.weibo.com/weibo?q=比特币",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:比特币",
-   "batch_window": 19
-  },
-  {
    "key": "受anthropic密码学论文影响比特币跌破53万美元超13万人爆仓加密货币安全真出问题了吗",
    "title": "受Anthropic密码学论文影响，比特币跌破5.3万美元，超13万人爆仓，加密货币安全真出问题了吗？",
    "rating": "A",
@@ -21614,6 +21601,32 @@
    "breaking": true,
    "event_id": "e:教师轮岗同校满6年",
    "batch_window": 23
+  },
+  {
+   "key": "如何评价minimax发布的模型m4",
+   "title": "如何评价Minimax 发布的模型 M4？",
+   "rating": "A",
+   "score": 74.5,
+   "angle": "深度解析Minimax M4架构创新，对比竞品性能，预测对AI行业格局的重塑",
+   "hook_reason": "国产模型冲击全球榜首，颠覆认知的技术突破",
+   "url": "https://www.zhihu.com/question/2111840738552047329",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何评价minimax发布的模型m4",
+   "batch_window": 1
+  },
+  {
+   "key": "智元机器人最新估值超600亿",
+   "title": "智元机器人最新估值超600亿",
+   "rating": "A",
+   "score": 43.75,
+   "angle": "解析600亿背后的具身智能风口与资本狂热逻辑",
+   "hook_reason": "硬科技黑马估值暴涨，打破行业想象天花板",
+   "url": "https://s.weibo.com/weibo?q=智元机器人最新估值超600亿",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:智元机器人最新估值超600亿",
+   "batch_window": 1
   }
  ],
  "pushed": [
@@ -23748,7 +23761,8 @@
   "英伟达股价抹去开盘跌幅升至盘中高点",
   "任正非感谢特朗普",
   "日本右翼在中使馆外闹事高喊辱华口号",
-  "美股23小时营业对a股有什么影响"
+  "美股23小时营业对a股有什么影响",
+  "比特币"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25819,7 +25833,8 @@
   "e:英伟达股价抹去开盘跌幅升至盘中高点": "英伟达股价抹去开盘跌幅，升至盘中高点。",
   "e:任正非感谢特朗普": "任正非感谢特朗普",
   "e:日本右翼在中使馆外闹事高喊辱华口号": "日本右翼在中使馆外闹事高喊辱华口号",
-  "e:美股23小时营业对a股有什么影响": "美股23小时营业对A股有什么影响"
+  "e:美股23小时营业对a股有什么影响": "美股23小时营业对A股有什么影响",
+  "e:比特币": "比特币"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -25845,8 +25860,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:英伟达股价抹去开盘跌幅升至盘中高点"
+  },
+  "如何评价minimax发布的模型m4": {
+   "key": "如何评价minimax发布的模型m4",
+   "title": "如何评价Minimax 发布的模型 M4？",
+   "rating": "A",
+   "score": 74.5,
+   "angle": "深度解析Minimax M4架构创新，对比竞品性能，预测对AI行业格局的重塑",
+   "hook_reason": "国产模型冲击全球榜首，颠覆认知的技术突破",
+   "url": "https://www.zhihu.com/question/2111840738552047329",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何评价minimax发布的模型m4"
+  },
+  "智元机器人最新估值超600亿": {
+   "key": "智元机器人最新估值超600亿",
+   "title": "智元机器人最新估值超600亿",
+   "rating": "A",
+   "score": 43.75,
+   "angle": "解析600亿背后的具身智能风口与资本狂热逻辑",
+   "hook_reason": "硬科技黑马估值暴涨，打破行业想象天花板",
+   "url": "https://s.weibo.com/weibo?q=智元机器人最新估值超600亿",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:智元机器人最新估值超600亿"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
