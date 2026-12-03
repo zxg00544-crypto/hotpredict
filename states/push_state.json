@@ -17482,19 +17482,6 @@
    "batch_window": 6
   },
   {
-   "key": "java4shellrceinopenjdkwhenprocessingbase64",
-   "title": "Java4Shell: RCE in OpenJDK when processing Base64",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "解析Java4Shell漏洞原理,评估企业Java栈暴露风险与修复策略",
-   "hook_reason": "OpenJDK致命漏洞,全平台Java系统面临风险",
-   "url": "https://calif.io/java4shell/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:java4shellrceinopenjdkwhenprocessingbase",
-   "batch_window": 7
-  },
-  {
    "key": "英伟达财报公布后美股期货大涨",
    "title": "英伟达财报公布后美股期货大涨",
    "rating": "A",
@@ -21653,6 +21640,32 @@
    "breaking": true,
    "event_id": "e:人工智能编程初创公司cognition在新一轮融资中估值达780亿美元",
    "batch_window": 2
+  },
+  {
+   "key": "prelude9bopeneuropeanmodel",
+   "title": "Prelude 9B open European model",
+   "rating": "A",
+   "score": 76.5,
+   "angle": "欧洲AI自主化宣言：Prelude 9B开源背后的地缘科技博弈",
+   "hook_reason": "欧洲首款开源大模型问世，挑战美系霸权",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:prelude9bopeneuropeanmodel",
+   "batch_window": 3
+  },
+  {
+   "key": "班主任22点后的电话一定得接",
+   "title": "班主任22点后的电话一定得接",
+   "rating": "A",
+   "score": 48.85,
+   "angle": "探讨教师/职场权力边界，反内卷情绪出口",
+   "hook_reason": "职场霸凌与边界感冲突，引发广泛共鸣",
+   "url": "https://s.weibo.com/weibo?q=班主任22点后的电话一定得接",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:班主任22点后的电话一定得接",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -23789,7 +23802,8 @@
   "日本右翼在中使馆外闹事高喊辱华口号",
   "美股23小时营业对a股有什么影响",
   "比特币",
-  "jensenhuangresignsasnvidiaceoimmediately"
+  "jensenhuangresignsasnvidiaceoimmediately",
+  "java4shellrceinopenjdkwhenprocessingbase64"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25862,7 +25876,8 @@
   "e:日本右翼在中使馆外闹事高喊辱华口号": "日本右翼在中使馆外闹事高喊辱华口号",
   "e:美股23小时营业对a股有什么影响": "美股23小时营业对A股有什么影响",
   "e:比特币": "比特币",
-  "e:jensenhuangresignsasnvidiaceoimmediately": "Jensen Huang resigns as Nvidia CEO immediately"
+  "e:jensenhuangresignsasnvidiaceoimmediately": "Jensen Huang resigns as Nvidia CEO immediately",
+  "e:java4shellrceinopenjdkwhenprocessingbase": "Java4Shell: RCE in OpenJDK when processing Base64"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -25948,8 +25963,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:人工智能编程初创公司cognition在新一轮融资中估值达780亿美元"
+  },
+  "prelude9bopeneuropeanmodel": {
+   "key": "prelude9bopeneuropeanmodel",
+   "title": "Prelude 9B open European model",
+   "rating": "A",
+   "score": 76.5,
+   "angle": "欧洲AI自主化宣言：Prelude 9B开源背后的地缘科技博弈",
+   "hook_reason": "欧洲首款开源大模型问世，挑战美系霸权",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:prelude9bopeneuropeanmodel"
+  },
+  "班主任22点后的电话一定得接": {
+   "key": "班主任22点后的电话一定得接",
+   "title": "班主任22点后的电话一定得接",
+   "rating": "A",
+   "score": 48.85,
+   "angle": "探讨教师/职场权力边界，反内卷情绪出口",
+   "hook_reason": "职场霸凌与边界感冲突，引发广泛共鸣",
+   "url": "https://s.weibo.com/weibo?q=班主任22点后的电话一定得接",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:班主任22点后的电话一定得接"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
