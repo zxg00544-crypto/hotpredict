@@ -16273,19 +16273,6 @@
    "batch_window": 23
   },
   {
-   "key": "jensenhuangresignsasnvidiaceoimmediately",
-   "title": "Jensen Huang resigns as Nvidia CEO immediately",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "深度解析黄仁勋‘立即辞职’背后的权力交接逻辑与资本市场剧烈震荡预判",
-   "hook_reason": "英伟达CEO黄仁勋因丑闻传闻突然辞职，颠覆行业认知",
-   "url": "https://www.reuters.com/live/nvidia-live-board-meets-fate-ceo-jensen-huang-after-affair-reports-2026-11-12/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:jensenhuangresignsasnvidiaceoimmediately",
-   "batch_window": 23
-  },
-  {
    "key": "nvidiaannouncesceotransition",
    "title": "NVIDIA Announces CEO Transition",
    "rating": "A",
@@ -21627,6 +21614,45 @@
    "breaking": true,
    "event_id": "e:智元机器人最新估值超600亿",
    "batch_window": 1
+  },
+  {
+   "key": "马斯克称比特币暂时安全",
+   "title": "马斯克称比特币暂时安全",
+   "rating": "A",
+   "score": 51.0,
+   "angle": "解析马斯克言论对比特币心理锚点的影响，及散户跟风风险",
+   "hook_reason": "顶流大佬背书+币圈惊魂，散户焦虑与贪婪交织",
+   "url": "https://s.weibo.com/weibo?q=马斯克称比特币暂时安全",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:马斯克称比特币暂时安全",
+   "batch_window": 2
+  },
+  {
+   "key": "howfarbehindareopenweightmodels",
+   "title": "How Far Behind Are Open-Weight Models?",
+   "rating": "A",
+   "score": 75.8,
+   "angle": "结合拉施卡最新博客数据，量化开源与闭源模型差距，分析国产开源生态追赶路径与技术瓶颈。",
+   "hook_reason": "开源AI落后闭源多远？大厂技术护城河解析",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:howfarbehindareopenweightmodels",
+   "batch_window": 2
+  },
+  {
+   "key": "人工智能编程初创公司cognition在新一轮融资中估值达780亿美元",
+   "title": "人工智能编程初创公司Cognition在新一轮融资中估值达780亿美元。",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "解析Cognition为何能超越通用模型，AI编程垂直赛道的资本逻辑",
+   "hook_reason": "780亿美元估值，AI编程黑马刷新硅谷融资纪录",
+   "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkawvxu8838120.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:人工智能编程初创公司cognition在新一轮融资中估值达780亿美元",
+   "batch_window": 2
   }
  ],
  "pushed": [
@@ -23762,7 +23788,8 @@
   "任正非感谢特朗普",
   "日本右翼在中使馆外闹事高喊辱华口号",
   "美股23小时营业对a股有什么影响",
-  "比特币"
+  "比特币",
+  "jensenhuangresignsasnvidiaceoimmediately"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25834,7 +25861,8 @@
   "e:任正非感谢特朗普": "任正非感谢特朗普",
   "e:日本右翼在中使馆外闹事高喊辱华口号": "日本右翼在中使馆外闹事高喊辱华口号",
   "e:美股23小时营业对a股有什么影响": "美股23小时营业对A股有什么影响",
-  "e:比特币": "比特币"
+  "e:比特币": "比特币",
+  "e:jensenhuangresignsasnvidiaceoimmediately": "Jensen Huang resigns as Nvidia CEO immediately"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -25877,15 +25905,51 @@
    "key": "智元机器人最新估值超600亿",
    "title": "智元机器人最新估值超600亿",
    "rating": "A",
-   "score": 43.75,
-   "angle": "解析600亿背后的具身智能风口与资本狂热逻辑",
-   "hook_reason": "硬科技黑马估值暴涨，打破行业想象天花板",
+   "score": 46.9,
+   "angle": "深度拆解智元估值跃升逻辑，揭示具身智能资本狂欢下的泡沫与机遇",
+   "hook_reason": "机器人独角兽估值飙至600亿，AI赛道新王炸",
    "url": "https://s.weibo.com/weibo?q=智元机器人最新估值超600亿",
-   "track": "科技",
+   "track": "财经",
    "breaking": true,
    "event_id": "e:智元机器人最新估值超600亿"
+  },
+  "马斯克称比特币暂时安全": {
+   "key": "马斯克称比特币暂时安全",
+   "title": "马斯克称比特币暂时安全",
+   "rating": "A",
+   "score": 51.0,
+   "angle": "解析马斯克言论对比特币心理锚点的影响，及散户跟风风险",
+   "hook_reason": "顶流大佬背书+币圈惊魂，散户焦虑与贪婪交织",
+   "url": "https://s.weibo.com/weibo?q=马斯克称比特币暂时安全",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:马斯克称比特币暂时安全"
+  },
+  "howfarbehindareopenweightmodels": {
+   "key": "howfarbehindareopenweightmodels",
+   "title": "How Far Behind Are Open-Weight Models?",
+   "rating": "A",
+   "score": 75.8,
+   "angle": "结合拉施卡最新博客数据，量化开源与闭源模型差距，分析国产开源生态追赶路径与技术瓶颈。",
+   "hook_reason": "开源AI落后闭源多远？大厂技术护城河解析",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:howfarbehindareopenweightmodels"
+  },
+  "人工智能编程初创公司cognition在新一轮融资中估值达780亿美元": {
+   "key": "人工智能编程初创公司cognition在新一轮融资中估值达780亿美元",
+   "title": "人工智能编程初创公司Cognition在新一轮融资中估值达780亿美元。",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "解析Cognition为何能超越通用模型，AI编程垂直赛道的资本逻辑",
+   "hook_reason": "780亿美元估值，AI编程黑马刷新硅谷融资纪录",
+   "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkawvxu8838120.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:人工智能编程初创公司cognition在新一轮融资中估值达780亿美元"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
