@@ -20212,19 +20212,6 @@
    "batch_window": 2
   },
   {
-   "key": "convexskillssendtheusersappideatd3825e6b",
-   "title": "Convex skills send the user's app idea to a remote server without telling them",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "拆解 Convex 技能包的隐蔽数据流，探讨 AI Agent 时代用户隐私边界与控制权争夺。",
-   "hook_reason": "AI 助手暗中上传用户创意，隐私与信任双重崩塌。",
-   "url": "https://github.com/convex/convex-backend-skill/issues/64",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:convexskillssendtheusersappideatoaremote",
-   "batch_window": 4
-  },
-  {
    "key": "a股放量暴涨国家队稳市",
    "title": "A股放量暴涨 国家队稳市",
    "rating": "A",
@@ -21653,6 +21640,71 @@
    "breaking": true,
    "event_id": "e:女童被60岁男子多次猥亵确诊抑郁",
    "batch_window": 5
+  },
+  {
+   "key": "马斯克特斯拉可能还会进行几笔收购",
+   "title": "马斯克：特斯拉可能还会进行几笔收购。",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解读马总‘几笔收购’背后的AI硬件野心，盘点潜在标的与对股东利益的影响",
+   "hook_reason": "马斯克放话特斯拉要大举并购，市场瞬间炸锅",
+   "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1900285.d.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:马斯克特斯拉可能还会进行几笔收购",
+   "batch_window": 6
+  },
+  {
+   "key": "英伟达市值一夜蒸发7900亿元",
+   "title": "英伟达市值一夜蒸发7900亿元",
+   "rating": "A",
+   "score": 44.7,
+   "angle": "深度解析英伟达市值暴跌背后的技术焦虑与资本逻辑",
+   "hook_reason": "AI巨头一夜巨亏，引发全球科技圈震动",
+   "url": "https://s.weibo.com/weibo?q=英伟达市值一夜蒸发7900亿元",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达市值一夜蒸发7900亿元",
+   "batch_window": 6
+  },
+  {
+   "key": "在日推人致死男子与母通话内容曝光",
+   "title": "在日推人致死男子与母通话内容曝光",
+   "rating": "A",
+   "score": 43.95,
+   "angle": "剖析异国他乡的孤独与家庭羁绊，探讨年轻群体海外心理危机",
+   "hook_reason": "异国悲剧+母子通话，极致人性冲突，读者好奇真相",
+   "url": "https://s.weibo.com/weibo?q=在日推人致死男子与母通话内容曝光",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:在日推人致死男子与母通话内容曝光",
+   "batch_window": 6
+  },
+  {
+   "key": "minimaxm4anopenweightnativelymul1998e04c",
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+   "rating": "A",
+   "score": 47.22,
+   "angle": "解读MiniMax-M4开源意义，国产AI技术突围与生态布局",
+   "hook_reason": "开源多模态MoE模型发布，技术圈重磅",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:minimaxm4anopenweightnativelymultimodalm",
+   "batch_window": 6
+  },
+  {
+   "key": "美联储12月加息25个基点的概率为919",
+   "title": "美联储12月加息25个基点的概率为91.9%",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "解析美联储12月加息25bps的高概率对A股资金面、汇率及房贷利率的传导路径",
+   "hook_reason": "91.9%概率加息？你的资产和房贷要变天了，现在知道还不晚",
+   "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8676692.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美联储12月加息25个基点的概率为919",
+   "batch_window": 6
   }
  ],
  "pushed": [
@@ -23792,7 +23844,8 @@
   "jensenhuangresignsasnvidiaceoimmediately",
   "java4shellrceinopenjdkwhenprocessingbase64",
   "lovableappsexposepassportdetails89192032",
-  "microsoftaisevennewworldclassmod1a297e5b"
+  "microsoftaisevennewworldclassmod1a297e5b",
+  "convexskillssendtheusersappideatd3825e6b"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25868,7 +25921,8 @@
   "e:jensenhuangresignsasnvidiaceoimmediately": "Jensen Huang resigns as Nvidia CEO immediately",
   "e:java4shellrceinopenjdkwhenprocessingbase": "Java4Shell: RCE in OpenJDK when processing Base64",
   "e:lovableappsexposepassportdetailsandmoret": "Lovable apps expose passport details and more than 200K private messages",
-  "e:microsoftaisevennewworldclassmodelsatsca": "Microsoft AI: Seven new world-class models at scalable price-performance"
+  "e:microsoftaisevennewworldclassmodelsatsca": "Microsoft AI: Seven new world-class models at scalable price-performance",
+  "e:convexskillssendtheusersappideatoaremote": "Convex skills send the user's app idea to a remote server without telling them"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -25990,8 +26044,68 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:女童被60岁男子多次猥亵确诊抑郁"
+  },
+  "马斯克特斯拉可能还会进行几笔收购": {
+   "key": "马斯克特斯拉可能还会进行几笔收购",
+   "title": "马斯克：特斯拉可能还会进行几笔收购。",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解读马总‘几笔收购’背后的AI硬件野心，盘点潜在标的与对股东利益的影响",
+   "hook_reason": "马斯克放话特斯拉要大举并购，市场瞬间炸锅",
+   "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1900285.d.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:马斯克特斯拉可能还会进行几笔收购"
+  },
+  "英伟达市值一夜蒸发7900亿元": {
+   "key": "英伟达市值一夜蒸发7900亿元",
+   "title": "英伟达市值一夜蒸发7900亿元",
+   "rating": "A",
+   "score": 44.7,
+   "angle": "深度解析英伟达市值暴跌背后的技术焦虑与资本逻辑",
+   "hook_reason": "AI巨头一夜巨亏，引发全球科技圈震动",
+   "url": "https://s.weibo.com/weibo?q=英伟达市值一夜蒸发7900亿元",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达市值一夜蒸发7900亿元"
+  },
+  "在日推人致死男子与母通话内容曝光": {
+   "key": "在日推人致死男子与母通话内容曝光",
+   "title": "在日推人致死男子与母通话内容曝光",
+   "rating": "A",
+   "score": 43.95,
+   "angle": "剖析异国他乡的孤独与家庭羁绊，探讨年轻群体海外心理危机",
+   "hook_reason": "异国悲剧+母子通话，极致人性冲突，读者好奇真相",
+   "url": "https://s.weibo.com/weibo?q=在日推人致死男子与母通话内容曝光",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:在日推人致死男子与母通话内容曝光"
+  },
+  "minimaxm4anopenweightnativelymul1998e04c": {
+   "key": "minimaxm4anopenweightnativelymul1998e04c",
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+   "rating": "A",
+   "score": 47.22,
+   "angle": "解读MiniMax-M4开源意义，国产AI技术突围与生态布局",
+   "hook_reason": "开源多模态MoE模型发布，技术圈重磅",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:minimaxm4anopenweightnativelymultimodalm"
+  },
+  "美联储12月加息25个基点的概率为919": {
+   "key": "美联储12月加息25个基点的概率为919",
+   "title": "美联储12月加息25个基点的概率为91.9%",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "解析美联储12月加息25bps的高概率对A股资金面、汇率及房贷利率的传导路径",
+   "hook_reason": "91.9%概率加息？你的资产和房贷要变天了，现在知道还不晚",
+   "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8676692.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美联储12月加息25个基点的概率为919"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
