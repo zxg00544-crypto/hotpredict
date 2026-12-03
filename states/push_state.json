@@ -14388,19 +14388,6 @@
    "batch_window": 3
   },
   {
-   "key": "anewgoapiforjson",
-   "title": "A New Go API for JSON",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "解析Go JSON v2与v1的性能/API差异，预判对后端工程师的实际影响",
-   "hook_reason": "Go官方突然发布JSON v2，开发者生态地震级更新",
-   "url": "https://go.dev/blog/jsonv2",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:anewgoapiforjson",
-   "batch_window": 4
-  },
-  {
    "key": "陕西省教育厅回应延安大学教师离世",
    "title": "陕西省教育厅回应延安大学教师离世",
    "rating": "A",
@@ -23678,7 +23665,8 @@
   "qwen3827bonmylaptopcaninterpretmodelweightstoo",
   "ustechgiantshiddenaidebtswells90to32tin6months",
   "nvidiartxsparkencryptedfirmwares96a15ccf",
-  "小红书公关负责人被指恐吓嘉宾"
+  "小红书公关负责人被指恐吓嘉宾",
+  "anewgoapiforjson"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25731,7 +25719,8 @@
   "e:qwen3827bonmylaptopcaninterpretmodelweig": "Qwen 3.8 27B on my laptop can interpret model weights, too",
   "e:ustechgiantshiddenaidebtswells90to32tin6": "US tech giants' hidden AI debt swells 90% to $3.2T in 6 months",
   "e:nvidiartxsparkencryptedfirmwareslowsinfe": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux",
-  "e:小红书公关负责人被指恐吓嘉宾": "小红书公关负责人被指恐吓嘉宾"
+  "e:小红书公关负责人被指恐吓嘉宾": "小红书公关负责人被指恐吓嘉宾",
+  "e:anewgoapiforjson": "A New Go API for JSON"
  },
  "a_seen": {
   "曝腾讯阿里字节转国产芯片": {
@@ -26075,8 +26064,8 @@
    "title": "黄仁勋承认有芯片运到中国？中方回应",
    "rating": "A",
    "score": 46.9,
-   "angle": "解读黄仁勋“承认运往中国”背后的供应链真相与政策松动暗示",
-   "hook_reason": "黄仁勋言论反转，芯片禁令松动信号",
+   "angle": "拆解黄仁勋言论背后的供应链调整逻辑及中方回应的战略深意",
+   "hook_reason": "黄仁勋表态+中方回应，中美芯片博弈关键节点",
    "url": "https://www.toutiao.com/trending/7714501543545978922/",
    "track": "科技",
    "breaking": true,
@@ -26087,8 +26076,8 @@
    "title": "中方回应“黄仁勋承认运芯片到中国”",
    "rating": "A",
    "score": 46.85,
-   "angle": "从‘口误’到‘打脸’：解读NVIDIA在合规灰色地带的生存法则及中方反制逻辑。",
-   "hook_reason": "黄仁勋自认运芯，中方硬刚回应，揭秘芯片管制漏洞。",
+   "angle": "借黄仁勋言论复盘出口管制失效真相，解析国产替代紧迫性",
+   "hook_reason": "全球芯片掌门人罕见认怂，中美科技博弈出现关键转折",
    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E9%BB%84%E4%BB%81%E5%8B%8B%E6%89%BF%E8%AE%A4%E8%BF%90%E8%8A%AF%E7%89%87%E5%88%B0%E4%B8%AD%E5%9B%BD%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
    "track": "科技",
    "breaking": true,
@@ -26096,5 +26085,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 16
+ "a_pushed_window": 17
 }
