@@ -17703,19 +17703,6 @@
    "batch_window": 23
   },
   {
-   "key": "microsoftaisevennewworldclassmod1a297e5b",
-   "title": "Microsoft AI: Seven new world-class models at scalable price-performance",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "解读微软Ignite发布会：7款新模型如何重塑企业AI成本结构与竞争格局",
-   "hook_reason": "微软一次性发7款模型，价格屠夫，打不过DeepSeek？",
-   "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:microsoftaisevennewworldclassmodelsatsca",
-   "batch_window": 2
-  },
-  {
    "key": "coreweave淡化黄仁勋离任影响称英伟达仍是关键合作伙伴",
    "title": "CoreWeave淡化黄仁勋离任影响，称英伟达仍是关键合作伙伴",
    "rating": "A",
@@ -21653,6 +21640,19 @@
    "breaking": true,
    "event_id": "e:班主任22点后的电话一定得接",
    "batch_window": 3
+  },
+  {
+   "key": "女童被60岁男子多次猥亵确诊抑郁",
+   "title": "女童被60岁男子多次猥亵确诊抑郁",
+   "rating": "A",
+   "score": 55.38,
+   "angle": "剖析“熟人/邻里信任”下的儿童保护盲区及抑郁干预机制",
+   "hook_reason": "幼童受害+老年施害者，触底情绪极强，引发对治安与心理关注的共情",
+   "url": "https://s.weibo.com/weibo?q=女童被60岁男子多次猥亵确诊抑郁",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:女童被60岁男子多次猥亵确诊抑郁",
+   "batch_window": 5
   }
  ],
  "pushed": [
@@ -23791,7 +23791,8 @@
   "比特币",
   "jensenhuangresignsasnvidiaceoimmediately",
   "java4shellrceinopenjdkwhenprocessingbase64",
-  "lovableappsexposepassportdetails89192032"
+  "lovableappsexposepassportdetails89192032",
+  "microsoftaisevennewworldclassmod1a297e5b"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25866,7 +25867,8 @@
   "e:比特币": "比特币",
   "e:jensenhuangresignsasnvidiaceoimmediately": "Jensen Huang resigns as Nvidia CEO immediately",
   "e:java4shellrceinopenjdkwhenprocessingbase": "Java4Shell: RCE in OpenJDK when processing Base64",
-  "e:lovableappsexposepassportdetailsandmoret": "Lovable apps expose passport details and more than 200K private messages"
+  "e:lovableappsexposepassportdetailsandmoret": "Lovable apps expose passport details and more than 200K private messages",
+  "e:microsoftaisevennewworldclassmodelsatsca": "Microsoft AI: Seven new world-class models at scalable price-performance"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -25976,8 +25978,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:班主任22点后的电话一定得接"
+  },
+  "女童被60岁男子多次猥亵确诊抑郁": {
+   "key": "女童被60岁男子多次猥亵确诊抑郁",
+   "title": "女童被60岁男子多次猥亵确诊抑郁",
+   "rating": "A",
+   "score": 55.38,
+   "angle": "剖析“熟人/邻里信任”下的儿童保护盲区及抑郁干预机制",
+   "hook_reason": "幼童受害+老年施害者，触底情绪极强，引发对治安与心理关注的共情",
+   "url": "https://s.weibo.com/weibo?q=女童被60岁男子多次猥亵确诊抑郁",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:女童被60岁男子多次猥亵确诊抑郁"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
