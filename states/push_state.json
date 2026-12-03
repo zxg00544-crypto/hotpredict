@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-03",
  "a_pending": [
   {
@@ -21551,19 +21551,6 @@
    "batch_window": 18
   },
   {
-   "key": "女子称妇科手术后体内发现一只手套",
-   "title": "女子称妇科手术后体内发现一只手套",
-   "rating": "A",
-   "score": 84.26,
-   "angle": "医疗信任危机：一次异物残留引发的医患博弈与行业反思",
-   "hook_reason": "手术遗留异物，触底焦虑，全民围观",
-   "url": "https://www.toutiao.com/trending/7714969058798026793/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:女子称妇科手术后体内发现一只手套",
-   "batch_window": 19
-  },
-  {
    "key": "中方回应黄仁勋承认芯片运往中国",
    "title": "中方回应黄仁勋承认芯片运往中国",
    "rating": "A",
@@ -21601,6 +21588,45 @@
    "breaking": true,
    "event_id": "e:gta6被曝涉台错误标识",
    "batch_window": 20
+  },
+  {
+   "key": "那威去世",
+   "title": "那威去世",
+   "rating": "A",
+   "score": 80.45,
+   "angle": "揭秘那威：从神秘富豪到行业传奇，其财富版图与未解之谜",
+   "hook_reason": "神秘富豪那威去世，身价万亿传闻，引发身份猜测与行业震动。",
+   "url": "https://s.weibo.com/weibo?q=那威去世",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:那威去世",
+   "batch_window": 21
+  },
+  {
+   "key": "受anthropic密码学论文影响比特币跌破53万美元超13万人爆仓加密货币安全真出问题了吗",
+   "title": "受Anthropic密码学论文影响，比特币跌破5.3万美元，超13万人爆仓，加密货币安全真出问题了吗？",
+   "rating": "A",
+   "score": 43.7,
+   "angle": "解密Anthropic论文与币价暴跌的逻辑断裂，分析市场恐慌非技术故障",
+   "hook_reason": "13万爆仓巨额损失，直击钱包焦虑，恐慌情绪浓烈",
+   "url": "https://www.zhihu.com/question/2111886388845207698",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:加密货币全网爆仓",
+   "batch_window": 21
+  },
+  {
+   "key": "汽车公司排队找宁德时代一起做换电",
+   "title": "汽车公司排队找宁德时代一起做换电",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "宁德时代为何打破纯电路线拥抱换电？揭秘车企“换电联盟”背后的资本博弈与技术妥协",
+   "hook_reason": "新能源霸主宁德时代突然转向换电，车企集体倒戈",
+   "url": "https://www.toutiao.com/trending/7715023292918140479/",
+   "track": "行业趋势",
+   "breaking": true,
+   "event_id": "e:汽车公司排队找宁德时代一起做换电",
+   "batch_window": 21
   }
  ],
  "pushed": [
@@ -23721,7 +23747,8 @@
   "anewgoapiforjson",
   "uploadyourram",
   "颜宁团队nature论文被指篡改数据",
-  "老人猥亵8岁女童辩称是长辈式关心"
+  "老人猥亵8岁女童辩称是长辈式关心",
+  "女子称妇科手术后体内发现一只手套"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25778,7 +25805,8 @@
   "e:anewgoapiforjson": "A New Go API for JSON",
   "e:uploadyourram": "Upload Your RAM",
   "e:颜宁团队nature论文被指篡改数据": "颜宁团队Nature论文被指篡改数据",
-  "e:老人猥亵8岁女童辩称是长辈式关心": "老人猥亵8岁女童辩称是长辈式关心"
+  "e:老人猥亵8岁女童辩称是长辈式关心": "老人猥亵8岁女童辩称是长辈式关心",
+  "e:女子称妇科手术后体内发现一只手套": "女子称妇科手术后体内发现一只手套"
  },
  "a_seen": {
   "曝腾讯阿里字节转国产芯片": {
@@ -26212,8 +26240,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:gta6被曝涉台错误标识"
+  },
+  "那威去世": {
+   "key": "那威去世",
+   "title": "那威去世",
+   "rating": "A",
+   "score": 80.45,
+   "angle": "揭秘那威：从神秘富豪到行业传奇，其财富版图与未解之谜",
+   "hook_reason": "神秘富豪那威去世，身价万亿传闻，引发身份猜测与行业震动。",
+   "url": "https://s.weibo.com/weibo?q=那威去世",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:那威去世"
+  },
+  "受anthropic密码学论文影响比特币跌破53万美元超13万人爆仓加密货币安全真出问题了吗": {
+   "key": "受anthropic密码学论文影响比特币跌破53万美元超13万人爆仓加密货币安全真出问题了吗",
+   "title": "受Anthropic密码学论文影响，比特币跌破5.3万美元，超13万人爆仓，加密货币安全真出问题了吗？",
+   "rating": "A",
+   "score": 43.7,
+   "angle": "解密Anthropic论文与币价暴跌的逻辑断裂，分析市场恐慌非技术故障",
+   "hook_reason": "13万爆仓巨额损失，直击钱包焦虑，恐慌情绪浓烈",
+   "url": "https://www.zhihu.com/question/2111886388845207698",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:加密货币全网爆仓"
+  },
+  "汽车公司排队找宁德时代一起做换电": {
+   "key": "汽车公司排队找宁德时代一起做换电",
+   "title": "汽车公司排队找宁德时代一起做换电",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "宁德时代为何打破纯电路线拥抱换电？揭秘车企“换电联盟”背后的资本博弈与技术妥协",
+   "hook_reason": "新能源霸主宁德时代突然转向换电，车企集体倒戈",
+   "url": "https://www.toutiao.com/trending/7715023292918140479/",
+   "track": "行业趋势",
+   "breaking": true,
+   "event_id": "e:汽车公司排队找宁德时代一起做换电"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
