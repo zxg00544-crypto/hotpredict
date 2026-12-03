@@ -21109,19 +21109,6 @@
    "batch_window": 2
   },
   {
-   "key": "claudes5minutetimeris23ofyourcodingbill",
-   "title": "Claude's 5-minute timer is 23% of your coding bill",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "深度拆解Claude Prompt Cache机制，教用户如何规避超时计费陷阱，量化节省成本",
-   "hook_reason": "揭秘AI隐形账单，5分钟超时多付23%费用",
-   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:claudes5minutetimeris23ofyourcodingbill",
-   "batch_window": 3
-  },
-  {
    "key": "anthropicsuspendedusinthemostcrie0cd399d",
    "title": "Anthropic suspended us in the most critical time of the year",
    "rating": "A",
@@ -21705,6 +21692,19 @@
    "breaking": true,
    "event_id": "e:美联储12月加息25个基点的概率为919",
    "batch_window": 6
+  },
+  {
+   "key": "meta宣布派发每股0525美元的季度现金股息将于2026年12月22日支付",
+   "title": "Meta宣布派发每股0.525美元的季度现金股息，将于2026年12月22日支付",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "解读Meta从烧钱扩张转向股东回报，科技巨头财务范式转移及对市场信号的意义",
+   "hook_reason": "Meta首次分红，标志巨头财务观巨变",
+   "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1932398.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:meta宣布派发每股0525美元的季度现金股息将于2026年12月22日支付",
+   "batch_window": 7
   }
  ],
  "pushed": [
@@ -23845,7 +23845,8 @@
   "java4shellrceinopenjdkwhenprocessingbase64",
   "lovableappsexposepassportdetails89192032",
   "microsoftaisevennewworldclassmod1a297e5b",
-  "convexskillssendtheusersappideatd3825e6b"
+  "convexskillssendtheusersappideatd3825e6b",
+  "claudes5minutetimeris23ofyourcodingbill"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25922,7 +25923,8 @@
   "e:java4shellrceinopenjdkwhenprocessingbase": "Java4Shell: RCE in OpenJDK when processing Base64",
   "e:lovableappsexposepassportdetailsandmoret": "Lovable apps expose passport details and more than 200K private messages",
   "e:microsoftaisevennewworldclassmodelsatsca": "Microsoft AI: Seven new world-class models at scalable price-performance",
-  "e:convexskillssendtheusersappideatoaremote": "Convex skills send the user's app idea to a remote server without telling them"
+  "e:convexskillssendtheusersappideatoaremote": "Convex skills send the user's app idea to a remote server without telling them",
+  "e:claudes5minutetimeris23ofyourcodingbill": "Claude's 5-minute timer is 23% of your coding bill"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -26061,11 +26063,11 @@
    "key": "英伟达市值一夜蒸发7900亿元",
    "title": "英伟达市值一夜蒸发7900亿元",
    "rating": "A",
-   "score": 44.7,
-   "angle": "深度解析英伟达市值暴跌背后的技术焦虑与资本逻辑",
-   "hook_reason": "AI巨头一夜巨亏，引发全球科技圈震动",
+   "score": 85.5,
+   "angle": "解读英伟达暴跌对A股算力/芯片产业链的传导效应及避险策略",
+   "hook_reason": "AI龙头暴跌7900亿，全球科技股崩盘，资金流向剧变",
    "url": "https://s.weibo.com/weibo?q=英伟达市值一夜蒸发7900亿元",
-   "track": "科技",
+   "track": "财经",
    "breaking": true,
    "event_id": "e:英伟达市值一夜蒸发7900亿元"
   },
@@ -26073,9 +26075,9 @@
    "key": "在日推人致死男子与母通话内容曝光",
    "title": "在日推人致死男子与母通话内容曝光",
    "rating": "A",
-   "score": 43.95,
-   "angle": "剖析异国他乡的孤独与家庭羁绊，探讨年轻群体海外心理危机",
-   "hook_reason": "异国悲剧+母子通话，极致人性冲突，读者好奇真相",
+   "score": 89.0,
+   "angle": "聚焦通话内容引发的伦理争议：母亲是帮凶还是受害者？剖析海外华人社群的法律盲区与家庭伦理困境",
+   "hook_reason": "异国恶性案件细节曝光，亲情伦理与法律责任冲突，易引发强烈道德审判",
    "url": "https://s.weibo.com/weibo?q=在日推人致死男子与母通话内容曝光",
    "track": "社会热点",
    "breaking": true,
@@ -26104,8 +26106,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:美联储12月加息25个基点的概率为919"
+  },
+  "meta宣布派发每股0525美元的季度现金股息将于2026年12月22日支付": {
+   "key": "meta宣布派发每股0525美元的季度现金股息将于2026年12月22日支付",
+   "title": "Meta宣布派发每股0.525美元的季度现金股息，将于2026年12月22日支付",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "解读Meta从烧钱扩张转向股东回报，科技巨头财务范式转移及对市场信号的意义",
+   "hook_reason": "Meta首次分红，标志巨头财务观巨变",
+   "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1932398.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:meta宣布派发每股0525美元的季度现金股息将于2026年12月22日支付"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
