@@ -21538,19 +21538,6 @@
    "batch_window": 11
   },
   {
-   "key": "小红书公关负责人被指恐吓嘉宾",
-   "title": "小红书公关负责人被指恐吓嘉宾",
-   "rating": "A",
-   "score": 84.75,
-   "angle": "深扒小红书公关操作：为何高管下场恐吓？职场PUA新变种",
-   "hook_reason": "小红书高管恐吓嘉宾？大厂公关内幕太炸裂",
-   "url": "https://s.weibo.com/weibo?q=小红书公关负责人被指恐吓嘉宾",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:小红书公关负责人被指恐吓嘉宾",
-   "batch_window": 15
-  },
-  {
    "key": "父亲贷款凑15万彩礼儿子订婚14天分手",
    "title": "父亲贷款凑15万彩礼儿子订婚14天分手",
    "rating": "A",
@@ -21562,6 +21549,19 @@
    "breaking": true,
    "event_id": "e:父亲贷款凑15万彩礼儿子订婚14天分手",
    "batch_window": 15
+  },
+  {
+   "key": "黄仁勋承认有芯片运到中国中方回应",
+   "title": "黄仁勋承认有芯片运到中国？中方回应",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "解读黄仁勋“承认运往中国”背后的供应链真相与政策松动暗示",
+   "hook_reason": "黄仁勋言论反转，芯片禁令松动信号",
+   "url": "https://www.toutiao.com/trending/7714501543545978922/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋承认有芯片运到中国中方回应",
+   "batch_window": 16
   }
  ],
  "pushed": [
@@ -23677,7 +23677,8 @@
   "anitalianfarmerfoundsomeunknowns08bb6551",
   "qwen3827bonmylaptopcaninterpretmodelweightstoo",
   "ustechgiantshiddenaidebtswells90to32tin6months",
-  "nvidiartxsparkencryptedfirmwares96a15ccf"
+  "nvidiartxsparkencryptedfirmwares96a15ccf",
+  "小红书公关负责人被指恐吓嘉宾"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25729,7 +25730,8 @@
   "e:anitalianfarmerfoundsomeunknownseedsinhi": "An Italian farmer found some unknown seeds in his attic and planted them",
   "e:qwen3827bonmylaptopcaninterpretmodelweig": "Qwen 3.8 27B on my laptop can interpret model weights, too",
   "e:ustechgiantshiddenaidebtswells90to32tin6": "US tech giants' hidden AI debt swells 90% to $3.2T in 6 months",
-  "e:nvidiartxsparkencryptedfirmwareslowsinfe": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux"
+  "e:nvidiartxsparkencryptedfirmwareslowsinfe": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux",
+  "e:小红书公关负责人被指恐吓嘉宾": "小红书公关负责人被指恐吓嘉宾"
  },
  "a_seen": {
   "曝腾讯阿里字节转国产芯片": {
@@ -26067,8 +26069,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:父亲贷款凑15万彩礼儿子订婚14天分手"
+  },
+  "黄仁勋承认有芯片运到中国中方回应": {
+   "key": "黄仁勋承认有芯片运到中国中方回应",
+   "title": "黄仁勋承认有芯片运到中国？中方回应",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "解读黄仁勋“承认运往中国”背后的供应链真相与政策松动暗示",
+   "hook_reason": "黄仁勋言论反转，芯片禁令松动信号",
+   "url": "https://www.toutiao.com/trending/7714501543545978922/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋承认有芯片运到中国中方回应"
+  },
+  "中方回应黄仁勋承认运芯片到中国": {
+   "key": "中方回应黄仁勋承认运芯片到中国",
+   "title": "中方回应“黄仁勋承认运芯片到中国”",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "从‘口误’到‘打脸’：解读NVIDIA在合规灰色地带的生存法则及中方反制逻辑。",
+   "hook_reason": "黄仁勋自认运芯，中方硬刚回应，揭秘芯片管制漏洞。",
+   "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E9%BB%84%E4%BB%81%E5%8B%8B%E6%89%BF%E8%AE%A4%E8%BF%90%E8%8A%AF%E7%89%87%E5%88%B0%E4%B8%AD%E5%9B%BD%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋承认有芯片运到中国中方回应"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 15
+ "a_pushed_window": 16
 }
