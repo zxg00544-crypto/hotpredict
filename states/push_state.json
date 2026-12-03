@@ -21512,19 +21512,6 @@
    "batch_window": 7
   },
   {
-   "key": "英伟达摩尔线程",
-   "title": "英伟达 摩尔线程",
-   "rating": "A",
-   "score": 78.1,
-   "angle": "摩尔线程对英伟达的替代逻辑，从GPU架构看国产算力突围的真实差距",
-   "hook_reason": "国产芯片龙头与硅谷霸主正面交锋，科技自主情绪高涨",
-   "url": "https://s.weibo.com/weibo?q=英伟达 摩尔线程",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:英伟达摩尔线程",
-   "batch_window": 8
-  },
-  {
    "key": "颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不端吗",
    "title": "颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？",
    "rating": "A",
@@ -21562,6 +21549,19 @@
    "breaking": true,
    "event_id": "e:王兴兴人已经打不过机器人了",
    "batch_window": 8
+  },
+  {
+   "key": "人形机器兵首次亮相",
+   "title": "人形机器兵首次亮相",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "深度解析‘机器兵’背后的技术突破与军事变革意义，区分炒作与实感",
+   "hook_reason": "国防科技新物种，硬核且充满未知感，易引发好奇",
+   "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E5%85%B5%E9%A6%96%E6%AC%A1%E4%BA%AE%E7%9B%B8&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:人形机器兵首次亮相",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -23670,7 +23670,8 @@
   "weranaiagentswarmsinminecraftandmindustry",
   "ukgreenpartydropslongstandingopp25064a45",
   "男子日本推人事件更多细节披露",
-  "马斯克称人类或活在模拟中"
+  "马斯克称人类或活在模拟中",
+  "英伟达摩尔线程"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25715,7 +25716,8 @@
   "e:weranaiagentswarmsinminecraftandmindustr": "We ran AI agent swarms in Minecraft and Mindustry",
   "e:ukgreenpartydropslongstandingoppositiont": "UK Green party drops longstanding opposition to nuclear power",
   "e:男子日本推人事件更多细节披露": "男子日本推人事件更多细节披露",
-  "e:马斯克称人类或活在模拟中": "马斯克称人类或活在模拟中"
+  "e:马斯克称人类或活在模拟中": "马斯克称人类或活在模拟中",
+  "e:英伟达摩尔线程": "英伟达 摩尔线程"
  },
  "a_seen": {
   "曝腾讯阿里字节转国产芯片": {
@@ -25962,15 +25964,27 @@
    "key": "王兴兴人已经打不过机器人了",
    "title": "王兴兴：人已经打不过机器人了",
    "rating": "A",
-   "score": 46.75,
-   "angle": "从‘人不如机’的争议切入，拆解图灵测试后AI在肢体领域的真实能力边界",
-   "hook_reason": "人形机器人进化论，颠覆认知，AI统治力引热议",
+   "score": 52.75,
+   "angle": "宇树科技王兴兴断言人类被机器人超越，解析具身智能对劳动与生存的降维打击",
+   "hook_reason": "人机博弈临界点，具身智能颠覆认知",
    "url": "https://www.toutiao.com/trending/7713937239805526059/",
    "track": "科技",
    "breaking": true,
    "event_id": "e:王兴兴人已经打不过机器人了"
+  },
+  "人形机器兵首次亮相": {
+   "key": "人形机器兵首次亮相",
+   "title": "人形机器兵首次亮相",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "深度解析‘机器兵’背后的技术突破与军事变革意义，区分炒作与实感",
+   "hook_reason": "国防科技新物种，硬核且充满未知感，易引发好奇",
+   "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E5%85%B5%E9%A6%96%E6%AC%A1%E4%BA%AE%E7%9B%B8&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:人形机器兵首次亮相"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
