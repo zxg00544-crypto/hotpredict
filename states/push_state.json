@@ -16819,19 +16819,6 @@
    "batch_window": 2
   },
   {
-   "key": "lovableappsexposepassportdetails89192032",
-   "title": "Lovable apps expose passport details and more than 200K private messages",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "拆解Lovable隐私漏洞细节，警示开发者与用户数据安全边界",
-   "hook_reason": "热门AI平台隐私泄露20万条私信，引发安全恐慌",
-   "url": "https://www.crissyfield.de/research/lovable-en/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:lovableappsexposepassportdetailsandmoret",
-   "batch_window": 3
-  },
-  {
    "key": "l3哈里斯公司发言人公司严肃对待此次全国范围的地面停飞及其对旅客航空公司和空",
    "title": "L3哈里斯公司发言人：公司严肃对待此次全国范围的地面停飞及其对旅客、航空公司和空",
    "rating": "A",
@@ -23803,7 +23790,8 @@
   "美股23小时营业对a股有什么影响",
   "比特币",
   "jensenhuangresignsasnvidiaceoimmediately",
-  "java4shellrceinopenjdkwhenprocessingbase64"
+  "java4shellrceinopenjdkwhenprocessingbase64",
+  "lovableappsexposepassportdetails89192032"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25877,7 +25865,8 @@
   "e:美股23小时营业对a股有什么影响": "美股23小时营业对A股有什么影响",
   "e:比特币": "比特币",
   "e:jensenhuangresignsasnvidiaceoimmediately": "Jensen Huang resigns as Nvidia CEO immediately",
-  "e:java4shellrceinopenjdkwhenprocessingbase": "Java4Shell: RCE in OpenJDK when processing Base64"
+  "e:java4shellrceinopenjdkwhenprocessingbase": "Java4Shell: RCE in OpenJDK when processing Base64",
+  "e:lovableappsexposepassportdetailsandmoret": "Lovable apps expose passport details and more than 200K private messages"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -25990,5 +25979,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
