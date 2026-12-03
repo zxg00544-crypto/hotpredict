@@ -21499,19 +21499,6 @@
    "batch_window": 6
   },
   {
-   "key": "马斯克称人类或活在模拟中",
-   "title": "马斯克称人类或活在模拟中",
-   "rating": "A",
-   "score": 84.5,
-   "angle": "解析马斯克言论背后的技术隐喻与AI发展瓶颈，探讨人类意识与数字世界的边界。",
-   "hook_reason": "马斯克言论+模拟论哲学冲击，引发人类存在主义焦虑与科技伦理思考。",
-   "url": "https://s.weibo.com/weibo?q=马斯克称人类或活在模拟中",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:马斯克称人类或活在模拟中",
-   "batch_window": 7
-  },
-  {
    "key": "两办发文将探索延长义务教育年限",
    "title": "两办发文将探索延长义务教育年限",
    "rating": "A",
@@ -21523,6 +21510,58 @@
    "breaking": true,
    "event_id": "e:两办发文将探索延长义务教育年限",
    "batch_window": 7
+  },
+  {
+   "key": "英伟达摩尔线程",
+   "title": "英伟达 摩尔线程",
+   "rating": "A",
+   "score": 78.1,
+   "angle": "摩尔线程对英伟达的替代逻辑，从GPU架构看国产算力突围的真实差距",
+   "hook_reason": "国产芯片龙头与硅谷霸主正面交锋，科技自主情绪高涨",
+   "url": "https://s.weibo.com/weibo?q=英伟达 摩尔线程",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达摩尔线程",
+   "batch_window": 8
+  },
+  {
+   "key": "颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不端吗",
+   "title": "颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？",
+   "rating": "A",
+   "score": 74.01,
+   "angle": "深度解析PubPeer质疑细节，结合颜宁过往履历，探讨学术界自我纠错机制与公众信任危机。",
+   "hook_reason": "诺奖级科学家颜宁团队被质疑380个数据雷同，学术圈震动，反转风险极高。",
+   "url": "https://www.zhihu.com/question/2111578255526466833",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不",
+   "batch_window": 8
+  },
+  {
+   "key": "黄仁勋现身英伟达gtc大会",
+   "title": "黄仁勋现身英伟达GTC大会",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "深度解析黄仁勋最新演讲核心观点，预判对全球AI算力产业链的即时影响",
+   "hook_reason": "AI芯片霸主黄仁勋GTC重磅发布，定义算力未来",
+   "url": "https://www.toutiao.com/trending/7714848287982882358/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋现身英伟达gtc大会",
+   "batch_window": 8
+  },
+  {
+   "key": "王兴兴人已经打不过机器人了",
+   "title": "王兴兴：人已经打不过机器人了",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "从‘人不如机’的争议切入，拆解图灵测试后AI在肢体领域的真实能力边界",
+   "hook_reason": "人形机器人进化论，颠覆认知，AI统治力引热议",
+   "url": "https://www.toutiao.com/trending/7713937239805526059/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:王兴兴人已经打不过机器人了",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -23630,7 +23669,8 @@
   "whyisthisfingerprintingscriptcreatingbioweapons",
   "weranaiagentswarmsinminecraftandmindustry",
   "ukgreenpartydropslongstandingopp25064a45",
-  "男子日本推人事件更多细节披露"
+  "男子日本推人事件更多细节披露",
+  "马斯克称人类或活在模拟中"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25674,7 +25714,8 @@
   "e:whyisthisfingerprintingscriptcreatingbio": "Why Is This Fingerprinting Script Creating Bioweapons?",
   "e:weranaiagentswarmsinminecraftandmindustr": "We ran AI agent swarms in Minecraft and Mindustry",
   "e:ukgreenpartydropslongstandingoppositiont": "UK Green party drops longstanding opposition to nuclear power",
-  "e:男子日本推人事件更多细节披露": "男子日本推人事件更多细节披露"
+  "e:男子日本推人事件更多细节披露": "男子日本推人事件更多细节披露",
+  "e:马斯克称人类或活在模拟中": "马斯克称人类或活在模拟中"
  },
  "a_seen": {
   "曝腾讯阿里字节转国产芯片": {
@@ -25873,15 +25914,63 @@
    "key": "两办发文将探索延长义务教育年限",
    "title": "两办发文将探索延长义务教育年限",
    "rating": "A",
-   "score": 44.8,
-   "angle": "解读延长义务教育对普通家庭升学路径及教育公平的实际影响",
-   "hook_reason": "升学政策重大调整，牵动千万家庭神经",
+   "score": 83.5,
+   "angle": "深度拆解政策信号：义务教育延长对K12培训、学区房及中产教育投入的连锁反应",
+   "hook_reason": "关乎每个家庭，未来升学竞争或迎大洗牌",
    "url": "https://s.weibo.com/weibo?q=两办发文将探索延长义务教育年限",
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:两办发文将探索延长义务教育年限"
+  },
+  "英伟达摩尔线程": {
+   "key": "英伟达摩尔线程",
+   "title": "英伟达 摩尔线程",
+   "rating": "A",
+   "score": 78.1,
+   "angle": "摩尔线程对英伟达的替代逻辑，从GPU架构看国产算力突围的真实差距",
+   "hook_reason": "国产芯片龙头与硅谷霸主正面交锋，科技自主情绪高涨",
+   "url": "https://s.weibo.com/weibo?q=英伟达 摩尔线程",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达摩尔线程"
+  },
+  "颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不端吗": {
+   "key": "颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不端吗",
+   "title": "颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？",
+   "rating": "A",
+   "score": 74.01,
+   "angle": "深度解析PubPeer质疑细节，结合颜宁过往履历，探讨学术界自我纠错机制与公众信任危机。",
+   "hook_reason": "诺奖级科学家颜宁团队被质疑380个数据雷同，学术圈震动，反转风险极高。",
+   "url": "https://www.zhihu.com/question/2111578255526466833",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不"
+  },
+  "黄仁勋现身英伟达gtc大会": {
+   "key": "黄仁勋现身英伟达gtc大会",
+   "title": "黄仁勋现身英伟达GTC大会",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "深度解析黄仁勋最新演讲核心观点，预判对全球AI算力产业链的即时影响",
+   "hook_reason": "AI芯片霸主黄仁勋GTC重磅发布，定义算力未来",
+   "url": "https://www.toutiao.com/trending/7714848287982882358/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋现身英伟达gtc大会"
+  },
+  "王兴兴人已经打不过机器人了": {
+   "key": "王兴兴人已经打不过机器人了",
+   "title": "王兴兴：人已经打不过机器人了",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "从‘人不如机’的争议切入，拆解图灵测试后AI在肢体领域的真实能力边界",
+   "hook_reason": "人形机器人进化论，颠覆认知，AI统治力引热议",
+   "url": "https://www.toutiao.com/trending/7713937239805526059/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:王兴兴人已经打不过机器人了"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
