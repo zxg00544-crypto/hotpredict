@@ -21941,19 +21941,6 @@
    "batch_window": 18
   },
   {
-   "key": "fsd推送",
-   "title": "FSD 推送",
-   "rating": "A",
-   "score": 87.5,
-   "angle": "FSD入华实测：是真革命还是营销噱头？",
-   "hook_reason": "马斯克力挺自动驾驶，技术落地引发争议",
-   "url": "https://s.weibo.com/weibo?q=FSD 推送",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:fsd推送",
-   "batch_window": 19
-  },
-  {
    "key": "俄罗斯一核中心发生严重意外",
    "title": "俄罗斯一核中心发生严重意外",
    "rating": "A",
@@ -22043,6 +22030,19 @@
    "breaking": true,
    "event_id": "e:黄仁勋听证会两党罕见一致强硬",
    "batch_window": 23
+  },
+  {
+   "key": "黄仁勋听证会马斯克看不下去了",
+   "title": "黄仁勋听证会马斯克看不下去了",
+   "rating": "A",
+   "score": 47.22,
+   "angle": "深度解析马斯克不满的听证会条款，探讨监管与创新的冲突，以及这对科技行业格局的影响。",
+   "hook_reason": "马斯克罕见公开怼黄仁勋，科技大佬互撕，吃瓜群众必看。",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋听证会马斯克看不下去了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋听证会马斯克看不下去了",
+   "batch_window": 1
   }
  ],
  "pushed": [
@@ -24211,7 +24211,8 @@
   "小林制药收到430件死亡相关通报",
   "青稚安慰suk",
   "dior都柏林秀场",
-  "cleanyourtvremoveadsandbloatfrom3b51aa1a"
+  "cleanyourtvremoveadsandbloatfrom3b51aa1a",
+  "fsd推送"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26316,7 +26317,8 @@
   "e:小林制药收到430件死亡相关通报": "小林制药收到430件死亡相关通报",
   "e:青稚安慰suk": "青稚安慰suk",
   "e:dior都柏林秀场": "Dior都柏林秀场",
-  "e:cleanyourtvremoveadsandbloatfromandroidt": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV"
+  "e:cleanyourtvremoveadsandbloatfromandroidt": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+  "e:fsd推送": "FSD 推送"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26366,8 +26368,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:usbanksaresharingsocialsecuritynumberswi"
+  },
+  "黄仁勋听证会马斯克看不下去了": {
+   "key": "黄仁勋听证会马斯克看不下去了",
+   "title": "黄仁勋听证会马斯克看不下去了",
+   "rating": "A",
+   "score": 47.22,
+   "angle": "深度解析马斯克不满的听证会条款，探讨监管与创新的冲突，以及这对科技行业格局的影响。",
+   "hook_reason": "马斯克罕见公开怼黄仁勋，科技大佬互撕，吃瓜群众必看。",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋听证会马斯克看不下去了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋听证会马斯克看不下去了"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
