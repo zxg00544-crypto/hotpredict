@@ -24207,7 +24207,11 @@
   "老外吃中餐吃成了老内",
   "lisa圣诞造型再引争议",
   "openai加州政府机构可使用chatgpt企业版无需支付每用户月度平台费",
-  "特斯拉fsd上线官网车主刚卖车"
+  "特斯拉fsd上线官网车主刚卖车",
+  "小林制药收到430件死亡相关通报",
+  "青稚安慰suk",
+  "dior都柏林秀场",
+  "cleanyourtvremoveadsandbloatfrom3b51aa1a"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26308,7 +26312,11 @@
   "e:老外吃中餐吃成了老内": "老外吃中餐吃成了“老内”",
   "e:lisa圣诞造型再引争议": "Lisa圣诞造型再引争议",
   "e:openai加州政府机构可使用chatgpt企业版无需支付每用户月度平台费": "OpenAI：加州政府机构可使用ChatGPT企业版，无需支付每用户月度平台费，",
-  "e:特斯拉fsd上线官网车主刚卖车": "特斯拉FSD上线官网 车主刚卖车"
+  "e:特斯拉fsd上线官网车主刚卖车": "特斯拉FSD上线官网 车主刚卖车",
+  "e:小林制药收到430件死亡相关通报": "小林制药收到430件死亡相关通报",
+  "e:青稚安慰suk": "青稚安慰suk",
+  "e:dior都柏林秀场": "Dior都柏林秀场",
+  "e:cleanyourtvremoveadsandbloatfromandroidt": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26327,15 +26335,39 @@
    "key": "黄仁勋听证会两党罕见一致强硬",
    "title": "黄仁勋听证会两党罕见一致强硬",
    "rating": "A",
-   "score": 43.0,
-   "angle": "黄仁勋听证会实录：为何两党罕见一致施压，科技与地缘政治的十字路口",
-   "hook_reason": "黄仁勋遭两党罕见夹击，芯片禁令与听证会的激烈博弈",
+   "score": 90.5,
+   "angle": "剖析听证会背后的地缘政治与芯片供应链博弈，解读对AI算力成本及国产替代的潜在冲击。",
+   "hook_reason": "英伟达CEO罕见遭两党一致施压，涉及巨额关税与供应链安全，引发科技圈震动。",
    "url": "https://s.weibo.com/weibo?q=黄仁勋听证会两党罕见一致强硬",
-   "track": "大咖发言",
+   "track": "科技",
    "breaking": true,
-   "event_id": "e:美国众议院议员正在讨论黄仁勋听证会的日期"
+   "event_id": "e:黄仁勋复职原因"
+  },
+  "小林制药收到430件死亡相关通报": {
+   "key": "小林制药收到430件死亡相关通报",
+   "title": "小林制药收到430件死亡相关通报",
+   "rating": "A",
+   "score": 80.1,
+   "angle": "小林制药致430人死亡，股价或崩，全球供应链避险信号",
+   "hook_reason": "日本大厂爆雷，430人死亡通报，供应链危机",
+   "url": "https://s.weibo.com/weibo?q=小林制药收到430件死亡相关通报",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:小林制药收到430件死亡相关通报"
+  },
+  "usbanksaresharingsocialsecurityn57532696": {
+   "key": "usbanksaresharingsocialsecurityn57532696",
+   "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+   "rating": "A",
+   "score": 75.5,
+   "angle": "深度解析美国银行与科技巨头的数据合谋逻辑，及对国内金融行业数据合规的警示",
+   "hook_reason": "美国大行将社保号共享给广告巨头，隐私泄露与金融风控冲突极强",
+   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:usbanksaresharingsocialsecuritynumberswi"
   }
  },
- "breaking_count": 6,
+ "breaking_count": 10,
  "a_pushed_window": 0
 }
