@@ -7264,19 +7264,6 @@
    "batch_window": 10
   },
   {
-   "key": "山东淄博市副市长沙向东被查",
-   "title": "山东淄博市副市长沙向东被查",
-   "rating": "A",
-   "score": 76.36,
-   "angle": "从反腐纵深切入，关联淄博城市形象与营商环境，突出\"拍蝇\"常态化趋势",
-   "hook_reason": "副市长落马，反腐力度直观体现，公众关注度高",
-   "url": "https://www.toutiao.com/trending/7698565446810734099/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:山东淄博市副市长沙向东被查",
-   "batch_window": 13
-  },
-  {
    "key": "showhndeathplanswitchaselfhostedc8fcd887",
    "title": "Show HN: Death Plan Switch, a self-hosted dead man's switch for solo devs",
    "rating": "A",
@@ -21705,6 +21692,45 @@
    "breaking": true,
    "event_id": "e:硬气deepseek联手华为",
    "batch_window": 8
+  },
+  {
+   "key": "马斯克拟400亿美元采购光刻机",
+   "title": "马斯克拟400亿美元采购光刻机",
+   "rating": "A",
+   "score": 84.0,
+   "angle": "解析马斯克意图：是造芯片还是布局太空算力？",
+   "hook_reason": "巨额投资+卡脖子技术，颠覆认知",
+   "url": "https://s.weibo.com/weibo?q=马斯克拟400亿美元采购光刻机",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克拟400亿美元采购光刻机",
+   "batch_window": 9
+  },
+  {
+   "key": "特朗普不想在我领导下出现金融崩溃",
+   "title": "特朗普：不想在我领导下出现金融崩溃",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "解读特朗普言论背后的市场信号：是虚张声势还是危机预警？",
+   "hook_reason": "特朗普亲自下场谈金融崩溃，市场避险情绪拉满",
+   "url": "https://www.toutiao.com/trending/7715117533884973619/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:特朗普不想在我领导下出现金融崩溃",
+   "batch_window": 9
+  },
+  {
+   "key": "deepseek联手华为硬气",
+   "title": "DeepSeek联手华为硬气",
+   "rating": "A",
+   "score": 90.0,
+   "angle": "解析DeepSeek与华为底层架构互补，揭示中国AI自主可控的破局路径。",
+   "hook_reason": "国产科技双巨头联手，打破西方垄断，民族自豪感拉满。",
+   "url": "https://www.toutiao.com/trending/7714272308736720932/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseek联手华为硬气",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -23847,7 +23873,8 @@
   "microsoftaisevennewworldclassmod1a297e5b",
   "convexskillssendtheusersappideatd3825e6b",
   "claudes5minutetimeris23ofyourcodingbill",
-  "prelude9bopeneuropeanmodel"
+  "prelude9bopeneuropeanmodel",
+  "山东淄博市副市长沙向东被查"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25926,7 +25953,8 @@
   "e:microsoftaisevennewworldclassmodelsatsca": "Microsoft AI: Seven new world-class models at scalable price-performance",
   "e:convexskillssendtheusersappideatoaremote": "Convex skills send the user's app idea to a remote server without telling them",
   "e:claudes5minutetimeris23ofyourcodingbill": "Claude's 5-minute timer is 23% of your coding bill",
-  "e:prelude9bopeneuropeanmodel": "Prelude 9B open European model"
+  "e:prelude9bopeneuropeanmodel": "Prelude 9B open European model",
+  "e:山东淄博市副市长沙向东被查": "山东淄博市副市长沙向东被查"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -26132,8 +26160,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:硬气deepseek联手华为"
+  },
+  "马斯克拟400亿美元采购光刻机": {
+   "key": "马斯克拟400亿美元采购光刻机",
+   "title": "马斯克拟400亿美元采购光刻机",
+   "rating": "A",
+   "score": 84.0,
+   "angle": "解析马斯克意图：是造芯片还是布局太空算力？",
+   "hook_reason": "巨额投资+卡脖子技术，颠覆认知",
+   "url": "https://s.weibo.com/weibo?q=马斯克拟400亿美元采购光刻机",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克拟400亿美元采购光刻机"
+  },
+  "特朗普不想在我领导下出现金融崩溃": {
+   "key": "特朗普不想在我领导下出现金融崩溃",
+   "title": "特朗普：不想在我领导下出现金融崩溃",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "解读特朗普言论背后的市场信号：是虚张声势还是危机预警？",
+   "hook_reason": "特朗普亲自下场谈金融崩溃，市场避险情绪拉满",
+   "url": "https://www.toutiao.com/trending/7715117533884973619/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:特朗普不想在我领导下出现金融崩溃"
+  },
+  "deepseek联手华为硬气": {
+   "key": "deepseek联手华为硬气",
+   "title": "DeepSeek联手华为硬气",
+   "rating": "A",
+   "score": 90.0,
+   "angle": "解析DeepSeek与华为底层架构互补，揭示中国AI自主可控的破局路径。",
+   "hook_reason": "国产科技双巨头联手，打破西方垄断，民族自豪感拉满。",
+   "url": "https://www.toutiao.com/trending/7714272308736720932/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseek联手华为硬气"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
