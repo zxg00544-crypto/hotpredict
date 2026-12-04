@@ -21694,19 +21694,6 @@
    "batch_window": 8
   },
   {
-   "key": "iquitbigtechtobuildwithaiboththe5e81ab31",
-   "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-   "rating": "A",
-   "score": 82.0,
-   "angle": "拆解大模型落地中的'中间层'机会，批判两极论",
-   "hook_reason": "反共识观点，精准戳中AI从业者焦虑与期待",
-   "url": "https://drawsolve.com/blog/building-with-ai",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:iquitbigtechtobuildwithaiboththedoomersa",
-   "batch_window": 10
-  },
-  {
    "key": "如何看待deepseek发布ai系统性风险管理政策最强模型开源将面临更严审核",
    "title": "如何看待DeepSeek发布AI 系统性风险管理政策，最强模型开源将面临更严审核？",
    "rating": "A",
@@ -22095,6 +22082,19 @@
    "breaking": true,
    "event_id": "e:特斯拉fsd入华鲶鱼效应",
    "batch_window": 6
+  },
+  {
+   "key": "比特币跌破44000美元日内跌1685",
+   "title": "比特币跌破44000美元，日内跌16.85%。",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解读暴跌背后的宏观逻辑与流动性危机，警示非理性追高风险。",
+   "hook_reason": "比特币暴跌16.85%，巨额资产瞬间蒸发，引发财富焦虑。",
+   "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrux4820802.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:比特币跌破44000美元日内跌1685",
+   "batch_window": 7
   }
  ],
  "pushed": [
@@ -24269,7 +24269,8 @@
   "微信禁止账号多开",
   "高铁上买2元水要靠脸皮厚",
   "非农美联储",
-  "马斯克拟400亿美元采购光刻机"
+  "马斯克拟400亿美元采购光刻机",
+  "iquitbigtechtobuildwithaiboththe5e81ab31"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26380,7 +26381,8 @@
   "e:微信禁止账号多开": "微信禁止账号多开",
   "e:高铁上买2元水要靠脸皮厚": "高铁上买2元水要靠脸皮厚",
   "e:非农美联储": "非农 美联储",
-  "e:马斯克拟400亿美元采购光刻机": "马斯克拟400亿美元采购光刻机"
+  "e:马斯克拟400亿美元采购光刻机": "马斯克拟400亿美元采购光刻机",
+  "e:iquitbigtechtobuildwithaiboththedoomersa": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26531,9 +26533,9 @@
    "key": "纳斯达克23小时交易",
    "title": "纳斯达克23小时交易",
    "rating": "A",
-   "score": 45.05,
-   "angle": "解读纳斯达克引入23小时交易机制对A股投资者及全球资本流动的实际影响",
-   "hook_reason": "打破常规认知，24小时全天候交易时代开启",
+   "score": 82.0,
+   "angle": "解读23小时交易机制：谁在深夜收割，散户如何调整策略，A股联动效应分析。",
+   "hook_reason": "美股交易时长巨变，散户与机构策略将颠覆，直接冲击全球资产配置。",
    "url": "https://s.weibo.com/weibo?q=纳斯达克23小时交易",
    "track": "财经",
    "breaking": true,
@@ -26543,9 +26545,9 @@
    "key": "fsdv14国行版控车实测",
    "title": "FSD V14国行版控车实测",
    "rating": "A",
-   "score": 44.05,
-   "angle": "拆解V14国行版与海外版功能差异，分析其对国内智驾第一梯队（华为/小鹏）的冲击",
-   "hook_reason": "特斯拉国行FSD实车落地，颠覆国内智驾认知，好奇党必点",
+   "score": 78.6,
+   "angle": "解析国行FSD实测短板与落地难题，预判智能驾驶技术对国产车企及法规的冲击",
+   "hook_reason": "特斯拉FSD首次国行实测，自动驾驶里程碑引发车主与行业热议",
    "url": "https://s.weibo.com/weibo?q=FSD V14国行版控车实测",
    "track": "科技",
    "breaking": true,
@@ -26555,15 +26557,39 @@
    "key": "特斯拉fsd入华鲶鱼效应",
    "title": "特斯拉FSD入华鲶鱼效应",
    "rating": "A",
-   "score": 43.9,
-   "angle": "FSD入华不是竞争而是催化剂，倒逼国产车企从“堆料”转向“真智驾”，加速行业洗牌",
-   "hook_reason": "特斯拉FSD入华引发鲶鱼效应，国产智驾面临生死大考",
+   "score": 90.5,
+   "angle": "FSD落地不仅是技术战，更是对国产智驾定价体系与供应链的终极压力测试",
+   "hook_reason": "特斯拉入华搅动市场，国产车企生死时速",
    "url": "https://s.weibo.com/weibo?q=特斯拉FSD入华鲶鱼效应",
    "track": "科技",
    "breaking": true,
    "event_id": "e:特斯拉fsd入华鲶鱼效应"
+  },
+  "黄仁勋下周四出席美国众议院情报委员会闭门听证会": {
+   "key": "黄仁勋下周四出席美国众议院情报委员会闭门听证会",
+   "title": "黄仁勋下周四出席美国众议院情报委员会闭门听证会",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "聚焦听证会背景，剖析英伟达在美政策风向下的合规困境与芯片出口管制背后的利益链条。",
+   "hook_reason": "黄仁勋闭门听证会，揭秘AI地缘政治博弈内幕",
+   "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrux4812117.d.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:美国众议院议员正在讨论黄仁勋听证会的日期"
+  },
+  "比特币跌破44000美元日内跌1685": {
+   "key": "比特币跌破44000美元日内跌1685",
+   "title": "比特币跌破44000美元，日内跌16.85%。",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解读暴跌背后的宏观逻辑与流动性危机，警示非理性追高风险。",
+   "hook_reason": "比特币暴跌16.85%，巨额资产瞬间蒸发，引发财富焦虑。",
+   "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrux4820802.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:比特币跌破44000美元日内跌1685"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
