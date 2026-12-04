@@ -21694,19 +21694,6 @@
    "batch_window": 8
   },
   {
-   "key": "马斯克拟400亿美元采购光刻机",
-   "title": "马斯克拟400亿美元采购光刻机",
-   "rating": "A",
-   "score": 84.0,
-   "angle": "解析马斯克意图：是造芯片还是布局太空算力？",
-   "hook_reason": "巨额投资+卡脖子技术，颠覆认知",
-   "url": "https://s.weibo.com/weibo?q=马斯克拟400亿美元采购光刻机",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:马斯克拟400亿美元采购光刻机",
-   "batch_window": 9
-  },
-  {
    "key": "iquitbigtechtobuildwithaiboththe5e81ab31",
    "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
    "rating": "A",
@@ -22069,6 +22056,45 @@
    "breaking": true,
    "event_id": "e:特朗普台积电投资额现为3650亿美元",
    "batch_window": 4
+  },
+  {
+   "key": "纳斯达克23小时交易",
+   "title": "纳斯达克23小时交易",
+   "rating": "A",
+   "score": 45.05,
+   "angle": "解读纳斯达克引入23小时交易机制对A股投资者及全球资本流动的实际影响",
+   "hook_reason": "打破常规认知，24小时全天候交易时代开启",
+   "url": "https://s.weibo.com/weibo?q=纳斯达克23小时交易",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:纳斯达克23小时交易",
+   "batch_window": 6
+  },
+  {
+   "key": "fsdv14国行版控车实测",
+   "title": "FSD V14国行版控车实测",
+   "rating": "A",
+   "score": 44.05,
+   "angle": "拆解V14国行版与海外版功能差异，分析其对国内智驾第一梯队（华为/小鹏）的冲击",
+   "hook_reason": "特斯拉国行FSD实车落地，颠覆国内智驾认知，好奇党必点",
+   "url": "https://s.weibo.com/weibo?q=FSD V14国行版控车实测",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:fsdv14国行版控车实测",
+   "batch_window": 6
+  },
+  {
+   "key": "特斯拉fsd入华鲶鱼效应",
+   "title": "特斯拉FSD入华鲶鱼效应",
+   "rating": "A",
+   "score": 43.9,
+   "angle": "FSD入华不是竞争而是催化剂，倒逼国产车企从“堆料”转向“真智驾”，加速行业洗牌",
+   "hook_reason": "特斯拉FSD入华引发鲶鱼效应，国产智驾面临生死大考",
+   "url": "https://s.weibo.com/weibo?q=特斯拉FSD入华鲶鱼效应",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特斯拉fsd入华鲶鱼效应",
+   "batch_window": 6
   }
  ],
  "pushed": [
@@ -24242,7 +24268,8 @@
   "男子假扮女童隔空猥亵获刑15年半",
   "微信禁止账号多开",
   "高铁上买2元水要靠脸皮厚",
-  "非农美联储"
+  "非农美联储",
+  "马斯克拟400亿美元采购光刻机"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26352,7 +26379,8 @@
   "e:男子假扮女童隔空猥亵获刑15年半": "男子假扮女童隔空猥亵 获刑15年半",
   "e:微信禁止账号多开": "微信禁止账号多开",
   "e:高铁上买2元水要靠脸皮厚": "高铁上买2元水要靠脸皮厚",
-  "e:非农美联储": "非农 美联储"
+  "e:非农美联储": "非农 美联储",
+  "e:马斯克拟400亿美元采购光刻机": "马斯克拟400亿美元采购光刻机"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26498,8 +26526,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:特朗普台积电投资额现为3650亿美元"
+  },
+  "纳斯达克23小时交易": {
+   "key": "纳斯达克23小时交易",
+   "title": "纳斯达克23小时交易",
+   "rating": "A",
+   "score": 45.05,
+   "angle": "解读纳斯达克引入23小时交易机制对A股投资者及全球资本流动的实际影响",
+   "hook_reason": "打破常规认知，24小时全天候交易时代开启",
+   "url": "https://s.weibo.com/weibo?q=纳斯达克23小时交易",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:纳斯达克23小时交易"
+  },
+  "fsdv14国行版控车实测": {
+   "key": "fsdv14国行版控车实测",
+   "title": "FSD V14国行版控车实测",
+   "rating": "A",
+   "score": 44.05,
+   "angle": "拆解V14国行版与海外版功能差异，分析其对国内智驾第一梯队（华为/小鹏）的冲击",
+   "hook_reason": "特斯拉国行FSD实车落地，颠覆国内智驾认知，好奇党必点",
+   "url": "https://s.weibo.com/weibo?q=FSD V14国行版控车实测",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:fsdv14国行版控车实测"
+  },
+  "特斯拉fsd入华鲶鱼效应": {
+   "key": "特斯拉fsd入华鲶鱼效应",
+   "title": "特斯拉FSD入华鲶鱼效应",
+   "rating": "A",
+   "score": 43.9,
+   "angle": "FSD入华不是竞争而是催化剂，倒逼国产车企从“堆料”转向“真智驾”，加速行业洗牌",
+   "hook_reason": "特斯拉FSD入华引发鲶鱼效应，国产智驾面临生死大考",
+   "url": "https://s.weibo.com/weibo?q=特斯拉FSD入华鲶鱼效应",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特斯拉fsd入华鲶鱼效应"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
