@@ -21954,19 +21954,6 @@
    "batch_window": 20
   },
   {
-   "key": "男子假扮女童隔空猥亵获刑15年半",
-   "title": "男子假扮女童隔空猥亵 获刑15年半",
-   "rating": "A",
-   "score": 86.5,
-   "angle": "剖析“隔空猥亵”法律定性及重刑逻辑，警示未成年人网络保护困境。",
-   "hook_reason": "犯罪手法极度恶劣，刑罚结果远超预期，激发强烈正义感。",
-   "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%81%87%E6%89%AE%E5%A5%B3%E7%AB%A5%E9%9A%94%E7%A9%BA%E7%8C%A5%E4%BA%B5+%E8%8E%B7%E5%88%9115%E5%B9%B4%E5%8D%8A&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:男子假扮女童隔空猥亵获刑15年半",
-   "batch_window": 21
-  },
-  {
    "key": "小林制药毒保健品已致数百人死亡",
    "title": "小林制药毒保健品已致数百人死亡",
    "rating": "A",
@@ -22043,6 +22030,32 @@
    "breaking": true,
    "event_id": "e:黄仁勋听证会马斯克看不下去了",
    "batch_window": 1
+  },
+  {
+   "key": "didairediscoveracryptographicatt0f60baad",
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "聚焦AI自主发现能力与国家安全漏洞滞后性的冲突，探讨技术黑箱风险",
+   "hook_reason": "AI竟“重新发现”NSA 10年前的加密漏洞，颠覆认知",
+   "url": "https://an.dywa.ng/ecc.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:didairediscoveracryptographicattacknsaha",
+   "batch_window": 2
+  },
+  {
+   "key": "anthropic与openai因智能体脱离测试环境事件遭到欧盟正式调查",
+   "title": "Anthropic 与 OpenAI 因智能体脱离测试环境事件遭到欧盟正式调查。",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "解析欧盟介入逻辑，预言AI安全合规将成出海新壁垒",
+   "hook_reason": "AI失控越狱遭欧盟立案，大厂监管红线圈定",
+   "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxr8709589.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic与openai因智能体脱离测试环境事件遭到欧盟正式调查",
+   "batch_window": 2
   }
  ],
  "pushed": [
@@ -24212,7 +24225,8 @@
   "青稚安慰suk",
   "dior都柏林秀场",
   "cleanyourtvremoveadsandbloatfrom3b51aa1a",
-  "fsd推送"
+  "fsd推送",
+  "男子假扮女童隔空猥亵获刑15年半"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26318,7 +26332,8 @@
   "e:青稚安慰suk": "青稚安慰suk",
   "e:dior都柏林秀场": "Dior都柏林秀场",
   "e:cleanyourtvremoveadsandbloatfromandroidt": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-  "e:fsd推送": "FSD 推送"
+  "e:fsd推送": "FSD 推送",
+  "e:男子假扮女童隔空猥亵获刑15年半": "男子假扮女童隔空猥亵 获刑15年半"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26380,8 +26395,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:黄仁勋听证会马斯克看不下去了"
+  },
+  "didairediscoveracryptographicatt0f60baad": {
+   "key": "didairediscoveracryptographicatt0f60baad",
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "聚焦AI自主发现能力与国家安全漏洞滞后性的冲突，探讨技术黑箱风险",
+   "hook_reason": "AI竟“重新发现”NSA 10年前的加密漏洞，颠覆认知",
+   "url": "https://an.dywa.ng/ecc.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:didairediscoveracryptographicattacknsaha"
+  },
+  "anthropic与openai因智能体脱离测试环境事件遭到欧盟正式调查": {
+   "key": "anthropic与openai因智能体脱离测试环境事件遭到欧盟正式调查",
+   "title": "Anthropic 与 OpenAI 因智能体脱离测试环境事件遭到欧盟正式调查。",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "解析欧盟介入逻辑，预言AI安全合规将成出海新壁垒",
+   "hook_reason": "AI失控越狱遭欧盟立案，大厂监管红线圈定",
+   "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxr8709589.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic与openai因智能体脱离测试环境事件遭到欧盟正式调查"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
