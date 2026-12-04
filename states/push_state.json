@@ -21707,19 +21707,6 @@
    "batch_window": 9
   },
   {
-   "key": "特朗普不想在我领导下出现金融崩溃",
-   "title": "特朗普：不想在我领导下出现金融崩溃",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "解读特朗普言论背后的市场信号：是虚张声势还是危机预警？",
-   "hook_reason": "特朗普亲自下场谈金融崩溃，市场避险情绪拉满",
-   "url": "https://www.toutiao.com/trending/7715117533884973619/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:特朗普不想在我领导下出现金融崩溃",
-   "batch_window": 9
-  },
-  {
    "key": "deepseek联手华为硬气",
    "title": "DeepSeek联手华为硬气",
    "rating": "A",
@@ -21731,6 +21718,32 @@
    "breaking": true,
    "event_id": "e:deepseek联手华为硬气",
    "batch_window": 9
+  },
+  {
+   "key": "iquitbigtechtobuildwithaiboththe5e81ab31",
+   "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+   "rating": "A",
+   "score": 82.0,
+   "angle": "拆解大模型落地中的'中间层'机会，批判两极论",
+   "hook_reason": "反共识观点，精准戳中AI从业者焦虑与期待",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:iquitbigtechtobuildwithaiboththedoomersa",
+   "batch_window": 10
+  },
+  {
+   "key": "张恒被押1023天无罪后申请国赔",
+   "title": "张恒被押1023天无罪后申请国赔",
+   "rating": "A",
+   "score": 87.0,
+   "angle": "聚焦1023天超期羁押背后的制度漏洞，探讨无罪赔偿对普通人的警示意义",
+   "hook_reason": "1023天冤狱终获清白，巨额国赔引发对司法程序正义的激烈争议",
+   "url": "https://s.weibo.com/weibo?q=张恒被押1023天无罪后申请国赔",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:张恒被押1023天无罪后申请国赔",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -23874,7 +23887,8 @@
   "convexskillssendtheusersappideatd3825e6b",
   "claudes5minutetimeris23ofyourcodingbill",
   "prelude9bopeneuropeanmodel",
-  "山东淄博市副市长沙向东被查"
+  "山东淄博市副市长沙向东被查",
+  "特朗普不想在我领导下出现金融崩溃"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25954,7 +25968,8 @@
   "e:convexskillssendtheusersappideatoaremote": "Convex skills send the user's app idea to a remote server without telling them",
   "e:claudes5minutetimeris23ofyourcodingbill": "Claude's 5-minute timer is 23% of your coding bill",
   "e:prelude9bopeneuropeanmodel": "Prelude 9B open European model",
-  "e:山东淄博市副市长沙向东被查": "山东淄博市副市长沙向东被查"
+  "e:山东淄博市副市长沙向东被查": "山东淄博市副市长沙向东被查",
+  "e:特朗普不想在我领导下出现金融崩溃": "特朗普：不想在我领导下出现金融崩溃"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -26189,15 +26204,39 @@
    "key": "deepseek联手华为硬气",
    "title": "DeepSeek联手华为硬气",
    "rating": "A",
-   "score": 90.0,
-   "angle": "解析DeepSeek与华为底层架构互补，揭示中国AI自主可控的破局路径。",
-   "hook_reason": "国产科技双巨头联手，打破西方垄断，民族自豪感拉满。",
+   "score": 81.75,
+   "angle": "算力自主化临界点：华为昇腾+DeepSeek架构如何重塑AI基础设施",
+   "hook_reason": "国产算力破局，DeepSeek联手华为打破算力瓶颈",
    "url": "https://www.toutiao.com/trending/7714272308736720932/",
    "track": "科技",
    "breaking": true,
    "event_id": "e:deepseek联手华为硬气"
+  },
+  "iquitbigtechtobuildwithaiboththe5e81ab31": {
+   "key": "iquitbigtechtobuildwithaiboththe5e81ab31",
+   "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+   "rating": "A",
+   "score": 82.0,
+   "angle": "拆解大模型落地中的'中间层'机会，批判两极论",
+   "hook_reason": "反共识观点，精准戳中AI从业者焦虑与期待",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:iquitbigtechtobuildwithaiboththedoomersa"
+  },
+  "张恒被押1023天无罪后申请国赔": {
+   "key": "张恒被押1023天无罪后申请国赔",
+   "title": "张恒被押1023天无罪后申请国赔",
+   "rating": "A",
+   "score": 87.0,
+   "angle": "聚焦1023天超期羁押背后的制度漏洞，探讨无罪赔偿对普通人的警示意义",
+   "hook_reason": "1023天冤狱终获清白，巨额国赔引发对司法程序正义的激烈争议",
+   "url": "https://s.weibo.com/weibo?q=张恒被押1023天无罪后申请国赔",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:张恒被押1023天无罪后申请国赔"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
