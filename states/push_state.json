@@ -21915,19 +21915,6 @@
    "batch_window": 15
   },
   {
-   "key": "官方回应卖个人闲置品要交税",
-   "title": "官方回应卖个人闲置品要交税",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "解读官方回应细节，拆解‘偶尔’与‘经营’的边界，给普通人避坑指南",
-   "hook_reason": "卖闲置要交税？关乎每个人钱包的税务争议，情绪拉满",
-   "url": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94%E5%8D%96%E4%B8%AA%E4%BA%BA%E9%97%B2%E7%BD%AE%E5%93%81%E8%A6%81%E4%BA%A4%E7%A8%8E&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:官方回应卖个人闲置品要交税",
-   "batch_window": 16
-  },
-  {
    "key": "黄金这是咋了",
    "title": "黄金这是咋了",
    "rating": "A",
@@ -21939,6 +21926,32 @@
    "breaking": true,
    "event_id": "e:黄金这是咋了",
    "batch_window": 16
+  },
+  {
+   "key": "intellectualdebtaftergenerativeai",
+   "title": "Intellectual Debt After Generative AI",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "批判AI导致的'思维外包'与知识通胀，呼吁重建深层认知能力",
+   "hook_reason": "AI正在吞噬人类认知，你欠下的一笔无法偿还的'智力债务'",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:intellectualdebtaftergenerativeai",
+   "batch_window": 17
+  },
+  {
+   "key": "a股调整原因只有5个字",
+   "title": "A股调整原因只有5个字",
+   "rating": "A",
+   "score": 45.4,
+   "angle": "揭秘A股调整背后的5字逻辑，预判市场情绪拐点",
+   "hook_reason": "5字揭秘A股大跌真相，直击散户痛点",
+   "url": "https://s.weibo.com/weibo?q=A股调整原因只有5个字",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股调整原因只有5个字",
+   "batch_window": 17
   }
  ],
  "pushed": [
@@ -24089,7 +24102,8 @@
   "义务教育免试就近入学全面落地",
   "这大概是黄仁勋见过的最蠢问题了",
   "张恒被押1023天无罪后申请国赔",
-  "美议员阿里阿巴黄仁勋一脸疑惑"
+  "美议员阿里阿巴黄仁勋一脸疑惑",
+  "官方回应卖个人闲置品要交税"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26176,7 +26190,8 @@
   "e:义务教育免试就近入学全面落地": "义务教育免试就近入学全面落地",
   "e:这大概是黄仁勋见过的最蠢问题了": "这大概是黄仁勋见过的最蠢问题了",
   "e:张恒被押1023天无罪后申请国赔": "张恒被押1023天无罪后申请国赔",
-  "e:美议员阿里阿巴黄仁勋一脸疑惑": "美议员阿里阿巴黄仁勋一脸疑惑"
+  "e:美议员阿里阿巴黄仁勋一脸疑惑": "美议员阿里阿巴黄仁勋一脸疑惑",
+  "e:官方回应卖个人闲置品要交税": "官方回应卖个人闲置品要交税"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -26706,8 +26721,44 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:黄金这是咋了"
+  },
+  "intellectualdebtaftergenerativeai": {
+   "key": "intellectualdebtaftergenerativeai",
+   "title": "Intellectual Debt After Generative AI",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "批判AI导致的'思维外包'与知识通胀，呼吁重建深层认知能力",
+   "hook_reason": "AI正在吞噬人类认知，你欠下的一笔无法偿还的'智力债务'",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:intellectualdebtaftergenerativeai"
+  },
+  "黄仁勋听证会特朗普都看不下去了": {
+   "key": "黄仁勋听证会特朗普都看不下去了",
+   "title": "黄仁勋听证会特朗普都看不下去了",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "解析黄仁勋‘不跪’言论背后的供应链博弈与政治风险，探讨科技领袖的独立立场。",
+   "hook_reason": "黄仁勋罕见公开硬刚特朗普，硅谷领袖vs政治巨头的冲突极具看点。",
+   "url": "https://www.toutiao.com/trending/7715360024729636378/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:美国众议院议员正在讨论黄仁勋听证会的日期"
+  },
+  "a股调整原因只有5个字": {
+   "key": "a股调整原因只有5个字",
+   "title": "A股调整原因只有5个字",
+   "rating": "A",
+   "score": 45.4,
+   "angle": "揭秘A股调整背后的5字逻辑，预判市场情绪拐点",
+   "hook_reason": "5字揭秘A股大跌真相，直击散户痛点",
+   "url": "https://s.weibo.com/weibo?q=A股调整原因只有5个字",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股调整原因只有5个字"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 16
+ "a_pushed_window": 17
 }
