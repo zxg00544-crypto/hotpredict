@@ -21889,19 +21889,6 @@
    "batch_window": 15
   },
   {
-   "key": "多股瞬间跌停谁在砸盘",
-   "title": "多股瞬间跌停谁在砸盘",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "揭秘跌停背后主力意图，分析资金流向与板块联动效应",
-   "hook_reason": "突发跌停引发恐慌，散户急需知道谁在砸盘及资金流向。",
-   "url": "https://s.weibo.com/weibo?q=多股瞬间跌停谁在砸盘",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:多股瞬间跌停谁在砸盘",
-   "batch_window": 15
-  },
-  {
    "key": "黄金这是咋了",
    "title": "黄金这是咋了",
    "rating": "A",
@@ -21952,6 +21939,45 @@
    "breaking": true,
    "event_id": "e:黄仁勋也是能绷",
    "batch_window": 18
+  },
+  {
+   "key": "压力大的时候看看听证会的黄仁勋",
+   "title": "压力大的时候看看听证会的黄仁勋",
+   "rating": "A",
+   "score": 89.5,
+   "angle": "解析黄仁勋在高压政治环境下的从容策略与职场心态映射",
+   "hook_reason": "芯片霸主听证会表现反差萌，职场解压神器",
+   "url": "https://s.weibo.com/weibo?q=压力大的时候看看听证会的黄仁勋",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:压力大的时候看看听证会的黄仁勋",
+   "batch_window": 19
+  },
+  {
+   "key": "微信读书回应大量账号被封",
+   "title": "微信读书回应大量账号被封",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "解析封号背后逻辑与平台合规性，探讨用户数据隐私风险及应对策略",
+   "hook_reason": "大量账号被封引发对平台规则及数字资产安全的担忧",
+   "url": "https://www.baidu.com/s?wd=%E5%BE%AE%E4%BF%A1%E8%AF%BB%E4%B9%A6%E5%9B%9E%E5%BA%94%E5%A4%A7%E9%87%8F%E8%B4%A6%E5%8F%B7%E8%A2%AB%E5%B0%81&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:微信读书回应大量账号被封",
+   "batch_window": 19
+  },
+  {
+   "key": "fsd推送",
+   "title": "FSD 推送",
+   "rating": "A",
+   "score": 87.5,
+   "angle": "FSD入华实测：是真革命还是营销噱头？",
+   "hook_reason": "马斯克力挺自动驾驶，技术落地引发争议",
+   "url": "https://s.weibo.com/weibo?q=FSD 推送",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:fsd推送",
+   "batch_window": 19
   }
  ],
  "pushed": [
@@ -24104,7 +24130,8 @@
   "张恒被押1023天无罪后申请国赔",
   "美议员阿里阿巴黄仁勋一脸疑惑",
   "官方回应卖个人闲置品要交税",
-  "男子凌晨赤裸上身躺在小区后离世"
+  "男子凌晨赤裸上身躺在小区后离世",
+  "多股瞬间跌停谁在砸盘"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26193,7 +26220,8 @@
   "e:张恒被押1023天无罪后申请国赔": "张恒被押1023天无罪后申请国赔",
   "e:美议员阿里阿巴黄仁勋一脸疑惑": "美议员阿里阿巴黄仁勋一脸疑惑",
   "e:官方回应卖个人闲置品要交税": "官方回应卖个人闲置品要交税",
-  "e:男子凌晨赤裸上身躺在小区后离世": "男子凌晨赤裸上身躺在小区后离世"
+  "e:男子凌晨赤裸上身躺在小区后离世": "男子凌晨赤裸上身躺在小区后离世",
+  "e:多股瞬间跌停谁在砸盘": "多股瞬间跌停谁在砸盘"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -26771,8 +26799,44 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:黄仁勋也是能绷"
+  },
+  "压力大的时候看看听证会的黄仁勋": {
+   "key": "压力大的时候看看听证会的黄仁勋",
+   "title": "压力大的时候看看听证会的黄仁勋",
+   "rating": "A",
+   "score": 89.5,
+   "angle": "解析黄仁勋在高压政治环境下的从容策略与职场心态映射",
+   "hook_reason": "芯片霸主听证会表现反差萌，职场解压神器",
+   "url": "https://s.weibo.com/weibo?q=压力大的时候看看听证会的黄仁勋",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:压力大的时候看看听证会的黄仁勋"
+  },
+  "微信读书回应大量账号被封": {
+   "key": "微信读书回应大量账号被封",
+   "title": "微信读书回应大量账号被封",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "解析封号背后逻辑与平台合规性，探讨用户数据隐私风险及应对策略",
+   "hook_reason": "大量账号被封引发对平台规则及数字资产安全的担忧",
+   "url": "https://www.baidu.com/s?wd=%E5%BE%AE%E4%BF%A1%E8%AF%BB%E4%B9%A6%E5%9B%9E%E5%BA%94%E5%A4%A7%E9%87%8F%E8%B4%A6%E5%8F%B7%E8%A2%AB%E5%B0%81&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:微信读书回应大量账号被封"
+  },
+  "fsd推送": {
+   "key": "fsd推送",
+   "title": "FSD 推送",
+   "rating": "A",
+   "score": 87.5,
+   "angle": "FSD入华实测：是真革命还是营销噱头？",
+   "hook_reason": "马斯克力挺自动驾驶，技术落地引发争议",
+   "url": "https://s.weibo.com/weibo?q=FSD 推送",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:fsd推送"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 18
+ "a_pushed_window": 19
 }
