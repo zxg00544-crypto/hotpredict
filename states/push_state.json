@@ -21707,19 +21707,6 @@
    "batch_window": 9
   },
   {
-   "key": "deepseek联手华为硬气",
-   "title": "DeepSeek联手华为硬气",
-   "rating": "A",
-   "score": 90.0,
-   "angle": "解析DeepSeek与华为底层架构互补，揭示中国AI自主可控的破局路径。",
-   "hook_reason": "国产科技双巨头联手，打破西方垄断，民族自豪感拉满。",
-   "url": "https://www.toutiao.com/trending/7714272308736720932/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:deepseek联手华为硬气",
-   "batch_window": 9
-  },
-  {
    "key": "iquitbigtechtobuildwithaiboththe5e81ab31",
    "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
    "rating": "A",
@@ -21744,6 +21731,45 @@
    "breaking": true,
    "event_id": "e:张恒被押1023天无罪后申请国赔",
    "batch_window": 10
+  },
+  {
+   "key": "女子体内发现手套卫健部门已介入",
+   "title": "女子体内发现手套卫健部门已介入",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "聚焦医疗安全黑幕：手套为何进体内？卫健介入能否打破医患信任僵局？",
+   "hook_reason": "异物入体+官方介入，惊悚猎奇与维权正义感双重驱动",
+   "url": "https://s.weibo.com/weibo?q=女子体内发现手套卫健部门已介入",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:女子体内发现手套卫健部门已介入",
+   "batch_window": 11
+  },
+  {
+   "key": "如何看待deepseek发布ai系统性风险管理政策最强模型开源将面临更严审核",
+   "title": "如何看待DeepSeek发布AI 系统性风险管理政策，最强模型开源将面临更严审核？",
+   "rating": "A",
+   "score": 65.04,
+   "angle": "解析DeepSeek新政策对开源生态的冲击，探讨AI安全底线与模型能力红线的平衡。",
+   "hook_reason": "最强开源模型遇强监管，安全与自由博弈",
+   "url": "https://www.zhihu.com/question/2111930890460868895",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何看待deepseek发布ai系统性风险管理政策最强模型开源将面临更严审核",
+   "batch_window": 11
+  },
+  {
+   "key": "华为matex8开售即售罄",
+   "title": "华为Mate X8开售即售罄",
+   "rating": "A",
+   "score": 76.59,
+   "angle": "Mate X8秒空背后的产业链信号与华为高端化战略再突破",
+   "hook_reason": "华为新品秒空，国货科技硬实力再证，引发科技圈与市场热议。",
+   "url": "https://www.toutiao.com/trending/7712671815113998857/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:华为matex8开售即售罄",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -23888,7 +23914,8 @@
   "claudes5minutetimeris23ofyourcodingbill",
   "prelude9bopeneuropeanmodel",
   "山东淄博市副市长沙向东被查",
-  "特朗普不想在我领导下出现金融崩溃"
+  "特朗普不想在我领导下出现金融崩溃",
+  "deepseek联手华为硬气"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25969,7 +25996,8 @@
   "e:claudes5minutetimeris23ofyourcodingbill": "Claude's 5-minute timer is 23% of your coding bill",
   "e:prelude9bopeneuropeanmodel": "Prelude 9B open European model",
   "e:山东淄博市副市长沙向东被查": "山东淄博市副市长沙向东被查",
-  "e:特朗普不想在我领导下出现金融崩溃": "特朗普：不想在我领导下出现金融崩溃"
+  "e:特朗普不想在我领导下出现金融崩溃": "特朗普：不想在我领导下出现金融崩溃",
+  "e:deepseek联手华为硬气": "DeepSeek联手华为硬气"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -26235,8 +26263,56 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:张恒被押1023天无罪后申请国赔"
+  },
+  "女子体内发现手套卫健部门已介入": {
+   "key": "女子体内发现手套卫健部门已介入",
+   "title": "女子体内发现手套卫健部门已介入",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "聚焦医疗安全黑幕：手套为何进体内？卫健介入能否打破医患信任僵局？",
+   "hook_reason": "异物入体+官方介入，惊悚猎奇与维权正义感双重驱动",
+   "url": "https://s.weibo.com/weibo?q=女子体内发现手套卫健部门已介入",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:女子体内发现手套卫健部门已介入"
+  },
+  "如何看待deepseek发布ai系统性风险管理政策最强模型开源将面临更严审核": {
+   "key": "如何看待deepseek发布ai系统性风险管理政策最强模型开源将面临更严审核",
+   "title": "如何看待DeepSeek发布AI 系统性风险管理政策，最强模型开源将面临更严审核？",
+   "rating": "A",
+   "score": 65.04,
+   "angle": "解析DeepSeek新政策对开源生态的冲击，探讨AI安全底线与模型能力红线的平衡。",
+   "hook_reason": "最强开源模型遇强监管，安全与自由博弈",
+   "url": "https://www.zhihu.com/question/2111930890460868895",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何看待deepseek发布ai系统性风险管理政策最强模型开源将面临更严审核"
+  },
+  "华为matex8开售即售罄": {
+   "key": "华为matex8开售即售罄",
+   "title": "华为Mate X8开售即售罄",
+   "rating": "A",
+   "score": 76.59,
+   "angle": "Mate X8秒空背后的产业链信号与华为高端化战略再突破",
+   "hook_reason": "华为新品秒空，国货科技硬实力再证，引发科技圈与市场热议。",
+   "url": "https://www.toutiao.com/trending/7712671815113998857/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:华为matex8开售即售罄"
+  },
+  "黄仁勋穿西装出席美参议院听证会": {
+   "key": "黄仁勋穿西装出席美参议院听证会",
+   "title": "黄仁勋穿西装出席美参议院听证会",
+   "rating": "A",
+   "score": 48.29,
+   "angle": "西装背后的信号：从技术领袖到政治博弈者的身份重构",
+   "hook_reason": "黄仁勋西装听证的反差感与科技圈博弈张力",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋穿西装出席美参议院听证会",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达首席执行官黄仁勋将于12月3日在美国参议院银行委员会作证"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
