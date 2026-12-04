@@ -21900,6 +21900,32 @@
    "breaking": true,
    "event_id": "e:沃伦称黄仁勋国会撒谎是重罪",
    "batch_window": 15
+  },
+  {
+   "key": "美议员阿里阿巴黄仁勋一脸疑惑",
+   "title": "美议员阿里阿巴黄仁勋一脸疑惑",
+   "rating": "A",
+   "score": 97.5,
+   "angle": "解读黄仁勋'疑惑'表情背后的芯片禁令与外交博弈深层信号。",
+   "hook_reason": "黄仁勋表情微妙，暗指中美科技博弈，悬念感强。",
+   "url": "https://s.weibo.com/weibo?q=美议员阿里阿巴黄仁勋一脸疑惑",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:美议员阿里阿巴黄仁勋一脸疑惑",
+   "batch_window": 15
+  },
+  {
+   "key": "多股瞬间跌停谁在砸盘",
+   "title": "多股瞬间跌停谁在砸盘",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "揭秘跌停背后主力意图，分析资金流向与板块联动效应",
+   "hook_reason": "突发跌停引发恐慌，散户急需知道谁在砸盘及资金流向。",
+   "url": "https://s.weibo.com/weibo?q=多股瞬间跌停谁在砸盘",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:多股瞬间跌停谁在砸盘",
+   "batch_window": 15
   }
  ],
  "pushed": [
@@ -26617,6 +26643,30 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:沃伦称黄仁勋国会撒谎是重罪"
+  },
+  "美议员阿里阿巴黄仁勋一脸疑惑": {
+   "key": "美议员阿里阿巴黄仁勋一脸疑惑",
+   "title": "美议员阿里阿巴黄仁勋一脸疑惑",
+   "rating": "A",
+   "score": 97.5,
+   "angle": "解读黄仁勋'疑惑'表情背后的芯片禁令与外交博弈深层信号。",
+   "hook_reason": "黄仁勋表情微妙，暗指中美科技博弈，悬念感强。",
+   "url": "https://s.weibo.com/weibo?q=美议员阿里阿巴黄仁勋一脸疑惑",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:美议员阿里阿巴黄仁勋一脸疑惑"
+  },
+  "多股瞬间跌停谁在砸盘": {
+   "key": "多股瞬间跌停谁在砸盘",
+   "title": "多股瞬间跌停谁在砸盘",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "揭秘跌停背后主力意图，分析资金流向与板块联动效应",
+   "hook_reason": "突发跌停引发恐慌，散户急需知道谁在砸盘及资金流向。",
+   "url": "https://s.weibo.com/weibo?q=多股瞬间跌停谁在砸盘",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:多股瞬间跌停谁在砸盘"
   }
  },
  "breaking_count": 10,
