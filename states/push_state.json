@@ -21967,19 +21967,6 @@
    "batch_window": 21
   },
   {
-   "key": "高铁上买2元水要靠脸皮厚",
-   "title": "高铁上买2元水要靠脸皮厚",
-   "rating": "A",
-   "score": 86.0,
-   "angle": "从“高铁物价与情绪价值”切入，盘点那些年我们在公共交通工具上做出的“社死”行为",
-   "hook_reason": "2元水靠脸皮厚，戳中无数打工人的高铁消费痛点",
-   "url": "https://s.weibo.com/weibo?q=高铁上买2元水要靠脸皮厚",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:高铁上买2元水要靠脸皮厚",
-   "batch_window": 22
-  },
-  {
    "key": "黄仁勋听证会揭了国会山的老底",
    "title": "黄仁勋听证会揭了国会山的老底",
    "rating": "A",
@@ -22043,6 +22030,58 @@
    "breaking": true,
    "event_id": "e:anthropic与openai因智能体脱离测试环境事件遭到欧盟正式调查",
    "batch_window": 2
+  },
+  {
+   "key": "非农美联储",
+   "title": "非农 美联储",
+   "rating": "A",
+   "score": 86.86,
+   "angle": "结合非农数据，解读美联储降息预期变化及对市场的影响。",
+   "hook_reason": "美联储政策风向标，直接影响资产价格与个人理财焦虑。",
+   "url": "https://s.weibo.com/weibo?q=非农 美联储",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:非农美联储",
+   "batch_window": 4
+  },
+  {
+   "key": "claudestillfallsforoldjailbreakexploits",
+   "title": "Claude still falls for old jailbreak exploits",
+   "rating": "A",
+   "score": 75.9,
+   "angle": "从Claude旧漏洞复现，剖析大模型安全测试的滞后性与行业信任危机。",
+   "hook_reason": "顶级AI模型被旧漏洞攻破，揭示前沿技术下的安全裸奔现状。",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:claudestillfallsforoldjailbreakexploits",
+   "batch_window": 4
+  },
+  {
+   "key": "黄仁勋国会听证会风波",
+   "title": "黄仁勋国会听证会风波",
+   "rating": "A",
+   "score": 45.0,
+   "angle": "黄仁勋为何被传唤？听证背后是AI算力主权争夺，解析英伟达在美中的平衡术。",
+   "hook_reason": "AI教皇现身国会听证，地缘政治与科技霸权碰撞，争议拉满。",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋国会听证会风波",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋国会听证会风波",
+   "batch_window": 4
+  },
+  {
+   "key": "特朗普台积电投资额现为3650亿美元",
+   "title": "特朗普：台积电投资额现为3650亿美元。",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "拆解3650亿巨额投资背后的政治博弈与供应链重构逻辑",
+   "hook_reason": "台积电天量投资震惊华尔街，芯片战争最新进展",
+   "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazffc4984722.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特朗普台积电投资额现为3650亿美元",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -24214,7 +24253,8 @@
   "cleanyourtvremoveadsandbloatfrom3b51aa1a",
   "fsd推送",
   "男子假扮女童隔空猥亵获刑15年半",
-  "微信禁止账号多开"
+  "微信禁止账号多开",
+  "高铁上买2元水要靠脸皮厚"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26322,7 +26362,8 @@
   "e:cleanyourtvremoveadsandbloatfromandroidt": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
   "e:fsd推送": "FSD 推送",
   "e:男子假扮女童隔空猥亵获刑15年半": "男子假扮女童隔空猥亵 获刑15年半",
-  "e:微信禁止账号多开": "微信禁止账号多开"
+  "e:微信禁止账号多开": "微信禁止账号多开",
+  "e:高铁上买2元水要靠脸皮厚": "高铁上买2元水要靠脸皮厚"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26408,8 +26449,68 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:anthropic与openai因智能体脱离测试环境事件遭到欧盟正式调查"
+  },
+  "非农美联储": {
+   "key": "非农美联储",
+   "title": "非农 美联储",
+   "rating": "A",
+   "score": 86.86,
+   "angle": "结合非农数据，解读美联储降息预期变化及对市场的影响。",
+   "hook_reason": "美联储政策风向标，直接影响资产价格与个人理财焦虑。",
+   "url": "https://s.weibo.com/weibo?q=非农 美联储",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:非农美联储"
+  },
+  "claudestillfallsforoldjailbreakexploits": {
+   "key": "claudestillfallsforoldjailbreakexploits",
+   "title": "Claude still falls for old jailbreak exploits",
+   "rating": "A",
+   "score": 75.9,
+   "angle": "从Claude旧漏洞复现，剖析大模型安全测试的滞后性与行业信任危机。",
+   "hook_reason": "顶级AI模型被旧漏洞攻破，揭示前沿技术下的安全裸奔现状。",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:claudestillfallsforoldjailbreakexploits"
+  },
+  "黄仁勋国会听证会风波": {
+   "key": "黄仁勋国会听证会风波",
+   "title": "黄仁勋国会听证会风波",
+   "rating": "A",
+   "score": 45.0,
+   "angle": "黄仁勋为何被传唤？听证背后是AI算力主权争夺，解析英伟达在美中的平衡术。",
+   "hook_reason": "AI教皇现身国会听证，地缘政治与科技霸权碰撞，争议拉满。",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋国会听证会风波",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋国会听证会风波"
+  },
+  "特朗普台积电投资额现为3650亿美元": {
+   "key": "特朗普台积电投资额现为3650亿美元",
+   "title": "特朗普：台积电投资额现为3650亿美元。",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "拆解3650亿巨额投资背后的政治博弈与供应链重构逻辑",
+   "hook_reason": "台积电天量投资震惊华尔街，芯片战争最新进展",
+   "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazffc4984722.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特朗普台积电投资额现为3650亿美元"
+  },
+  "台积电ceo确认计划将对美投资增加1000亿美元": {
+   "key": "台积电ceo确认计划将对美投资增加1000亿美元",
+   "title": "台积电CEO确认计划将对美投资增加1000亿美元。",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "解析1000亿增投对美芯片供应链重构及地缘政治影响",
+   "hook_reason": "千亿美元加码，台积电CEO表态震动全球半导体",
+   "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazffc4984677.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特朗普台积电投资额现为3650亿美元"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
