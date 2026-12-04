@@ -21733,19 +21733,6 @@
    "batch_window": 10
   },
   {
-   "key": "女子体内发现手套卫健部门已介入",
-   "title": "女子体内发现手套卫健部门已介入",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "聚焦医疗安全黑幕：手套为何进体内？卫健介入能否打破医患信任僵局？",
-   "hook_reason": "异物入体+官方介入，惊悚猎奇与维权正义感双重驱动",
-   "url": "https://s.weibo.com/weibo?q=女子体内发现手套卫健部门已介入",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:女子体内发现手套卫健部门已介入",
-   "batch_window": 11
-  },
-  {
    "key": "如何看待deepseek发布ai系统性风险管理政策最强模型开源将面临更严审核",
    "title": "如何看待DeepSeek发布AI 系统性风险管理政策，最强模型开源将面临更严审核？",
    "rating": "A",
@@ -21770,6 +21757,58 @@
    "breaking": true,
    "event_id": "e:华为matex8开售即售罄",
    "batch_window": 11
+  },
+  {
+   "key": "义务教育免试就近入学全面落地",
+   "title": "义务教育免试就近入学全面落地",
+   "rating": "A",
+   "score": 87.9,
+   "angle": "深度解析免试就近入学落地后的学区房价值重估与教育公平逻辑",
+   "hook_reason": "直击千万家长切肤之痛，打破学区房焦虑，身份强相关",
+   "url": "https://www.toutiao.com/trending/7715288829477322779/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:义务教育免试就近入学全面落地",
+   "batch_window": 12
+  },
+  {
+   "key": "qwen435ba3b",
+   "title": "Qwen4-35B-A3B",
+   "rating": "A",
+   "score": 77.5,
+   "angle": "Qwen4-35B-A3B技术规格解析，对标GPT-4o，开源生态冲击及开发者实操指南",
+   "hook_reason": "Qwen4参数曝光，开源大模型军备竞赛再升级，开发者必看",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:qwen435ba3b",
+   "batch_window": 12
+  },
+  {
+   "key": "梁文锋身价近11万亿",
+   "title": "梁文锋身价近1.1万亿",
+   "rating": "A",
+   "score": 70.06,
+   "angle": "深度拆解梁文锋财富神话，揭秘国产大模型造富效应与行业马太效应",
+   "hook_reason": "国产AI大佬身价破万亿，科技新贵财富榜大洗牌",
+   "url": "https://s.weibo.com/weibo?q=梁文锋身价近1.1万亿",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:梁文锋身价近11万亿",
+   "batch_window": 12
+  },
+  {
+   "key": "24岁独居女生被入室杀害遗体已安葬",
+   "title": "24岁独居女生被入室杀害遗体已安葬",
+   "rating": "A",
+   "score": 69.68,
+   "angle": "聚焦独居女性安全防范盲区，盘点实用保命指南，强调社区与平台责任。",
+   "hook_reason": "24岁独居女生遇害，女性安全焦虑瞬间拉满，引发强烈共鸣。",
+   "url": "https://s.weibo.com/weibo?q=24岁独居女生被入室杀害遗体已安葬",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:24岁独居女生被入室杀害遗体已安葬",
+   "batch_window": 12
   }
  ],
  "pushed": [
@@ -23915,7 +23954,8 @@
   "prelude9bopeneuropeanmodel",
   "山东淄博市副市长沙向东被查",
   "特朗普不想在我领导下出现金融崩溃",
-  "deepseek联手华为硬气"
+  "deepseek联手华为硬气",
+  "女子体内发现手套卫健部门已介入"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25997,7 +26037,8 @@
   "e:prelude9bopeneuropeanmodel": "Prelude 9B open European model",
   "e:山东淄博市副市长沙向东被查": "山东淄博市副市长沙向东被查",
   "e:特朗普不想在我领导下出现金融崩溃": "特朗普：不想在我领导下出现金融崩溃",
-  "e:deepseek联手华为硬气": "DeepSeek联手华为硬气"
+  "e:deepseek联手华为硬气": "DeepSeek联手华为硬气",
+  "e:女子体内发现手套卫健部门已介入": "女子体内发现手套卫健部门已介入"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -26311,8 +26352,56 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:英伟达首席执行官黄仁勋将于12月3日在美国参议院银行委员会作证"
+  },
+  "义务教育免试就近入学全面落地": {
+   "key": "义务教育免试就近入学全面落地",
+   "title": "义务教育免试就近入学全面落地",
+   "rating": "A",
+   "score": 87.9,
+   "angle": "深度解析免试就近入学落地后的学区房价值重估与教育公平逻辑",
+   "hook_reason": "直击千万家长切肤之痛，打破学区房焦虑，身份强相关",
+   "url": "https://www.toutiao.com/trending/7715288829477322779/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:义务教育免试就近入学全面落地"
+  },
+  "qwen435ba3b": {
+   "key": "qwen435ba3b",
+   "title": "Qwen4-35B-A3B",
+   "rating": "A",
+   "score": 77.5,
+   "angle": "Qwen4-35B-A3B技术规格解析，对标GPT-4o，开源生态冲击及开发者实操指南",
+   "hook_reason": "Qwen4参数曝光，开源大模型军备竞赛再升级，开发者必看",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:qwen435ba3b"
+  },
+  "梁文锋身价近11万亿": {
+   "key": "梁文锋身价近11万亿",
+   "title": "梁文锋身价近1.1万亿",
+   "rating": "A",
+   "score": 70.06,
+   "angle": "深度拆解梁文锋财富神话，揭秘国产大模型造富效应与行业马太效应",
+   "hook_reason": "国产AI大佬身价破万亿，科技新贵财富榜大洗牌",
+   "url": "https://s.weibo.com/weibo?q=梁文锋身价近1.1万亿",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:梁文锋身价近11万亿"
+  },
+  "24岁独居女生被入室杀害遗体已安葬": {
+   "key": "24岁独居女生被入室杀害遗体已安葬",
+   "title": "24岁独居女生被入室杀害遗体已安葬",
+   "rating": "A",
+   "score": 69.68,
+   "angle": "聚焦独居女性安全防范盲区，盘点实用保命指南，强调社区与平台责任。",
+   "hook_reason": "24岁独居女生遇害，女性安全焦虑瞬间拉满，引发强烈共鸣。",
+   "url": "https://s.weibo.com/weibo?q=24岁独居女生被入室杀害遗体已安葬",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:24岁独居女生被入室杀害遗体已安葬"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
