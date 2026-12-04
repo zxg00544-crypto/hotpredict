@@ -22032,19 +22032,6 @@
    "batch_window": 2
   },
   {
-   "key": "非农美联储",
-   "title": "非农 美联储",
-   "rating": "A",
-   "score": 86.86,
-   "angle": "结合非农数据，解读美联储降息预期变化及对市场的影响。",
-   "hook_reason": "美联储政策风向标，直接影响资产价格与个人理财焦虑。",
-   "url": "https://s.weibo.com/weibo?q=非农 美联储",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:非农美联储",
-   "batch_window": 4
-  },
-  {
    "key": "claudestillfallsforoldjailbreakexploits",
    "title": "Claude still falls for old jailbreak exploits",
    "rating": "A",
@@ -24254,7 +24241,8 @@
   "fsd推送",
   "男子假扮女童隔空猥亵获刑15年半",
   "微信禁止账号多开",
-  "高铁上买2元水要靠脸皮厚"
+  "高铁上买2元水要靠脸皮厚",
+  "非农美联储"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26363,7 +26351,8 @@
   "e:fsd推送": "FSD 推送",
   "e:男子假扮女童隔空猥亵获刑15年半": "男子假扮女童隔空猥亵 获刑15年半",
   "e:微信禁止账号多开": "微信禁止账号多开",
-  "e:高铁上买2元水要靠脸皮厚": "高铁上买2元水要靠脸皮厚"
+  "e:高铁上买2元水要靠脸皮厚": "高铁上买2元水要靠脸皮厚",
+  "e:非农美联储": "非农 美联储"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26479,10 +26468,10 @@
    "title": "黄仁勋国会听证会风波",
    "rating": "A",
    "score": 45.0,
-   "angle": "黄仁勋为何被传唤？听证背后是AI算力主权争夺，解析英伟达在美中的平衡术。",
-   "hook_reason": "AI教皇现身国会听证，地缘政治与科技霸权碰撞，争议拉满。",
+   "angle": "黄仁勋听证会回应芯片管制，揭示科技巨头与地缘政治的复杂拉扯",
+   "hook_reason": "英伟达CEO直面国会质疑，科技巨头博弈政治",
    "url": "https://s.weibo.com/weibo?q=黄仁勋国会听证会风波",
-   "track": "科技",
+   "track": "大咖发言",
    "breaking": true,
    "event_id": "e:黄仁勋国会听证会风波"
   },
@@ -26512,5 +26501,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
