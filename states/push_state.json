@@ -21785,19 +21785,6 @@
    "batch_window": 12
   },
   {
-   "key": "微信禁止账号多开",
-   "title": "微信禁止账号多开",
-   "rating": "A",
-   "score": 86.0,
-   "angle": "从产品策略角度剖析微信为何牺牲用户体验追求生态管控，及对竞品生态的潜在影响。",
-   "hook_reason": "多开是高频刚需，禁止功能直接冲击用户习惯与效率，引发强烈情绪共鸣。",
-   "url": "https://s.weibo.com/weibo?q=微信禁止账号多开",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:微信禁止账号多开",
-   "batch_window": 13
-  },
-  {
    "key": "如何评价minimaxm4登顶国模sota前端能力比肩opus55算是有力反驳了蒸馏论吗",
    "title": "如何评价minimax M4登顶国模sota，前端能力比肩opus5.5，算是有力反驳了蒸馏论吗？",
    "rating": "A",
@@ -24226,7 +24213,8 @@
   "dior都柏林秀场",
   "cleanyourtvremoveadsandbloatfrom3b51aa1a",
   "fsd推送",
-  "男子假扮女童隔空猥亵获刑15年半"
+  "男子假扮女童隔空猥亵获刑15年半",
+  "微信禁止账号多开"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26333,7 +26321,8 @@
   "e:dior都柏林秀场": "Dior都柏林秀场",
   "e:cleanyourtvremoveadsandbloatfromandroidt": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
   "e:fsd推送": "FSD 推送",
-  "e:男子假扮女童隔空猥亵获刑15年半": "男子假扮女童隔空猥亵 获刑15年半"
+  "e:男子假扮女童隔空猥亵获刑15年半": "男子假扮女童隔空猥亵 获刑15年半",
+  "e:微信禁止账号多开": "微信禁止账号多开"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26422,5 +26411,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
