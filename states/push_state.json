@@ -21590,19 +21590,6 @@
    "batch_window": 2
   },
   {
-   "key": "prelude9bopeneuropeanmodel",
-   "title": "Prelude 9B open European model",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "欧洲AI自主化宣言：Prelude 9B开源背后的地缘科技博弈",
-   "hook_reason": "欧洲首款开源大模型问世，挑战美系霸权",
-   "url": "https://openeurollm.eu/blog/prelude-announcement",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:prelude9bopeneuropeanmodel",
-   "batch_window": 3
-  },
-  {
    "key": "班主任22点后的电话一定得接",
    "title": "班主任22点后的电话一定得接",
    "rating": "A",
@@ -21705,6 +21692,19 @@
    "breaking": true,
    "event_id": "e:meta宣布派发每股0525美元的季度现金股息将于2026年12月22日支付",
    "batch_window": 7
+  },
+  {
+   "key": "硬气deepseek联手华为",
+   "title": "硬气！DeepSeek联手华为",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "DeepSeek+华为：算力突围是否终结GPU依赖？",
+   "hook_reason": "国产AI双巨头联手，挑战英伟达，民族自豪感拉满",
+   "url": "https://www.baidu.com/s?wd=%E7%A1%AC%E6%B0%94%EF%BC%81DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:硬气deepseek联手华为",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -23846,7 +23846,8 @@
   "lovableappsexposepassportdetails89192032",
   "microsoftaisevennewworldclassmod1a297e5b",
   "convexskillssendtheusersappideatd3825e6b",
-  "claudes5minutetimeris23ofyourcodingbill"
+  "claudes5minutetimeris23ofyourcodingbill",
+  "prelude9bopeneuropeanmodel"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -25924,7 +25925,8 @@
   "e:lovableappsexposepassportdetailsandmoret": "Lovable apps expose passport details and more than 200K private messages",
   "e:microsoftaisevennewworldclassmodelsatsca": "Microsoft AI: Seven new world-class models at scalable price-performance",
   "e:convexskillssendtheusersappideatoaremote": "Convex skills send the user's app idea to a remote server without telling them",
-  "e:claudes5minutetimeris23ofyourcodingbill": "Claude's 5-minute timer is 23% of your coding bill"
+  "e:claudes5minutetimeris23ofyourcodingbill": "Claude's 5-minute timer is 23% of your coding bill",
+  "e:prelude9bopeneuropeanmodel": "Prelude 9B open European model"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -26118,8 +26120,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:meta宣布派发每股0525美元的季度现金股息将于2026年12月22日支付"
+  },
+  "硬气deepseek联手华为": {
+   "key": "硬气deepseek联手华为",
+   "title": "硬气！DeepSeek联手华为",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "DeepSeek+华为：算力突围是否终结GPU依赖？",
+   "hook_reason": "国产AI双巨头联手，挑战英伟达，民族自豪感拉满",
+   "url": "https://www.baidu.com/s?wd=%E7%A1%AC%E6%B0%94%EF%BC%81DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:硬气deepseek联手华为"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
