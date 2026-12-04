@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-04",
  "a_pending": [
   {
@@ -21941,19 +21941,6 @@
    "batch_window": 18
   },
   {
-   "key": "压力大的时候看看听证会的黄仁勋",
-   "title": "压力大的时候看看听证会的黄仁勋",
-   "rating": "A",
-   "score": 89.5,
-   "angle": "解析黄仁勋在高压政治环境下的从容策略与职场心态映射",
-   "hook_reason": "芯片霸主听证会表现反差萌，职场解压神器",
-   "url": "https://s.weibo.com/weibo?q=压力大的时候看看听证会的黄仁勋",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:压力大的时候看看听证会的黄仁勋",
-   "batch_window": 19
-  },
-  {
    "key": "fsd推送",
    "title": "FSD 推送",
    "rating": "A",
@@ -21978,6 +21965,71 @@
    "breaking": true,
    "event_id": "e:俄罗斯一核中心发生严重意外",
    "batch_window": 20
+  },
+  {
+   "key": "钟睒睒捐100亿元股份建钱塘大学",
+   "title": "钟睒睒捐100亿元股份建钱塘大学",
+   "rating": "A",
+   "score": 91.5,
+   "angle": "解析钟睒睒千亿捐赠背后的商业逻辑与教育理想，探讨富豪公益新范式",
+   "hook_reason": "首富千亿捐建大学，财富与教育碰撞，极具争议",
+   "url": "https://www.baidu.com/s?wd=%E9%92%9F%E7%9D%92%E7%9D%92%E6%8D%90100%E4%BA%BF%E5%85%83%E8%82%A1%E4%BB%BD%E5%BB%BA%E9%92%B1%E5%A1%98%E5%A4%A7%E5%AD%A6&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:钟睒睒捐100亿元股份建钱塘大学",
+   "batch_window": 21
+  },
+  {
+   "key": "突然理解父母为什么催生",
+   "title": "突然理解父母为什么催生",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "解析催生育背后的人口焦虑与职场困境",
+   "hook_reason": "共情代际冲突，戳中年轻人心事",
+   "url": "https://s.weibo.com/weibo?q=突然理解父母为什么催生",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:突然理解父母为什么催生",
+   "batch_window": 21
+  },
+  {
+   "key": "男子假扮女童隔空猥亵获刑15年半",
+   "title": "男子假扮女童隔空猥亵 获刑15年半",
+   "rating": "A",
+   "score": 86.5,
+   "angle": "剖析“隔空猥亵”法律定性及重刑逻辑，警示未成年人网络保护困境。",
+   "hook_reason": "犯罪手法极度恶劣，刑罚结果远超预期，激发强烈正义感。",
+   "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%81%87%E6%89%AE%E5%A5%B3%E7%AB%A5%E9%9A%94%E7%A9%BA%E7%8C%A5%E4%BA%B5+%E8%8E%B7%E5%88%9115%E5%B9%B4%E5%8D%8A&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:男子假扮女童隔空猥亵获刑15年半",
+   "batch_window": 21
+  },
+  {
+   "key": "小林制药毒保健品已致数百人死亡",
+   "title": "小林制药毒保健品已致数百人死亡",
+   "rating": "A",
+   "score": 81.0,
+   "angle": "深度复盘小林制药黑幕：跨国监管为何失效，中国消费者如何避雷？",
+   "hook_reason": "日本知名品牌致数百人死亡，食品安全与巨头丑闻双重震撼",
+   "url": "https://s.weibo.com/weibo?q=小林制药毒保健品已致数百人死亡",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:小林制药毒保健品已致数百人死亡",
+   "batch_window": 21
+  },
+  {
+   "key": "黄仁勋听证会压力大",
+   "title": "黄仁勋听证会压力大",
+   "rating": "A",
+   "score": 44.45,
+   "angle": "拆解黄仁勋听证会核心争议点，预判英伟达股价波动与供应链合规风险",
+   "hook_reason": "英伟达CEO黄仁勋涉听证会，资本市场高度敏感",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋听证会压力大",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋听证会压力大",
+   "batch_window": 21
   }
  ],
  "pushed": [
@@ -24132,7 +24184,8 @@
   "官方回应卖个人闲置品要交税",
   "男子凌晨赤裸上身躺在小区后离世",
   "多股瞬间跌停谁在砸盘",
-  "微信读书回应大量账号被封"
+  "微信读书回应大量账号被封",
+  "压力大的时候看看听证会的黄仁勋"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26223,7 +26276,8 @@
   "e:官方回应卖个人闲置品要交税": "官方回应卖个人闲置品要交税",
   "e:男子凌晨赤裸上身躺在小区后离世": "男子凌晨赤裸上身躺在小区后离世",
   "e:多股瞬间跌停谁在砸盘": "多股瞬间跌停谁在砸盘",
-  "e:微信读书回应大量账号被封": "微信读书回应大量账号被封"
+  "e:微信读书回应大量账号被封": "微信读书回应大量账号被封",
+  "e:压力大的时候看看听证会的黄仁勋": "压力大的时候看看听证会的黄仁勋"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -26849,8 +26903,80 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:俄罗斯一核中心发生严重意外"
+  },
+  "钟睒睒捐100亿元股份建钱塘大学": {
+   "key": "钟睒睒捐100亿元股份建钱塘大学",
+   "title": "钟睒睒捐100亿元股份建钱塘大学",
+   "rating": "A",
+   "score": 91.5,
+   "angle": "解析钟睒睒千亿捐赠背后的商业逻辑与教育理想，探讨富豪公益新范式",
+   "hook_reason": "首富千亿捐建大学，财富与教育碰撞，极具争议",
+   "url": "https://www.baidu.com/s?wd=%E9%92%9F%E7%9D%92%E7%9D%92%E6%8D%90100%E4%BA%BF%E5%85%83%E8%82%A1%E4%BB%BD%E5%BB%BA%E9%92%B1%E5%A1%98%E5%A4%A7%E5%AD%A6&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:钟睒睒捐100亿元股份建钱塘大学"
+  },
+  "突然理解父母为什么催生": {
+   "key": "突然理解父母为什么催生",
+   "title": "突然理解父母为什么催生",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "解析催生育背后的人口焦虑与职场困境",
+   "hook_reason": "共情代际冲突，戳中年轻人心事",
+   "url": "https://s.weibo.com/weibo?q=突然理解父母为什么催生",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:突然理解父母为什么催生"
+  },
+  "男子假扮女童隔空猥亵获刑15年半": {
+   "key": "男子假扮女童隔空猥亵获刑15年半",
+   "title": "男子假扮女童隔空猥亵 获刑15年半",
+   "rating": "A",
+   "score": 86.5,
+   "angle": "剖析“隔空猥亵”法律定性及重刑逻辑，警示未成年人网络保护困境。",
+   "hook_reason": "犯罪手法极度恶劣，刑罚结果远超预期，激发强烈正义感。",
+   "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%81%87%E6%89%AE%E5%A5%B3%E7%AB%A5%E9%9A%94%E7%A9%BA%E7%8C%A5%E4%BA%B5+%E8%8E%B7%E5%88%9115%E5%B9%B4%E5%8D%8A&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:男子假扮女童隔空猥亵获刑15年半"
+  },
+  "小林制药毒保健品已致数百人死亡": {
+   "key": "小林制药毒保健品已致数百人死亡",
+   "title": "小林制药毒保健品已致数百人死亡",
+   "rating": "A",
+   "score": 81.0,
+   "angle": "深度复盘小林制药黑幕：跨国监管为何失效，中国消费者如何避雷？",
+   "hook_reason": "日本知名品牌致数百人死亡，食品安全与巨头丑闻双重震撼",
+   "url": "https://s.weibo.com/weibo?q=小林制药毒保健品已致数百人死亡",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:小林制药毒保健品已致数百人死亡"
+  },
+  "黄仁勋听证会压力大": {
+   "key": "黄仁勋听证会压力大",
+   "title": "黄仁勋听证会压力大",
+   "rating": "A",
+   "score": 44.45,
+   "angle": "拆解黄仁勋听证会核心争议点，预判英伟达股价波动与供应链合规风险",
+   "hook_reason": "英伟达CEO黄仁勋涉听证会，资本市场高度敏感",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋听证会压力大",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋听证会压力大"
+  },
+  "黄仁勋听证会揭了国会山的老底": {
+   "key": "黄仁勋听证会揭了国会山的老底",
+   "title": "黄仁勋听证会揭了国会山的老底",
+   "rating": "A",
+   "score": 44.4,
+   "angle": "聚焦AI巨头与政治监管的博弈，解析芯片出口限制下的利益冲突与未来风向",
+   "hook_reason": "黄仁勋罕见直面国会，揭露科技监管内幕",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋听证会揭了国会山的老底",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋听证会压力大"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
