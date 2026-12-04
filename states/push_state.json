@@ -21759,19 +21759,6 @@
    "batch_window": 11
   },
   {
-   "key": "义务教育免试就近入学全面落地",
-   "title": "义务教育免试就近入学全面落地",
-   "rating": "A",
-   "score": 87.9,
-   "angle": "深度解析免试就近入学落地后的学区房价值重估与教育公平逻辑",
-   "hook_reason": "直击千万家长切肤之痛，打破学区房焦虑，身份强相关",
-   "url": "https://www.toutiao.com/trending/7715288829477322779/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:义务教育免试就近入学全面落地",
-   "batch_window": 12
-  },
-  {
    "key": "qwen435ba3b",
    "title": "Qwen4-35B-A3B",
    "rating": "A",
@@ -21809,6 +21796,84 @@
    "breaking": true,
    "event_id": "e:24岁独居女生被入室杀害遗体已安葬",
    "batch_window": 12
+  },
+  {
+   "key": "这大概是黄仁勋见过的最蠢问题了",
+   "title": "这大概是黄仁勋见过的最蠢问题了",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "剖析黄仁勋回答背后的AI芯片行业逻辑与大佬思维",
+   "hook_reason": "大佬犀利回应引发好奇，冲突感拉满",
+   "url": "https://s.weibo.com/weibo?q=这大概是黄仁勋见过的最蠢问题了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:这大概是黄仁勋见过的最蠢问题了",
+   "batch_window": 13
+  },
+  {
+   "key": "微信禁止账号多开",
+   "title": "微信禁止账号多开",
+   "rating": "A",
+   "score": 86.0,
+   "angle": "从产品策略角度剖析微信为何牺牲用户体验追求生态管控，及对竞品生态的潜在影响。",
+   "hook_reason": "多开是高频刚需，禁止功能直接冲击用户习惯与效率，引发强烈情绪共鸣。",
+   "url": "https://s.weibo.com/weibo?q=微信禁止账号多开",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:微信禁止账号多开",
+   "batch_window": 13
+  },
+  {
+   "key": "如何评价minimaxm4登顶国模sota前端能力比肩opus55算是有力反驳了蒸馏论吗",
+   "title": "如何评价minimax M4登顶国模sota，前端能力比肩opus5.5，算是有力反驳了蒸馏论吗？",
+   "rating": "A",
+   "score": 77.85,
+   "angle": "聚焦MiniMax M4性能突破，解析其对国产AI自主可控及行业估值逻辑的重塑影响。",
+   "hook_reason": "国产模型登顶SOTA，有力回击蒸馏质疑，科技圈热议。",
+   "url": "https://www.zhihu.com/question/2112081389369806955",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何评价minimaxm4登顶国模sota前端能力比肩opus55算是有力反驳了",
+   "batch_window": 13
+  },
+  {
+   "key": "黄仁勋3小时听证会像脱了一层皮",
+   "title": "黄仁勋3小时听证会像脱了一层皮",
+   "rating": "A",
+   "score": 44.65,
+   "angle": "黄仁勋3小时听证会深度解读：AI芯片巨头回应质询，揭示行业竞争与技术路线关键动向",
+   "hook_reason": "黄仁勋罕见3小时听证会，揭秘AI行业内幕",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋3小时听证会像脱了一层皮",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋3小时听证会像脱了一层皮",
+   "batch_window": 13
+  },
+  {
+   "key": "全球股市迎跳水",
+   "title": "全球股市迎跳水",
+   "rating": "A",
+   "score": 44.05,
+   "angle": "深度解析跳水原因及A股避险策略",
+   "hook_reason": "全球市场暴跌引发财富焦虑，急需解读应对",
+   "url": "https://s.weibo.com/weibo?q=全球股市迎跳水",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:全球股市迎跳水",
+   "batch_window": 13
+  },
+  {
+   "key": "黄仁勋称脱钩将失去中国市场",
+   "title": "黄仁勋称脱钩将失去中国市场",
+   "rating": "A",
+   "score": 43.45,
+   "angle": "深度解读黄仁勋言论背后的商业博弈与地缘政治对半导体产业链的长远影响",
+   "hook_reason": "NVIDIA CEO警告脱钩将失去中国大蛋糕，直击科技与财经双重敏感神经",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋称脱钩将失去中国市场",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:黄仁勋称脱钩将失去中国市场",
+   "batch_window": 13
   }
  ],
  "pushed": [
@@ -23955,7 +24020,8 @@
   "山东淄博市副市长沙向东被查",
   "特朗普不想在我领导下出现金融崩溃",
   "deepseek联手华为硬气",
-  "女子体内发现手套卫健部门已介入"
+  "女子体内发现手套卫健部门已介入",
+  "义务教育免试就近入学全面落地"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26038,7 +26104,8 @@
   "e:山东淄博市副市长沙向东被查": "山东淄博市副市长沙向东被查",
   "e:特朗普不想在我领导下出现金融崩溃": "特朗普：不想在我领导下出现金融崩溃",
   "e:deepseek联手华为硬气": "DeepSeek联手华为硬气",
-  "e:女子体内发现手套卫健部门已介入": "女子体内发现手套卫健部门已介入"
+  "e:女子体内发现手套卫健部门已介入": "女子体内发现手套卫健部门已介入",
+  "e:义务教育免试就近入学全面落地": "义务教育免试就近入学全面落地"
  },
  "a_seen": {
   "金价翻盘了": {
@@ -26357,9 +26424,9 @@
    "key": "义务教育免试就近入学全面落地",
    "title": "义务教育免试就近入学全面落地",
    "rating": "A",
-   "score": 87.9,
-   "angle": "深度解析免试就近入学落地后的学区房价值重估与教育公平逻辑",
-   "hook_reason": "直击千万家长切肤之痛，打破学区房焦虑，身份强相关",
+   "score": 98.0,
+   "angle": "拆解“免试就近”背后的教育资源博弈，给家长三套择校应对策略",
+   "hook_reason": "关乎子女教育，家长焦虑拉满，关乎身份认同",
    "url": "https://www.toutiao.com/trending/7715288829477322779/",
    "track": "社会热点",
    "breaking": true,
@@ -26400,8 +26467,80 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:24岁独居女生被入室杀害遗体已安葬"
+  },
+  "这大概是黄仁勋见过的最蠢问题了": {
+   "key": "这大概是黄仁勋见过的最蠢问题了",
+   "title": "这大概是黄仁勋见过的最蠢问题了",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "剖析黄仁勋回答背后的AI芯片行业逻辑与大佬思维",
+   "hook_reason": "大佬犀利回应引发好奇，冲突感拉满",
+   "url": "https://s.weibo.com/weibo?q=这大概是黄仁勋见过的最蠢问题了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:这大概是黄仁勋见过的最蠢问题了"
+  },
+  "微信禁止账号多开": {
+   "key": "微信禁止账号多开",
+   "title": "微信禁止账号多开",
+   "rating": "A",
+   "score": 86.0,
+   "angle": "从产品策略角度剖析微信为何牺牲用户体验追求生态管控，及对竞品生态的潜在影响。",
+   "hook_reason": "多开是高频刚需，禁止功能直接冲击用户习惯与效率，引发强烈情绪共鸣。",
+   "url": "https://s.weibo.com/weibo?q=微信禁止账号多开",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:微信禁止账号多开"
+  },
+  "如何评价minimaxm4登顶国模sota前端能力比肩opus55算是有力反驳了蒸馏论吗": {
+   "key": "如何评价minimaxm4登顶国模sota前端能力比肩opus55算是有力反驳了蒸馏论吗",
+   "title": "如何评价minimax M4登顶国模sota，前端能力比肩opus5.5，算是有力反驳了蒸馏论吗？",
+   "rating": "A",
+   "score": 77.85,
+   "angle": "聚焦MiniMax M4性能突破，解析其对国产AI自主可控及行业估值逻辑的重塑影响。",
+   "hook_reason": "国产模型登顶SOTA，有力回击蒸馏质疑，科技圈热议。",
+   "url": "https://www.zhihu.com/question/2112081389369806955",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何评价minimaxm4登顶国模sota前端能力比肩opus55算是有力反驳了"
+  },
+  "黄仁勋3小时听证会像脱了一层皮": {
+   "key": "黄仁勋3小时听证会像脱了一层皮",
+   "title": "黄仁勋3小时听证会像脱了一层皮",
+   "rating": "A",
+   "score": 44.65,
+   "angle": "黄仁勋3小时听证会深度解读：AI芯片巨头回应质询，揭示行业竞争与技术路线关键动向",
+   "hook_reason": "黄仁勋罕见3小时听证会，揭秘AI行业内幕",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋3小时听证会像脱了一层皮",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋3小时听证会像脱了一层皮"
+  },
+  "全球股市迎跳水": {
+   "key": "全球股市迎跳水",
+   "title": "全球股市迎跳水",
+   "rating": "A",
+   "score": 44.05,
+   "angle": "深度解析跳水原因及A股避险策略",
+   "hook_reason": "全球市场暴跌引发财富焦虑，急需解读应对",
+   "url": "https://s.weibo.com/weibo?q=全球股市迎跳水",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:全球股市迎跳水"
+  },
+  "黄仁勋称脱钩将失去中国市场": {
+   "key": "黄仁勋称脱钩将失去中国市场",
+   "title": "黄仁勋称脱钩将失去中国市场",
+   "rating": "A",
+   "score": 43.45,
+   "angle": "深度解读黄仁勋言论背后的商业博弈与地缘政治对半导体产业链的长远影响",
+   "hook_reason": "NVIDIA CEO警告脱钩将失去中国大蛋糕，直击科技与财经双重敏感神经",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋称脱钩将失去中国市场",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:黄仁勋称脱钩将失去中国市场"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
