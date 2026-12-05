@@ -22097,17 +22097,43 @@
    "batch_window": 9
   },
   {
-   "key": "特斯拉fsd测试首撞",
-   "title": "特斯拉FSD测试首撞",
+   "key": "特斯拉fsd多版本实测体验",
+   "title": "特斯拉FSD多版本实测体验",
    "rating": "A",
-   "score": 90.5,
-   "angle": "FSD首撞背后：特斯拉自动驾驶的傲慢与代价",
-   "hook_reason": "马斯克旗舰产品翻车，科技圈炸锅",
-   "url": "https://s.weibo.com/weibo?q=特斯拉FSD测试首撞",
+   "score": 93.0,
+   "angle": "对比不同版本FSD的“人机共驾”表现，解析特斯拉技术下放对国内智驾行业的降维打击。",
+   "hook_reason": "FSD落地争议大，多版本实测打破信息差，直击车主与投资者痛点。",
+   "url": "https://search.bilibili.com/all?keyword=特斯拉FSD多版本实测体验",
    "track": "科技",
    "breaking": true,
-   "event_id": "e:特斯拉fsd测试首撞",
-   "batch_window": 9
+   "event_id": "e:特斯拉fsd多版本实测体验",
+   "batch_window": 10
+  },
+  {
+   "key": "沈海高速一隧道发生事故致22死",
+   "title": "沈海高速一隧道发生事故致22死",
+   "rating": "A",
+   "score": 92.45,
+   "angle": "隧道安全黑箱与问责，从个案透视基建安全底线",
+   "hook_reason": "22人丧生惨剧，突发重大事故引发全网震动",
+   "url": "https://search.bilibili.com/all?keyword=沈海高速一隧道发生事故致22死",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:沈海高速一隧道发生事故致22死",
+   "batch_window": 10
+  },
+  {
+   "key": "openaismoothfourdimensionalpoinc87418bb8",
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "rating": "A",
+   "score": 40.75,
+   "angle": "OpenAI团队声称通过AI辅助证明四维球面猜想被证伪，打破纯逻辑直觉，引发AI与数学能力边界大辩论。",
+   "hook_reason": "OpenAI推翻百年猜想？AI竟比人类更懂数学？",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openaismoothfourdimensionalpoincaréconje",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -24285,7 +24311,8 @@
   "马斯克拟400亿美元采购光刻机",
   "iquitbigtechtobuildwithaiboththe5e81ab31",
   "小林制药毒保健品已致数百人死亡",
-  "婚姻里的钱该谁说了算"
+  "婚姻里的钱该谁说了算",
+  "特斯拉fsd测试首撞"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26399,7 +26426,8 @@
   "e:马斯克拟400亿美元采购光刻机": "马斯克拟400亿美元采购光刻机",
   "e:iquitbigtechtobuildwithaiboththedoomersa": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
   "e:小林制药毒保健品已致数百人死亡": "小林制药毒保健品已致数百人死亡",
-  "e:婚姻里的钱该谁说了算": "婚姻里的钱该谁说了算"
+  "e:婚姻里的钱该谁说了算": "婚姻里的钱该谁说了算",
+  "e:特斯拉fsd测试首撞": "特斯拉FSD测试首撞"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26653,8 +26681,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:特斯拉fsd测试首撞"
+  },
+  "特斯拉fsd多版本实测体验": {
+   "key": "特斯拉fsd多版本实测体验",
+   "title": "特斯拉FSD多版本实测体验",
+   "rating": "A",
+   "score": 93.0,
+   "angle": "对比不同版本FSD的“人机共驾”表现，解析特斯拉技术下放对国内智驾行业的降维打击。",
+   "hook_reason": "FSD落地争议大，多版本实测打破信息差，直击车主与投资者痛点。",
+   "url": "https://search.bilibili.com/all?keyword=特斯拉FSD多版本实测体验",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特斯拉fsd多版本实测体验"
+  },
+  "沈海高速一隧道发生事故致22死": {
+   "key": "沈海高速一隧道发生事故致22死",
+   "title": "沈海高速一隧道发生事故致22死",
+   "rating": "A",
+   "score": 92.45,
+   "angle": "隧道安全黑箱与问责，从个案透视基建安全底线",
+   "hook_reason": "22人丧生惨剧，突发重大事故引发全网震动",
+   "url": "https://search.bilibili.com/all?keyword=沈海高速一隧道发生事故致22死",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:沈海高速一隧道发生事故致22死"
+  },
+  "openaismoothfourdimensionalpoinc87418bb8": {
+   "key": "openaismoothfourdimensionalpoinc87418bb8",
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "rating": "A",
+   "score": 40.75,
+   "angle": "OpenAI团队声称通过AI辅助证明四维球面猜想被证伪，打破纯逻辑直觉，引发AI与数学能力边界大辩论。",
+   "hook_reason": "OpenAI推翻百年猜想？AI竟比人类更懂数学？",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openaismoothfourdimensionalpoincaréconje"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
