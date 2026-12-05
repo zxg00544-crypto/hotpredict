@@ -22084,17 +22084,30 @@
    "batch_window": 7
   },
   {
-   "key": "婚姻里的钱该谁说了算",
-   "title": "婚姻里的钱该谁说了算",
+   "key": "黄仁勋又危了",
+   "title": "黄仁勋又危了",
    "rating": "A",
-   "score": 82.5,
-   "angle": "从'隐形经济账’角度，剖析婚姻中金钱博弈背后的信任危机与控制欲。",
-   "hook_reason": "触及家庭财务权力分配的普遍焦虑，易引发强烈情绪共鸣与站队。",
-   "url": "https://s.weibo.com/weibo?q=婚姻里的钱该谁说了算",
-   "track": "社会热点",
+   "score": 77.83,
+   "angle": "从'永不倒下的神话'到'危机四伏'，深度解析其背后的供应链与地缘政治变局。",
+   "hook_reason": "黄仁勋地位动摇，科技圈地震级反转",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋又危了",
+   "track": "大咖发言",
    "breaking": true,
-   "event_id": "e:婚姻里的钱该谁说了算",
-   "batch_window": 8
+   "event_id": "e:黄仁勋又危了",
+   "batch_window": 9
+  },
+  {
+   "key": "特斯拉fsd测试首撞",
+   "title": "特斯拉FSD测试首撞",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "FSD首撞背后：特斯拉自动驾驶的傲慢与代价",
+   "hook_reason": "马斯克旗舰产品翻车，科技圈炸锅",
+   "url": "https://s.weibo.com/weibo?q=特斯拉FSD测试首撞",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特斯拉fsd测试首撞",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -24271,7 +24284,8 @@
   "非农美联储",
   "马斯克拟400亿美元采购光刻机",
   "iquitbigtechtobuildwithaiboththe5e81ab31",
-  "小林制药毒保健品已致数百人死亡"
+  "小林制药毒保健品已致数百人死亡",
+  "婚姻里的钱该谁说了算"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26384,7 +26398,8 @@
   "e:非农美联储": "非农 美联储",
   "e:马斯克拟400亿美元采购光刻机": "马斯克拟400亿美元采购光刻机",
   "e:iquitbigtechtobuildwithaiboththedoomersa": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-  "e:小林制药毒保健品已致数百人死亡": "小林制药毒保健品已致数百人死亡"
+  "e:小林制药毒保健品已致数百人死亡": "小林制药毒保健品已致数百人死亡",
+  "e:婚姻里的钱该谁说了算": "婚姻里的钱该谁说了算"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26602,8 +26617,44 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:婚姻里的钱该谁说了算"
+  },
+  "黄仁勋又危了": {
+   "key": "黄仁勋又危了",
+   "title": "黄仁勋又危了",
+   "rating": "A",
+   "score": 77.83,
+   "angle": "从'永不倒下的神话'到'危机四伏'，深度解析其背后的供应链与地缘政治变局。",
+   "hook_reason": "黄仁勋地位动摇，科技圈地震级反转",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋又危了",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:黄仁勋又危了"
+  },
+  "黄仁勋听证会荒诞提问": {
+   "key": "黄仁勋听证会荒诞提问",
+   "title": "黄仁勋听证会荒诞提问",
+   "rating": "A",
+   "score": 72.96,
+   "angle": "拆解听证会‘荒诞’背后的AI监管焦虑与算力霸权博弈",
+   "hook_reason": "AI顶流遭国会‘灵魂拷问’，荒诞反差引爆科技圈吃瓜",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋听证会荒诞提问",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:黄仁勋又危了"
+  },
+  "特斯拉fsd测试首撞": {
+   "key": "特斯拉fsd测试首撞",
+   "title": "特斯拉FSD测试首撞",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "FSD首撞背后：特斯拉自动驾驶的傲慢与代价",
+   "hook_reason": "马斯克旗舰产品翻车，科技圈炸锅",
+   "url": "https://s.weibo.com/weibo?q=特斯拉FSD测试首撞",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特斯拉fsd测试首撞"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
