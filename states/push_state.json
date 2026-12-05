@@ -21707,19 +21707,6 @@
    "batch_window": 11
   },
   {
-   "key": "华为matex8开售即售罄",
-   "title": "华为Mate X8开售即售罄",
-   "rating": "A",
-   "score": 76.59,
-   "angle": "Mate X8秒空背后的产业链信号与华为高端化战略再突破",
-   "hook_reason": "华为新品秒空，国货科技硬实力再证，引发科技圈与市场热议。",
-   "url": "https://www.toutiao.com/trending/7712671815113998857/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:华为matex8开售即售罄",
-   "batch_window": 11
-  },
-  {
    "key": "梁文锋身价近11万亿",
    "title": "梁文锋身价近1.1万亿",
    "rating": "A",
@@ -22160,6 +22147,19 @@
    "breaking": true,
    "event_id": "e:俄罗斯总统普京我们当然需要吸引有才华受过良好教育且专业技能过硬的人才来俄罗斯",
    "batch_window": 3
+  },
+  {
+   "key": "伊朗五艘油轮在霍尔木兹海峡以东海域发生爆炸",
+   "title": "伊朗：五艘油轮在霍尔木兹海峡以东海域发生爆炸",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "紧急复盘霍尔木兹局势对A股油气及航运板块的即时影响",
+   "hook_reason": "地缘冲突引爆油价，直击投资焦虑",
+   "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkccqnh4444979.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:伊朗五艘油轮在霍尔木兹海峡以东海域发生爆炸",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -24365,7 +24365,8 @@
   "华人厨师在纽约地铁被殴打身亡",
   "如何评价minimaxm4登顶国模sota前端能力比肩opus55算是有力反驳了蒸馏论吗",
   "黄仁勋又危了",
-  "qwen435ba3b"
+  "qwen435ba3b",
+  "华为matex8开售即售罄"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26507,7 +26508,8 @@
   "e:华人厨师在纽约地铁被殴打身亡": "华人厨师在纽约地铁被殴打身亡",
   "e:如何评价minimaxm4登顶国模sota前端能力比肩opus55算是有力反驳了": "如何评价minimax M4登顶国模sota，前端能力比肩opus5.5，算是有力反驳了蒸馏论吗？",
   "e:黄仁勋又危了": "黄仁勋又危了",
-  "e:qwen435ba3b": "Qwen4-35B-A3B"
+  "e:qwen435ba3b": "Qwen4-35B-A3B",
+  "e:华为matex8开售即售罄": "华为Mate X8开售即售罄"
  },
  "a_seen": {
   "特斯拉辅助驾驶在华推送意味什么": {
@@ -26605,8 +26607,20 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:俄罗斯总统普京我们当然需要吸引有才华受过良好教育且专业技能过硬的人才来俄罗斯"
+  },
+  "伊朗五艘油轮在霍尔木兹海峡以东海域发生爆炸": {
+   "key": "伊朗五艘油轮在霍尔木兹海峡以东海域发生爆炸",
+   "title": "伊朗：五艘油轮在霍尔木兹海峡以东海域发生爆炸",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "紧急复盘霍尔木兹局势对A股油气及航运板块的即时影响",
+   "hook_reason": "地缘冲突引爆油价，直击投资焦虑",
+   "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkccqnh4444979.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:伊朗五艘油轮在霍尔木兹海峡以东海域发生爆炸"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
