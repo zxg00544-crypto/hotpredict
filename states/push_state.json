@@ -22136,17 +22136,17 @@
    "batch_window": 21
   },
   {
-   "key": "抑郁症病人的大脑到底发生了什么",
-   "title": "抑郁症病人的大脑到底发生了什么",
+   "key": "字节seed将用国产卡训练更大模型",
+   "title": "字节Seed将用国产卡训练更大模型",
    "rating": "A",
-   "score": 90.5,
-   "angle": "神经科学视角解读抑郁症生理机制，打破误解",
-   "hook_reason": "揭秘大脑异常机制，缓解病耻感与自我怀疑",
-   "url": "https://s.weibo.com/weibo?q=抑郁症病人的大脑到底发生了什么",
+   "score": 46.0,
+   "angle": "深度解读字节此举对国产算力生态的信号意义及成本影响。",
+   "hook_reason": "国产卡替代叙事+大厂动作，情绪冲突强。",
+   "url": "https://s.weibo.com/weibo?q=字节Seed将用国产卡训练更大模型",
    "track": "科技",
    "breaking": true,
-   "event_id": "e:抑郁症病人的大脑到底发生了什么",
-   "batch_window": 22
+   "event_id": "e:字节seed将用国产卡训练更大模型",
+   "batch_window": 23
   }
  ],
  "pushed": [
@@ -24337,7 +24337,8 @@
   "字节说蒸馏是最容易选择但不做",
   "物业费涨价业主该不该交",
   "intellectualdebtaftergenerativeai",
-  "黄金这是咋了"
+  "黄金这是咋了",
+  "抑郁症病人的大脑到底发生了什么"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26464,7 +26465,8 @@
   "e:字节说蒸馏是最容易选择但不做": "字节说蒸馏是最容易选择但不做",
   "e:物业费涨价业主该不该交": "物业费涨价 业主该不该交",
   "e:intellectualdebtaftergenerativeai": "Intellectual Debt After Generative AI",
-  "e:黄金这是咋了": "黄金这是咋了"
+  "e:黄金这是咋了": "黄金这是咋了",
+  "e:抑郁症病人的大脑到底发生了什么": "抑郁症病人的大脑到底发生了什么"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26994,8 +26996,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:抑郁症病人的大脑到底发生了什么"
+  },
+  "字节seed将用国产卡训练更大模型": {
+   "key": "字节seed将用国产卡训练更大模型",
+   "title": "字节Seed将用国产卡训练更大模型",
+   "rating": "A",
+   "score": 46.0,
+   "angle": "深度解读字节此举对国产算力生态的信号意义及成本影响。",
+   "hook_reason": "国产卡替代叙事+大厂动作，情绪冲突强。",
+   "url": "https://s.weibo.com/weibo?q=字节Seed将用国产卡训练更大模型",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:字节seed将用国产卡训练更大模型"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
