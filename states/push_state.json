@@ -22045,19 +22045,6 @@
    "batch_window": 7
   },
   {
-   "key": "黄仁勋又危了",
-   "title": "黄仁勋又危了",
-   "rating": "A",
-   "score": 77.83,
-   "angle": "从'永不倒下的神话'到'危机四伏'，深度解析其背后的供应链与地缘政治变局。",
-   "hook_reason": "黄仁勋地位动摇，科技圈地震级反转",
-   "url": "https://s.weibo.com/weibo?q=黄仁勋又危了",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:黄仁勋又危了",
-   "batch_window": 9
-  },
-  {
    "key": "openaismoothfourdimensionalpoinc87418bb8",
    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
    "rating": "A",
@@ -22121,6 +22108,45 @@
    "breaking": true,
    "event_id": "e:字节seed将用国产卡训练更大模型",
    "batch_window": 23
+  },
+  {
+   "key": "mistralvibethecodingagentforchonkycodebases",
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "rating": "A",
+   "score": 75.85,
+   "angle": "Mistral新武器：为何AI编程代理终于开始啃硬骨头",
+   "hook_reason": "大厂Mistral推AI编程代理，专攻复杂大项目",
+   "url": "https://mistral.ai/products/vibe/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:mistralvibethecodingagentforchonkycodeba",
+   "batch_window": 2
+  },
+  {
+   "key": "12月多地出现31反常高温这一气候信号背后有哪些值得警惕的风险",
+   "title": "12 月多地出现 31℃反常高温，这一气候信号背后有哪些值得警惕的风险？",
+   "rating": "A",
+   "score": 54.18,
+   "angle": "解读反常高温背后的气候异常信号及潜在社会经济风险",
+   "hook_reason": "12月31度反常高温，打破认知，引发生存焦虑",
+   "url": "https://www.zhihu.com/question/2111675083508937299",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:12月多地出现31反常高温这一气候信号背后有哪些值得警惕的风险",
+   "batch_window": 2
+  },
+  {
+   "key": "jointstatementfromanthropicandop4e94d8b0",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "rating": "A",
+   "score": 40.95,
+   "angle": "解析两大巨头联发加密声明背后的技术博弈与安全合规新趋势",
+   "hook_reason": "OpenAI与Anthropic罕见联发加密声明，AI安全格局突变",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openaianthropic",
+   "batch_window": 2
   }
  ],
  "pushed": [
@@ -24324,7 +24350,8 @@
   "胡歌找侯明昊要to签",
   "英国公司slrconsulting正在评估多种选择包括以20亿英镑约合17",
   "华人厨师在纽约地铁被殴打身亡",
-  "如何评价minimaxm4登顶国模sota前端能力比肩opus55算是有力反驳了蒸馏论吗"
+  "如何评价minimaxm4登顶国模sota前端能力比肩opus55算是有力反驳了蒸馏论吗",
+  "黄仁勋又危了"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26464,7 +26491,8 @@
   "e:胡歌找侯明昊要to签": "胡歌找侯明昊要to签",
   "e:英国公司slrconsulting正在评估多种选择包括以20亿英镑约合17": "英国公司SLR Consulting正在评估多种选择，包括以20亿英镑（约合17",
   "e:华人厨师在纽约地铁被殴打身亡": "华人厨师在纽约地铁被殴打身亡",
-  "e:如何评价minimaxm4登顶国模sota前端能力比肩opus55算是有力反驳了": "如何评价minimax M4登顶国模sota，前端能力比肩opus5.5，算是有力反驳了蒸馏论吗？"
+  "e:如何评价minimaxm4登顶国模sota前端能力比肩opus55算是有力反驳了": "如何评价minimax M4登顶国模sota，前端能力比肩opus5.5，算是有力反驳了蒸馏论吗？",
+  "e:黄仁勋又危了": "黄仁勋又危了"
  },
  "a_seen": {
   "特斯拉辅助驾驶在华推送意味什么": {
@@ -26490,8 +26518,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:特朗普首次到访台积电美国工厂"
+  },
+  "mistralvibethecodingagentforchonkycodebases": {
+   "key": "mistralvibethecodingagentforchonkycodebases",
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "rating": "A",
+   "score": 75.85,
+   "angle": "Mistral新武器：为何AI编程代理终于开始啃硬骨头",
+   "hook_reason": "大厂Mistral推AI编程代理，专攻复杂大项目",
+   "url": "https://mistral.ai/products/vibe/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:mistralvibethecodingagentforchonkycodeba"
+  },
+  "12月多地出现31反常高温这一气候信号背后有哪些值得警惕的风险": {
+   "key": "12月多地出现31反常高温这一气候信号背后有哪些值得警惕的风险",
+   "title": "12 月多地出现 31℃反常高温，这一气候信号背后有哪些值得警惕的风险？",
+   "rating": "A",
+   "score": 54.18,
+   "angle": "解读反常高温背后的气候异常信号及潜在社会经济风险",
+   "hook_reason": "12月31度反常高温，打破认知，引发生存焦虑",
+   "url": "https://www.zhihu.com/question/2111675083508937299",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:12月多地出现31反常高温这一气候信号背后有哪些值得警惕的风险"
+  },
+  "jointstatementfromanthropicandop4e94d8b0": {
+   "key": "jointstatementfromanthropicandop4e94d8b0",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "rating": "A",
+   "score": 40.95,
+   "angle": "解析两大巨头联发加密声明背后的技术博弈与安全合规新趋势",
+   "hook_reason": "OpenAI与Anthropic罕见联发加密声明，AI安全格局突变",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openaianthropic"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
