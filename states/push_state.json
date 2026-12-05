@@ -22097,19 +22097,6 @@
    "batch_window": 9
   },
   {
-   "key": "特斯拉fsd多版本实测体验",
-   "title": "特斯拉FSD多版本实测体验",
-   "rating": "A",
-   "score": 93.0,
-   "angle": "对比不同版本FSD的“人机共驾”表现，解析特斯拉技术下放对国内智驾行业的降维打击。",
-   "hook_reason": "FSD落地争议大，多版本实测打破信息差，直击车主与投资者痛点。",
-   "url": "https://search.bilibili.com/all?keyword=特斯拉FSD多版本实测体验",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:特斯拉fsd多版本实测体验",
-   "batch_window": 10
-  },
-  {
    "key": "沈海高速一隧道发生事故致22死",
    "title": "沈海高速一隧道发生事故致22死",
    "rating": "A",
@@ -22134,6 +22121,32 @@
    "breaking": true,
    "event_id": "e:openaismoothfourdimensionalpoincaréconje",
    "batch_window": 10
+  },
+  {
+   "key": "华人厨师遭美未成年围殴身亡",
+   "title": "华人厨师遭美未成年围殴身亡",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "从案件切入剖析美国底层治安崩坏与移民困境，引发对海外华人安全及社会阶层的深度反思",
+   "hook_reason": "境外治安失控，华人生命受胁，引发强烈生存焦虑与愤怒",
+   "url": "https://s.weibo.com/weibo?q=华人厨师遭美未成年围殴身亡",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:华人厨师纽约地铁被殴打已宣告身亡",
+   "batch_window": 11
+  },
+  {
+   "key": "黄仁勋没说话却好像是说了所有",
+   "title": "黄仁勋没说话却好像是说了所有",
+   "rating": "A",
+   "score": 43.7,
+   "angle": "解读黄仁勋近期动态中的沉默信号，分析其对AI算力市场及投资者预期的隐性影响",
+   "hook_reason": "黄仁勋沉默背后的行业风向标，揭秘未说出口的潜台词。",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋没说话却好像是说了所有",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋没说话却好像是说了所有",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -24312,7 +24325,8 @@
   "iquitbigtechtobuildwithaiboththe5e81ab31",
   "小林制药毒保健品已致数百人死亡",
   "婚姻里的钱该谁说了算",
-  "特斯拉fsd测试首撞"
+  "特斯拉fsd测试首撞",
+  "特斯拉fsd多版本实测体验"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26427,7 +26441,8 @@
   "e:iquitbigtechtobuildwithaiboththedoomersa": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
   "e:小林制药毒保健品已致数百人死亡": "小林制药毒保健品已致数百人死亡",
   "e:婚姻里的钱该谁说了算": "婚姻里的钱该谁说了算",
-  "e:特斯拉fsd测试首撞": "特斯拉FSD测试首撞"
+  "e:特斯拉fsd测试首撞": "特斯拉FSD测试首撞",
+  "e:特斯拉fsd多版本实测体验": "特斯拉FSD多版本实测体验"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26717,8 +26732,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:openaismoothfourdimensionalpoincaréconje"
+  },
+  "openaimathpapersexoticfoursphereed4eff61": {
+   "key": "openaimathpapersexoticfoursphereed4eff61",
+   "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+   "rating": "A",
+   "score": 77.5,
+   "angle": "AI已超越人类数学家，硅谷“数学霸主”诞生",
+   "hook_reason": "OpenAI推翻几何百年猜想，AI科研突破临界点",
+   "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openaismoothfourdimensionalpoincaréconje"
+  },
+  "华人厨师遭美未成年围殴身亡": {
+   "key": "华人厨师遭美未成年围殴身亡",
+   "title": "华人厨师遭美未成年围殴身亡",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "从案件切入剖析美国底层治安崩坏与移民困境，引发对海外华人安全及社会阶层的深度反思",
+   "hook_reason": "境外治安失控，华人生命受胁，引发强烈生存焦虑与愤怒",
+   "url": "https://s.weibo.com/weibo?q=华人厨师遭美未成年围殴身亡",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:华人厨师纽约地铁被殴打已宣告身亡"
+  },
+  "黄仁勋没说话却好像是说了所有": {
+   "key": "黄仁勋没说话却好像是说了所有",
+   "title": "黄仁勋没说话却好像是说了所有",
+   "rating": "A",
+   "score": 43.7,
+   "angle": "解读黄仁勋近期动态中的沉默信号，分析其对AI算力市场及投资者预期的隐性影响",
+   "hook_reason": "黄仁勋沉默背后的行业风向标，揭秘未说出口的潜台词。",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋没说话却好像是说了所有",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋没说话却好像是说了所有"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
