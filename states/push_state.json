@@ -21915,19 +21915,6 @@
    "batch_window": 20
   },
   {
-   "key": "小林制药毒保健品已致数百人死亡",
-   "title": "小林制药毒保健品已致数百人死亡",
-   "rating": "A",
-   "score": 81.0,
-   "angle": "深度复盘小林制药黑幕：跨国监管为何失效，中国消费者如何避雷？",
-   "hook_reason": "日本知名品牌致数百人死亡，食品安全与巨头丑闻双重震撼",
-   "url": "https://s.weibo.com/weibo?q=小林制药毒保健品已致数百人死亡",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:小林制药毒保健品已致数百人死亡",
-   "batch_window": 21
-  },
-  {
    "key": "黄仁勋听证会压力大",
    "title": "黄仁勋听证会压力大",
    "rating": "A",
@@ -22095,6 +22082,19 @@
    "breaking": true,
    "event_id": "e:比特币跌破44000美元日内跌1685",
    "batch_window": 7
+  },
+  {
+   "key": "婚姻里的钱该谁说了算",
+   "title": "婚姻里的钱该谁说了算",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "从'隐形经济账’角度，剖析婚姻中金钱博弈背后的信任危机与控制欲。",
+   "hook_reason": "触及家庭财务权力分配的普遍焦虑，易引发强烈情绪共鸣与站队。",
+   "url": "https://s.weibo.com/weibo?q=婚姻里的钱该谁说了算",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:婚姻里的钱该谁说了算",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -24270,7 +24270,8 @@
   "高铁上买2元水要靠脸皮厚",
   "非农美联储",
   "马斯克拟400亿美元采购光刻机",
-  "iquitbigtechtobuildwithaiboththe5e81ab31"
+  "iquitbigtechtobuildwithaiboththe5e81ab31",
+  "小林制药毒保健品已致数百人死亡"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26382,7 +26383,8 @@
   "e:高铁上买2元水要靠脸皮厚": "高铁上买2元水要靠脸皮厚",
   "e:非农美联储": "非农 美联储",
   "e:马斯克拟400亿美元采购光刻机": "马斯克拟400亿美元采购光刻机",
-  "e:iquitbigtechtobuildwithaiboththedoomersa": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong"
+  "e:iquitbigtechtobuildwithaiboththedoomersa": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+  "e:小林制药毒保健品已致数百人死亡": "小林制药毒保健品已致数百人死亡"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26588,8 +26590,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:比特币跌破44000美元日内跌1685"
+  },
+  "婚姻里的钱该谁说了算": {
+   "key": "婚姻里的钱该谁说了算",
+   "title": "婚姻里的钱该谁说了算",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "从'隐形经济账’角度，剖析婚姻中金钱博弈背后的信任危机与控制欲。",
+   "hook_reason": "触及家庭财务权力分配的普遍焦虑，易引发强烈情绪共鸣与站队。",
+   "url": "https://s.weibo.com/weibo?q=婚姻里的钱该谁说了算",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:婚姻里的钱该谁说了算"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
