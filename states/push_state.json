@@ -22147,19 +22147,6 @@
    "breaking": true,
    "event_id": "e:华人厨师在纽约地铁被殴打身亡",
    "batch_window": 15
-  },
-  {
-   "key": "物业费涨价业主该不该交",
-   "title": "物业费涨价 业主该不该交",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "从法律界定与博弈心理切入，拆解涨价合理性及维权路径",
-   "hook_reason": "关乎钱袋子的民生痛点，易引发情绪共鸣",
-   "url": "https://www.baidu.com/s?wd=%E7%89%A9%E4%B8%9A%E8%B4%B9%E6%B6%A8%E4%BB%B7+%E4%B8%9A%E4%B8%BB%E8%AF%A5%E4%B8%8D%E8%AF%A5%E4%BA%A4&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:物业费涨价业主该不该交",
-   "batch_window": 19
   }
  ],
  "pushed": [
@@ -24347,7 +24334,8 @@
   "华人厨师遭美未成年围殴身亡",
   "如何看待特朗普称中国在过去4年里建成了11座核电站而美国在40年里才建成了一座",
   "nsanistandpostquantumcryptography",
-  "字节说蒸馏是最容易选择但不做"
+  "字节说蒸馏是最容易选择但不做",
+  "物业费涨价业主该不该交"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26471,7 +26459,8 @@
   "e:华人厨师纽约地铁被殴打已宣告身亡": "华人厨师遭美未成年围殴身亡",
   "e:如何看待特朗普称中国在过去4年里建成了11座核电站而美国在40年里才建成了一座": "如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？",
   "e:nsanistandpostquantumcryptography": "NSA, NIST, and post-quantum cryptography",
-  "e:字节说蒸馏是最容易选择但不做": "字节说蒸馏是最容易选择但不做"
+  "e:字节说蒸馏是最容易选择但不做": "字节说蒸馏是最容易选择但不做",
+  "e:物业费涨价业主该不该交": "物业费涨价 业主该不该交"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26965,8 +26954,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:物业费涨价业主该不该交"
+  },
+  "特斯拉fsd中国推送实测": {
+   "key": "特斯拉fsd中国推送实测",
+   "title": "特斯拉FSD中国推送实测",
+   "rating": "A",
+   "score": 65.47,
+   "angle": "实测数据揭秘：FSD在中国的真实表现与监管博弈",
+   "hook_reason": "特斯拉自动驾驶在中国落地，关乎车主安全与行业格局，冲突感极强。",
+   "url": "https://s.weibo.com/weibo?q=特斯拉FSD中国推送实测",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特斯拉在美推出fsdv15"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
