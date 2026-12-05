@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-05",
  "a_pending": [
   {
@@ -21863,19 +21863,6 @@
    "batch_window": 16
   },
   {
-   "key": "intellectualdebtaftergenerativeai",
-   "title": "Intellectual Debt After Generative AI",
-   "rating": "A",
-   "score": 79.5,
-   "angle": "批判AI导致的'思维外包'与知识通胀，呼吁重建深层认知能力",
-   "hook_reason": "AI正在吞噬人类认知，你欠下的一笔无法偿还的'智力债务'",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:intellectualdebtaftergenerativeai",
-   "batch_window": 17
-  },
-  {
    "key": "a股调整原因只有5个字",
    "title": "A股调整原因只有5个字",
    "rating": "A",
@@ -22147,6 +22134,19 @@
    "breaking": true,
    "event_id": "e:华人厨师在纽约地铁被殴打身亡",
    "batch_window": 15
+  },
+  {
+   "key": "小区禁止外卖上楼机器人送1次099元",
+   "title": "小区禁止外卖上楼 机器人送1次0.99元",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "0.99元是‘懒费’还是‘智商税’？解析物业新盈利模式",
+   "hook_reason": "0.99元买断上楼权，物业与居民矛盾升级",
+   "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E5%8C%BA%E7%A6%81%E6%AD%A2%E5%A4%96%E5%8D%96%E4%B8%8A%E6%A5%BC+%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%811%E6%AC%A10.99%E5%85%83&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:小区禁止外卖上楼机器人送1次099元",
+   "batch_window": 21
   }
  ],
  "pushed": [
@@ -24335,7 +24335,8 @@
   "如何看待特朗普称中国在过去4年里建成了11座核电站而美国在40年里才建成了一座",
   "nsanistandpostquantumcryptography",
   "字节说蒸馏是最容易选择但不做",
-  "物业费涨价业主该不该交"
+  "物业费涨价业主该不该交",
+  "intellectualdebtaftergenerativeai"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26460,7 +26461,8 @@
   "e:如何看待特朗普称中国在过去4年里建成了11座核电站而美国在40年里才建成了一座": "如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？",
   "e:nsanistandpostquantumcryptography": "NSA, NIST, and post-quantum cryptography",
   "e:字节说蒸馏是最容易选择但不做": "字节说蒸馏是最容易选择但不做",
-  "e:物业费涨价业主该不该交": "物业费涨价 业主该不该交"
+  "e:物业费涨价业主该不该交": "物业费涨价 业主该不该交",
+  "e:intellectualdebtaftergenerativeai": "Intellectual Debt After Generative AI"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26966,8 +26968,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:特斯拉在美推出fsdv15"
+  },
+  "小区禁止外卖上楼机器人送1次099元": {
+   "key": "小区禁止外卖上楼机器人送1次099元",
+   "title": "小区禁止外卖上楼 机器人送1次0.99元",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "0.99元是‘懒费’还是‘智商税’？解析物业新盈利模式",
+   "hook_reason": "0.99元买断上楼权，物业与居民矛盾升级",
+   "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E5%8C%BA%E7%A6%81%E6%AD%A2%E5%A4%96%E5%8D%96%E4%B8%8A%E6%A5%BC+%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%811%E6%AC%A10.99%E5%85%83&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:小区禁止外卖上楼机器人送1次099元"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
