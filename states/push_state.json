@@ -21850,19 +21850,6 @@
    "batch_window": 15
   },
   {
-   "key": "黄金这是咋了",
-   "title": "黄金这是咋了",
-   "rating": "A",
-   "score": 79.15,
-   "angle": "揭秘黄金异动背后的央行与避险逻辑，给散户定心丸",
-   "hook_reason": "金价异动引全民焦虑，散户持仓恐慌，想知道咋回事",
-   "url": "https://s.weibo.com/weibo?q=黄金这是咋了",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:黄金这是咋了",
-   "batch_window": 16
-  },
-  {
    "key": "a股调整原因只有5个字",
    "title": "A股调整原因只有5个字",
    "rating": "A",
@@ -22147,6 +22134,19 @@
    "breaking": true,
    "event_id": "e:小区禁止外卖上楼机器人送1次099元",
    "batch_window": 21
+  },
+  {
+   "key": "抑郁症病人的大脑到底发生了什么",
+   "title": "抑郁症病人的大脑到底发生了什么",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "神经科学视角解读抑郁症生理机制，打破误解",
+   "hook_reason": "揭秘大脑异常机制，缓解病耻感与自我怀疑",
+   "url": "https://s.weibo.com/weibo?q=抑郁症病人的大脑到底发生了什么",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:抑郁症病人的大脑到底发生了什么",
+   "batch_window": 22
   }
  ],
  "pushed": [
@@ -24336,7 +24336,8 @@
   "nsanistandpostquantumcryptography",
   "字节说蒸馏是最容易选择但不做",
   "物业费涨价业主该不该交",
-  "intellectualdebtaftergenerativeai"
+  "intellectualdebtaftergenerativeai",
+  "黄金这是咋了"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26462,7 +26463,8 @@
   "e:nsanistandpostquantumcryptography": "NSA, NIST, and post-quantum cryptography",
   "e:字节说蒸馏是最容易选择但不做": "字节说蒸馏是最容易选择但不做",
   "e:物业费涨价业主该不该交": "物业费涨价 业主该不该交",
-  "e:intellectualdebtaftergenerativeai": "Intellectual Debt After Generative AI"
+  "e:intellectualdebtaftergenerativeai": "Intellectual Debt After Generative AI",
+  "e:黄金这是咋了": "黄金这是咋了"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26980,8 +26982,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:小区禁止外卖上楼机器人送1次099元"
+  },
+  "抑郁症病人的大脑到底发生了什么": {
+   "key": "抑郁症病人的大脑到底发生了什么",
+   "title": "抑郁症病人的大脑到底发生了什么",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "神经科学视角解读抑郁症生理机制，打破误解",
+   "hook_reason": "揭秘大脑异常机制，缓解病耻感与自我怀疑",
+   "url": "https://s.weibo.com/weibo?q=抑郁症病人的大脑到底发生了什么",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:抑郁症病人的大脑到底发生了什么"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 21
+ "a_pushed_window": 22
 }
