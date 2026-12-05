@@ -22149,17 +22149,17 @@
    "batch_window": 15
   },
   {
-   "key": "nsanistandpostquantumcryptography",
-   "title": "NSA, NIST, and post-quantum cryptography",
+   "key": "字节说蒸馏是最容易选择但不做",
+   "title": "字节说蒸馏是最容易选择但不做",
    "rating": "A",
-   "score": 81.0,
-   "angle": "解读NSA/NIST新规，揭秘'先存后译'攻击，分析科技巨头应对",
-   "hook_reason": "后量子加密落地倒计时，黑客或窃取今日数据未来解码",
-   "url": "https://blog.cr.yp.to/20220805-nsa.html",
+   "score": 89.9,
+   "angle": "深度解读字节为何拒绝最容易的蒸馏捷径，揭秘其AI长期主义战略",
+   "hook_reason": "字节高层罕见表态AI蒸馏，反直觉决策引发热议",
+   "url": "https://s.weibo.com/weibo?q=字节说蒸馏是最容易选择但不做",
    "track": "科技",
    "breaking": true,
-   "event_id": "e:nsanistandpostquantumcryptography",
-   "batch_window": 17
+   "event_id": "e:字节说蒸馏是最容易选择但不做",
+   "batch_window": 18
   }
  ],
  "pushed": [
@@ -24345,7 +24345,8 @@
   "12岁少年踩断华人厨师气管",
   "沈海高速一隧道内发生交通事故已致26人死亡具体情况如何隧道内发生事故该如何逃生",
   "华人厨师遭美未成年围殴身亡",
-  "如何看待特朗普称中国在过去4年里建成了11座核电站而美国在40年里才建成了一座"
+  "如何看待特朗普称中国在过去4年里建成了11座核电站而美国在40年里才建成了一座",
+  "nsanistandpostquantumcryptography"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26467,7 +26468,8 @@
   "e:12岁少年踩断华人厨师气管": "12岁少年踩断华人厨师气管",
   "e:沈海高速一隧道内发生交通事故已致26人死亡具体情况如何隧道内发生事故该如何逃生": "沈海高速一隧道内发生交通事故，已致 26 人死亡，具体情况如何？隧道内发生事故该如何逃生？",
   "e:华人厨师纽约地铁被殴打已宣告身亡": "华人厨师遭美未成年围殴身亡",
-  "e:如何看待特朗普称中国在过去4年里建成了11座核电站而美国在40年里才建成了一座": "如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？"
+  "e:如何看待特朗普称中国在过去4年里建成了11座核电站而美国在40年里才建成了一座": "如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？",
+  "e:nsanistandpostquantumcryptography": "NSA, NIST, and post-quantum cryptography"
  },
  "a_seen": {
   "美议员威胁黄仁勋这只是开始": {
@@ -26937,8 +26939,20 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:华人厨师纽约地铁被殴打已宣告身亡"
+  },
+  "字节说蒸馏是最容易选择但不做": {
+   "key": "字节说蒸馏是最容易选择但不做",
+   "title": "字节说蒸馏是最容易选择但不做",
+   "rating": "A",
+   "score": 89.9,
+   "angle": "深度解读字节为何拒绝最容易的蒸馏捷径，揭秘其AI长期主义战略",
+   "hook_reason": "字节高层罕见表态AI蒸馏，反直觉决策引发热议",
+   "url": "https://s.weibo.com/weibo?q=字节说蒸馏是最容易选择但不做",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:字节说蒸馏是最容易选择但不做"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 17
+ "a_pushed_window": 18
 }
