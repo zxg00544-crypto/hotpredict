@@ -22201,19 +22201,6 @@
    "batch_window": 16
   },
   {
-   "key": "女孩退婚未退20万彩礼反诉男方强奸",
-   "title": "女孩退婚未退20万彩礼反诉男方强奸",
-   "rating": "A",
-   "score": 79.9,
-   "angle": "解析“退婚不退彩礼反诉强奸”背后的司法逻辑与婚姻契约风险。",
-   "hook_reason": "彩礼反诉强奸，情感与法律双重冲突极强，引发围观与争议。",
-   "url": "https://s.weibo.com/weibo?q=女孩退婚未退20万彩礼反诉男方强奸",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:女孩退婚未退20万彩礼反诉男方强奸",
-   "batch_window": 18
-  },
-  {
    "key": "高铁一等座女子脱鞋翘餐桌板",
    "title": "高铁一等座女子脱鞋翘餐桌板",
    "rating": "A",
@@ -22264,6 +22251,19 @@
    "breaking": true,
    "event_id": "e:tencentsolves65unsolvedmathproblemswitho",
    "batch_window": 2
+  },
+  {
+   "key": "国产旗舰总和不及iphone18",
+   "title": "国产旗舰总和不及iPhone18",
+   "rating": "A",
+   "score": 47.05,
+   "angle": "拆解iPhone18定价策略，剖析国产高端机困境与苹果护城河，探讨是否‘虚假繁荣’。",
+   "hook_reason": "国产总和不及iPhone18，反差惨烈，民族情绪与行业焦虑拉满。",
+   "url": "https://s.weibo.com/weibo?q=国产旗舰总和不及iPhone18",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:国产旗舰总和不及iphone18",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -24503,7 +24503,8 @@
   "海力士明年将暂停生产24gb内存",
   "localmodelsaregoodenoughnow",
   "美航逼华人女子从头等舱降舱给白人让座事后仅额外补偿300美元旅行抵用金这合理吗当事人该如何维权",
-  "美联储将公布利率决议"
+  "美联储将公布利率决议",
+  "女孩退婚未退20万彩礼反诉男方强奸"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26679,7 +26680,8 @@
   "e:海力士明年将暂停生产24gb内存": "海力士明年将暂停生产24GB内存",
   "e:localmodelsaregoodenoughnow": "Local models are good enough now",
   "e:美航逼华人女子从头等舱降舱给白人让座事后仅额外补偿300美元旅行抵用金这合理吗当": "美航逼华人女子从头等舱降舱给白人让座，事后仅额外补偿300美元旅行抵用金，这合理吗？当事人该如何维权？",
-  "e:美联储将公布利率决议": "美联储将公布利率决议"
+  "e:美联储将公布利率决议": "美联储将公布利率决议",
+  "e:女孩退婚未退20万彩礼反诉男方强奸": "女孩退婚未退20万彩礼反诉男方强奸"
  },
  "a_seen": {
   "英伟达ai服务器暂停出货": {
@@ -26705,8 +26707,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:tencentsolves65unsolvedmathproblemswitho"
+  },
+  "国产旗舰总和不及iphone18": {
+   "key": "国产旗舰总和不及iphone18",
+   "title": "国产旗舰总和不及iPhone18",
+   "rating": "A",
+   "score": 47.05,
+   "angle": "拆解iPhone18定价策略，剖析国产高端机困境与苹果护城河，探讨是否‘虚假繁荣’。",
+   "hook_reason": "国产总和不及iPhone18，反差惨烈，民族情绪与行业焦虑拉满。",
+   "url": "https://s.weibo.com/weibo?q=国产旗舰总和不及iPhone18",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:国产旗舰总和不及iphone18"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
