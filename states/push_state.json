@@ -22149,19 +22149,6 @@
    "batch_window": 8
   },
   {
-   "key": "国产9000公斤级涡扇发动机亮相航展",
-   "title": "国产9000公斤级涡扇发动机亮相航展",
-   "rating": "A",
-   "score": 96.91,
-   "angle": "从‘心脏病’到‘中国心’：解析9000公斤级涡扇对航空工业的颠覆性意义",
-   "hook_reason": "国产发动机破局，打破垄断，民族自豪与硬科技突破",
-   "url": "https://www.toutiao.com/trending/7715621950538252838/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:国产9000公斤级涡扇发动机亮相航展",
-   "batch_window": 9
-  },
-  {
    "key": "近期多位成功学大师集体坍塌",
    "title": "近期多位成功学大师集体坍塌",
    "rating": "A",
@@ -22199,6 +22186,45 @@
    "breaking": true,
    "event_id": "e:特朗普顺走台积电金铲",
    "batch_window": 9
+  },
+  {
+   "key": "anthropic和openai罕见联合声明",
+   "title": "Anthropic和OpenAI罕见联合声明",
+   "rating": "A",
+   "score": 79.35,
+   "angle": "解读声明背后的停战协议与合规压力，分析对算力与人才争夺的实质影响",
+   "hook_reason": "死对头联手？AI行业格局突变",
+   "url": "https://s.weibo.com/weibo?q=Anthropic和OpenAI罕见联合声明",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic和openai罕见联合声明",
+   "batch_window": 10
+  },
+  {
+   "key": "马航mh370今日重启搜寻",
+   "title": "马航MH370今日重启搜寻",
+   "rating": "A",
+   "score": 98.5,
+   "angle": "深度复盘：为何此时重启？背后科技与地缘政治博弈",
+   "hook_reason": "失联8年飞机终于找，全球瞩目，情绪拉满",
+   "url": "https://s.weibo.com/weibo?q=马航MH370今日重启搜寻",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:马航mh370今日重启搜寻",
+   "batch_window": 10
+  },
+  {
+   "key": "北京菜价都进入几毛时代了",
+   "title": "北京菜价都进入几毛时代了",
+   "rating": "A",
+   "score": 75.19,
+   "angle": "从几毛钱的白菜切入，复盘北京消费降级现状与底层经济逻辑",
+   "hook_reason": "北京物价新低，引发对经济周期与民生消费的真实共鸣",
+   "url": "https://s.weibo.com/weibo?q=北京菜价都进入几毛时代了",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:北京菜价都进入几毛时代了",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -24410,7 +24436,8 @@
   "主播糟蹋千斤苹果仅赔6000元",
   "普京称首艘油轮将向美国运4万吨柴油",
   "隧道火灾浓烟逃生警示",
-  "央视网评遇事就举报"
+  "央视网评遇事就举报",
+  "国产9000公斤级涡扇发动机亮相航展"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26558,7 +26585,8 @@
   "e:主播糟蹋千斤苹果仅赔6000元": "主播糟蹋千斤苹果仅赔6000元",
   "e:普京称首艘油轮将向美国运4万吨柴油": "普京称首艘油轮将向美国运4万吨柴油",
   "e:隧道火灾浓烟逃生警示": "隧道火灾浓烟逃生警示",
-  "e:央视网评遇事就举报": "央视网评“遇事就举报”"
+  "e:央视网评遇事就举报": "央视网评“遇事就举报”",
+  "e:国产9000公斤级涡扇发动机亮相航展": "国产9000公斤级涡扇发动机亮相航展"
  },
  "a_seen": {
   "特斯拉辅助驾驶在华推送意味什么": {
@@ -26764,8 +26792,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:特朗普顺走台积电金铲"
+  },
+  "anthropic和openai罕见联合声明": {
+   "key": "anthropic和openai罕见联合声明",
+   "title": "Anthropic和OpenAI罕见联合声明",
+   "rating": "A",
+   "score": 79.35,
+   "angle": "解读声明背后的停战协议与合规压力，分析对算力与人才争夺的实质影响",
+   "hook_reason": "死对头联手？AI行业格局突变",
+   "url": "https://s.weibo.com/weibo?q=Anthropic和OpenAI罕见联合声明",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic和openai罕见联合声明"
+  },
+  "马航mh370今日重启搜寻": {
+   "key": "马航mh370今日重启搜寻",
+   "title": "马航MH370今日重启搜寻",
+   "rating": "A",
+   "score": 98.5,
+   "angle": "深度复盘：为何此时重启？背后科技与地缘政治博弈",
+   "hook_reason": "失联8年飞机终于找，全球瞩目，情绪拉满",
+   "url": "https://s.weibo.com/weibo?q=马航MH370今日重启搜寻",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:马航mh370今日重启搜寻"
+  },
+  "北京菜价都进入几毛时代了": {
+   "key": "北京菜价都进入几毛时代了",
+   "title": "北京菜价都进入几毛时代了",
+   "rating": "A",
+   "score": 75.19,
+   "angle": "从几毛钱的白菜切入，复盘北京消费降级现状与底层经济逻辑",
+   "hook_reason": "北京物价新低，引发对经济周期与民生消费的真实共鸣",
+   "url": "https://s.weibo.com/weibo?q=北京菜价都进入几毛时代了",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:北京菜价都进入几毛时代了"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
