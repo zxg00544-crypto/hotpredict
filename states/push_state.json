@@ -22266,17 +22266,17 @@
    "batch_window": 21
   },
   {
-   "key": "localmodelsaregoodenoughnow",
-   "title": "Local models are good enough now",
+   "key": "英伟达ai服务器暂停出货",
+   "title": "英伟达AI服务器暂停出货",
    "rating": "A",
-   "score": 84.0,
-   "angle": "从开发者视角解析本地模型现状，探讨去中心化AI趋势及对普通人的影响",
-   "hook_reason": "颠覆认知：本地模型已够用，无需依赖云端？",
-   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "score": 42.21,
+   "angle": "紧急复盘：英伟达暂停出货背后的供应链真相与国产替代机会",
+   "hook_reason": "算力龙头突发停产，AI算力供应链面临重大变数",
+   "url": "https://search.bilibili.com/all?keyword=英伟达AI服务器暂停出货",
    "track": "科技",
    "breaking": true,
-   "event_id": "e:localmodelsaregoodenoughnow",
-   "batch_window": 23
+   "event_id": "e:英伟达ai服务器暂停出货",
+   "batch_window": 1
   }
  ],
  "pushed": [
@@ -24513,7 +24513,8 @@
   "读懂中国经济发展中的政策耐心",
   "黄仁勋之后马斯克或被国会质询",
   "孙颖莎说男孩帮助了女孩训练",
-  "海力士明年将暂停生产24gb内存"
+  "海力士明年将暂停生产24gb内存",
+  "localmodelsaregoodenoughnow"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26686,9 +26687,23 @@
   "e:读懂中国经济发展中的政策耐心": "读懂中国经济发展中的“政策耐心”",
   "e:黄仁勋之后马斯克或被国会质询": "黄仁勋之后马斯克或被国会质询",
   "e:孙颖莎说男孩帮助了女孩训练": "孙颖莎说男孩帮助了女孩训练",
-  "e:海力士明年将暂停生产24gb内存": "海力士明年将暂停生产24GB内存"
+  "e:海力士明年将暂停生产24gb内存": "海力士明年将暂停生产24GB内存",
+  "e:localmodelsaregoodenoughnow": "Local models are good enough now"
  },
- "a_seen": {},
+ "a_seen": {
+  "英伟达ai服务器暂停出货": {
+   "key": "英伟达ai服务器暂停出货",
+   "title": "英伟达AI服务器暂停出货",
+   "rating": "A",
+   "score": 42.21,
+   "angle": "紧急复盘：英伟达暂停出货背后的供应链真相与国产替代机会",
+   "hook_reason": "算力龙头突发停产，AI算力供应链面临重大变数",
+   "url": "https://search.bilibili.com/all?keyword=英伟达AI服务器暂停出货",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达ai服务器暂停出货"
+  }
+ },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
