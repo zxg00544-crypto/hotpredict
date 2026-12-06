@@ -22251,6 +22251,32 @@
    "breaking": true,
    "event_id": "e:国产旗舰总和不及iphone18",
    "batch_window": 4
+  },
+  {
+   "key": "lutnickmeddledinnvidiaprobessomu82b3b7ad",
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "rating": "A",
+   "score": 75.75,
+   "angle": "Lutnick越界调查引发FBI介入，解读华尔街与白宫权力边界及市场信心冲击。",
+   "hook_reason": "财长干预调查致副手报警，政商关系大爆雷",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:lutnickmeddledinnvidiaprobessomuchthathi",
+   "batch_window": 5
+  },
+  {
+   "key": "你转发的现场可能是ai造的",
+   "title": "你转发的现场可能是AI造的",
+   "rating": "A",
+   "score": 45.15,
+   "angle": "解析AI换脸技术现状，提供鉴别工具与应对策略",
+   "hook_reason": "揭露所见即所得幻觉，直击AI造假痛点",
+   "url": "https://s.weibo.com/weibo?q=你转发的现场可能是AI造的",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:你转发的现场可能是ai造的",
+   "batch_window": 5
   }
  ],
  "pushed": [
@@ -26708,6 +26734,30 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:国产旗舰总和不及iphone18"
+  },
+  "lutnickmeddledinnvidiaprobessomu82b3b7ad": {
+   "key": "lutnickmeddledinnvidiaprobessomu82b3b7ad",
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "rating": "A",
+   "score": 75.75,
+   "angle": "Lutnick越界调查引发FBI介入，解读华尔街与白宫权力边界及市场信心冲击。",
+   "hook_reason": "财长干预调查致副手报警，政商关系大爆雷",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:lutnickmeddledinnvidiaprobessomuchthathi"
+  },
+  "你转发的现场可能是ai造的": {
+   "key": "你转发的现场可能是ai造的",
+   "title": "你转发的现场可能是AI造的",
+   "rating": "A",
+   "score": 45.15,
+   "angle": "解析AI换脸技术现状，提供鉴别工具与应对策略",
+   "hook_reason": "揭露所见即所得幻觉，直击AI造假痛点",
+   "url": "https://s.weibo.com/weibo?q=你转发的现场可能是AI造的",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:你转发的现场可能是ai造的"
   }
  },
  "breaking_count": 10,
