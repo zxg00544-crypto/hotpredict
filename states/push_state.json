@@ -22149,19 +22149,6 @@
    "batch_window": 8
   },
   {
-   "key": "anthropic和openai罕见联合声明",
-   "title": "Anthropic和OpenAI罕见联合声明",
-   "rating": "A",
-   "score": 79.35,
-   "angle": "解读声明背后的停战协议与合规压力，分析对算力与人才争夺的实质影响",
-   "hook_reason": "死对头联手？AI行业格局突变",
-   "url": "https://s.weibo.com/weibo?q=Anthropic和OpenAI罕见联合声明",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:anthropic和openai罕见联合声明",
-   "batch_window": 10
-  },
-  {
    "key": "北京菜价都进入几毛时代了",
    "title": "北京菜价都进入几毛时代了",
    "rating": "A",
@@ -24504,7 +24491,8 @@
   "localmodelsaregoodenoughnow",
   "美航逼华人女子从头等舱降舱给白人让座事后仅额外补偿300美元旅行抵用金这合理吗当事人该如何维权",
   "美联储将公布利率决议",
-  "女孩退婚未退20万彩礼反诉男方强奸"
+  "女孩退婚未退20万彩礼反诉男方强奸",
+  "anthropic和openai罕见联合声明"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26681,7 +26669,8 @@
   "e:localmodelsaregoodenoughnow": "Local models are good enough now",
   "e:美航逼华人女子从头等舱降舱给白人让座事后仅额外补偿300美元旅行抵用金这合理吗当": "美航逼华人女子从头等舱降舱给白人让座，事后仅额外补偿300美元旅行抵用金，这合理吗？当事人该如何维权？",
   "e:美联储将公布利率决议": "美联储将公布利率决议",
-  "e:女孩退婚未退20万彩礼反诉男方强奸": "女孩退婚未退20万彩礼反诉男方强奸"
+  "e:女孩退婚未退20万彩礼反诉男方强奸": "女孩退婚未退20万彩礼反诉男方强奸",
+  "e:anthropic和openai罕见联合声明": "Anthropic和OpenAI罕见联合声明"
  },
  "a_seen": {
   "英伟达ai服务器暂停出货": {
@@ -26722,5 +26711,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
