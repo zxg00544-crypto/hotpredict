@@ -22188,19 +22188,6 @@
    "batch_window": 16
   },
   {
-   "key": "高铁一等座女子脱鞋翘餐桌板",
-   "title": "高铁一等座女子脱鞋翘餐桌板",
-   "rating": "A",
-   "score": 78.1,
-   "angle": "从社会公德与公共空间礼仪角度，探讨“素质”背后的阶层与教育差异",
-   "hook_reason": "公共场所失德行为引发道德审判，情绪共鸣强",
-   "url": "https://s.weibo.com/weibo?q=高铁一等座女子脱鞋翘餐桌板",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:高铁一等座女子脱鞋翘餐桌板",
-   "batch_window": 21
-  },
-  {
    "key": "美国商务部长卢特尼克美国总统特朗普上任时我们在美国使用的芯片中有不到2是",
    "title": "美国商务部长卢特尼克：美国总统特朗普上任时，我们在美国使用的芯片中，有不到2%是",
    "rating": "A",
@@ -24518,7 +24505,8 @@
   "美航逼华人女子从头等舱降舱给白人让座事后仅额外补偿300美元旅行抵用金这合理吗当事人该如何维权",
   "美联储将公布利率决议",
   "女孩退婚未退20万彩礼反诉男方强奸",
-  "anthropic和openai罕见联合声明"
+  "anthropic和openai罕见联合声明",
+  "高铁一等座女子脱鞋翘餐桌板"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26696,7 +26684,8 @@
   "e:美航逼华人女子从头等舱降舱给白人让座事后仅额外补偿300美元旅行抵用金这合理吗当": "美航逼华人女子从头等舱降舱给白人让座，事后仅额外补偿300美元旅行抵用金，这合理吗？当事人该如何维权？",
   "e:美联储将公布利率决议": "美联储将公布利率决议",
   "e:女孩退婚未退20万彩礼反诉男方强奸": "女孩退婚未退20万彩礼反诉男方强奸",
-  "e:anthropic和openai罕见联合声明": "Anthropic和OpenAI罕见联合声明"
+  "e:anthropic和openai罕见联合声明": "Anthropic和OpenAI罕见联合声明",
+  "e:高铁一等座女子脱鞋翘餐桌板": "高铁一等座女子脱鞋翘餐桌板"
  },
  "a_seen": {
   "英伟达ai服务器暂停出货": {
@@ -26739,9 +26728,9 @@
    "key": "lutnickmeddledinnvidiaprobessomu82b3b7ad",
    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
    "rating": "A",
-   "score": 75.75,
-   "angle": "Lutnick越界调查引发FBI介入，解读华尔街与白宫权力边界及市场信心冲击。",
-   "hook_reason": "财长干预调查致副手报警，政商关系大爆雷",
+   "score": 76.5,
+   "angle": "Lutnick过度干预Nvidia调查引发FBI介入，揭示华尔街与美国政府监管边界的危险博弈",
+   "hook_reason": "美商务部长被曝介入Nvidia调查，副手紧急求助FBI",
    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
    "track": "财经",
    "breaking": true,
@@ -26761,5 +26750,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
