@@ -22225,6 +22225,19 @@
    "breaking": true,
    "event_id": "e:27天女婴候诊插队无果夭折",
    "batch_window": 16
+  },
+  {
+   "key": "吉坑隧道起火时另一大巴全员撤离",
+   "title": "吉坑隧道起火时另一大巴全员撤离",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "复盘吉坑隧道起火细节，聚焦撤离过程中的关键决策与运气成分",
+   "hook_reason": "生死时速：大火中全员生还的奇迹瞬间，极具情绪张力",
+   "url": "https://s.weibo.com/weibo?q=吉坑隧道起火时另一大巴全员撤离",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:吉坑隧道起火时另一大巴全员撤离",
+   "batch_window": 17
   }
  ],
  "pushed": [
@@ -26938,6 +26951,18 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:27天女婴候诊插队无果夭折"
+  },
+  "吉坑隧道起火时另一大巴全员撤离": {
+   "key": "吉坑隧道起火时另一大巴全员撤离",
+   "title": "吉坑隧道起火时另一大巴全员撤离",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "复盘吉坑隧道起火细节，聚焦撤离过程中的关键决策与运气成分",
+   "hook_reason": "生死时速：大火中全员生还的奇迹瞬间，极具情绪张力",
+   "url": "https://s.weibo.com/weibo?q=吉坑隧道起火时另一大巴全员撤离",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:吉坑隧道起火时另一大巴全员撤离"
   }
  },
  "breaking_count": 10,
