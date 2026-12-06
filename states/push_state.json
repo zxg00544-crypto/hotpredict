@@ -22214,19 +22214,6 @@
    "batch_window": 18
   },
   {
-   "key": "美航逼华人女子从头等舱降舱给白人让座事后仅额外补偿300美元旅行抵用金这合理吗当事人该如何维权",
-   "title": "美航逼华人女子从头等舱降舱给白人让座，事后仅额外补偿300美元旅行抵用金，这合理吗？当事人该如何维权？",
-   "rating": "A",
-   "score": 81.5,
-   "angle": "拆解航司潜规则与法律边界，提供普通旅客维权实操指南",
-   "hook_reason": "涉及种族歧视与阶级矛盾，情绪极度强烈",
-   "url": "https://www.zhihu.com/question/2112651933676860863",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:美航逼华人女子从头等舱降舱给白人让座事后仅额外补偿300美元旅行抵用金这合理吗当",
-   "batch_window": 19
-  },
-  {
    "key": "美联储将公布利率决议",
    "title": "美联储将公布利率决议",
    "rating": "A",
@@ -22277,6 +22264,19 @@
    "breaking": true,
    "event_id": "e:英伟达ai服务器暂停出货",
    "batch_window": 1
+  },
+  {
+   "key": "tencentsolves65unsolvedmathprobl1912fa43",
+   "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "解读腾讯Hymath如何填补逻辑推理空白，分析对大模型基准测试的颠覆意义。",
+   "hook_reason": "腾讯开源模型攻克65个数学难题，打破AI推理极限。",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:tencentsolves65unsolvedmathproblemswitho",
+   "batch_window": 2
   }
  ],
  "pushed": [
@@ -24514,7 +24514,8 @@
   "黄仁勋之后马斯克或被国会质询",
   "孙颖莎说男孩帮助了女孩训练",
   "海力士明年将暂停生产24gb内存",
-  "localmodelsaregoodenoughnow"
+  "localmodelsaregoodenoughnow",
+  "美航逼华人女子从头等舱降舱给白人让座事后仅额外补偿300美元旅行抵用金这合理吗当事人该如何维权"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26688,7 +26689,8 @@
   "e:黄仁勋之后马斯克或被国会质询": "黄仁勋之后马斯克或被国会质询",
   "e:孙颖莎说男孩帮助了女孩训练": "孙颖莎说男孩帮助了女孩训练",
   "e:海力士明年将暂停生产24gb内存": "海力士明年将暂停生产24GB内存",
-  "e:localmodelsaregoodenoughnow": "Local models are good enough now"
+  "e:localmodelsaregoodenoughnow": "Local models are good enough now",
+  "e:美航逼华人女子从头等舱降舱给白人让座事后仅额外补偿300美元旅行抵用金这合理吗当": "美航逼华人女子从头等舱降舱给白人让座，事后仅额外补偿300美元旅行抵用金，这合理吗？当事人该如何维权？"
  },
  "a_seen": {
   "英伟达ai服务器暂停出货": {
@@ -26702,8 +26704,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:英伟达ai服务器暂停出货"
+  },
+  "tencentsolves65unsolvedmathprobl1912fa43": {
+   "key": "tencentsolves65unsolvedmathprobl1912fa43",
+   "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "解读腾讯Hymath如何填补逻辑推理空白，分析对大模型基准测试的颠覆意义。",
+   "hook_reason": "腾讯开源模型攻克65个数学难题，打破AI推理极限。",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:tencentsolves65unsolvedmathproblemswitho"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
