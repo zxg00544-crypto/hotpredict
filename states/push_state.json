@@ -22253,19 +22253,6 @@
    "batch_window": 9
   },
   {
-   "key": "贾跃亭回应ffai被通知退市",
-   "title": "贾跃亭回应FFAI被通知退市",
-   "rating": "A",
-   "score": 83.75,
-   "angle": "复盘FF从造车到AI再到退市的资本迷局，解析贾跃亭如何消耗市场信任",
-   "hook_reason": "贾跃亭再陷退市危机，老赖人设与创业神话冲突",
-   "url": "https://s.weibo.com/weibo?q=贾跃亭回应FFAI被通知退市",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:贾跃亭回应ffai被通知退市",
-   "batch_window": 11
-  },
-  {
    "key": "小米18碎冰紫",
    "title": "小米18碎冰紫",
    "rating": "A",
@@ -22355,6 +22342,32 @@
    "breaking": true,
    "event_id": "e:华为险胜苹果拿下第一",
    "batch_window": 17
+  },
+  {
+   "key": "张国清兼任上海市委书记",
+   "title": "张国清兼任上海市委书记",
+   "rating": "A",
+   "score": 100.0,
+   "angle": "解读张国清兼任上海市委书记对长三角经济一体化及金融科技的深远影响",
+   "hook_reason": "顶级官员履新上海，牵动政商格局与地方经济命脉",
+   "url": "https://search.bilibili.com/all?keyword=张国清兼任上海市委书记",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:张国清兼任上海市委书记",
+   "batch_window": 19
+  },
+  {
+   "key": "高层会议1个月三提稳市",
+   "title": "高层会议1个月三提稳市",
+   "rating": "A",
+   "score": 95.0,
+   "angle": "深度解析高层三度提稳市背后的政策信号与A股抄底逻辑",
+   "hook_reason": "政策风向突变，股市财富命运直接关联",
+   "url": "https://www.toutiao.com/trending/7716442509643300905/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:高层会议1个月三提稳市",
+   "batch_window": 19
   }
  ],
  "pushed": [
@@ -24609,7 +24622,8 @@
   "试飞员牺牲前的录音让人心碎",
   "奥迪中国裁员",
   "中小幼学生上下学都要有警察在场",
-  "长鑫存储hbm3e量产"
+  "长鑫存储hbm3e量产",
+  "贾跃亭回应ffai被通知退市"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26800,7 +26814,8 @@
   "e:试飞员牺牲前的录音让人心碎": "试飞员牺牲前的录音让人心碎",
   "e:奥迪中国裁员": "奥迪中国裁员",
   "e:中小幼学生上下学都要有警察在场": "中小幼学生上下学都要有警察在场",
-  "e:长鑫存储hbm3e量产": "长鑫存储HBM3e量产"
+  "e:长鑫存储hbm3e量产": "长鑫存储HBM3e量产",
+  "e:贾跃亭回应ffai被通知退市": "贾跃亭回应FFAI被通知退市"
  },
  "a_seen": {
   "英伟达ai服务器暂停出货": {
@@ -27090,8 +27105,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:华为险胜苹果拿下第一"
+  },
+  "张国清兼任上海市委书记": {
+   "key": "张国清兼任上海市委书记",
+   "title": "张国清兼任上海市委书记",
+   "rating": "A",
+   "score": 100.0,
+   "angle": "解读张国清兼任上海市委书记对长三角经济一体化及金融科技的深远影响",
+   "hook_reason": "顶级官员履新上海，牵动政商格局与地方经济命脉",
+   "url": "https://search.bilibili.com/all?keyword=张国清兼任上海市委书记",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:张国清兼任上海市委书记"
+  },
+  "高层会议1个月三提稳市": {
+   "key": "高层会议1个月三提稳市",
+   "title": "高层会议1个月三提稳市",
+   "rating": "A",
+   "score": 95.0,
+   "angle": "深度解析高层三度提稳市背后的政策信号与A股抄底逻辑",
+   "hook_reason": "政策风向突变，股市财富命运直接关联",
+   "url": "https://www.toutiao.com/trending/7716442509643300905/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:高层会议1个月三提稳市"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 18
+ "a_pushed_window": 19
 }
