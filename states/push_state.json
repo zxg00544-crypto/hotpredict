@@ -17261,19 +17261,6 @@
    "batch_window": 18
   },
   {
-   "key": "泰国正大集团董事长想买中国的电",
-   "title": "泰国正大集团董事长：想买中国的电",
-   "rating": "A",
-   "score": 76.23,
-   "angle": "解码正大集团'买电'意图：中国绿电出海机遇与跨国能源合作新逻辑",
-   "hook_reason": "首富买电，揭秘中泰能源新动向与巨大商机",
-   "url": "https://www.toutiao.com/trending/7709020417364771354/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:泰国正大集团董事长想买中国的电",
-   "batch_window": 19
-  },
-  {
    "key": "小米回应雷军apec发言紧张",
    "title": "小米回应雷军APEC发言紧张",
    "rating": "A",
@@ -22251,6 +22238,32 @@
    "breaking": true,
    "event_id": "e:黄仁勋无犯罪证据",
    "batch_window": 8
+  },
+  {
+   "key": "美股交易将与a股重合35小时",
+   "title": "美股交易将与A股重合3.5小时",
+   "rating": "A",
+   "score": 80.0,
+   "angle": "深度解析重合机制：对散户盯盘、基金估值、汇率波动及套利策略的即时影响与操作指南。",
+   "hook_reason": "A股美股交易时间重合，散户可直接看盘，改变交易习惯",
+   "url": "https://s.weibo.com/weibo?q=美股交易将与A股重合3.5小时",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美股交易将与a股重合35小时",
+   "batch_window": 9
+  },
+  {
+   "key": "字节腾讯等算力饥渴",
+   "title": "字节腾讯等算力饥渴",
+   "rating": "A",
+   "score": 85.5,
+   "angle": "剖析字节腾讯扩产背后：算力瓶颈如何重塑AI竞争格局",
+   "hook_reason": "巨头算力焦虑，AI下半场拼家底",
+   "url": "https://s.weibo.com/weibo?q=字节腾讯等算力饥渴",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:字节腾讯等算力饥渴",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -24495,7 +24508,8 @@
   "anthropic和openai罕见联合声明",
   "高铁一等座女子脱鞋翘餐桌板",
   "鞠婧祎直播",
-  "芯片公司股价为何暴跌"
+  "芯片公司股价为何暴跌",
+  "泰国正大集团董事长想买中国的电"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26676,7 +26690,8 @@
   "e:anthropic和openai罕见联合声明": "Anthropic和OpenAI罕见联合声明",
   "e:高铁一等座女子脱鞋翘餐桌板": "高铁一等座女子脱鞋翘餐桌板",
   "e:鞠婧祎直播": "鞠婧祎直播",
-  "e:芯片公司股价为何暴跌": "芯片公司股价为何暴跌"
+  "e:芯片公司股价为何暴跌": "芯片公司股价为何暴跌",
+  "e:泰国正大集团董事长想买中国的电": "泰国正大集团董事长：想买中国的电"
  },
  "a_seen": {
   "英伟达ai服务器暂停出货": {
@@ -26750,8 +26765,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:黄仁勋无犯罪证据"
+  },
+  "美股交易将与a股重合35小时": {
+   "key": "美股交易将与a股重合35小时",
+   "title": "美股交易将与A股重合3.5小时",
+   "rating": "A",
+   "score": 80.0,
+   "angle": "深度解析重合机制：对散户盯盘、基金估值、汇率波动及套利策略的即时影响与操作指南。",
+   "hook_reason": "A股美股交易时间重合，散户可直接看盘，改变交易习惯",
+   "url": "https://s.weibo.com/weibo?q=美股交易将与A股重合3.5小时",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美股交易将与a股重合35小时"
+  },
+  "字节腾讯等算力饥渴": {
+   "key": "字节腾讯等算力饥渴",
+   "title": "字节腾讯等算力饥渴",
+   "rating": "A",
+   "score": 85.5,
+   "angle": "剖析字节腾讯扩产背后：算力瓶颈如何重塑AI竞争格局",
+   "hook_reason": "巨头算力焦虑，AI下半场拼家底",
+   "url": "https://s.weibo.com/weibo?q=字节腾讯等算力饥渴",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:字节腾讯等算力饥渴"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
