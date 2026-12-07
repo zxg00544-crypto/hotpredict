@@ -22253,19 +22253,6 @@
    "batch_window": 9
   },
   {
-   "key": "央视曝光后三地连夜成立联合调查组",
-   "title": "央视曝光后三地连夜成立联合调查组",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "央视点名后的极速行政反应：联合调查组的成立机制与问责力度解读",
-   "hook_reason": "央视曝光引发三地连夜联动，突发问责引发强烈好奇",
-   "url": "https://www.toutiao.com/trending/7716323379179012646/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:央视曝光后三地连夜成立联合调查组",
-   "batch_window": 10
-  },
-  {
    "key": "奥迪中国裁员",
    "title": "奥迪中国裁员",
    "rating": "A",
@@ -22290,6 +22277,45 @@
    "breaking": true,
    "event_id": "e:中小幼学生上下学都要有警察在场",
    "batch_window": 10
+  },
+  {
+   "key": "国家队入市不是为了赚钱",
+   "title": "国家队入市不是为了赚钱",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "解析‘国家队’操作逻辑，预判A股后续走势与政策底线",
+   "hook_reason": "官方表态定调，散户持仓焦虑需权威解读",
+   "url": "https://s.weibo.com/weibo?q=国家队入市不是为了赚钱",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:国家队入市不是为了赚钱",
+   "batch_window": 11
+  },
+  {
+   "key": "长鑫存储hbm3e量产",
+   "title": "长鑫存储HBM3e量产",
+   "rating": "A",
+   "score": 86.1,
+   "angle": "深度解析长鑫存储HBM3e技术突破对AI算力供应链的重塑及国产替代进程",
+   "hook_reason": "国产存储打破封锁，HBM3e量产剑指英伟达",
+   "url": "https://search.bilibili.com/all?keyword=长鑫存储HBM3e量产",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:长鑫存储hbm3e量产",
+   "batch_window": 11
+  },
+  {
+   "key": "贾跃亭回应ffai被通知退市",
+   "title": "贾跃亭回应FFAI被通知退市",
+   "rating": "A",
+   "score": 83.75,
+   "angle": "复盘FF从造车到AI再到退市的资本迷局，解析贾跃亭如何消耗市场信任",
+   "hook_reason": "贾跃亭再陷退市危机，老赖人设与创业神话冲突",
+   "url": "https://s.weibo.com/weibo?q=贾跃亭回应FFAI被通知退市",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:贾跃亭回应ffai被通知退市",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -24536,7 +24562,8 @@
   "鞠婧祎直播",
   "芯片公司股价为何暴跌",
   "泰国正大集团董事长想买中国的电",
-  "字节腾讯等算力饥渴"
+  "字节腾讯等算力饥渴",
+  "央视曝光后三地连夜成立联合调查组"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26719,7 +26746,8 @@
   "e:鞠婧祎直播": "鞠婧祎直播",
   "e:芯片公司股价为何暴跌": "芯片公司股价为何暴跌",
   "e:泰国正大集团董事长想买中国的电": "泰国正大集团董事长：想买中国的电",
-  "e:字节腾讯等算力饥渴": "字节腾讯等算力饥渴"
+  "e:字节腾讯等算力饥渴": "字节腾讯等算力饥渴",
+  "e:央视曝光后三地连夜成立联合调查组": "央视曝光后三地连夜成立联合调查组"
  },
  "a_seen": {
   "英伟达ai服务器暂停出货": {
@@ -26853,8 +26881,44 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:中小幼学生上下学都要有警察在场"
+  },
+  "国家队入市不是为了赚钱": {
+   "key": "国家队入市不是为了赚钱",
+   "title": "国家队入市不是为了赚钱",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "解析‘国家队’操作逻辑，预判A股后续走势与政策底线",
+   "hook_reason": "官方表态定调，散户持仓焦虑需权威解读",
+   "url": "https://s.weibo.com/weibo?q=国家队入市不是为了赚钱",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:国家队入市不是为了赚钱"
+  },
+  "长鑫存储hbm3e量产": {
+   "key": "长鑫存储hbm3e量产",
+   "title": "长鑫存储HBM3e量产",
+   "rating": "A",
+   "score": 86.1,
+   "angle": "深度解析长鑫存储HBM3e技术突破对AI算力供应链的重塑及国产替代进程",
+   "hook_reason": "国产存储打破封锁，HBM3e量产剑指英伟达",
+   "url": "https://search.bilibili.com/all?keyword=长鑫存储HBM3e量产",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:长鑫存储hbm3e量产"
+  },
+  "贾跃亭回应ffai被通知退市": {
+   "key": "贾跃亭回应ffai被通知退市",
+   "title": "贾跃亭回应FFAI被通知退市",
+   "rating": "A",
+   "score": 83.75,
+   "angle": "复盘FF从造车到AI再到退市的资本迷局，解析贾跃亭如何消耗市场信任",
+   "hook_reason": "贾跃亭再陷退市危机，老赖人设与创业神话冲突",
+   "url": "https://s.weibo.com/weibo?q=贾跃亭回应FFAI被通知退市",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:贾跃亭回应ffai被通知退市"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
