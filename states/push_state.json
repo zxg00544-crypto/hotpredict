@@ -22344,19 +22344,6 @@
    "batch_window": 17
   },
   {
-   "key": "张国清兼任上海市委书记",
-   "title": "张国清兼任上海市委书记",
-   "rating": "A",
-   "score": 100.0,
-   "angle": "解读张国清兼任上海市委书记对长三角经济一体化及金融科技的深远影响",
-   "hook_reason": "顶级官员履新上海，牵动政商格局与地方经济命脉",
-   "url": "https://search.bilibili.com/all?keyword=张国清兼任上海市委书记",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:张国清兼任上海市委书记",
-   "batch_window": 19
-  },
-  {
    "key": "高层会议1个月三提稳市",
    "title": "高层会议1个月三提稳市",
    "rating": "A",
@@ -22368,6 +22355,19 @@
    "breaking": true,
    "event_id": "e:高层会议1个月三提稳市",
    "batch_window": 19
+  },
+  {
+   "key": "a股尾盘异动明天怎么看",
+   "title": "A股尾盘异动明天怎么看",
+   "rating": "A",
+   "score": 91.0,
+   "angle": "解析尾盘异动背后的主力资金意图，预判明日三大指数走势及关键点位",
+   "hook_reason": "尾盘异动引发恐慌或贪婪，散户急需明日操作指南",
+   "url": "https://www.toutiao.com/trending/7716396575258182182/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股尾盘异动明天怎么看",
+   "batch_window": 20
   }
  ],
  "pushed": [
@@ -24623,7 +24623,8 @@
   "奥迪中国裁员",
   "中小幼学生上下学都要有警察在场",
   "长鑫存储hbm3e量产",
-  "贾跃亭回应ffai被通知退市"
+  "贾跃亭回应ffai被通知退市",
+  "张国清兼任上海市委书记"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26815,7 +26816,8 @@
   "e:奥迪中国裁员": "奥迪中国裁员",
   "e:中小幼学生上下学都要有警察在场": "中小幼学生上下学都要有警察在场",
   "e:长鑫存储hbm3e量产": "长鑫存储HBM3e量产",
-  "e:贾跃亭回应ffai被通知退市": "贾跃亭回应FFAI被通知退市"
+  "e:贾跃亭回应ffai被通知退市": "贾跃亭回应FFAI被通知退市",
+  "e:张国清兼任上海市委书记": "张国清兼任上海市委书记"
  },
  "a_seen": {
   "英伟达ai服务器暂停出货": {
@@ -27129,8 +27131,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:高层会议1个月三提稳市"
+  },
+  "a股尾盘异动明天怎么看": {
+   "key": "a股尾盘异动明天怎么看",
+   "title": "A股尾盘异动明天怎么看",
+   "rating": "A",
+   "score": 91.0,
+   "angle": "解析尾盘异动背后的主力资金意图，预判明日三大指数走势及关键点位",
+   "hook_reason": "尾盘异动引发恐慌或贪婪，散户急需明日操作指南",
+   "url": "https://www.toutiao.com/trending/7716396575258182182/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股尾盘异动明天怎么看"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
