@@ -12347,19 +12347,6 @@
    "batch_window": 15
   },
   {
-   "key": "芯片公司股价为何暴跌",
-   "title": "芯片公司股价为何暴跌",
-   "rating": "A",
-   "score": 76.25,
-   "angle": "深挖暴跌背后产业链逻辑，结合近期芯片行业动态解读",
-   "hook_reason": "芯片暴跌直击投资者神经，焦虑+好奇双重驱动点击",
-   "url": "https://www.toutiao.com/trending/7702694580780535359/",
-   "track": "财经",
-   "breaking": false,
-   "event_id": "e:芯片公司股价为何暴跌",
-   "batch_window": 15
-  },
-  {
    "key": "全球首个天地一体化太空算力云平台在京发布覆盖40余颗卫星算力资源",
    "title": "全球首个天地一体化太空算力云平台在京发布 覆盖40余颗卫星算力资源",
    "rating": "A",
@@ -22251,6 +22238,19 @@
    "breaking": true,
    "event_id": "e:你转发的现场可能是ai造的",
    "batch_window": 5
+  },
+  {
+   "key": "黄仁勋无犯罪证据",
+   "title": "黄仁勋无犯罪证据",
+   "rating": "A",
+   "score": 43.3,
+   "angle": "深度解析黄仁勋澄清背后的中美科技博弈与供应链信任重构",
+   "hook_reason": "英伟达CEO涉华传闻反转，澄清关键商业风险",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋无犯罪证据",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋无犯罪证据",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -24494,7 +24494,8 @@
   "女孩退婚未退20万彩礼反诉男方强奸",
   "anthropic和openai罕见联合声明",
   "高铁一等座女子脱鞋翘餐桌板",
-  "鞠婧祎直播"
+  "鞠婧祎直播",
+  "芯片公司股价为何暴跌"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26674,7 +26675,8 @@
   "e:女孩退婚未退20万彩礼反诉男方强奸": "女孩退婚未退20万彩礼反诉男方强奸",
   "e:anthropic和openai罕见联合声明": "Anthropic和OpenAI罕见联合声明",
   "e:高铁一等座女子脱鞋翘餐桌板": "高铁一等座女子脱鞋翘餐桌板",
-  "e:鞠婧祎直播": "鞠婧祎直播"
+  "e:鞠婧祎直播": "鞠婧祎直播",
+  "e:芯片公司股价为何暴跌": "芯片公司股价为何暴跌"
  },
  "a_seen": {
   "英伟达ai服务器暂停出货": {
@@ -26736,8 +26738,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:你转发的现场可能是ai造的"
+  },
+  "黄仁勋无犯罪证据": {
+   "key": "黄仁勋无犯罪证据",
+   "title": "黄仁勋无犯罪证据",
+   "rating": "A",
+   "score": 43.3,
+   "angle": "深度解析黄仁勋澄清背后的中美科技博弈与供应链信任重构",
+   "hook_reason": "英伟达CEO涉华传闻反转，澄清关键商业风险",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋无犯罪证据",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋无犯罪证据"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
