@@ -22331,19 +22331,6 @@
    "batch_window": 17
   },
   {
-   "key": "android17runninginabrowsertabonl0f562a0a",
-   "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-   "rating": "A",
-   "score": 78.5,
-   "angle": "解读 unkernel 技术突破：为什么能在浏览器运行安卓，对端侧 AI 和云游戏意味着什么",
-   "hook_reason": "安卓跑在浏览器里？WebAssembly 颠覆手机操作系统认知",
-   "url": "https://wasmdroid.dev/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:android17runninginabrowsertabonlinuxcomp",
-   "batch_window": 21
-  },
-  {
    "key": "中国天眼付费参观事件15人被处理",
    "title": "中国天眼付费参观事件15人被处理",
    "rating": "A",
@@ -22381,6 +22368,32 @@
    "breaking": true,
    "event_id": "e:伊朗方面称过去一小时内三艘油轮在霍尔木兹海峡触雷",
    "batch_window": 3
+  },
+  {
+   "key": "英伟达董事会曾询问首席法律顾问若ceo回归他是否会辞职",
+   "title": "英伟达董事会曾询问首席法律顾问：若CEO回归他是否会辞职",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "深扒英伟达内部权力真空：董事会为何试探法律顾问忠诚度？",
+   "hook_reason": "英伟达高层逼宫疑云，直击芯片巨头权力核心。",
+   "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckhya3007208.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达董事会曾询问首席法律顾问若ceo回归他是否会辞职",
+   "batch_window": 6
+  },
+  {
+   "key": "同事回应表白被拒后霸凌女子5年",
+   "title": "同事回应表白被拒后霸凌女子5年",
+   "rating": "A",
+   "score": 43.7,
+   "angle": "职场中遇到“情感报复”型同事该如何应对？深度解析5年霸凌背后的心理博弈与法律追责路径。",
+   "hook_reason": "职场霸凌与情感报复结合，冲突极强，极易引发关于职场边界与自我保护的强烈共鸣与愤怒。",
+   "url": "https://s.weibo.com/weibo?q=同事回应表白被拒后霸凌女子5年",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:同事回应表白被拒后霸凌女子5年",
+   "batch_window": 6
   }
  ],
  "pushed": [
@@ -24656,7 +24669,8 @@
   "躺着吃利息的时代结束了吗",
   "178厘米儿子不满14岁还得挂儿科",
   "美股交易将与a股重合35小时",
-  "殴打梁杰财的12岁少年今年已被捕六次"
+  "殴打梁杰财的12岁少年今年已被捕六次",
+  "android17runninginabrowsertabonl0f562a0a"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26868,7 +26882,8 @@
   "e:躺着吃利息的时代结束了吗": "躺着吃利息的时代结束了吗",
   "e:178厘米儿子不满14岁还得挂儿科": "178厘米儿子不满14岁还得挂儿科",
   "e:美股交易将与a股重合35小时": "美股交易将与A股重合3.5小时",
-  "e:梁杰财之死让美国华人社会怒了": "殴打梁杰财的12岁少年今年已被捕六次"
+  "e:梁杰财之死让美国华人社会怒了": "殴打梁杰财的12岁少年今年已被捕六次",
+  "e:android17runninginabrowsertabonlinuxcomp": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)"
  },
  "a_seen": {
   "中央定调2027年经济释放重要信号": {
@@ -26930,8 +26945,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:伊朗方面称过去一小时内三艘油轮在霍尔木兹海峡触雷"
+  },
+  "英伟达董事会曾询问首席法律顾问若ceo回归他是否会辞职": {
+   "key": "英伟达董事会曾询问首席法律顾问若ceo回归他是否会辞职",
+   "title": "英伟达董事会曾询问首席法律顾问：若CEO回归他是否会辞职",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "深扒英伟达内部权力真空：董事会为何试探法律顾问忠诚度？",
+   "hook_reason": "英伟达高层逼宫疑云，直击芯片巨头权力核心。",
+   "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckhya3007208.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达董事会曾询问首席法律顾问若ceo回归他是否会辞职"
+  },
+  "同事回应表白被拒后霸凌女子5年": {
+   "key": "同事回应表白被拒后霸凌女子5年",
+   "title": "同事回应表白被拒后霸凌女子5年",
+   "rating": "A",
+   "score": 43.7,
+   "angle": "职场中遇到“情感报复”型同事该如何应对？深度解析5年霸凌背后的心理博弈与法律追责路径。",
+   "hook_reason": "职场霸凌与情感报复结合，冲突极强，极易引发关于职场边界与自我保护的强烈共鸣与愤怒。",
+   "url": "https://s.weibo.com/weibo?q=同事回应表白被拒后霸凌女子5年",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:同事回应表白被拒后霸凌女子5年"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
