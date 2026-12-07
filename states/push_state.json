@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-07",
  "a_pending": [
   {
@@ -22344,19 +22344,6 @@
    "batch_window": 17
   },
   {
-   "key": "高层会议1个月三提稳市",
-   "title": "高层会议1个月三提稳市",
-   "rating": "A",
-   "score": 95.0,
-   "angle": "深度解析高层三度提稳市背后的政策信号与A股抄底逻辑",
-   "hook_reason": "政策风向突变，股市财富命运直接关联",
-   "url": "https://www.toutiao.com/trending/7716442509643300905/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:高层会议1个月三提稳市",
-   "batch_window": 19
-  },
-  {
    "key": "a股尾盘异动明天怎么看",
    "title": "A股尾盘异动明天怎么看",
    "rating": "A",
@@ -22368,6 +22355,32 @@
    "breaking": true,
    "event_id": "e:a股尾盘异动明天怎么看",
    "batch_window": 20
+  },
+  {
+   "key": "c919大飞机签下合计210架订单",
+   "title": "C919大飞机签下合计210架订单",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "从210架订单拆解受益板块：发动机、航电系统及供应链国产化机会",
+   "hook_reason": "210架大单落地，国产航空产业链估值重塑，资本狂喜",
+   "url": "https://www.toutiao.com/trending/7715734943304892452/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:c919大飞机签下合计210架订单",
+   "batch_window": 21
+  },
+  {
+   "key": "android17runninginabrowsertabonl0f562a0a",
+   "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+   "rating": "A",
+   "score": 78.5,
+   "angle": "解读 unkernel 技术突破：为什么能在浏览器运行安卓，对端侧 AI 和云游戏意味着什么",
+   "hook_reason": "安卓跑在浏览器里？WebAssembly 颠覆手机操作系统认知",
+   "url": "https://wasmdroid.dev/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:android17runninginabrowsertabonlinuxcomp",
+   "batch_window": 21
   }
  ],
  "pushed": [
@@ -24624,7 +24637,8 @@
   "中小幼学生上下学都要有警察在场",
   "长鑫存储hbm3e量产",
   "贾跃亭回应ffai被通知退市",
-  "张国清兼任上海市委书记"
+  "张国清兼任上海市委书记",
+  "高层会议1个月三提稳市"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26817,7 +26831,8 @@
   "e:中小幼学生上下学都要有警察在场": "中小幼学生上下学都要有警察在场",
   "e:长鑫存储hbm3e量产": "长鑫存储HBM3e量产",
   "e:贾跃亭回应ffai被通知退市": "贾跃亭回应FFAI被通知退市",
-  "e:张国清兼任上海市委书记": "张国清兼任上海市委书记"
+  "e:张国清兼任上海市委书记": "张国清兼任上海市委书记",
+  "e:高层会议1个月三提稳市": "高层会议1个月三提稳市"
  },
  "a_seen": {
   "英伟达ai服务器暂停出货": {
@@ -27143,8 +27158,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:a股尾盘异动明天怎么看"
+  },
+  "c919大飞机签下合计210架订单": {
+   "key": "c919大飞机签下合计210架订单",
+   "title": "C919大飞机签下合计210架订单",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "从210架订单拆解受益板块：发动机、航电系统及供应链国产化机会",
+   "hook_reason": "210架大单落地，国产航空产业链估值重塑，资本狂喜",
+   "url": "https://www.toutiao.com/trending/7715734943304892452/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:c919大飞机签下合计210架订单"
+  },
+  "android17runninginabrowsertabonl0f562a0a": {
+   "key": "android17runninginabrowsertabonl0f562a0a",
+   "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+   "rating": "A",
+   "score": 78.5,
+   "angle": "解读 unkernel 技术突破：为什么能在浏览器运行安卓，对端侧 AI 和云游戏意味着什么",
+   "hook_reason": "安卓跑在浏览器里？WebAssembly 颠覆手机操作系统认知",
+   "url": "https://wasmdroid.dev/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:android17runninginabrowsertabonlinuxcomp"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
