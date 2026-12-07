@@ -17820,19 +17820,6 @@
    "batch_window": 15
   },
   {
-   "key": "中俄美元首一张圆桌三个座位",
-   "title": "中俄美元首一张圆桌三个座位",
-   "rating": "A",
-   "score": 76.21,
-   "angle": "解读圆桌会晤座位布局背后的外交博弈与大人物心理",
-   "hook_reason": "中俄美三方会晤座位排列的微妙政治隐喻",
-   "url": "https://s.weibo.com/weibo?q=中俄美元首一张圆桌三个座位",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:中俄美元首一张圆桌三个座位",
-   "batch_window": 18
-  },
-  {
    "key": "特朗普普京盛赞中国",
    "title": "特朗普普京盛赞中国",
    "rating": "A",
@@ -24670,7 +24657,8 @@
   "178厘米儿子不满14岁还得挂儿科",
   "美股交易将与a股重合35小时",
   "殴打梁杰财的12岁少年今年已被捕六次",
-  "android17runninginabrowsertabonl0f562a0a"
+  "android17runninginabrowsertabonl0f562a0a",
+  "中俄美元首一张圆桌三个座位"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26883,7 +26871,8 @@
   "e:178厘米儿子不满14岁还得挂儿科": "178厘米儿子不满14岁还得挂儿科",
   "e:美股交易将与a股重合35小时": "美股交易将与A股重合3.5小时",
   "e:梁杰财之死让美国华人社会怒了": "殴打梁杰财的12岁少年今年已被捕六次",
-  "e:android17runninginabrowsertabonlinuxcomp": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)"
+  "e:android17runninginabrowsertabonlinuxcomp": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+  "e:中俄美元首一张圆桌三个座位": "中俄美元首一张圆桌三个座位"
  },
  "a_seen": {
   "中央定调2027年经济释放重要信号": {
@@ -26962,9 +26951,9 @@
    "key": "同事回应表白被拒后霸凌女子5年",
    "title": "同事回应表白被拒后霸凌女子5年",
    "rating": "A",
-   "score": 43.7,
-   "angle": "职场中遇到“情感报复”型同事该如何应对？深度解析5年霸凌背后的心理博弈与法律追责路径。",
-   "hook_reason": "职场霸凌与情感报复结合，冲突极强，极易引发关于职场边界与自我保护的强烈共鸣与愤怒。",
+   "score": 66.05,
+   "angle": "职场霸凌的法律边界与受害者长期心理修复路径",
+   "hook_reason": "霸凌持续5年，职场PUA与复仇叙事冲突极强",
    "url": "https://s.weibo.com/weibo?q=同事回应表白被拒后霸凌女子5年",
    "track": "社会热点",
    "breaking": true,
@@ -26972,5 +26961,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
