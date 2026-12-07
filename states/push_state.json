@@ -22407,6 +22407,32 @@
    "breaking": true,
    "event_id": "e:178厘米儿子不满14岁还得挂儿科",
    "batch_window": 23
+  },
+  {
+   "key": "马斯克与比尔盖茨互怼",
+   "title": "马斯克与比尔盖茨互怼",
+   "rating": "A",
+   "score": 91.0,
+   "angle": "解构首富言论背后的行业焦虑与资本博弈逻辑。",
+   "hook_reason": "科技双雄罕见互怼，顶级人设冲突引发围观。",
+   "url": "https://www.toutiao.com/trending/7716186802386190390/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:马斯克与比尔盖茨互怼",
+   "batch_window": 23
+  },
+  {
+   "key": "黄金又有重磅信号",
+   "title": "黄金又有重磅信号",
+   "rating": "A",
+   "score": 62.19,
+   "angle": "解读黄金重磅信号背后的宏观逻辑，结合当下避险情绪，给普通投资者提供配置参考",
+   "hook_reason": "黄金价格重磅信号突发，涉及巨额资产配置，读者急于获知最新操作建议",
+   "url": "https://s.weibo.com/weibo?q=黄金又有重磅信号",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:黄金又有重磅信号",
+   "batch_window": 23
   }
  ],
  "pushed": [
@@ -27260,6 +27286,30 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:178厘米儿子不满14岁还得挂儿科"
+  },
+  "马斯克与比尔盖茨互怼": {
+   "key": "马斯克与比尔盖茨互怼",
+   "title": "马斯克与比尔盖茨互怼",
+   "rating": "A",
+   "score": 91.0,
+   "angle": "解构首富言论背后的行业焦虑与资本博弈逻辑。",
+   "hook_reason": "科技双雄罕见互怼，顶级人设冲突引发围观。",
+   "url": "https://www.toutiao.com/trending/7716186802386190390/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:马斯克与比尔盖茨互怼"
+  },
+  "黄金又有重磅信号": {
+   "key": "黄金又有重磅信号",
+   "title": "黄金又有重磅信号",
+   "rating": "A",
+   "score": 62.19,
+   "angle": "解读黄金重磅信号背后的宏观逻辑，结合当下避险情绪，给普通投资者提供配置参考",
+   "hook_reason": "黄金价格重磅信号突发，涉及巨额资产配置，读者急于获知最新操作建议",
+   "url": "https://s.weibo.com/weibo?q=黄金又有重磅信号",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:黄金又有重磅信号"
   }
  },
  "breaking_count": 10,
