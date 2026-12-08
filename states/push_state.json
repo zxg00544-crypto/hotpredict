@@ -22383,19 +22383,6 @@
    "batch_window": 8
   },
   {
-   "key": "政治局定调2027年经济工作强调把实施扩大内需战略和就业优先战略摆在突出位置哪些信息值得关注",
-   "title": "政治局定调2027年经济工作，强调「把实施扩大内需战略和就业优先战略摆在突出位置」，哪些信息值得关注？",
-   "rating": "A",
-   "score": 86.0,
-   "angle": "解读政治局会议关键词，分析扩大内需与就业优先战略对普通人收入与消费的影响。",
-   "hook_reason": "最高层定调2027，涉及内需与就业，直接影响钱包与职业选择。",
-   "url": "https://www.zhihu.com/question/2113546978433036310",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:政治局定调2027年经济工作强调把实施扩大内需战略和就业优先战略摆在突出位置哪些",
-   "batch_window": 12
-  },
-  {
    "key": "人民日报谈赵丽颖等人担任体制内职务",
    "title": "人民日报谈赵丽颖等人担任体制内职务",
    "rating": "A",
@@ -22407,6 +22394,32 @@
    "breaking": true,
    "event_id": "e:人民日报谈赵丽颖等人担任体制内职务",
    "batch_window": 12
+  },
+  {
+   "key": "政治局会议定调2027楼市",
+   "title": "政治局会议定调2027楼市",
+   "rating": "A",
+   "score": 91.0,
+   "angle": "解读政治局会议对2027楼市的隐性信号，分析政策底与市场底的错位，预判明年地产板块的资金流向。",
+   "hook_reason": "顶层定调2027楼市，涉及巨额资产，直击读者钱包与未来预期。",
+   "url": "https://www.baidu.com/s?wd=%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E5%AE%9A%E8%B0%832027%E6%A5%BC%E5%B8%82&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:政治局会议定调2027楼市",
+   "batch_window": 13
+  },
+  {
+   "key": "findingazerodayrceinzoomscustomvideocodec",
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "rating": "A",
+   "score": 77.5,
+   "angle": "拆解 Zoom 自定义视频编解码器中的 RCE 漏洞技术原理，警示企业级音视频安全盲区",
+   "hook_reason": "Zoom 零日 RCE 漏洞细节曝光，直击远程办公安全焦虑",
+   "url": "https://mrbruh.com/zoom/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:findingazerodayrceinzoomscustomvideocode",
+   "batch_window": 13
   }
  ],
  "pushed": [
@@ -24689,7 +24702,8 @@
   "不许这么用ai",
   "女子以个人原因主动辞职一个多月后查出早已怀孕想回公司上班被拒仲裁也被驳回这个裁决合理吗",
   "段永平claude可以写99的代码",
-  "媒体政治局会议定调2027楼市"
+  "媒体政治局会议定调2027楼市",
+  "政治局定调2027年经济工作强调把实施扩大内需战略和就业优先战略摆在突出位置哪些信息值得关注"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26908,7 +26922,8 @@
   "e:不许这么用ai": "不许这么用AI",
   "e:女子以个人原因主动辞职一个多月后查出早已怀孕想回公司上班被拒仲裁也被驳回这个裁决": "女子以个人原因主动辞职，一个多月后查出早已怀孕，想回公司上班被拒，仲裁也被驳回，这个裁决合理吗？",
   "e:段永平claude可以写99的代码": "段永平 Claude可以写99%的代码",
-  "e:媒体政治局会议定调2027楼市": "媒体：政治局会议定调2027楼市"
+  "e:媒体政治局会议定调2027楼市": "媒体：政治局会议定调2027楼市",
+  "e:政治局定调2027年经济工作强调把实施扩大内需战略和就业优先战略摆在突出位置哪些": "政治局定调2027年经济工作，强调「把实施扩大内需战略和就业优先战略摆在突出位置」，哪些信息值得关注？"
  },
  "a_seen": {
   "中央定调2027年经济释放重要信号": {
@@ -27090,8 +27105,32 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:人民日报谈赵丽颖等人担任体制内职务"
+  },
+  "政治局会议定调2027楼市": {
+   "key": "政治局会议定调2027楼市",
+   "title": "政治局会议定调2027楼市",
+   "rating": "A",
+   "score": 91.0,
+   "angle": "解读政治局会议对2027楼市的隐性信号，分析政策底与市场底的错位，预判明年地产板块的资金流向。",
+   "hook_reason": "顶层定调2027楼市，涉及巨额资产，直击读者钱包与未来预期。",
+   "url": "https://www.baidu.com/s?wd=%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E5%AE%9A%E8%B0%832027%E6%A5%BC%E5%B8%82&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:政治局会议定调2027楼市"
+  },
+  "findingazerodayrceinzoomscustomvideocodec": {
+   "key": "findingazerodayrceinzoomscustomvideocodec",
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "rating": "A",
+   "score": 77.5,
+   "angle": "拆解 Zoom 自定义视频编解码器中的 RCE 漏洞技术原理，警示企业级音视频安全盲区",
+   "hook_reason": "Zoom 零日 RCE 漏洞细节曝光，直击远程办公安全焦虑",
+   "url": "https://mrbruh.com/zoom/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:findingazerodayrceinzoomscustomvideocode"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
