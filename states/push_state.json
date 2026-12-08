@@ -22422,19 +22422,6 @@
    "batch_window": 22
   },
   {
-   "key": "什么校规容不下孩子多吃一碗米饭",
-   "title": "什么校规容不下孩子多吃一碗米饭",
-   "rating": "A",
-   "score": 79.75,
-   "angle": "批判形式主义校规，探讨教育中“规则”与“人情”的边界，呼吁回归常识",
-   "hook_reason": "孩子因多吃一碗米饭被校规惩罚，引发对僵化管理与人性关怀的强烈共鸣",
-   "url": "https://s.weibo.com/weibo?q=什么校规容不下孩子多吃一碗米饭",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:什么校规容不下孩子多吃一碗米饭",
-   "batch_window": 2
-  },
-  {
    "key": "华裔店主掏枪闹事者秒冷静",
    "title": "华裔店主掏枪闹事者秒冷静",
    "rating": "A",
@@ -22498,6 +22485,32 @@
    "breaking": true,
    "event_id": "e:中国女子日本遇袭监控曝光",
    "batch_window": 4
+  },
+  {
+   "key": "vega",
+   "title": "Vega",
+   "rating": "A",
+   "score": 78.0,
+   "angle": "解析Niantic为何放弃《宝可梦》转向《Vega》，AR赛道格局突变及商业化困境",
+   "hook_reason": "Niantic新游戏Vega，AR巨头转型，热度登顶HN",
+   "url": "https://www.nianticspatial.com/blog/vega",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:vega",
+   "batch_window": 5
+  },
+  {
+   "key": "华大为梁杰财家人提出3项承诺",
+   "title": "华大为梁杰财家人提出3项承诺",
+   "rating": "A",
+   "score": 45.8,
+   "angle": "深度解析华为三大承诺背后的危机公关逻辑及对科技行业责任标准的重塑",
+   "hook_reason": "华为罕见公开承诺，直击公众对大企业责任与危机处理的关切",
+   "url": "https://s.weibo.com/weibo?q=华大为梁杰财家人提出3项承诺",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:华大为梁杰财家人提出3项承诺",
+   "batch_window": 5
   }
  ],
  "pushed": [
@@ -24806,7 +24819,8 @@
   "孩子被喂布洛芬2年确诊肾病综合征",
   "女童住院遭7次猥亵医院也应担责",
   "中国前11个月贸易顺差达116万亿美元进口激增下顺差为何还在扩大",
-  "nanobanana3"
+  "nanobanana3",
+  "什么校规容不下孩子多吃一碗米饭"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27051,7 +27065,8 @@
   "e:孩子被喂布洛芬2年确诊肾病综合征": "孩子被喂布洛芬2年确诊肾病综合征",
   "e:女童住院遭7次猥亵医院也应担责": "女童住院遭7次猥亵医院也应担责",
   "e:中国前11个月贸易顺差达116万亿美元进口激增下顺差为何还在扩大": "中国前 11 个月贸易顺差达 1.16 万亿美元，进口激增下顺差为何还在扩大？",
-  "e:nanobanana3": "Nano Banana 3"
+  "e:nanobanana3": "Nano Banana 3",
+  "e:什么校规容不下孩子多吃一碗米饭": "什么校规容不下孩子多吃一碗米饭"
  },
  "a_seen": {
   "萌马删微信这事被低估了": {
@@ -27161,8 +27176,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:中国女子日本遇袭监控曝光"
+  },
+  "vega": {
+   "key": "vega",
+   "title": "Vega",
+   "rating": "A",
+   "score": 78.0,
+   "angle": "解析Niantic为何放弃《宝可梦》转向《Vega》，AR赛道格局突变及商业化困境",
+   "hook_reason": "Niantic新游戏Vega，AR巨头转型，热度登顶HN",
+   "url": "https://www.nianticspatial.com/blog/vega",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:vega"
+  },
+  "华大为梁杰财家人提出3项承诺": {
+   "key": "华大为梁杰财家人提出3项承诺",
+   "title": "华大为梁杰财家人提出3项承诺",
+   "rating": "A",
+   "score": 45.8,
+   "angle": "深度解析华为三大承诺背后的危机公关逻辑及对科技行业责任标准的重塑",
+   "hook_reason": "华为罕见公开承诺，直击公众对大企业责任与危机处理的关切",
+   "url": "https://s.weibo.com/weibo?q=华大为梁杰财家人提出3项承诺",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:华大为梁杰财家人提出3项承诺"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
