@@ -22422,19 +22422,6 @@
    "batch_window": 22
   },
   {
-   "key": "nanobanana3",
-   "title": "Nano Banana 3",
-   "rating": "A",
-   "score": 80.0,
-   "angle": "深度解析Nano Banana 3技术突破及对AI行业格局的潜在冲击",
-   "hook_reason": "谷歌最新模型Nano Banana 3登顶热榜，AI圈必看的重磅更新。",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:nanobanana3",
-   "batch_window": 2
-  },
-  {
    "key": "什么校规容不下孩子多吃一碗米饭",
    "title": "什么校规容不下孩子多吃一碗米饭",
    "rating": "A",
@@ -22485,6 +22472,32 @@
    "breaking": true,
    "event_id": "e:stateofai2026byopenrouter",
    "batch_window": 3
+  },
+  {
+   "key": "copilotfusion1amongcodingagentsatonethirdthecost",
+   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+   "rating": "A",
+   "score": 76.5,
+   "angle": "解析GitHub如何用1/3成本重构编码代理市场，技术降本背后的护城河与对开发者的实际意义",
+   "hook_reason": "1/3成本碾压竞品，GitHub王牌产品重塑AI编程格局",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:copilotfusion1amongcodingagentsatonethir",
+   "batch_window": 4
+  },
+  {
+   "key": "中国女子日本遇袭监控曝光",
+   "title": "中国女子日本遇袭监控曝光",
+   "rating": "A",
+   "score": 44.55,
+   "angle": "深度解析监控画面，警示出国安全，引发关于海外公民保护的讨论",
+   "hook_reason": "海外遇袭监控曝光，激发强烈民族情绪与安全担忧",
+   "url": "https://s.weibo.com/weibo?q=中国女子日本遇袭监控曝光",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:中国女子日本遇袭监控曝光",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -24792,7 +24805,8 @@
   "粉丝悼念麻枝准",
   "孩子被喂布洛芬2年确诊肾病综合征",
   "女童住院遭7次猥亵医院也应担责",
-  "中国前11个月贸易顺差达116万亿美元进口激增下顺差为何还在扩大"
+  "中国前11个月贸易顺差达116万亿美元进口激增下顺差为何还在扩大",
+  "nanobanana3"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27036,7 +27050,8 @@
   "e:粉丝悼念麻枝准": "粉丝悼念麻枝准",
   "e:孩子被喂布洛芬2年确诊肾病综合征": "孩子被喂布洛芬2年确诊肾病综合征",
   "e:女童住院遭7次猥亵医院也应担责": "女童住院遭7次猥亵医院也应担责",
-  "e:中国前11个月贸易顺差达116万亿美元进口激增下顺差为何还在扩大": "中国前 11 个月贸易顺差达 1.16 万亿美元，进口激增下顺差为何还在扩大？"
+  "e:中国前11个月贸易顺差达116万亿美元进口激增下顺差为何还在扩大": "中国前 11 个月贸易顺差达 1.16 万亿美元，进口激增下顺差为何还在扩大？",
+  "e:nanobanana3": "Nano Banana 3"
  },
  "a_seen": {
   "萌马删微信这事被低估了": {
@@ -27122,8 +27137,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:stateofai2026byopenrouter"
+  },
+  "copilotfusion1amongcodingagentsatonethirdthecost": {
+   "key": "copilotfusion1amongcodingagentsatonethirdthecost",
+   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+   "rating": "A",
+   "score": 76.5,
+   "angle": "解析GitHub如何用1/3成本重构编码代理市场，技术降本背后的护城河与对开发者的实际意义",
+   "hook_reason": "1/3成本碾压竞品，GitHub王牌产品重塑AI编程格局",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:copilotfusion1amongcodingagentsatonethir"
+  },
+  "中国女子日本遇袭监控曝光": {
+   "key": "中国女子日本遇袭监控曝光",
+   "title": "中国女子日本遇袭监控曝光",
+   "rating": "A",
+   "score": 44.55,
+   "angle": "深度解析监控画面，警示出国安全，引发关于海外公民保护的讨论",
+   "hook_reason": "海外遇袭监控曝光，激发强烈民族情绪与安全担忧",
+   "url": "https://s.weibo.com/weibo?q=中国女子日本遇袭监控曝光",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:中国女子日本遇袭监控曝光"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
