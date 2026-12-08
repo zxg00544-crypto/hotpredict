@@ -22409,19 +22409,6 @@
    "batch_window": 13
   },
   {
-   "key": "中国前11个月贸易顺差达116万亿美元进口激增下顺差为何还在扩大",
-   "title": "中国前 11 个月贸易顺差达 1.16 万亿美元，进口激增下顺差为何还在扩大？",
-   "rating": "A",
-   "score": 81.63,
-   "angle": "解析1.16万亿顺差结构，探讨进口激增下的出口韧性",
-   "hook_reason": "万亿顺差反直觉，深度揭秘进口激增背后的经济逻辑",
-   "url": "https://www.zhihu.com/question/2113584817434580588",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:中国前11个月贸易顺差达116万亿美元进口激增下顺差为何还在扩大",
-   "batch_window": 20
-  },
-  {
    "key": "hashicorphasbeenbreached",
    "title": "HashiCorp Has Been Breached",
    "rating": "A",
@@ -22485,6 +22472,19 @@
    "breaking": true,
    "event_id": "e:australiaposthackeddataof5mcustomersacce",
    "batch_window": 2
+  },
+  {
+   "key": "stateofai2026byopenrouter",
+   "title": "State of AI 2026 by OpenRouter",
+   "rating": "A",
+   "score": 75.75,
+   "angle": "解析OpenRouter 2026报告，揭示下一波AI技术风口",
+   "hook_reason": "OpenRouter发布2026 AI状态报告，技术趋势预警",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:stateofai2026byopenrouter",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -24791,7 +24791,8 @@
   "有华人因为梁杰财发声而丢掉工作了",
   "粉丝悼念麻枝准",
   "孩子被喂布洛芬2年确诊肾病综合征",
-  "女童住院遭7次猥亵医院也应担责"
+  "女童住院遭7次猥亵医院也应担责",
+  "中国前11个月贸易顺差达116万亿美元进口激增下顺差为何还在扩大"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27034,7 +27035,8 @@
   "e:有华人因为梁杰财发声而丢掉工作了": "有华人因为梁杰财发声而丢掉工作了",
   "e:粉丝悼念麻枝准": "粉丝悼念麻枝准",
   "e:孩子被喂布洛芬2年确诊肾病综合征": "孩子被喂布洛芬2年确诊肾病综合征",
-  "e:女童住院遭7次猥亵医院也应担责": "女童住院遭7次猥亵医院也应担责"
+  "e:女童住院遭7次猥亵医院也应担责": "女童住院遭7次猥亵医院也应担责",
+  "e:中国前11个月贸易顺差达116万亿美元进口激增下顺差为何还在扩大": "中国前 11 个月贸易顺差达 1.16 万亿美元，进口激增下顺差为何还在扩大？"
  },
  "a_seen": {
   "萌马删微信这事被低估了": {
@@ -27108,8 +27110,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:australiaposthackeddataof5mcustomersacce"
+  },
+  "stateofai2026byopenrouter": {
+   "key": "stateofai2026byopenrouter",
+   "title": "State of AI 2026 by OpenRouter",
+   "rating": "A",
+   "score": 75.75,
+   "angle": "解析OpenRouter 2026报告，揭示下一波AI技术风口",
+   "hook_reason": "OpenRouter发布2026 AI状态报告，技术趋势预警",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:stateofai2026byopenrouter"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
