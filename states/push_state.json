@@ -5249,19 +5249,6 @@
    "batch_window": 17
   },
   {
-   "key": "10月15日全球股市大跌为什么会这样相互之间有哪些关联吗",
-   "title": "10 月 15 日全球股市大跌，为什么会这样？相互之间有哪些关联吗？",
-   "rating": "A",
-   "score": 76.13,
-   "angle": "解读全球股市暴跌的连锁反应，分析对中国A股/港股的传导路径，给出投资避险建议",
-   "hook_reason": "全球股市突发大跌，投资者恐慌，想知道对A股和中国资产的影响",
-   "url": "https://www.zhihu.com/question/2094053673290528592",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:10月15日全球股市大跌为什么会这样相互之间有哪些关联吗",
-   "batch_window": 18
-  },
-  {
    "key": "中国科学家首次用中国大模型攻克世界级数学难题如何理解这一成果的意义",
    "title": "中国科学家首次用中国大模型攻克世界级数学难题，如何理解这一成果的意义？",
    "rating": "A",
@@ -22381,6 +22368,32 @@
    "breaking": true,
    "event_id": "e:同事回应表白被拒后霸凌女子5年",
    "batch_window": 6
+  },
+  {
+   "key": "不许这么用ai",
+   "title": "不许这么用AI",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "盘点AI失控乱象，解析伦理边界与监管趋势，警示行业合规",
+   "hook_reason": "AI滥用红线引发全民共鸣，冲突感极强，点击率高",
+   "url": "https://s.weibo.com/weibo?q=不许这么用AI",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:不许这么用ai",
+   "batch_window": 8
+  },
+  {
+   "key": "coinbase与贝莱德支持加强比特币防御能力",
+   "title": "Coinbase与贝莱德支持加强比特币防御能力",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "聚焦贝莱德等巨头的防御性战略，深度解析对散户的洗盘影响",
+   "hook_reason": "比特币巨头联手，是否要开启暴力空投新纪元",
+   "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckpft3072840.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:coinbase与贝莱德支持加强比特币防御能力",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -24658,7 +24671,8 @@
   "美股交易将与a股重合35小时",
   "殴打梁杰财的12岁少年今年已被捕六次",
   "android17runninginabrowsertabonl0f562a0a",
-  "中俄美元首一张圆桌三个座位"
+  "中俄美元首一张圆桌三个座位",
+  "10月15日全球股市大跌为什么会这样相互之间有哪些关联吗"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26872,7 +26886,8 @@
   "e:美股交易将与a股重合35小时": "美股交易将与A股重合3.5小时",
   "e:梁杰财之死让美国华人社会怒了": "殴打梁杰财的12岁少年今年已被捕六次",
   "e:android17runninginabrowsertabonlinuxcomp": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-  "e:中俄美元首一张圆桌三个座位": "中俄美元首一张圆桌三个座位"
+  "e:中俄美元首一张圆桌三个座位": "中俄美元首一张圆桌三个座位",
+  "e:10月15日全球股市大跌为什么会这样相互之间有哪些关联吗": "10 月 15 日全球股市大跌，为什么会这样？相互之间有哪些关联吗？"
  },
  "a_seen": {
   "中央定调2027年经济释放重要信号": {
@@ -26958,8 +26973,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:同事回应表白被拒后霸凌女子5年"
+  },
+  "不许这么用ai": {
+   "key": "不许这么用ai",
+   "title": "不许这么用AI",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "盘点AI失控乱象，解析伦理边界与监管趋势，警示行业合规",
+   "hook_reason": "AI滥用红线引发全民共鸣，冲突感极强，点击率高",
+   "url": "https://s.weibo.com/weibo?q=不许这么用AI",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:不许这么用ai"
+  },
+  "coinbase与贝莱德支持加强比特币防御能力": {
+   "key": "coinbase与贝莱德支持加强比特币防御能力",
+   "title": "Coinbase与贝莱德支持加强比特币防御能力",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "聚焦贝莱德等巨头的防御性战略，深度解析对散户的洗盘影响",
+   "hook_reason": "比特币巨头联手，是否要开启暴力空投新纪元",
+   "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckpft3072840.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:coinbase与贝莱德支持加强比特币防御能力"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
