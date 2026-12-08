@@ -22422,19 +22422,6 @@
    "batch_window": 16
   },
   {
-   "key": "鸿星尔克零重力跑鞋引热议",
-   "title": "鸿星尔克零重力跑鞋引热议",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "拆解鸿星尔克从‘野人’到‘科技股’的资本逻辑与国产替代红利",
-   "hook_reason": "国货逆袭，零重力黑科技，鸿星尔克市值与营收的暗战",
-   "url": "https://s.weibo.com/weibo?q=鸿星尔克零重力跑鞋引热议",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:鸿星尔克零重力跑鞋引热议",
-   "batch_window": 20
-  },
-  {
    "key": "中国前11个月贸易顺差达116万亿美元进口激增下顺差为何还在扩大",
    "title": "中国前 11 个月贸易顺差达 1.16 万亿美元，进口激增下顺差为何还在扩大？",
    "rating": "A",
@@ -22472,6 +22459,32 @@
    "breaking": true,
    "event_id": "e:女童住院遭7次猥亵医院也应担责",
    "batch_window": 21
+  },
+  {
+   "key": "机票跌成地板价",
+   "title": "机票跌成“地板价”",
+   "rating": "A",
+   "score": 98.0,
+   "angle": "解析为何票价暴跌：航司甩卖vs供需失衡？给出行建议",
+   "hook_reason": "低价刺激消费欲，大众对出行成本高度敏感",
+   "url": "https://s.weibo.com/weibo?q=机票跌成地板价",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:机票跌成地板价",
+   "batch_window": 22
+  },
+  {
+   "key": "hashicorphasbeenbreached",
+   "title": "HashiCorp Has Been Breached",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "剖析HashiCorp CI系统泄露细节，警示企业云原生供应链安全盲区与应急响应当",
+   "hook_reason": "巨头HashiCorp遭入侵，开发工具供应链安全警报拉响",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:hashicorphasbeenbreached",
+   "batch_window": 22
   }
  ],
  "pushed": [
@@ -24763,7 +24776,8 @@
   "卢伟冰称小米18定价4999做不到",
   "国防部美方应慎之又慎处理台湾问题",
   "林书豪为梁杰财发声",
-  "甲亢哥西湖遇国产人形机器人"
+  "甲亢哥西湖遇国产人形机器人",
+  "鸿星尔克零重力跑鞋引热议"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26991,7 +27005,8 @@
   "e:卢伟冰称小米18定价4999做不到": "卢伟冰称小米18定价4999做不到",
   "e:国防部美方应慎之又慎处理台湾问题": "国防部：美方应慎之又慎处理台湾问题",
   "e:林书豪为梁杰财发声": "林书豪为梁杰财发声",
-  "e:甲亢哥西湖遇国产人形机器人": "甲亢哥西湖遇国产人形机器人"
+  "e:甲亢哥西湖遇国产人形机器人": "甲亢哥西湖遇国产人形机器人",
+  "e:鸿星尔克零重力跑鞋引热议": "鸿星尔克零重力跑鞋引热议"
  },
  "a_seen": {
   "中央定调2027年经济释放重要信号": {
@@ -27341,8 +27356,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:女童住院遭7次猥亵医院也应担责"
+  },
+  "机票跌成地板价": {
+   "key": "机票跌成地板价",
+   "title": "机票跌成“地板价”",
+   "rating": "A",
+   "score": 98.0,
+   "angle": "解析为何票价暴跌：航司甩卖vs供需失衡？给出行建议",
+   "hook_reason": "低价刺激消费欲，大众对出行成本高度敏感",
+   "url": "https://s.weibo.com/weibo?q=机票跌成地板价",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:机票跌成地板价"
+  },
+  "hashicorphasbeenbreached": {
+   "key": "hashicorphasbeenbreached",
+   "title": "HashiCorp Has Been Breached",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "剖析HashiCorp CI系统泄露细节，警示企业云原生供应链安全盲区与应急响应当",
+   "hook_reason": "巨头HashiCorp遭入侵，开发工具供应链安全警报拉响",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:hashicorphasbeenbreached"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 21
+ "a_pushed_window": 22
 }
