@@ -22422,19 +22422,6 @@
    "batch_window": 20
   },
   {
-   "key": "女童住院遭7次猥亵医院也应担责",
-   "title": "女童住院遭7次猥亵医院也应担责",
-   "rating": "A",
-   "score": 82.0,
-   "angle": "解析医院管理漏洞与法律责任，呼吁建立未成年保护强制报告机制",
-   "hook_reason": "7次猥亵震惊感拉满，医院担责打破认知惯性",
-   "url": "https://s.weibo.com/weibo?q=女童住院遭7次猥亵医院也应担责",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:女童住院遭7次猥亵医院也应担责",
-   "batch_window": 21
-  },
-  {
    "key": "hashicorphasbeenbreached",
    "title": "HashiCorp Has Been Breached",
    "rating": "A",
@@ -22446,6 +22433,58 @@
    "breaking": true,
    "event_id": "e:hashicorphasbeenbreached",
    "batch_window": 22
+  },
+  {
+   "key": "nanobanana3",
+   "title": "Nano Banana 3",
+   "rating": "A",
+   "score": 80.0,
+   "angle": "深度解析Nano Banana 3技术突破及对AI行业格局的潜在冲击",
+   "hook_reason": "谷歌最新模型Nano Banana 3登顶热榜，AI圈必看的重磅更新。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:nanobanana3",
+   "batch_window": 2
+  },
+  {
+   "key": "什么校规容不下孩子多吃一碗米饭",
+   "title": "什么校规容不下孩子多吃一碗米饭",
+   "rating": "A",
+   "score": 79.75,
+   "angle": "批判形式主义校规，探讨教育中“规则”与“人情”的边界，呼吁回归常识",
+   "hook_reason": "孩子因多吃一碗米饭被校规惩罚，引发对僵化管理与人性关怀的强烈共鸣",
+   "url": "https://s.weibo.com/weibo?q=什么校规容不下孩子多吃一碗米饭",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:什么校规容不下孩子多吃一碗米饭",
+   "batch_window": 2
+  },
+  {
+   "key": "华裔店主掏枪闹事者秒冷静",
+   "title": "华裔店主掏枪闹事者秒冷静",
+   "rating": "A",
+   "score": 75.68,
+   "angle": "聚焦'私力救济'边界与治安现状，分析华裔店主行为背后的社会安全感缺失与法律争议。",
+   "hook_reason": "掏枪反制闹事，极具画面感与正义爽感，激发对治安与执法的讨论。",
+   "url": "https://s.weibo.com/weibo?q=华裔店主掏枪闹事者秒冷静",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:华裔店主掏枪闹事者秒冷静",
+   "batch_window": 2
+  },
+  {
+   "key": "australiaposthackeddataof5mcustomersaccessed",
+   "title": "Australia Post hacked, data of 5M customers accessed",
+   "rating": "A",
+   "score": 72.61,
+   "angle": "剖析澳洲邮政安全架构漏洞，预警全球物流数字化风险",
+   "hook_reason": "500万用户数据泄露，隐私焦虑与平台责任冲突强烈",
+   "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:australiaposthackeddataof5mcustomersacce",
+   "batch_window": 2
   }
  ],
  "pushed": [
@@ -24751,7 +24790,8 @@
   "metaplatformsmuseember11今日在musecod",
   "有华人因为梁杰财发声而丢掉工作了",
   "粉丝悼念麻枝准",
-  "孩子被喂布洛芬2年确诊肾病综合征"
+  "孩子被喂布洛芬2年确诊肾病综合征",
+  "女童住院遭7次猥亵医院也应担责"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26993,7 +27033,8 @@
   "e:metaplatformsmuseember11今日在musecod": "Meta Platforms：Muse Ember 1.1今日在Muse Cod",
   "e:有华人因为梁杰财发声而丢掉工作了": "有华人因为梁杰财发声而丢掉工作了",
   "e:粉丝悼念麻枝准": "粉丝悼念麻枝准",
-  "e:孩子被喂布洛芬2年确诊肾病综合征": "孩子被喂布洛芬2年确诊肾病综合征"
+  "e:孩子被喂布洛芬2年确诊肾病综合征": "孩子被喂布洛芬2年确诊肾病综合征",
+  "e:女童住院遭7次猥亵医院也应担责": "女童住院遭7次猥亵医院也应担责"
  },
  "a_seen": {
   "萌马删微信这事被低估了": {
@@ -27019,8 +27060,56 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:伊朗海军称一艘油轮在霍尔木兹海峡以东未经授权的航线上触雷起火"
+  },
+  "nanobanana3": {
+   "key": "nanobanana3",
+   "title": "Nano Banana 3",
+   "rating": "A",
+   "score": 80.0,
+   "angle": "深度解析Nano Banana 3技术突破及对AI行业格局的潜在冲击",
+   "hook_reason": "谷歌最新模型Nano Banana 3登顶热榜，AI圈必看的重磅更新。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:nanobanana3"
+  },
+  "什么校规容不下孩子多吃一碗米饭": {
+   "key": "什么校规容不下孩子多吃一碗米饭",
+   "title": "什么校规容不下孩子多吃一碗米饭",
+   "rating": "A",
+   "score": 79.75,
+   "angle": "批判形式主义校规，探讨教育中“规则”与“人情”的边界，呼吁回归常识",
+   "hook_reason": "孩子因多吃一碗米饭被校规惩罚，引发对僵化管理与人性关怀的强烈共鸣",
+   "url": "https://s.weibo.com/weibo?q=什么校规容不下孩子多吃一碗米饭",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:什么校规容不下孩子多吃一碗米饭"
+  },
+  "华裔店主掏枪闹事者秒冷静": {
+   "key": "华裔店主掏枪闹事者秒冷静",
+   "title": "华裔店主掏枪闹事者秒冷静",
+   "rating": "A",
+   "score": 75.68,
+   "angle": "聚焦'私力救济'边界与治安现状，分析华裔店主行为背后的社会安全感缺失与法律争议。",
+   "hook_reason": "掏枪反制闹事，极具画面感与正义爽感，激发对治安与执法的讨论。",
+   "url": "https://s.weibo.com/weibo?q=华裔店主掏枪闹事者秒冷静",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:华裔店主掏枪闹事者秒冷静"
+  },
+  "australiaposthackeddataof5mcustomersaccessed": {
+   "key": "australiaposthackeddataof5mcustomersaccessed",
+   "title": "Australia Post hacked, data of 5M customers accessed",
+   "rating": "A",
+   "score": 72.61,
+   "angle": "剖析澳洲邮政安全架构漏洞，预警全球物流数字化风险",
+   "hook_reason": "500万用户数据泄露，隐私焦虑与平台责任冲突强烈",
+   "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:australiaposthackeddataof5mcustomersacce"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
