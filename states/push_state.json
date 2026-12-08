@@ -22474,19 +22474,6 @@
    "batch_window": 4
   },
   {
-   "key": "vega",
-   "title": "Vega",
-   "rating": "A",
-   "score": 78.0,
-   "angle": "解析Niantic为何放弃《宝可梦》转向《Vega》，AR赛道格局突变及商业化困境",
-   "hook_reason": "Niantic新游戏Vega，AR巨头转型，热度登顶HN",
-   "url": "https://www.nianticspatial.com/blog/vega",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:vega",
-   "batch_window": 5
-  },
-  {
    "key": "华大为梁杰财家人提出3项承诺",
    "title": "华大为梁杰财家人提出3项承诺",
    "rating": "A",
@@ -22511,6 +22498,32 @@
    "breaking": true,
    "event_id": "e:stateofai2026",
    "batch_window": 6
+  },
+  {
+   "key": "小米正式任命原特斯拉高管孔艳双",
+   "title": "小米正式任命原特斯拉高管孔艳双",
+   "rating": "A",
+   "score": 78.35,
+   "angle": "解析孔艳双特斯拉背景及其对小米SU7智能化战略的潜在加持",
+   "hook_reason": "特斯拉高管空降小米，揭秘造车幕后关键人物",
+   "url": "https://s.weibo.com/weibo?q=小米正式任命原特斯拉高管孔艳双",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:小米正式任命原特斯拉高管孔艳双",
+   "batch_window": 7
+  },
+  {
+   "key": "美芯片新规对国产ai影响多大",
+   "title": "美芯片新规对国产AI影响多大",
+   "rating": "A",
+   "score": 43.0,
+   "angle": "深度拆解新规具体限制条款，评估对国产算力供应链的实际冲击与国产替代加速窗口期",
+   "hook_reason": "中美科技战关键变量，直接关系国产AI生死",
+   "url": "https://s.weibo.com/weibo?q=美芯片新规对国产AI影响多大",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:美芯片新规对国产ai影响多大",
+   "batch_window": 7
   }
  ],
  "pushed": [
@@ -24821,7 +24834,8 @@
   "中国前11个月贸易顺差达116万亿美元进口激增下顺差为何还在扩大",
   "nanobanana3",
   "什么校规容不下孩子多吃一碗米饭",
-  "人民日报谈赵丽颖等人担任体制内职务"
+  "人民日报谈赵丽颖等人担任体制内职务",
+  "vega"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27068,7 +27082,8 @@
   "e:中国前11个月贸易顺差达116万亿美元进口激增下顺差为何还在扩大": "中国前 11 个月贸易顺差达 1.16 万亿美元，进口激增下顺差为何还在扩大？",
   "e:nanobanana3": "Nano Banana 3",
   "e:什么校规容不下孩子多吃一碗米饭": "什么校规容不下孩子多吃一碗米饭",
-  "e:人民日报谈赵丽颖等人担任体制内职务": "人民日报谈赵丽颖等人担任体制内职务"
+  "e:人民日报谈赵丽颖等人担任体制内职务": "人民日报谈赵丽颖等人担任体制内职务",
+  "e:vega": "Vega"
  },
  "a_seen": {
   "萌马删微信这事被低估了": {
@@ -27214,8 +27229,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:stateofai2026"
+  },
+  "小米正式任命原特斯拉高管孔艳双": {
+   "key": "小米正式任命原特斯拉高管孔艳双",
+   "title": "小米正式任命原特斯拉高管孔艳双",
+   "rating": "A",
+   "score": 78.35,
+   "angle": "解析孔艳双特斯拉背景及其对小米SU7智能化战略的潜在加持",
+   "hook_reason": "特斯拉高管空降小米，揭秘造车幕后关键人物",
+   "url": "https://s.weibo.com/weibo?q=小米正式任命原特斯拉高管孔艳双",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:小米正式任命原特斯拉高管孔艳双"
+  },
+  "美芯片新规对国产ai影响多大": {
+   "key": "美芯片新规对国产ai影响多大",
+   "title": "美芯片新规对国产AI影响多大",
+   "rating": "A",
+   "score": 43.0,
+   "angle": "深度拆解新规具体限制条款，评估对国产算力供应链的实际冲击与国产替代加速窗口期",
+   "hook_reason": "中美科技战关键变量，直接关系国产AI生死",
+   "url": "https://s.weibo.com/weibo?q=美芯片新规对国产AI影响多大",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:美芯片新规对国产ai影响多大"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
