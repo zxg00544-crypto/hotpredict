@@ -22383,17 +22383,17 @@
    "batch_window": 8
   },
   {
-   "key": "女子以个人原因主动辞职一个多月后查出早已怀孕想回公司上班被拒仲裁也被驳回这个裁决合理吗",
-   "title": "女子以个人原因主动辞职，一个多月后查出早已怀孕，想回公司上班被拒，仲裁也被驳回，这个裁决合理吗？",
+   "key": "段永平claude可以写99的代码",
+   "title": "段永平 Claude可以写99%的代码",
    "rating": "A",
-   "score": 80.5,
-   "angle": "深度解析仲裁驳回逻辑，对比国内外孕期保护立法，探讨女性职场困境",
-   "hook_reason": "职场孕妈维权遇阻，引发关于法律公平与职场生存的强烈共鸣",
-   "url": "https://www.zhihu.com/question/2113032793701750646",
-   "track": "社会热点",
+   "score": 90.5,
+   "angle": "段永平观点深度解析：AI Coding对初级码农的冲击与转型路径",
+   "hook_reason": "传奇投资人断言AI替代程序员，颠覆认知",
+   "url": "https://s.weibo.com/weibo?q=段永平 Claude可以写99%的代码",
+   "track": "科技",
    "breaking": true,
-   "event_id": "e:女子以个人原因主动辞职一个多月后查出早已怀孕想回公司上班被拒仲裁也被驳回这个裁决",
-   "batch_window": 9
+   "event_id": "e:段永平claude可以写99的代码",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -24673,7 +24673,8 @@
   "android17runninginabrowsertabonl0f562a0a",
   "中俄美元首一张圆桌三个座位",
   "10月15日全球股市大跌为什么会这样相互之间有哪些关联吗",
-  "不许这么用ai"
+  "不许这么用ai",
+  "女子以个人原因主动辞职一个多月后查出早已怀孕想回公司上班被拒仲裁也被驳回这个裁决合理吗"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -26889,7 +26890,8 @@
   "e:android17runninginabrowsertabonlinuxcomp": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
   "e:中俄美元首一张圆桌三个座位": "中俄美元首一张圆桌三个座位",
   "e:10月15日全球股市大跌为什么会这样相互之间有哪些关联吗": "10 月 15 日全球股市大跌，为什么会这样？相互之间有哪些关联吗？",
-  "e:不许这么用ai": "不许这么用AI"
+  "e:不许这么用ai": "不许这么用AI",
+  "e:女子以个人原因主动辞职一个多月后查出早已怀孕想回公司上班被拒仲裁也被驳回这个裁决": "女子以个人原因主动辞职，一个多月后查出早已怀孕，想回公司上班被拒，仲裁也被驳回，这个裁决合理吗？"
  },
  "a_seen": {
   "中央定调2027年经济释放重要信号": {
@@ -27011,8 +27013,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:女子以个人原因主动辞职一个多月后查出早已怀孕想回公司上班被拒仲裁也被驳回这个裁决"
+  },
+  "段永平claude可以写99的代码": {
+   "key": "段永平claude可以写99的代码",
+   "title": "段永平 Claude可以写99%的代码",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "段永平观点深度解析：AI Coding对初级码农的冲击与转型路径",
+   "hook_reason": "传奇投资人断言AI替代程序员，颠覆认知",
+   "url": "https://s.weibo.com/weibo?q=段永平 Claude可以写99%的代码",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:段永平claude可以写99的代码"
+  },
+  "英伟达美股市值4天蒸发41700亿元": {
+   "key": "英伟达美股市值4天蒸发41700亿元",
+   "title": "英伟达美股市值4天蒸发41700亿元",
+   "rating": "A",
+   "score": 43.3,
+   "angle": "剖析暴跌深层逻辑，探讨对AI算力及国内供应链的连带冲击",
+   "hook_reason": "巨头市值巨震，关乎全球科技风向与中国芯片产业",
+   "url": "https://s.weibo.com/weibo?q=英伟达美股市值4天蒸发41700亿元",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英伟达市值一夜蒸发129万亿元"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
