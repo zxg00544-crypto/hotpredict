@@ -22589,6 +22589,32 @@
    "breaking": true,
    "event_id": "e:马斯克称ai奇点已到来",
    "batch_window": 10
+  },
+  {
+   "key": "小米汽车销量只报整数",
+   "title": "小米汽车销量只报整数",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "深挖小米为何故意模糊小数位，分析其品牌自信与营销话术背后的市场逻辑。",
+   "hook_reason": "揭秘小米汽车销量“报喜不报忧”的营销套路，引发好奇与讨论。",
+   "url": "https://s.weibo.com/weibo?q=小米汽车销量只报整数",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:小米汽车销量只报整数",
+   "batch_window": 10
+  },
+  {
+   "key": "谷爱凌为梁杰财捐款111111美元",
+   "title": "谷爱凌为梁杰财捐款111111美元",
+   "rating": "A",
+   "score": 86.0,
+   "angle": "拆解111111寓意与慈善风向：流量如何赋能公益",
+   "hook_reason": "谷爱凌顶捐111111，富豪捐款与顶流效应",
+   "url": "https://s.weibo.com/weibo?q=谷爱凌为梁杰财捐款111111美元",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:谷爱凌为梁杰财捐款111111美元",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -27389,9 +27415,9 @@
    "key": "如何看待微软aiceo表示我们是故意落后openai和anthropic的",
    "title": "如何看待微软AI CEO 表示「我们是故意落后OpenAI和Anthropic的」？",
    "rating": "A",
-   "score": 70.13,
-   "angle": "解析微软“故意落后”背后的差异化战略，是否真能避开同质化竞争陷阱？",
-   "hook_reason": "微软CEO承认故意落后，颠覆行业竞争认知，引发技术圈热议",
+   "score": 68.58,
+   "angle": "解读‘故意落后’是战略迷雾还是真话，分析微软在闭源模型时代的追赶逻辑",
+   "hook_reason": "巨头自曝策略落后，AI 格局瞬间反转，内幕感极强",
    "url": "https://www.zhihu.com/question/2113749979558954389",
    "track": "科技",
    "breaking": true,
@@ -27432,6 +27458,30 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:马斯克称ai奇点已到来"
+  },
+  "小米汽车销量只报整数": {
+   "key": "小米汽车销量只报整数",
+   "title": "小米汽车销量只报整数",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "深挖小米为何故意模糊小数位，分析其品牌自信与营销话术背后的市场逻辑。",
+   "hook_reason": "揭秘小米汽车销量“报喜不报忧”的营销套路，引发好奇与讨论。",
+   "url": "https://s.weibo.com/weibo?q=小米汽车销量只报整数",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:小米汽车销量只报整数"
+  },
+  "谷爱凌为梁杰财捐款111111美元": {
+   "key": "谷爱凌为梁杰财捐款111111美元",
+   "title": "谷爱凌为梁杰财捐款111111美元",
+   "rating": "A",
+   "score": 86.0,
+   "angle": "拆解111111寓意与慈善风向：流量如何赋能公益",
+   "hook_reason": "谷爱凌顶捐111111，富豪捐款与顶流效应",
+   "url": "https://s.weibo.com/weibo?q=谷爱凌为梁杰财捐款111111美元",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:谷爱凌为梁杰财捐款111111美元"
   }
  },
  "breaking_count": 10,
