@@ -22578,19 +22578,6 @@
    "batch_window": 11
   },
   {
-   "key": "小米汽车特斯拉",
-   "title": "小米汽车 特斯拉",
-   "rating": "A",
-   "score": 80.03,
-   "angle": "小米汽车借势特斯拉热度，分析其营销破圈逻辑与资本市场估值重构",
-   "hook_reason": "雷军造车对标马斯克，流量顶流与行业标杆的正面碰撞",
-   "url": "https://s.weibo.com/weibo?q=小米汽车 特斯拉",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:小米汽车特斯拉",
-   "batch_window": 18
-  },
-  {
    "key": "遇害女工儿子坚称妈妈只是手机坏了",
    "title": "遇害女工儿子坚称妈妈只是手机坏了",
    "rating": "A",
@@ -22680,6 +22667,19 @@
    "breaking": true,
    "event_id": "e:美国12月利率决议",
    "batch_window": 3
+  },
+  {
+   "key": "hashicorphasidentifiedunauthoriz4f93832d",
+   "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+   "rating": "A",
+   "score": 75.85,
+   "angle": "解析HashiCorp CI泄露对DevOps信任体系的冲击及应对方案",
+   "hook_reason": "顶级云厂商CI系统被黑，百万开发者基础设施告急",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:hashicorphasidentifiedunauthorizedaccess",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -25021,7 +25021,8 @@
   "字节8000元椅子午休撑不住",
   "字节内部全员信",
   "刘亦菲用自己好莱坞前程去撑一个立场",
-  "河南滑县学生多盛一碗饭被指重大违纪教育局通报系教师表述不当涉事教师已调离如何看待此次处理结果"
+  "河南滑县学生多盛一碗饭被指重大违纪教育局通报系教师表述不当涉事教师已调离如何看待此次处理结果",
+  "小米汽车特斯拉"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27299,7 +27300,8 @@
   "e:字节8000元椅子午休撑不住": "字节8000元椅子午休撑不住",
   "e:字节内部全员信": "字节内部全员信",
   "e:刘亦菲用自己好莱坞前程去撑一个立场": "刘亦菲用自己好莱坞前程去撑一个立场",
-  "e:河南滑县学生多盛一碗饭被指重大违纪教育局通报系教师表述不当涉事教师已调离如何看待": "河南滑县学生多盛一碗饭被指重大违纪，教育局通报系教师表述不当，涉事教师已调离，如何看待此次处理结果？"
+  "e:河南滑县学生多盛一碗饭被指重大违纪教育局通报系教师表述不当涉事教师已调离如何看待": "河南滑县学生多盛一碗饭被指重大违纪，教育局通报系教师表述不当，涉事教师已调离，如何看待此次处理结果？",
+  "e:小米汽车特斯拉": "小米汽车 特斯拉"
  },
  "a_seen": {
   "评论员中国已拿回钓鱼岛实际控制权": {
@@ -27397,8 +27399,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:美国12月利率决议"
+  },
+  "hashicorphasidentifiedunauthoriz4f93832d": {
+   "key": "hashicorphasidentifiedunauthoriz4f93832d",
+   "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+   "rating": "A",
+   "score": 75.85,
+   "angle": "解析HashiCorp CI泄露对DevOps信任体系的冲击及应对方案",
+   "hook_reason": "顶级云厂商CI系统被黑，百万开发者基础设施告急",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:hashicorphasidentifiedunauthorizedaccess"
+  },
+  "美联储主席沃什自10月以来金融条件已收紧": {
+   "key": "美联储主席沃什自10月以来金融条件已收紧",
+   "title": "美联储主席沃什：自10月以来，金融条件已收紧。",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "沃什放鹰背后的逻辑：为何10月后条件收紧？对A股和美股的即时传导路径。",
+   "hook_reason": "美联储鹰派言论，直接影响全球资产定价，股民必看。",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqww9864242.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美联储将公布利率决议"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
