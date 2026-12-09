@@ -22539,19 +22539,6 @@
    "batch_window": 9
   },
   {
-   "key": "孙宇晨向梁杰财家属捐款15万美元",
-   "title": "孙宇晨向梁杰财家属捐款15万美元",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "从孙宇晨试图洗白身份切入，解析其如何利用热点进行慈善营销及公众反应",
-   "hook_reason": "孙宇晨巨额捐款回应梁案，打破币圈标签，引发生死与财富争议",
-   "url": "https://www.toutiao.com/trending/7716962972921840179/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:孙宇晨向梁杰财家属捐款15万美元",
-   "batch_window": 10
-  },
-  {
    "key": "如何看待微软aiceo表示我们是故意落后openai和anthropic的",
    "title": "如何看待微软AI CEO 表示「我们是故意落后OpenAI和Anthropic的」？",
    "rating": "A",
@@ -22615,6 +22602,19 @@
    "breaking": true,
    "event_id": "e:谷爱凌为梁杰财捐款111111美元",
    "batch_window": 10
+  },
+  {
+   "key": "红果十亿日活靠善恶有报",
+   "title": "红果十亿日活靠善恶有报",
+   "rating": "A",
+   "score": 79.72,
+   "angle": "剖析红果短剧“爽文化”如何撬动下沉市场，解析内容产品化与算法推荐的商业闭环。",
+   "hook_reason": "短剧靠爽文逆袭，十亿日活打破认知",
+   "url": "https://s.weibo.com/weibo?q=红果十亿日活靠善恶有报",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:红果十亿日活靠善恶有报",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -24929,7 +24929,8 @@
   "vega",
   "小米正式任命原特斯拉高管孔艳双",
   "findingazerodayrceinzoomscustomvideocodec",
-  "人民日报厘清房市三大错误认识"
+  "人民日报厘清房市三大错误认识",
+  "孙宇晨向梁杰财家属捐款15万美元"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27180,7 +27181,8 @@
   "e:vega": "Vega",
   "e:小米正式任命原特斯拉高管孔艳双": "小米正式任命原特斯拉高管孔艳双",
   "e:findingazerodayrceinzoomscustomvideocode": "Finding a zero-day RCE in Zoom's custom video codec",
-  "e:人民日报厘清房市三大错误认识": "人民日报：厘清房市三大错误认识"
+  "e:人民日报厘清房市三大错误认识": "人民日报：厘清房市三大错误认识",
+  "e:孙宇晨向梁杰财家属捐款15万美元": "孙宇晨向梁杰财家属捐款15万美元"
  },
  "a_seen": {
   "萌马删微信这事被低估了": {
@@ -27482,8 +27484,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:谷爱凌为梁杰财捐款111111美元"
+  },
+  "红果十亿日活靠善恶有报": {
+   "key": "红果十亿日活靠善恶有报",
+   "title": "红果十亿日活靠善恶有报",
+   "rating": "A",
+   "score": 79.72,
+   "angle": "剖析红果短剧“爽文化”如何撬动下沉市场，解析内容产品化与算法推荐的商业闭环。",
+   "hook_reason": "短剧靠爽文逆袭，十亿日活打破认知",
+   "url": "https://s.weibo.com/weibo?q=红果十亿日活靠善恶有报",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:红果十亿日活靠善恶有报"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
