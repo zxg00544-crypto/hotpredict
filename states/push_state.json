@@ -22578,19 +22578,6 @@
    "batch_window": 11
   },
   {
-   "key": "字节内部全员信",
-   "title": "字节内部全员信",
-   "rating": "A",
-   "score": 81.0,
-   "angle": "拆解字节全员信关键词，预判其业务调整对行业及员工的影响。",
-   "hook_reason": "字节全员信突发，揭秘巨头内部战略与职场风向，好奇心极强。",
-   "url": "https://s.weibo.com/weibo?q=字节内部全员信",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:字节内部全员信",
-   "batch_window": 17
-  },
-  {
    "key": "小米汽车特斯拉",
    "title": "小米汽车 特斯拉",
    "rating": "A",
@@ -25018,7 +25005,8 @@
   "如何看待虎牙因提供含有危害社会公德内容的网络表演被没收违法所得5875元并处罚款2万元",
   "ai在相亲背调这块还是太权威了",
   "王晶电影麻将女王内地票房35万",
-  "字节8000元椅子午休撑不住"
+  "字节8000元椅子午休撑不住",
+  "字节内部全员信"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27293,7 +27281,8 @@
   "e:如何看待虎牙因提供含有危害社会公德内容的网络表演被没收违法所得5875元并处罚款": "如何看待虎牙因提供含有危害社会公德内容的网络表演，被没收违法所得587.5元、并处罚款2万元？",
   "e:ai在相亲背调这块还是太权威了": "AI在相亲背调这块还是太权威了",
   "e:王晶电影麻将女王内地票房35万": "王晶电影《麻将女王》内地票房3.5万",
-  "e:字节8000元椅子午休撑不住": "字节8000元椅子午休撑不住"
+  "e:字节8000元椅子午休撑不住": "字节8000元椅子午休撑不住",
+  "e:字节内部全员信": "字节内部全员信"
  },
  "a_seen": {
   "评论员中国已拿回钓鱼岛实际控制权": {
@@ -27336,9 +27325,9 @@
    "key": "whyarewetakingaiexecutivesseriously",
    "title": "Why are we taking AI executives seriously?",
    "rating": "A",
-   "score": 67.12,
-   "angle": "解析为何公众对AI精英祛魅，分析信任赤字背后的社会情绪",
-   "hook_reason": "质疑AI高管权威，引发职场与信任危机共鸣",
+   "score": 75.9,
+   "angle": "从“信任危机”切入，盘点AI高管言行不一案例，探讨行业是否过热",
+   "hook_reason": "质疑AI高管人设，戳中大众对行业泡沫的怀疑情绪",
    "url": "https://news.ycombinator.com/item?id=50822944",
    "track": "科技",
    "breaking": true,
@@ -27348,9 +27337,9 @@
    "key": "thetathefirstfoundationmodelofneuralnetworks",
    "title": "Theta. The first foundation model of neural networks",
    "rating": "A",
-   "score": 72.28,
-   "angle": "Theta模型如何改写大模型底层逻辑",
-   "hook_reason": "首个神经网络基础模型，颠覆AI架构",
+   "score": 75.95,
+   "angle": "深度解析Theta模型架构创新，预判AI范式转移对行业格局的冲击",
+   "hook_reason": "首发神经网络基础模型Theta，技术颠覆引发热议",
    "url": "https://weightspacelabs.ai/theta/",
    "track": "科技",
    "breaking": true,
@@ -27358,5 +27347,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
