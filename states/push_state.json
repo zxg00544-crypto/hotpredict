@@ -22383,19 +22383,6 @@
    "batch_window": 8
   },
   {
-   "key": "findingazerodayrceinzoomscustomvideocodec",
-   "title": "Finding a zero-day RCE in Zoom's custom video codec",
-   "rating": "A",
-   "score": 77.5,
-   "angle": "拆解 Zoom 自定义视频编解码器中的 RCE 漏洞技术原理，警示企业级音视频安全盲区",
-   "hook_reason": "Zoom 零日 RCE 漏洞细节曝光，直击远程办公安全焦虑",
-   "url": "https://mrbruh.com/zoom/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:findingazerodayrceinzoomscustomvideocode",
-   "batch_window": 13
-  },
-  {
    "key": "hashicorphasbeenbreached",
    "title": "HashiCorp Has Been Breached",
    "rating": "A",
@@ -22524,6 +22511,45 @@
    "breaking": true,
    "event_id": "e:肖战被ai盗脸",
    "batch_window": 8
+  },
+  {
+   "key": "人民日报厘清房市三大错误认识",
+   "title": "人民日报：厘清房市三大错误认识",
+   "rating": "A",
+   "score": 98.0,
+   "angle": "拆解人大三大错误认识，预判政策底与市场底分化，给出持仓策略",
+   "hook_reason": "央媒定调楼市，纠正认知偏差，关乎资产安全",
+   "url": "https://www.toutiao.com/trending/7716917323974722075/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:人民日报厘清房市三大错误认识",
+   "batch_window": 9
+  },
+  {
+   "key": "媒体称字节调整组织架构抖音tiktok红果等业务整合ceo梁汝波兼任大模型负责人怎样解读",
+   "title": "媒体称字节调整组织架构，抖音、TikTok、红果等业务整合，CEO梁汝波兼任大模型负责人，怎样解读？",
+   "rating": "A",
+   "score": 70.51,
+   "angle": "拆解梁汝波兼任大模型负责人的战略意图，分析整合对内容生态的深层影响。",
+   "hook_reason": "字节大重组，AI与短视频合并，CEO亲自挂帅，巨头变局。",
+   "url": "https://www.zhihu.com/question/2113719403187662925",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:媒体称字节调整组织架构抖音tiktok红果等业务整合ceo梁汝波兼任大模型负责人",
+   "batch_window": 9
+  },
+  {
+   "key": "腾讯音乐月活流失与披露策略调整",
+   "title": "腾讯音乐月活流失与披露策略调整",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "拆解月活下滑与披露策略调整背后的市值管理逻辑",
+   "hook_reason": "巨头数据异动引发对财报披露策略及业绩压力的猜测",
+   "url": "https://s.weibo.com/weibo?q=腾讯音乐月活流失与披露策略调整",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:腾讯音乐月活流失与披露策略调整",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -24836,7 +24862,8 @@
   "什么校规容不下孩子多吃一碗米饭",
   "人民日报谈赵丽颖等人担任体制内职务",
   "vega",
-  "小米正式任命原特斯拉高管孔艳双"
+  "小米正式任命原特斯拉高管孔艳双",
+  "findingazerodayrceinzoomscustomvideocodec"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27085,7 +27112,8 @@
   "e:什么校规容不下孩子多吃一碗米饭": "什么校规容不下孩子多吃一碗米饭",
   "e:人民日报谈赵丽颖等人担任体制内职务": "人民日报谈赵丽颖等人担任体制内职务",
   "e:vega": "Vega",
-  "e:小米正式任命原特斯拉高管孔艳双": "小米正式任命原特斯拉高管孔艳双"
+  "e:小米正式任命原特斯拉高管孔艳双": "小米正式任命原特斯拉高管孔艳双",
+  "e:findingazerodayrceinzoomscustomvideocode": "Finding a zero-day RCE in Zoom's custom video codec"
  },
  "a_seen": {
   "萌马删微信这事被低估了": {
@@ -27267,8 +27295,44 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:肖战被ai盗脸"
+  },
+  "人民日报厘清房市三大错误认识": {
+   "key": "人民日报厘清房市三大错误认识",
+   "title": "人民日报：厘清房市三大错误认识",
+   "rating": "A",
+   "score": 98.0,
+   "angle": "拆解人大三大错误认识，预判政策底与市场底分化，给出持仓策略",
+   "hook_reason": "央媒定调楼市，纠正认知偏差，关乎资产安全",
+   "url": "https://www.toutiao.com/trending/7716917323974722075/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:人民日报厘清房市三大错误认识"
+  },
+  "媒体称字节调整组织架构抖音tiktok红果等业务整合ceo梁汝波兼任大模型负责人怎样解读": {
+   "key": "媒体称字节调整组织架构抖音tiktok红果等业务整合ceo梁汝波兼任大模型负责人怎样解读",
+   "title": "媒体称字节调整组织架构，抖音、TikTok、红果等业务整合，CEO梁汝波兼任大模型负责人，怎样解读？",
+   "rating": "A",
+   "score": 70.51,
+   "angle": "拆解梁汝波兼任大模型负责人的战略意图，分析整合对内容生态的深层影响。",
+   "hook_reason": "字节大重组，AI与短视频合并，CEO亲自挂帅，巨头变局。",
+   "url": "https://www.zhihu.com/question/2113719403187662925",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:媒体称字节调整组织架构抖音tiktok红果等业务整合ceo梁汝波兼任大模型负责人"
+  },
+  "腾讯音乐月活流失与披露策略调整": {
+   "key": "腾讯音乐月活流失与披露策略调整",
+   "title": "腾讯音乐月活流失与披露策略调整",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "拆解月活下滑与披露策略调整背后的市值管理逻辑",
+   "hook_reason": "巨头数据异动引发对财报披露策略及业绩压力的猜测",
+   "url": "https://s.weibo.com/weibo?q=腾讯音乐月活流失与披露策略调整",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:腾讯音乐月活流失与披露策略调整"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
