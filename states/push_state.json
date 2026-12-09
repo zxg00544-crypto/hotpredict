@@ -22654,6 +22654,32 @@
    "breaking": true,
    "event_id": "e:americanssouronnvidiaceohuangskepticalof",
    "batch_window": 23
+  },
+  {
+   "key": "whyarewetakingaiexecutivesseriously",
+   "title": "Why are we taking AI executives seriously?",
+   "rating": "A",
+   "score": 67.12,
+   "angle": "解析为何公众对AI精英祛魅，分析信任赤字背后的社会情绪",
+   "hook_reason": "质疑AI高管权威，引发职场与信任危机共鸣",
+   "url": "https://news.ycombinator.com/item?id=50822944",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:whyarewetakingaiexecutivesseriously",
+   "batch_window": 0
+  },
+  {
+   "key": "thetathefirstfoundationmodelofneuralnetworks",
+   "title": "Theta. The first foundation model of neural networks",
+   "rating": "A",
+   "score": 72.28,
+   "angle": "Theta模型如何改写大模型底层逻辑",
+   "hook_reason": "首个神经网络基础模型，颠覆AI架构",
+   "url": "https://weightspacelabs.ai/theta/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:thetathefirstfoundationmodelofneuralnetw",
+   "batch_window": 0
   }
  ],
  "pushed": [
@@ -27274,9 +27300,9 @@
    "key": "评论员中国已拿回钓鱼岛实际控制权",
    "title": "评论员：中国已拿回钓鱼岛实际控制权",
    "rating": "A",
-   "score": 92.0,
-   "angle": "从法理与现状角度解析评论员观点，澄清“实际控制权”定义，回应国际舆论",
-   "hook_reason": "突发登顶，涉及领土主权，民族情绪浓度极高，引发强烈共鸣",
+   "score": 81.95,
+   "angle": "深度解析'实际控制'的法理逻辑，结合历史背景回应舆论关切",
+   "hook_reason": "领土主权回归，民族情绪高燃，极具争议性与传播力",
    "url": "https://www.toutiao.com/trending/7717268189817684531/",
    "track": "社会热点",
    "breaking": true,
@@ -27305,6 +27331,30 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:openai与马自达达成协议将人工智能应用于车辆工程"
+  },
+  "whyarewetakingaiexecutivesseriously": {
+   "key": "whyarewetakingaiexecutivesseriously",
+   "title": "Why are we taking AI executives seriously?",
+   "rating": "A",
+   "score": 67.12,
+   "angle": "解析为何公众对AI精英祛魅，分析信任赤字背后的社会情绪",
+   "hook_reason": "质疑AI高管权威，引发职场与信任危机共鸣",
+   "url": "https://news.ycombinator.com/item?id=50822944",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:whyarewetakingaiexecutivesseriously"
+  },
+  "thetathefirstfoundationmodelofneuralnetworks": {
+   "key": "thetathefirstfoundationmodelofneuralnetworks",
+   "title": "Theta. The first foundation model of neural networks",
+   "rating": "A",
+   "score": 72.28,
+   "angle": "Theta模型如何改写大模型底层逻辑",
+   "hook_reason": "首个神经网络基础模型，颠覆AI架构",
+   "url": "https://weightspacelabs.ai/theta/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:thetathefirstfoundationmodelofneuralnetw"
   }
  },
  "breaking_count": 10,
