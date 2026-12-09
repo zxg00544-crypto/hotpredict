@@ -22628,6 +22628,19 @@
    "breaking": true,
    "event_id": "e:中国今年石油消费降幅预计创纪录",
    "batch_window": 14
+  },
+  {
+   "key": "群星都爱的鸿蒙小甜点",
+   "title": "群星都爱的鸿蒙小甜点",
+   "rating": "A",
+   "score": 89.0,
+   "angle": "明星效应下的国产科技突围：从参数竞赛到文化认同的转变",
+   "hook_reason": "鸿蒙生态获明星背书，国产科技高端化破圈",
+   "url": "https://s.weibo.com/weibo?q=群星都爱的鸿蒙小甜点",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:群星都爱的鸿蒙小甜点",
+   "batch_window": 14
   }
  ],
  "pushed": [
@@ -27563,6 +27576,18 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:中国今年石油消费降幅预计创纪录"
+  },
+  "群星都爱的鸿蒙小甜点": {
+   "key": "群星都爱的鸿蒙小甜点",
+   "title": "群星都爱的鸿蒙小甜点",
+   "rating": "A",
+   "score": 89.0,
+   "angle": "明星效应下的国产科技突围：从参数竞赛到文化认同的转变",
+   "hook_reason": "鸿蒙生态获明星背书，国产科技高端化破圈",
+   "url": "https://s.weibo.com/weibo?q=群星都爱的鸿蒙小甜点",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:群星都爱的鸿蒙小甜点"
   }
  },
  "breaking_count": 10,
