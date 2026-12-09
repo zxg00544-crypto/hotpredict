@@ -22656,17 +22656,30 @@
    "batch_window": 0
   },
   {
-   "key": "河南滑县学生多盛一碗饭被指重大违纪教育局通报系教师表述不当涉事教师已调离如何看待此次处理结果",
-   "title": "河南滑县学生多盛一碗饭被指重大违纪，教育局通报系教师表述不当，涉事教师已调离，如何看待此次处理结果？",
+   "key": "solitaireshowsadsonwindows11char16b483d8",
+   "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
    "rating": "A",
-   "score": 83.0,
-   "angle": "从“重大违纪”的荒诞定性切入，批判教育行政化对人性常识的僭越，还原被扭曲的校园生态",
-   "hook_reason": "学生多盛饭即违纪？荒诞细节引爆舆论，直击教育边界与公平焦虑",
-   "url": "https://www.zhihu.com/question/2113782904920739994",
-   "track": "社会热点",
+   "score": 75.3,
+   "angle": "批判微软将免费工具商业化并植入广告，探讨OS生态中'用户主权'与'平台变现'的边界冲突",
+   "hook_reason": "Windows经典游戏塞广告并收费，引发用户对系统体验倒退的强烈共鸣",
+   "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+   "track": "科技",
    "breaking": true,
-   "event_id": "e:河南滑县学生多盛一碗饭被指重大违纪教育局通报系教师表述不当涉事教师已调离如何看待",
-   "batch_window": 2
+   "event_id": "e:solitaireshowsadsonwindows11charges1999a",
+   "batch_window": 3
+  },
+  {
+   "key": "美国12月利率决议",
+   "title": "美国12月利率决议",
+   "rating": "A",
+   "score": 43.65,
+   "angle": "深度解析12月决议对中美利差及人民币汇率的连锁反应，提供资产配置建议",
+   "hook_reason": "降息预期落地，全球资产重定价，直接影响个人财富与房贷。",
+   "url": "https://s.weibo.com/weibo?q=美国12月利率决议",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美国12月利率决议",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -25007,7 +25020,8 @@
   "王晶电影麻将女王内地票房35万",
   "字节8000元椅子午休撑不住",
   "字节内部全员信",
-  "刘亦菲用自己好莱坞前程去撑一个立场"
+  "刘亦菲用自己好莱坞前程去撑一个立场",
+  "河南滑县学生多盛一碗饭被指重大违纪教育局通报系教师表述不当涉事教师已调离如何看待此次处理结果"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27284,7 +27298,8 @@
   "e:王晶电影麻将女王内地票房35万": "王晶电影《麻将女王》内地票房3.5万",
   "e:字节8000元椅子午休撑不住": "字节8000元椅子午休撑不住",
   "e:字节内部全员信": "字节内部全员信",
-  "e:刘亦菲用自己好莱坞前程去撑一个立场": "刘亦菲用自己好莱坞前程去撑一个立场"
+  "e:刘亦菲用自己好莱坞前程去撑一个立场": "刘亦菲用自己好莱坞前程去撑一个立场",
+  "e:河南滑县学生多盛一碗饭被指重大违纪教育局通报系教师表述不当涉事教师已调离如何看待": "河南滑县学生多盛一碗饭被指重大违纪，教育局通报系教师表述不当，涉事教师已调离，如何看待此次处理结果？"
  },
  "a_seen": {
   "评论员中国已拿回钓鱼岛实际控制权": {
@@ -27358,8 +27373,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:河南滑县学生多盛一碗饭被指重大违纪教育局通报系教师表述不当涉事教师已调离如何看待"
+  },
+  "solitaireshowsadsonwindows11char16b483d8": {
+   "key": "solitaireshowsadsonwindows11char16b483d8",
+   "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+   "rating": "A",
+   "score": 75.3,
+   "angle": "批判微软将免费工具商业化并植入广告，探讨OS生态中'用户主权'与'平台变现'的边界冲突",
+   "hook_reason": "Windows经典游戏塞广告并收费，引发用户对系统体验倒退的强烈共鸣",
+   "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:solitaireshowsadsonwindows11charges1999a"
+  },
+  "美国12月利率决议": {
+   "key": "美国12月利率决议",
+   "title": "美国12月利率决议",
+   "rating": "A",
+   "score": 43.65,
+   "angle": "深度解析12月决议对中美利差及人民币汇率的连锁反应，提供资产配置建议",
+   "hook_reason": "降息预期落地，全球资产重定价，直接影响个人财富与房贷。",
+   "url": "https://s.weibo.com/weibo?q=美国12月利率决议",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美国12月利率决议"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
