@@ -22435,19 +22435,6 @@
    "batch_window": 3
   },
   {
-   "key": "copilotfusion1amongcodingagentsatonethirdthecost",
-   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "解析GitHub如何用1/3成本重构编码代理市场，技术降本背后的护城河与对开发者的实际意义",
-   "hook_reason": "1/3成本碾压竞品，GitHub王牌产品重塑AI编程格局",
-   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:copilotfusion1amongcodingagentsatonethir",
-   "batch_window": 4
-  },
-  {
    "key": "中国女子日本遇袭监控曝光",
    "title": "中国女子日本遇袭监控曝光",
    "rating": "A",
@@ -22680,6 +22667,32 @@
    "breaking": true,
    "event_id": "e:美联储点阵图2027加息几次",
    "batch_window": 5
+  },
+  {
+   "key": "anthropicceoapprovedtorrentingpib00b517a",
+   "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+   "rating": "A",
+   "score": 76.5,
+   "angle": "剖析AI数据合规黑箱，揭示巨头在版权灰色地带的真实博弈与未来监管走向",
+   "hook_reason": "AI巨头CEO亲自下场承认盗版，伦理与商业红线冲突爆炸",
+   "url": "https://twitter.com/i/trending/2130681329087906197",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropicceoapprovedtorrentingpiratedboo",
+   "batch_window": 6
+  },
+  {
+   "key": "英伟达新云合作伙伴在融资数据中心基础设施建设进度上已经出现延迟且后续可能继",
+   "title": "英伟达：新云合作伙伴在融资、数据中心基础设施建设进度上已经出现延迟，且后续可能继",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "分析英伟达供应链放缓对A股算力板块的连带冲击与投资避险逻辑",
+   "hook_reason": "英伟达供应链告急，融资受阻，数据中心建设延迟",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqveu9777803.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英伟达新云合作伙伴在融资数据中心基础设施建设进度上已经出现延迟且后续可能继",
+   "batch_window": 6
   }
  ],
  "pushed": [
@@ -25023,7 +25036,8 @@
   "刘亦菲用自己好莱坞前程去撑一个立场",
   "河南滑县学生多盛一碗饭被指重大违纪教育局通报系教师表述不当涉事教师已调离如何看待此次处理结果",
   "小米汽车特斯拉",
-  "红果十亿日活靠善恶有报"
+  "红果十亿日活靠善恶有报",
+  "copilotfusion1amongcodingagentsatonethirdthecost"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27303,7 +27317,8 @@
   "e:刘亦菲用自己好莱坞前程去撑一个立场": "刘亦菲用自己好莱坞前程去撑一个立场",
   "e:河南滑县学生多盛一碗饭被指重大违纪教育局通报系教师表述不当涉事教师已调离如何看待": "河南滑县学生多盛一碗饭被指重大违纪，教育局通报系教师表述不当，涉事教师已调离，如何看待此次处理结果？",
   "e:小米汽车特斯拉": "小米汽车 特斯拉",
-  "e:红果十亿日活靠善恶有报": "红果十亿日活靠善恶有报"
+  "e:红果十亿日活靠善恶有报": "红果十亿日活靠善恶有报",
+  "e:copilotfusion1amongcodingagentsatonethir": "Copilot Fusion: #1 among coding agents, at one-third the cost"
  },
  "a_seen": {
   "评论员中国已拿回钓鱼岛实际控制权": {
@@ -27430,15 +27445,51 @@
    "key": "美联储点阵图2027加息几次",
    "title": "美联储点阵图2027加息几次",
    "rating": "A",
-   "score": 45.1,
-   "angle": "美联储罕见鹰派信号：2027加息对A股及美元资产的重构",
-   "hook_reason": "2027加息打破降息预期，冲击全球资产价格",
+   "score": 82.0,
+   "angle": "解析点阵图背后的鹰派转向，预判对美股、黄金及汇率的连锁反应",
+   "hook_reason": "美联储罕见暗示2027加息，颠覆市场降息预期，引发全球资产重估。",
    "url": "https://s.weibo.com/weibo?q=美联储点阵图2027加息几次",
    "track": "财经",
    "breaking": true,
    "event_id": "e:美联储点阵图2027加息几次"
+  },
+  "anthropicceoapprovedtorrentingpib00b517a": {
+   "key": "anthropicceoapprovedtorrentingpib00b517a",
+   "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+   "rating": "A",
+   "score": 76.5,
+   "angle": "剖析AI数据合规黑箱，揭示巨头在版权灰色地带的真实博弈与未来监管走向",
+   "hook_reason": "AI巨头CEO亲自下场承认盗版，伦理与商业红线冲突爆炸",
+   "url": "https://twitter.com/i/trending/2130681329087906197",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropicceoapprovedtorrentingpiratedboo"
+  },
+  "英伟达新云合作伙伴在融资数据中心基础设施建设进度上已经出现延迟且后续可能继": {
+   "key": "英伟达新云合作伙伴在融资数据中心基础设施建设进度上已经出现延迟且后续可能继",
+   "title": "英伟达：新云合作伙伴在融资、数据中心基础设施建设进度上已经出现延迟，且后续可能继",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "分析英伟达供应链放缓对A股算力板块的连带冲击与投资避险逻辑",
+   "hook_reason": "英伟达供应链告急，融资受阻，数据中心建设延迟",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqveu9777803.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英伟达新云合作伙伴在融资数据中心基础设施建设进度上已经出现延迟且后续可能继"
+  },
+  "a股稳市政策": {
+   "key": "a股稳市政策",
+   "title": "A股稳市政策",
+   "rating": "A",
+   "score": 44.3,
+   "angle": "拆解稳市政策对散户持仓的实际影响，分析国家队入场逻辑与市场信心修复路径",
+   "hook_reason": "A股稳市新政出炉，散户能否解套，钱包与情绪双重共鸣",
+   "url": "https://s.weibo.com/weibo?q=A股稳市政策",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:国常会明确稳市子弹不限量"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
