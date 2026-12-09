@@ -22513,19 +22513,6 @@
    "batch_window": 8
   },
   {
-   "key": "人民日报厘清房市三大错误认识",
-   "title": "人民日报：厘清房市三大错误认识",
-   "rating": "A",
-   "score": 98.0,
-   "angle": "拆解人大三大错误认识，预判政策底与市场底分化，给出持仓策略",
-   "hook_reason": "央媒定调楼市，纠正认知偏差，关乎资产安全",
-   "url": "https://www.toutiao.com/trending/7716917323974722075/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:人民日报厘清房市三大错误认识",
-   "batch_window": 9
-  },
-  {
    "key": "媒体称字节调整组织架构抖音tiktok红果等业务整合ceo梁汝波兼任大模型负责人怎样解读",
    "title": "媒体称字节调整组织架构，抖音、TikTok、红果等业务整合，CEO梁汝波兼任大模型负责人，怎样解读？",
    "rating": "A",
@@ -22550,6 +22537,58 @@
    "breaking": true,
    "event_id": "e:腾讯音乐月活流失与披露策略调整",
    "batch_window": 9
+  },
+  {
+   "key": "孙宇晨向梁杰财家属捐款15万美元",
+   "title": "孙宇晨向梁杰财家属捐款15万美元",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "从孙宇晨试图洗白身份切入，解析其如何利用热点进行慈善营销及公众反应",
+   "hook_reason": "孙宇晨巨额捐款回应梁案，打破币圈标签，引发生死与财富争议",
+   "url": "https://www.toutiao.com/trending/7716962972921840179/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:孙宇晨向梁杰财家属捐款15万美元",
+   "batch_window": 10
+  },
+  {
+   "key": "如何看待微软aiceo表示我们是故意落后openai和anthropic的",
+   "title": "如何看待微软AI CEO 表示「我们是故意落后OpenAI和Anthropic的」？",
+   "rating": "A",
+   "score": 70.13,
+   "angle": "解析微软“故意落后”背后的差异化战略，是否真能避开同质化竞争陷阱？",
+   "hook_reason": "微软CEO承认故意落后，颠覆行业竞争认知，引发技术圈热议",
+   "url": "https://www.zhihu.com/question/2113749979558954389",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何看待微软aiceo表示我们是故意落后openai和anthropic的",
+   "batch_window": 10
+  },
+  {
+   "key": "人民日报就梁杰财遇袭身亡发文",
+   "title": "人民日报就梁杰财遇袭身亡发文",
+   "rating": "A",
+   "score": 66.5,
+   "angle": "从舆论反转角度，探讨公共安全与网络言论自由的现实边界",
+   "hook_reason": "官方下场定调，暴力犯罪与言论边界争议引发全民共鸣",
+   "url": "https://www.toutiao.com/trending/7717075262986472986/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:人民日报就梁杰财遇袭身亡发文",
+   "batch_window": 10
+  },
+  {
+   "key": "马斯克称ai奇点已到来",
+   "title": "马斯克称AI奇点已到来",
+   "rating": "A",
+   "score": 43.05,
+   "angle": "马斯克预言‘奇点已至’：是终局还是营销？普通人的生存策略",
+   "hook_reason": "硅谷封神帝定调AI终点，打工人需重新审视职业寿命",
+   "url": "https://s.weibo.com/weibo?q=马斯克称AI奇点已到来",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:马斯克称ai奇点已到来",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -24863,7 +24902,8 @@
   "人民日报谈赵丽颖等人担任体制内职务",
   "vega",
   "小米正式任命原特斯拉高管孔艳双",
-  "findingazerodayrceinzoomscustomvideocodec"
+  "findingazerodayrceinzoomscustomvideocodec",
+  "人民日报厘清房市三大错误认识"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27113,7 +27153,8 @@
   "e:人民日报谈赵丽颖等人担任体制内职务": "人民日报谈赵丽颖等人担任体制内职务",
   "e:vega": "Vega",
   "e:小米正式任命原特斯拉高管孔艳双": "小米正式任命原特斯拉高管孔艳双",
-  "e:findingazerodayrceinzoomscustomvideocode": "Finding a zero-day RCE in Zoom's custom video codec"
+  "e:findingazerodayrceinzoomscustomvideocode": "Finding a zero-day RCE in Zoom's custom video codec",
+  "e:人民日报厘清房市三大错误认识": "人民日报：厘清房市三大错误认识"
  },
  "a_seen": {
   "萌马删微信这事被低估了": {
@@ -27300,9 +27341,9 @@
    "key": "人民日报厘清房市三大错误认识",
    "title": "人民日报：厘清房市三大错误认识",
    "rating": "A",
-   "score": 98.0,
-   "angle": "拆解人大三大错误认识，预判政策底与市场底分化，给出持仓策略",
-   "hook_reason": "央媒定调楼市，纠正认知偏差，关乎资产安全",
+   "score": 92.0,
+   "angle": "解读人民日报厘清的三大错误认识，指出普通人保值的正确逻辑",
+   "hook_reason": "官方定调楼市，关乎房产财富，引发焦虑与好奇",
    "url": "https://www.toutiao.com/trending/7716917323974722075/",
    "track": "财经",
    "breaking": true,
@@ -27331,8 +27372,68 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:腾讯音乐月活流失与披露策略调整"
+  },
+  "孙宇晨向梁杰财家属捐款15万美元": {
+   "key": "孙宇晨向梁杰财家属捐款15万美元",
+   "title": "孙宇晨向梁杰财家属捐款15万美元",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "从孙宇晨试图洗白身份切入，解析其如何利用热点进行慈善营销及公众反应",
+   "hook_reason": "孙宇晨巨额捐款回应梁案，打破币圈标签，引发生死与财富争议",
+   "url": "https://www.toutiao.com/trending/7716962972921840179/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:孙宇晨向梁杰财家属捐款15万美元"
+  },
+  "如何看待微软aiceo表示我们是故意落后openai和anthropic的": {
+   "key": "如何看待微软aiceo表示我们是故意落后openai和anthropic的",
+   "title": "如何看待微软AI CEO 表示「我们是故意落后OpenAI和Anthropic的」？",
+   "rating": "A",
+   "score": 70.13,
+   "angle": "解析微软“故意落后”背后的差异化战略，是否真能避开同质化竞争陷阱？",
+   "hook_reason": "微软CEO承认故意落后，颠覆行业竞争认知，引发技术圈热议",
+   "url": "https://www.zhihu.com/question/2113749979558954389",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何看待微软aiceo表示我们是故意落后openai和anthropic的"
+  },
+  "12月7日中央政治局会议释放了哪些信号对普通人有何影响": {
+   "key": "12月7日中央政治局会议释放了哪些信号对普通人有何影响",
+   "title": "12月7日中央政治局会议释放了哪些信号？对普通人有何影响？",
+   "rating": "A",
+   "score": 80.0,
+   "angle": "拆解“稳中求进”背后对消费、地产及个税的具体利好信号",
+   "hook_reason": "政治局会议定调明年，事关房价、就业与钱袋子",
+   "url": "https://www.zhihu.com/question/2113292723277120243",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:政治局定调2027年经济工作强调把实施扩大内需战略和就业优先战略摆在突出位置哪些"
+  },
+  "人民日报就梁杰财遇袭身亡发文": {
+   "key": "人民日报就梁杰财遇袭身亡发文",
+   "title": "人民日报就梁杰财遇袭身亡发文",
+   "rating": "A",
+   "score": 66.5,
+   "angle": "从舆论反转角度，探讨公共安全与网络言论自由的现实边界",
+   "hook_reason": "官方下场定调，暴力犯罪与言论边界争议引发全民共鸣",
+   "url": "https://www.toutiao.com/trending/7717075262986472986/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:人民日报就梁杰财遇袭身亡发文"
+  },
+  "马斯克称ai奇点已到来": {
+   "key": "马斯克称ai奇点已到来",
+   "title": "马斯克称AI奇点已到来",
+   "rating": "A",
+   "score": 43.05,
+   "angle": "马斯克预言‘奇点已至’：是终局还是营销？普通人的生存策略",
+   "hook_reason": "硅谷封神帝定调AI终点，打工人需重新审视职业寿命",
+   "url": "https://s.weibo.com/weibo?q=马斯克称AI奇点已到来",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:马斯克称ai奇点已到来"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
