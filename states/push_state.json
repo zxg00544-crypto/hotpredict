@@ -22604,19 +22604,6 @@
    "batch_window": 11
   },
   {
-   "key": "马斯克1个月4次公开点赞中国",
-   "title": "马斯克1个月4次公开点赞中国",
-   "rating": "A",
-   "score": 87.6,
-   "angle": "深度拆解马斯克‘点赞’背后的商业逻辑：是政治站队还是寻找中国供应链/市场的新红利？",
-   "hook_reason": "全球科技一哥1月4次点赞中国，反差感极强，极具流量张力。",
-   "url": "https://www.toutiao.com/trending/7712941163757765146/",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:马斯克1个月4次公开点赞中国",
-   "batch_window": 12
-  },
-  {
    "key": "88岁姥姥抱60岁女儿说不怕",
    "title": "88岁姥姥抱60岁女儿说不怕",
    "rating": "A",
@@ -22628,6 +22615,19 @@
    "breaking": true,
    "event_id": "e:88岁姥姥抱60岁女儿说不怕",
    "batch_window": 12
+  },
+  {
+   "key": "国防部回应解放军2027年攻台",
+   "title": "国防部回应解放军2027年攻台",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "深度解析‘2027’在官方语境下的真实含义，拆解战略威慑信号",
+   "hook_reason": "最高军方权威直接回应最敏感时间点，极具冲击力",
+   "url": "https://s.weibo.com/weibo?q=国防部回应解放军2027年攻台",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:国防部回应解放军2027年攻台",
+   "batch_window": 13
   }
  ],
  "pushed": [
@@ -24944,7 +24944,8 @@
   "findingazerodayrceinzoomscustomvideocodec",
   "人民日报厘清房市三大错误认识",
   "孙宇晨向梁杰财家属捐款15万美元",
-  "小米汽车销量只报整数"
+  "小米汽车销量只报整数",
+  "马斯克1个月4次公开点赞中国"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27197,7 +27198,8 @@
   "e:findingazerodayrceinzoomscustomvideocode": "Finding a zero-day RCE in Zoom's custom video codec",
   "e:人民日报厘清房市三大错误认识": "人民日报：厘清房市三大错误认识",
   "e:孙宇晨向梁杰财家属捐款15万美元": "孙宇晨向梁杰财家属捐款15万美元",
-  "e:小米汽车销量只报整数": "小米汽车销量只报整数"
+  "e:小米汽车销量只报整数": "小米汽车销量只报整数",
+  "e:马斯克1个月4次公开点赞中国": "马斯克1个月4次公开点赞中国"
  },
  "a_seen": {
   "萌马删微信这事被低估了": {
@@ -27535,8 +27537,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:88岁姥姥抱60岁女儿说不怕"
+  },
+  "国防部回应解放军2027年攻台": {
+   "key": "国防部回应解放军2027年攻台",
+   "title": "国防部回应解放军2027年攻台",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "深度解析‘2027’在官方语境下的真实含义，拆解战略威慑信号",
+   "hook_reason": "最高军方权威直接回应最敏感时间点，极具冲击力",
+   "url": "https://s.weibo.com/weibo?q=国防部回应解放军2027年攻台",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:国防部回应解放军2027年攻台"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
