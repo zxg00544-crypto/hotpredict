@@ -22617,19 +22617,6 @@
    "batch_window": 20
   },
   {
-   "key": "学生添多一碗饭违的是什么纪",
-   "title": "学生添多一碗饭违的是什么“纪”",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "解构高校‘小规则’背后的管理懒政与青年权利觉醒的冲突",
-   "hook_reason": "食堂一碗饭违规？大学生维权vs校纪铁幕，情绪拉满",
-   "url": "https://www.toutiao.com/trending/7717088422905659930/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:学生添多一碗饭违的是什么纪",
-   "batch_window": 21
-  },
-  {
    "key": "遇害女工儿子坚称妈妈只是手机坏了",
    "title": "遇害女工儿子坚称妈妈只是手机坏了",
    "rating": "A",
@@ -22654,6 +22641,45 @@
    "breaking": true,
    "event_id": "e:松下投资人形机器人开发商noblemachines",
    "batch_window": 22
+  },
+  {
+   "key": "字节8000元椅子午休撑不住",
+   "title": "字节8000元椅子午休撑不住",
+   "rating": "A",
+   "score": 84.5,
+   "angle": "8000元椅子午休体验翻车，撕开大厂福利与实用性的割裂真相",
+   "hook_reason": "大厂天价福利翻车，戳中打工人午休痛感",
+   "url": "https://s.weibo.com/weibo?q=字节8000元椅子午休撑不住",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:字节8000元椅子午休撑不住",
+   "batch_window": 23
+  },
+  {
+   "key": "ai在相亲背调这块还是太权威了",
+   "title": "AI在相亲背调这块还是太权威了",
+   "rating": "A",
+   "score": 42.95,
+   "angle": "揭秘AI背调黑科技与隐私边界，探讨婚恋市场的新信任危机",
+   "hook_reason": "AI背调相亲戳中隐私焦虑，猎奇且具现实警示意义",
+   "url": "https://s.weibo.com/weibo?q=AI在相亲背调这块还是太权威了",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:ai在相亲背调这块还是太权威了",
+   "batch_window": 23
+  },
+  {
+   "key": "americanssouronnvidiaceohuangske7d5d394e",
+   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+   "rating": "A",
+   "score": 40.75,
+   "angle": "从民调数据切入，剖析科技领袖光环背后的公众信任危机",
+   "hook_reason": "AI信仰崩塌？黄仁勋罕见遭美国民众集体反感",
+   "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:americanssouronnvidiaceohuangskepticalof",
+   "batch_window": 23
   }
  ],
  "pushed": [
@@ -24980,7 +25006,8 @@
   "洪秀柱参观珠海航展说做中国人骄傲",
   "腾讯音乐月活流失与披露策略调整",
   "国防部回应解放军2027年攻台",
-  "金银油集体上涨"
+  "金银油集体上涨",
+  "学生添多一碗饭违的是什么纪"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27243,7 +27270,8 @@
   "e:洪秀柱参观珠海航展说做中国人骄傲": "洪秀柱参观珠海航展说做中国人骄傲",
   "e:腾讯音乐月活流失与披露策略调整": "腾讯音乐月活流失与披露策略调整",
   "e:国防部回应解放军2027年攻台": "国防部回应解放军2027年攻台",
-  "e:金银油集体上涨": "金银油集体上涨"
+  "e:金银油集体上涨": "金银油集体上涨",
+  "e:学生添多一碗饭违的是什么纪": "学生添多一碗饭违的是什么“纪”"
  },
  "a_seen": {
   "萌马删微信这事被低估了": {
@@ -27761,8 +27789,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:松下投资人形机器人开发商noblemachines"
+  },
+  "字节8000元椅子午休撑不住": {
+   "key": "字节8000元椅子午休撑不住",
+   "title": "字节8000元椅子午休撑不住",
+   "rating": "A",
+   "score": 84.5,
+   "angle": "8000元椅子午休体验翻车，撕开大厂福利与实用性的割裂真相",
+   "hook_reason": "大厂天价福利翻车，戳中打工人午休痛感",
+   "url": "https://s.weibo.com/weibo?q=字节8000元椅子午休撑不住",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:字节8000元椅子午休撑不住"
+  },
+  "ai在相亲背调这块还是太权威了": {
+   "key": "ai在相亲背调这块还是太权威了",
+   "title": "AI在相亲背调这块还是太权威了",
+   "rating": "A",
+   "score": 42.95,
+   "angle": "揭秘AI背调黑科技与隐私边界，探讨婚恋市场的新信任危机",
+   "hook_reason": "AI背调相亲戳中隐私焦虑，猎奇且具现实警示意义",
+   "url": "https://s.weibo.com/weibo?q=AI在相亲背调这块还是太权威了",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:ai在相亲背调这块还是太权威了"
+  },
+  "americanssouronnvidiaceohuangske7d5d394e": {
+   "key": "americanssouronnvidiaceohuangske7d5d394e",
+   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+   "rating": "A",
+   "score": 40.75,
+   "angle": "从民调数据切入，剖析科技领袖光环背后的公众信任危机",
+   "hook_reason": "AI信仰崩塌？黄仁勋罕见遭美国民众集体反感",
+   "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:americanssouronnvidiaceohuangskepticalof"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
