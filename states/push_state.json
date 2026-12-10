@@ -22812,19 +22812,6 @@
    "batch_window": 20
   },
   {
-   "key": "中央定调事关你的钱包",
-   "title": "中央定调 事关你的钱包",
-   "rating": "A",
-   "score": 89.5,
-   "angle": "拆解政策核心点，分析对普通家庭资产配置的直接影响",
-   "hook_reason": "中央定调直接关联个人收益，刚需高关注度",
-   "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83+%E4%BA%8B%E5%85%B3%E4%BD%A0%E7%9A%84%E9%92%B1%E5%8C%85&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:中央定调事关你的钱包",
-   "batch_window": 21
-  },
-  {
    "key": "辞退互扇耳光老师舆论为何不买账",
    "title": "辞退互扇耳光老师舆论为何不买账",
    "rating": "A",
@@ -22940,6 +22927,32 @@
    "breaking": true,
    "event_id": "e:甲亢哥被中国机器人复刻动作",
    "batch_window": 3
+  },
+  {
+   "key": "deepseekreportedlyseeksa250bvalufd07c344",
+   "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+   "rating": "A",
+   "score": 40.95,
+   "angle": "拆解DeepSeek估值逻辑：技术壁垒vs.市场泡沫，对中国AI资本市场的信号",
+   "hook_reason": "2500亿估值IPO，中国AI巨头资本化新里程碑",
+   "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseekreportedlyseeksa250bvaluationina",
+   "batch_window": 4
+  },
+  {
+   "key": "华为首款动态血糖仪开售",
+   "title": "华为首款动态血糖仪开售",
+   "rating": "A",
+   "score": 45.3,
+   "angle": "从消费电子到生命健康，华为如何用AI重构慢病管理入口？",
+   "hook_reason": "华为跨界医疗，打破‘造手机’刻板印象，引发对健康监测新范式的讨论",
+   "url": "https://s.weibo.com/weibo?q=华为首款动态血糖仪开售",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:华为首款动态血糖仪开售",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -25315,7 +25328,8 @@
   "中央加大对地方转移支付力度",
   "中央明确明年继续提高养老金",
   "女子收420万彩礼离婚转移5套房",
-  "曝iphone20pro有4款机型"
+  "曝iphone20pro有4款机型",
+  "中央定调事关你的钱包"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27627,7 +27641,8 @@
   "e:中央加大对地方转移支付力度": "中央：加大对地方转移支付力度",
   "e:中央明确明年继续提高养老金": "中央明确明年继续提高养老金",
   "e:女子收420万彩礼离婚转移5套房": "女子收420万彩礼离婚转移5套房",
-  "e:曝iphone20pro有4款机型": "曝iPhone20Pro有4款机型"
+  "e:曝iphone20pro有4款机型": "曝iPhone20Pro有4款机型",
+  "e:中央定调事关你的钱包": "中央定调 事关你的钱包"
  },
  "a_seen": {
   "小米1用户换小米18": {
@@ -27737,8 +27752,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:甲亢哥被中国机器人复刻动作"
+  },
+  "deepseekreportedlyseeksa250bvalufd07c344": {
+   "key": "deepseekreportedlyseeksa250bvalufd07c344",
+   "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+   "rating": "A",
+   "score": 40.95,
+   "angle": "拆解DeepSeek估值逻辑：技术壁垒vs.市场泡沫，对中国AI资本市场的信号",
+   "hook_reason": "2500亿估值IPO，中国AI巨头资本化新里程碑",
+   "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseekreportedlyseeksa250bvaluationina"
+  },
+  "华为首款动态血糖仪开售": {
+   "key": "华为首款动态血糖仪开售",
+   "title": "华为首款动态血糖仪开售",
+   "rating": "A",
+   "score": 45.3,
+   "angle": "从消费电子到生命健康，华为如何用AI重构慢病管理入口？",
+   "hook_reason": "华为跨界医疗，打破‘造手机’刻板印象，引发对健康监测新范式的讨论",
+   "url": "https://s.weibo.com/weibo?q=华为首款动态血糖仪开售",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:华为首款动态血糖仪开售"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
