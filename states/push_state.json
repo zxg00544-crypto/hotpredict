@@ -22708,19 +22708,6 @@
    "batch_window": 12
   },
   {
-   "key": "山东艺考被曝多名考生睫毛被剪掉",
-   "title": "山东艺考被曝多名考生睫毛被剪掉",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "从'被剪睫毛'切入艺考监管失范，探讨艺术评价客观性与行业潜规则",
-   "hook_reason": "艺考黑幕实锤，肢体伤害细节引发公愤，维权情绪极强",
-   "url": "https://s.weibo.com/weibo?q=山东艺考被曝多名考生睫毛被剪掉",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:山东艺考被曝多名考生睫毛被剪掉",
-   "batch_window": 12
-  },
-  {
    "key": "metasuniversalbrainmodeloneencodaa965dbb",
    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
    "rating": "A",
@@ -22732,6 +22719,19 @@
    "breaking": true,
    "event_id": "e:metasuniversalbrainmodeloneencoderforfiv",
    "batch_window": 12
+  },
+  {
+   "key": "高校通报师生互扇巴掌因学生上课玩手机引起学生被留校察看教师被解除合同如何看待这一处罚",
+   "title": "高校通报师生互扇巴掌，因学生上课玩手机引起，学生被留校察看，教师被解除合同，如何看待这一处罚？",
+   "rating": "A",
+   "score": 86.5,
+   "angle": "聚焦‘教育惩戒权’与‘职业保障’的冲突，分析高校管理是否失范及法律风险。",
+   "hook_reason": "师生互扇巴掌，教师解约学生留校察看，处罚极度不对等引争议。",
+   "url": "https://www.zhihu.com/question/2114307556751569157",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:高校通报师生互扇巴掌因学生上课玩手机引起学生被留校察看教师被解除合同如何看待这一",
+   "batch_window": 13
   }
  ],
  "pushed": [
@@ -25082,7 +25082,8 @@
   "howmuchwaterandelectricitydoesaiuse",
   "大摩重磅蓝潮影响报告20新增数据中心或推至29年40芯片28年前无法通电深度",
   "英伟达第三财季营收115844亿美元",
-  "美联储宣布加息25个基点三月内迎来第二次加息将会对市场带来哪些影响"
+  "美联储宣布加息25个基点三月内迎来第二次加息将会对市场带来哪些影响",
+  "山东艺考被曝多名考生睫毛被剪掉"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27369,7 +27370,8 @@
   "e:howmuchwaterandelectricitydoesaiuse": "How much water and electricity does AI use?",
   "e:大摩重磅蓝潮影响报告20新增数据中心或推至29年40芯片28年前无法通电深度": "大摩重磅“蓝潮”影响报告：20%新增数据中心或推至29年！40%芯片28年前“无法通电”！（深度",
   "e:英伟达第三财季营收115844亿美元": "英伟达第三财季营收1158.44亿美元",
-  "e:美联储宣布加息25个基点三月内迎来第二次加息将会对市场带来哪些影响": "美联储宣布加息 25 个基点，三月内迎来第二次加息，将会对市场带来哪些影响？"
+  "e:美联储宣布加息25个基点三月内迎来第二次加息将会对市场带来哪些影响": "美联储宣布加息 25 个基点，三月内迎来第二次加息，将会对市场带来哪些影响？",
+  "e:山东艺考被曝多名考生睫毛被剪掉": "山东艺考被曝多名考生睫毛被剪掉"
  },
  "a_seen": {
   "评论员中国已拿回钓鱼岛实际控制权": {
@@ -27659,8 +27661,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:metasuniversalbrainmodeloneencoderforfiv"
+  },
+  "高校通报师生互扇巴掌因学生上课玩手机引起学生被留校察看教师被解除合同如何看待这一处罚": {
+   "key": "高校通报师生互扇巴掌因学生上课玩手机引起学生被留校察看教师被解除合同如何看待这一处罚",
+   "title": "高校通报师生互扇巴掌，因学生上课玩手机引起，学生被留校察看，教师被解除合同，如何看待这一处罚？",
+   "rating": "A",
+   "score": 86.5,
+   "angle": "聚焦‘教育惩戒权’与‘职业保障’的冲突，分析高校管理是否失范及法律风险。",
+   "hook_reason": "师生互扇巴掌，教师解约学生留校察看，处罚极度不对等引争议。",
+   "url": "https://www.zhihu.com/question/2114307556751569157",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:高校通报师生互扇巴掌因学生上课玩手机引起学生被留校察看教师被解除合同如何看待这一"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
