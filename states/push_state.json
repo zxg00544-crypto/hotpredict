@@ -22745,6 +22745,19 @@
    "breaking": true,
    "event_id": "e:纽约62岁华裔妇女遭入室性侵并杀害",
    "batch_window": 14
+  },
+  {
+   "key": "学生玩手游引发师生互扇",
+   "title": "学生玩手游引发师生互扇",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "聚焦未成年人权益与师道尊严边界，探讨家校沟通失效后的极端冲突。",
+   "hook_reason": "师生互扇极具冲击力，直击校园管理痛点，情绪对立强烈。",
+   "url": "https://s.weibo.com/weibo?q=学生玩手游引发师生互扇",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:学生玩手游引发师生互扇",
+   "batch_window": 14
   }
  ],
  "pushed": [
@@ -27736,6 +27749,18 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:河南滑县学生多盛一碗饭被指重大违纪教育局通报系教师表述不当涉事教师已调离如何看待"
+  },
+  "学生玩手游引发师生互扇": {
+   "key": "学生玩手游引发师生互扇",
+   "title": "学生玩手游引发师生互扇",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "聚焦未成年人权益与师道尊严边界，探讨家校沟通失效后的极端冲突。",
+   "hook_reason": "师生互扇极具冲击力，直击校园管理痛点，情绪对立强烈。",
+   "url": "https://s.weibo.com/weibo?q=学生玩手游引发师生互扇",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:学生玩手游引发师生互扇"
   }
  },
  "breaking_count": 10,
