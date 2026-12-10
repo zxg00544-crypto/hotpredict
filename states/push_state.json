@@ -22682,19 +22682,6 @@
    "batch_window": 6
   },
   {
-   "key": "a股稳市政策",
-   "title": "A股稳市政策",
-   "rating": "A",
-   "score": 90.0,
-   "angle": "深度解读政策背后的意图及短期市场反应预判",
-   "hook_reason": "政策突发稳市，直接影响股民账户，情绪强烈。",
-   "url": "https://s.weibo.com/weibo?q=A股稳市政策",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:a股稳市政策",
-   "batch_window": 7
-  },
-  {
    "key": "howmuchwaterandelectricitydoesaiuse",
    "title": "How much water and electricity does AI use?",
    "rating": "A",
@@ -22706,6 +22693,19 @@
    "breaking": true,
    "event_id": "e:howmuchwaterandelectricitydoesaiuse",
    "batch_window": 7
+  },
+  {
+   "key": "美联储宣布加息25个基点",
+   "title": "美联储宣布加息25个基点",
+   "rating": "A",
+   "score": 57.64,
+   "angle": "解读美联储鹰派信号对人民币资产及债市的具体影响路径。",
+   "hook_reason": "全球货币政策转向，直接冲击A股与汇率，散户急需应对策略。",
+   "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%E5%AE%A3%E5%B8%83%E5%8A%A0%E6%81%AF25%E4%B8%AA%E5%9F%BA%E7%82%B9&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美联储宣布加息25个基点",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -25051,7 +25051,8 @@
   "小米汽车特斯拉",
   "红果十亿日活靠善恶有报",
   "copilotfusion1amongcodingagentsatonethirdthecost",
-  "anthropicceoapprovedtorrentingpib00b517a"
+  "anthropicceoapprovedtorrentingpib00b517a",
+  "a股稳市政策"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27333,7 +27334,8 @@
   "e:小米汽车特斯拉": "小米汽车 特斯拉",
   "e:红果十亿日活靠善恶有报": "红果十亿日活靠善恶有报",
   "e:copilotfusion1amongcodingagentsatonethir": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-  "e:anthropicceoapprovedtorrentingpiratedboo": "Anthropic CEO Approved Torrenting Pirated Books for AI Training"
+  "e:anthropicceoapprovedtorrentingpiratedboo": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+  "e:a股稳市政策": "A股稳市政策"
  },
  "a_seen": {
   "评论员中国已拿回钓鱼岛实际控制权": {
@@ -27515,8 +27517,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:howmuchwaterandelectricitydoesaiuse"
+  },
+  "美联储宣布加息25个基点": {
+   "key": "美联储宣布加息25个基点",
+   "title": "美联储宣布加息25个基点",
+   "rating": "A",
+   "score": 57.64,
+   "angle": "解读美联储鹰派信号对人民币资产及债市的具体影响路径。",
+   "hook_reason": "全球货币政策转向，直接冲击A股与汇率，散户急需应对策略。",
+   "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%E5%AE%A3%E5%B8%83%E5%8A%A0%E6%81%AF25%E4%B8%AA%E5%9F%BA%E7%82%B9&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美联储宣布加息25个基点"
+  },
+  "美联储再次加息25个基点": {
+   "key": "美联储再次加息25个基点",
+   "title": "美联储再次加息25个基点",
+   "rating": "A",
+   "score": 55.22,
+   "angle": "解析加息对人民币汇率及外资流向的即时冲击，预判下半年货币政策宽松空间",
+   "hook_reason": "美联储再加息，全球资金流向生变，A股与汇率将迎大考",
+   "url": "https://www.toutiao.com/trending/7717437187444182591/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美联储宣布加息25个基点"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
