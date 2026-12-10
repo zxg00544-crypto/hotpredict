@@ -22890,19 +22890,6 @@
    "batch_window": 23
   },
   {
-   "key": "曝iphone20pro有4款机型",
-   "title": "曝iPhone20Pro有4款机型",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "解析4款机型背后的产品策略与供应链变化",
-   "hook_reason": "4款机型颠覆认知，果粉/数码圈必看",
-   "url": "https://s.weibo.com/weibo?q=曝iPhone20Pro有4款机型",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:曝iphone20pro有4款机型",
-   "batch_window": 2
-  },
-  {
    "key": "玛莎拉蒂纯电挂尊界标",
    "title": "玛莎拉蒂纯电挂尊界标",
    "rating": "A",
@@ -22914,6 +22901,45 @@
    "breaking": true,
    "event_id": "e:玛莎拉蒂纯电挂尊界标",
    "batch_window": 2
+  },
+  {
+   "key": "geminitranscribe1",
+   "title": "Gemini Transcribe 1",
+   "rating": "A",
+   "score": 75.9,
+   "angle": "对比Gemini Transcribe 1与国产模型在复杂场景下的识别率，探讨AI听记工具的职场降本增效逻辑。",
+   "hook_reason": "谷歌新模型实测转录精度超豆包，AI办公效率卷出新高度",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:geminitranscribe1",
+   "batch_window": 3
+  },
+  {
+   "key": "英伟达拟保留芯片所有权并监控芯片流向",
+   "title": "英伟达拟保留芯片所有权并监控芯片流向",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "解析英伟达保留所有权背后的供应链博弈与出口管制应对策略",
+   "hook_reason": "芯片巨头自断供应链命脉，全球算力格局将生变",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcstwf6524753.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达拟保留芯片所有权并监控芯片流向",
+   "batch_window": 3
+  },
+  {
+   "key": "甲亢哥被中国机器人复刻动作",
+   "title": "甲亢哥被中国机器人复刻动作",
+   "rating": "A",
+   "score": 44.05,
+   "angle": "从甲亢哥打卡切入，解析中国机器人产业链的降本增效奇迹",
+   "hook_reason": "中国科技硬核破圈，西方顶流网红见证中国速度",
+   "url": "https://s.weibo.com/weibo?q=甲亢哥被中国机器人复刻动作",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:甲亢哥被中国机器人复刻动作",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -25288,7 +25314,8 @@
   "中央定调生育政策",
   "中央加大对地方转移支付力度",
   "中央明确明年继续提高养老金",
-  "女子收420万彩礼离婚转移5套房"
+  "女子收420万彩礼离婚转移5套房",
+  "曝iphone20pro有4款机型"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27599,7 +27626,8 @@
   "e:中央定调生育政策": "中央定调生育政策",
   "e:中央加大对地方转移支付力度": "中央：加大对地方转移支付力度",
   "e:中央明确明年继续提高养老金": "中央明确明年继续提高养老金",
-  "e:女子收420万彩礼离婚转移5套房": "女子收420万彩礼离婚转移5套房"
+  "e:女子收420万彩礼离婚转移5套房": "女子收420万彩礼离婚转移5套房",
+  "e:曝iphone20pro有4款机型": "曝iPhone20Pro有4款机型"
  },
  "a_seen": {
   "小米1用户换小米18": {
@@ -27673,8 +27701,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:玛莎拉蒂纯电挂尊界标"
+  },
+  "geminitranscribe1": {
+   "key": "geminitranscribe1",
+   "title": "Gemini Transcribe 1",
+   "rating": "A",
+   "score": 75.9,
+   "angle": "对比Gemini Transcribe 1与国产模型在复杂场景下的识别率，探讨AI听记工具的职场降本增效逻辑。",
+   "hook_reason": "谷歌新模型实测转录精度超豆包，AI办公效率卷出新高度",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:geminitranscribe1"
+  },
+  "英伟达拟保留芯片所有权并监控芯片流向": {
+   "key": "英伟达拟保留芯片所有权并监控芯片流向",
+   "title": "英伟达拟保留芯片所有权并监控芯片流向",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "解析英伟达保留所有权背后的供应链博弈与出口管制应对策略",
+   "hook_reason": "芯片巨头自断供应链命脉，全球算力格局将生变",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcstwf6524753.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达拟保留芯片所有权并监控芯片流向"
+  },
+  "甲亢哥被中国机器人复刻动作": {
+   "key": "甲亢哥被中国机器人复刻动作",
+   "title": "甲亢哥被中国机器人复刻动作",
+   "rating": "A",
+   "score": 44.05,
+   "angle": "从甲亢哥打卡切入，解析中国机器人产业链的降本增效奇迹",
+   "hook_reason": "中国科技硬核破圈，西方顶流网红见证中国速度",
+   "url": "https://s.weibo.com/weibo?q=甲亢哥被中国机器人复刻动作",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:甲亢哥被中国机器人复刻动作"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
