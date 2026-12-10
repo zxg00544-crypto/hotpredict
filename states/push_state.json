@@ -15792,19 +15792,6 @@
    "batch_window": 16
   },
   {
-   "key": "大摩重磅蓝潮影响报告20新增数据中心或推至29年40芯片28年前无法通电深度",
-   "title": "大摩重磅“蓝潮”影响报告：20%新增数据中心或推至29年！40%芯片28年前“无法通电”！（深度",
-   "rating": "A",
-   "score": 76.0,
-   "angle": "从‘芯片断电’切入，解析能源瓶颈如何制约算力霸权，预测2028-29年硬件迭代真空期",
-   "hook_reason": "芯片断供预警，数据中心延期，AI基建大限将至",
-   "url": "https://weibo.com/1249424622/RqKVw0GbC",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:大摩重磅蓝潮影响报告20新增数据中心或推至29年40芯片28年前无法通电深度",
-   "batch_window": 20
-  },
-  {
    "key": "猪价跌创十年新低为何养猪股大涨",
    "title": "猪价跌创十年新低 为何养猪股大涨",
    "rating": "A",
@@ -22693,6 +22680,32 @@
    "breaking": true,
    "event_id": "e:美联储宣布加息25个基点",
    "batch_window": 8
+  },
+  {
+   "key": "英伟达第三财季营收115844亿美元",
+   "title": "英伟达第三财季营收1158.44亿美元",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "从1158亿美元营收看英伟达对AI基础设施的垄断地位及后续估值支撑",
+   "hook_reason": "营收再破纪录，算力霸权下的利润奶牛",
+   "url": "https://www.toutiao.com/trending/7716350080605323785/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达第三财季营收115844亿美元",
+   "batch_window": 10
+  },
+  {
+   "key": "美联储宣布加息25个基点三月内迎来第二次加息将会对市场带来哪些影响",
+   "title": "美联储宣布加息 25 个基点，三月内迎来第二次加息，将会对市场带来哪些影响？",
+   "rating": "A",
+   "score": 81.0,
+   "angle": "解析二次加息逻辑，预判全球流动性收紧对A股、汇率及美股的实际冲击与避险策略",
+   "hook_reason": "央行突发加息，散户钱包与美股波动强关联",
+   "url": "https://www.zhihu.com/question/2114253866179093914",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美联储宣布加息25个基点三月内迎来第二次加息将会对市场带来哪些影响",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -25040,7 +25053,8 @@
   "copilotfusion1amongcodingagentsatonethirdthecost",
   "anthropicceoapprovedtorrentingpib00b517a",
   "a股稳市政策",
-  "howmuchwaterandelectricitydoesaiuse"
+  "howmuchwaterandelectricitydoesaiuse",
+  "大摩重磅蓝潮影响报告20新增数据中心或推至29年40芯片28年前无法通电深度"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27324,7 +27338,8 @@
   "e:copilotfusion1amongcodingagentsatonethir": "Copilot Fusion: #1 among coding agents, at one-third the cost",
   "e:anthropicceoapprovedtorrentingpiratedboo": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
   "e:a股稳市政策": "A股稳市政策",
-  "e:howmuchwaterandelectricitydoesaiuse": "How much water and electricity does AI use?"
+  "e:howmuchwaterandelectricitydoesaiuse": "How much water and electricity does AI use?",
+  "e:大摩重磅蓝潮影响报告20新增数据中心或推至29年40芯片28年前无法通电深度": "大摩重磅“蓝潮”影响报告：20%新增数据中心或推至29年！40%芯片28年前“无法通电”！（深度"
  },
  "a_seen": {
   "评论员中国已拿回钓鱼岛实际控制权": {
@@ -27542,8 +27557,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:美联储将公布利率决议"
+  },
+  "英伟达第三财季营收115844亿美元": {
+   "key": "英伟达第三财季营收115844亿美元",
+   "title": "英伟达第三财季营收1158.44亿美元",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "从1158亿美元营收看英伟达对AI基础设施的垄断地位及后续估值支撑",
+   "hook_reason": "营收再破纪录，算力霸权下的利润奶牛",
+   "url": "https://www.toutiao.com/trending/7716350080605323785/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达第三财季营收115844亿美元"
+  },
+  "美联储宣布加息25个基点三月内迎来第二次加息将会对市场带来哪些影响": {
+   "key": "美联储宣布加息25个基点三月内迎来第二次加息将会对市场带来哪些影响",
+   "title": "美联储宣布加息 25 个基点，三月内迎来第二次加息，将会对市场带来哪些影响？",
+   "rating": "A",
+   "score": 81.0,
+   "angle": "解析二次加息逻辑，预判全球流动性收紧对A股、汇率及美股的实际冲击与避险策略",
+   "hook_reason": "央行突发加息，散户钱包与美股波动强关联",
+   "url": "https://www.zhihu.com/question/2114253866179093914",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美联储宣布加息25个基点三月内迎来第二次加息将会对市场带来哪些影响"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
