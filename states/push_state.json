@@ -22682,19 +22682,6 @@
    "batch_window": 6
   },
   {
-   "key": "howmuchwaterandelectricitydoesaiuse",
-   "title": "How much water and electricity does AI use?",
-   "rating": "A",
-   "score": 81.22,
-   "angle": "解析OpenAI最新能耗报告，揭示AI算力背后的真实成本与环境代价。",
-   "hook_reason": "AI能耗争议爆发，OpenAI最新披露数据引发行业震动。",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:howmuchwaterandelectricitydoesaiuse",
-   "batch_window": 7
-  },
-  {
    "key": "美联储宣布加息25个基点",
    "title": "美联储宣布加息25个基点",
    "rating": "A",
@@ -25052,7 +25039,8 @@
   "红果十亿日活靠善恶有报",
   "copilotfusion1amongcodingagentsatonethirdthecost",
   "anthropicceoapprovedtorrentingpib00b517a",
-  "a股稳市政策"
+  "a股稳市政策",
+  "howmuchwaterandelectricitydoesaiuse"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27335,7 +27323,8 @@
   "e:红果十亿日活靠善恶有报": "红果十亿日活靠善恶有报",
   "e:copilotfusion1amongcodingagentsatonethir": "Copilot Fusion: #1 among coding agents, at one-third the cost",
   "e:anthropicceoapprovedtorrentingpiratedboo": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-  "e:a股稳市政策": "A股稳市政策"
+  "e:a股稳市政策": "A股稳市政策",
+  "e:howmuchwaterandelectricitydoesaiuse": "How much water and electricity does AI use?"
  },
  "a_seen": {
   "评论员中国已拿回钓鱼岛实际控制权": {
@@ -27541,8 +27530,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:美联储宣布加息25个基点"
+  },
+  "美联储黄金": {
+   "key": "美联储黄金",
+   "title": "美联储 黄金",
+   "rating": "A",
+   "score": 88.5,
+   "angle": "解读美联储最新动作对黄金价格的即时影响，分析散户是否应在此时调整资产配置。",
+   "hook_reason": "美联储政策突变直接冲击金价，涉及普通人的钱包与理财安全。",
+   "url": "https://s.weibo.com/weibo?q=美联储 黄金",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美联储将公布利率决议"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
