@@ -22864,19 +22864,6 @@
    "batch_window": 23
   },
   {
-   "key": "玛莎拉蒂纯电挂尊界标",
-   "title": "玛莎拉蒂纯电挂尊界标",
-   "rating": "A",
-   "score": 87.79,
-   "angle": "深挖尊界与玛莎拉蒂合作背后的技术博弈与品牌重塑逻辑",
-   "hook_reason": "百年超跑贴华为标，跨界碰撞引热议",
-   "url": "https://s.weibo.com/weibo?q=玛莎拉蒂纯电挂尊界标",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:玛莎拉蒂纯电挂尊界标",
-   "batch_window": 2
-  },
-  {
    "key": "geminitranscribe1",
    "title": "Gemini Transcribe 1",
    "rating": "A",
@@ -22940,6 +22927,32 @@
    "breaking": true,
    "event_id": "e:华为首款动态血糖仪开售",
    "batch_window": 4
+  },
+  {
+   "key": "互扇事件后老师还敢管吗",
+   "title": "互扇事件后老师还敢管吗",
+   "rating": "A",
+   "score": 86.3,
+   "angle": "从“惩戒权”法律边界切入，分析互扇事件背后教育焦虑与规则缺失的深层矛盾",
+   "hook_reason": "家校权力边界模糊，家长vs老师身份对立引发广泛共鸣",
+   "url": "https://s.weibo.com/weibo?q=互扇事件后老师还敢管吗",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:互扇事件后老师还敢管吗",
+   "batch_window": 6
+  },
+  {
+   "key": "小米18唯一2nm国产旗舰",
+   "title": "小米18唯一2nm国产旗舰",
+   "rating": "A",
+   "score": 81.25,
+   "angle": "从技术难度与供应链角度，解析2nm国产化的产业意义",
+   "hook_reason": "打破常规预期，国产高端芯片技术突破引发热议",
+   "url": "https://s.weibo.com/weibo?q=小米18唯一2nm国产旗舰",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:小米18唯一2nm国产旗舰",
+   "batch_window": 6
   }
  ],
  "pushed": [
@@ -25317,7 +25330,8 @@
   "女子收420万彩礼离婚转移5套房",
   "曝iphone20pro有4款机型",
   "中央定调事关你的钱包",
-  "中央经济工作会议再提降准降息"
+  "中央经济工作会议再提降准降息",
+  "玛莎拉蒂纯电挂尊界标"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27631,7 +27645,8 @@
   "e:女子收420万彩礼离婚转移5套房": "女子收420万彩礼离婚转移5套房",
   "e:曝iphone20pro有4款机型": "曝iPhone20Pro有4款机型",
   "e:中央定调事关你的钱包": "中央定调 事关你的钱包",
-  "e:中央经济工作会议再提降准降息": "中央经济工作会议再提降准降息"
+  "e:中央经济工作会议再提降准降息": "中央经济工作会议再提降准降息",
+  "e:玛莎拉蒂纯电挂尊界标": "玛莎拉蒂纯电挂尊界标"
  },
  "a_seen": {
   "小米1用户换小米18": {
@@ -27765,8 +27780,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:华为首款动态血糖仪开售"
+  },
+  "互扇事件后老师还敢管吗": {
+   "key": "互扇事件后老师还敢管吗",
+   "title": "互扇事件后老师还敢管吗",
+   "rating": "A",
+   "score": 86.3,
+   "angle": "从“惩戒权”法律边界切入，分析互扇事件背后教育焦虑与规则缺失的深层矛盾",
+   "hook_reason": "家校权力边界模糊，家长vs老师身份对立引发广泛共鸣",
+   "url": "https://s.weibo.com/weibo?q=互扇事件后老师还敢管吗",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:互扇事件后老师还敢管吗"
+  },
+  "小米18唯一2nm国产旗舰": {
+   "key": "小米18唯一2nm国产旗舰",
+   "title": "小米18唯一2nm国产旗舰",
+   "rating": "A",
+   "score": 81.25,
+   "angle": "从技术难度与供应链角度，解析2nm国产化的产业意义",
+   "hook_reason": "打破常规预期，国产高端芯片技术突破引发热议",
+   "url": "https://s.weibo.com/weibo?q=小米18唯一2nm国产旗舰",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:小米18唯一2nm国产旗舰"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
