@@ -22812,19 +22812,6 @@
    "batch_window": 20
   },
   {
-   "key": "女子收420万彩礼离婚转移5套房",
-   "title": "女子收420万彩礼离婚转移5套房",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "从法律角度剖析“婚内财产转移”的认定标准及彩礼返还边界，避坑指南",
-   "hook_reason": "420万天价彩礼引发性别对立，5套房转移资产极具争议性",
-   "url": "https://s.weibo.com/weibo?q=女子收420万彩礼离婚转移5套房",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:女子收420万彩礼离婚转移5套房",
-   "batch_window": 21
-  },
-  {
    "key": "中央定调事关你的钱包",
    "title": "中央定调 事关你的钱包",
    "rating": "A",
@@ -22901,6 +22888,32 @@
    "breaking": true,
    "event_id": "e:字节内部全员信提出学习苹果台积电回归职能化管理为何要这样调整过去的事业部制不适合",
    "batch_window": 23
+  },
+  {
+   "key": "曝iphone20pro有4款机型",
+   "title": "曝iPhone20Pro有4款机型",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "解析4款机型背后的产品策略与供应链变化",
+   "hook_reason": "4款机型颠覆认知，果粉/数码圈必看",
+   "url": "https://s.weibo.com/weibo?q=曝iPhone20Pro有4款机型",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:曝iphone20pro有4款机型",
+   "batch_window": 2
+  },
+  {
+   "key": "玛莎拉蒂纯电挂尊界标",
+   "title": "玛莎拉蒂纯电挂尊界标",
+   "rating": "A",
+   "score": 87.79,
+   "angle": "深挖尊界与玛莎拉蒂合作背后的技术博弈与品牌重塑逻辑",
+   "hook_reason": "百年超跑贴华为标，跨界碰撞引热议",
+   "url": "https://s.weibo.com/weibo?q=玛莎拉蒂纯电挂尊界标",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:玛莎拉蒂纯电挂尊界标",
+   "batch_window": 2
   }
  ],
  "pushed": [
@@ -25274,7 +25287,8 @@
   "从雷达变化中感受我国科技的发展",
   "中央定调生育政策",
   "中央加大对地方转移支付力度",
-  "中央明确明年继续提高养老金"
+  "中央明确明年继续提高养老金",
+  "女子收420万彩礼离婚转移5套房"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27584,7 +27598,8 @@
   "e:从雷达变化中感受我国科技的发展": "从雷达变化中感受我国科技的发展",
   "e:中央定调生育政策": "中央定调生育政策",
   "e:中央加大对地方转移支付力度": "中央：加大对地方转移支付力度",
-  "e:中央明确明年继续提高养老金": "中央明确明年继续提高养老金"
+  "e:中央明确明年继续提高养老金": "中央明确明年继续提高养老金",
+  "e:女子收420万彩礼离婚转移5套房": "女子收420万彩礼离婚转移5套房"
  },
  "a_seen": {
   "小米1用户换小米18": {
@@ -27634,8 +27649,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:中央加大对地方转移支付力度"
+  },
+  "曝iphone20pro有4款机型": {
+   "key": "曝iphone20pro有4款机型",
+   "title": "曝iPhone20Pro有4款机型",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "解析4款机型背后的产品策略与供应链变化",
+   "hook_reason": "4款机型颠覆认知，果粉/数码圈必看",
+   "url": "https://s.weibo.com/weibo?q=曝iPhone20Pro有4款机型",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:曝iphone20pro有4款机型"
+  },
+  "玛莎拉蒂纯电挂尊界标": {
+   "key": "玛莎拉蒂纯电挂尊界标",
+   "title": "玛莎拉蒂纯电挂尊界标",
+   "rating": "A",
+   "score": 87.79,
+   "angle": "深挖尊界与玛莎拉蒂合作背后的技术博弈与品牌重塑逻辑",
+   "hook_reason": "百年超跑贴华为标，跨界碰撞引热议",
+   "url": "https://s.weibo.com/weibo?q=玛莎拉蒂纯电挂尊界标",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:玛莎拉蒂纯电挂尊界标"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
