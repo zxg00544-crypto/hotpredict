@@ -22838,19 +22838,6 @@
    "batch_window": 21
   },
   {
-   "key": "中央经济工作会议再提降准降息",
-   "title": "中央经济工作会议再提降准降息",
-   "rating": "A",
-   "score": 89.0,
-   "angle": "解读央行意图：是应对流动性压力还是刺激消费？对房贷股市的具体影响",
-   "hook_reason": "降准降息信号释放，直接关系钱袋，焦虑与期待并存",
-   "url": "https://www.toutiao.com/trending/7717650461288844836/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:中央经济工作会议再提降准降息",
-   "batch_window": 23
-  },
-  {
    "key": "中央经济工作会议在北京举行部署2027年经济工作有哪些重要信息值得关注",
    "title": "中央经济工作会议在北京举行，部署2027年经济工作，有哪些重要信息值得关注？",
    "rating": "A",
@@ -25329,7 +25316,8 @@
   "中央明确明年继续提高养老金",
   "女子收420万彩礼离婚转移5套房",
   "曝iphone20pro有4款机型",
-  "中央定调事关你的钱包"
+  "中央定调事关你的钱包",
+  "中央经济工作会议再提降准降息"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27642,7 +27630,8 @@
   "e:中央明确明年继续提高养老金": "中央明确明年继续提高养老金",
   "e:女子收420万彩礼离婚转移5套房": "女子收420万彩礼离婚转移5套房",
   "e:曝iphone20pro有4款机型": "曝iPhone20Pro有4款机型",
-  "e:中央定调事关你的钱包": "中央定调 事关你的钱包"
+  "e:中央定调事关你的钱包": "中央定调 事关你的钱包",
+  "e:中央经济工作会议再提降准降息": "中央经济工作会议再提降准降息"
  },
  "a_seen": {
   "小米1用户换小米18": {
@@ -27757,9 +27746,9 @@
    "key": "deepseekreportedlyseeksa250bvalufd07c344",
    "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
    "rating": "A",
-   "score": 40.95,
-   "angle": "拆解DeepSeek估值逻辑：技术壁垒vs.市场泡沫，对中国AI资本市场的信号",
-   "hook_reason": "2500亿估值IPO，中国AI巨头资本化新里程碑",
+   "score": 75.85,
+   "angle": "解读DeepSeek高估值背后的中国AI产业链重构与资本市场信心转移",
+   "hook_reason": "国产AI巨头估值2500亿，上海IPO或改写全球科技格局",
    "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
    "track": "科技",
    "breaking": true,
@@ -27779,5 +27768,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
