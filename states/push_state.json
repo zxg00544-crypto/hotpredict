@@ -23007,19 +23007,6 @@
    "batch_window": 21
   },
   {
-   "key": "anthropicceodarioamodeiwantstodea40a8259",
-   "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-   "rating": "A",
-   "score": 77.5,
-   "angle": "独家解读Dario Amodei新法案意图：AI商业闭环与开源社区的生死博弈",
-   "hook_reason": "CEO放话毁灭开源模型，AI巨头路线之争爆发",
-   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:anthropicceodarioamodeiwantstodestroyope",
-   "batch_window": 22
-  },
-  {
    "key": "whoopsweallreliedonmicrosoftandgotburnedagain",
    "title": "Whoops We All Relied on Microsoft and Got Burned Again",
    "rating": "A",
@@ -23057,6 +23044,19 @@
    "breaking": true,
    "event_id": "e:darioamodeiwantstodestroyopenllmsthrough",
    "batch_window": 1
+  },
+  {
+   "key": "meta首席ai官alexandrwang我们推出psival这是一个面",
+   "title": "Meta 首席AI官Alexandr Wang：我们推出PSIVal，这是一个面",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "解读Meta新模型PSIVal背后的技术突破与伦理争议",
+   "hook_reason": "AI领军人物发布重磅PSIVal，技术与伦理平衡引热议",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcuwuv3263937.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:meta首席ai官alexandrwang我们推出psival这是一个面",
+   "batch_window": 2
   }
  ],
  "pushed": [
@@ -25464,7 +25464,8 @@
   "沙特1万亿美元对美投资承诺恐落空",
   "德国博主试驾中国车路过福特工厂落泪",
   "radius",
-  "特朗普就梁杰财案致电中方"
+  "特朗普就梁杰财案致电中方",
+  "anthropicceodarioamodeiwantstodea40a8259"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27808,7 +27809,8 @@
   "e:沙特1万亿美元对美投资承诺恐落空": "沙特1万亿美元对美投资承诺恐落空",
   "e:德国博主试驾中国车路过福特工厂落泪": "德国博主试驾中国车路过福特工厂落泪",
   "e:radius": "Radius",
-  "e:特朗普就梁杰财案致电中方": "特朗普就梁杰财案致电中方"
+  "e:特朗普就梁杰财案致电中方": "特朗普就梁杰财案致电中方",
+  "e:anthropicceodarioamodeiwantstodestroyope": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -27822,8 +27824,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:darioamodeiwantstodestroyopenllmsthrough"
+  },
+  "meta首席ai官alexandrwang我们推出psival这是一个面": {
+   "key": "meta首席ai官alexandrwang我们推出psival这是一个面",
+   "title": "Meta 首席AI官Alexandr Wang：我们推出PSIVal，这是一个面",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "解读Meta新模型PSIVal背后的技术突破与伦理争议",
+   "hook_reason": "AI领军人物发布重磅PSIVal，技术与伦理平衡引热议",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcuwuv3263937.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:meta首席ai官alexandrwang我们推出psival这是一个面"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
