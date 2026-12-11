@@ -22968,19 +22968,6 @@
    "batch_window": 18
   },
   {
-   "key": "b站因电诈问题被约谈",
-   "title": "B站因电诈问题被约谈",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "B站合规危机：电诈关联对平台生态及用户信任的冲击与应对",
-   "hook_reason": "头部平台突发监管约谈，涉及安全红线与合规风险",
-   "url": "https://s.weibo.com/weibo?q=B站因电诈问题被约谈",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:b站因电诈问题被约谈",
-   "batch_window": 19
-  },
-  {
    "key": "a股上演奇迹日",
    "title": "A股上演奇迹日",
    "rating": "A",
@@ -22992,6 +22979,19 @@
    "breaking": true,
    "event_id": "e:a股上演奇迹日",
    "batch_window": 19
+  },
+  {
+   "key": "浙江大姐在巴基斯坦18年每天后悔",
+   "title": "浙江大姐在巴基斯坦18年每天后悔",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "从‘中国新娘困局’切入，分析跨国婚姻背后的风险与人性困境",
+   "hook_reason": "异国婚姻18年悔恨，极致情感冲突与身份共鸣",
+   "url": "https://s.weibo.com/weibo?q=浙江大姐在巴基斯坦18年每天后悔",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:浙江大姐在巴基斯坦18年每天后悔",
+   "batch_window": 20
   }
  ],
  "pushed": [
@@ -25383,7 +25383,8 @@
   "小米18唯一2nm国产旗舰",
   "metasuniversalbrainmodeloneencodaa965dbb",
   "英伟达芯片改售为租",
-  "幼儿园要招2岁娃了"
+  "幼儿园要招2岁娃了",
+  "b站因电诈问题被约谈"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27711,7 +27712,8 @@
   "e:小米18唯一2nm国产旗舰": "小米18唯一2nm国产旗舰",
   "e:metasuniversalbrainmodeloneencoderforfiv": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
   "e:英伟达芯片改售为租": "英伟达芯片改售为租",
-  "e:幼儿园要招2岁娃了": "幼儿园要招2岁娃了"
+  "e:幼儿园要招2岁娃了": "幼儿园要招2岁娃了",
+  "e:b站因电诈问题被约谈": "B站因电诈问题被约谈"
  },
  "a_seen": {
   "小米1用户换小米18": {
@@ -28121,8 +28123,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:a股上演奇迹日"
+  },
+  "浙江大姐在巴基斯坦18年每天后悔": {
+   "key": "浙江大姐在巴基斯坦18年每天后悔",
+   "title": "浙江大姐在巴基斯坦18年每天后悔",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "从‘中国新娘困局’切入，分析跨国婚姻背后的风险与人性困境",
+   "hook_reason": "异国婚姻18年悔恨，极致情感冲突与身份共鸣",
+   "url": "https://s.weibo.com/weibo?q=浙江大姐在巴基斯坦18年每天后悔",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:浙江大姐在巴基斯坦18年每天后悔"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
