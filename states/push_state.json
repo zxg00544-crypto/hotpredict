@@ -22968,17 +22968,30 @@
    "batch_window": 18
   },
   {
-   "key": "幼儿园要招2岁娃了",
-   "title": "幼儿园要招2岁娃了",
+   "key": "b站因电诈问题被约谈",
+   "title": "B站因电诈问题被约谈",
    "rating": "A",
-   "score": 81.9,
-   "angle": "深度剖析2岁入园背后的经济账与心理发育争议，预判政策走向",
-   "hook_reason": "育儿焦虑与教育公平碰撞，2岁入园引发家长强烈共鸣",
-   "url": "https://www.baidu.com/s?wd=%E5%B9%BC%E5%84%BF%E5%9B%AD%E8%A6%81%E6%8B%9B2%E5%B2%81%E5%A8%83%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "社会热点",
+   "score": 90.5,
+   "angle": "B站合规危机：电诈关联对平台生态及用户信任的冲击与应对",
+   "hook_reason": "头部平台突发监管约谈，涉及安全红线与合规风险",
+   "url": "https://s.weibo.com/weibo?q=B站因电诈问题被约谈",
+   "track": "科技",
    "breaking": true,
-   "event_id": "e:幼儿园要招2岁娃了",
-   "batch_window": 18
+   "event_id": "e:b站因电诈问题被约谈",
+   "batch_window": 19
+  },
+  {
+   "key": "a股上演奇迹日",
+   "title": "A股上演奇迹日",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "复盘奇迹日背后资金异动与板块逻辑，预测明日走势",
+   "hook_reason": "A股奇迹日引发全民好奇，强情绪驱动点击",
+   "url": "https://www.toutiao.com/trending/7717939426605351474/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股上演奇迹日",
+   "batch_window": 19
   }
  ],
  "pushed": [
@@ -25369,7 +25382,8 @@
   "被解聘老师称感到寒心丢人",
   "小米18唯一2nm国产旗舰",
   "metasuniversalbrainmodeloneencodaa965dbb",
-  "英伟达芯片改售为租"
+  "英伟达芯片改售为租",
+  "幼儿园要招2岁娃了"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27696,7 +27710,8 @@
   "e:被解聘老师称感到寒心丢人": "被解聘老师称感到寒心丢人",
   "e:小米18唯一2nm国产旗舰": "小米18唯一2nm国产旗舰",
   "e:metasuniversalbrainmodeloneencoderforfiv": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-  "e:英伟达芯片改售为租": "英伟达芯片改售为租"
+  "e:英伟达芯片改售为租": "英伟达芯片改售为租",
+  "e:幼儿园要招2岁娃了": "幼儿园要招2岁娃了"
  },
  "a_seen": {
   "小米1用户换小米18": {
@@ -28070,8 +28085,44 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:幼儿园要招2岁娃了"
+  },
+  "数读中央经济工作会议": {
+   "key": "数读中央经济工作会议",
+   "title": "数读中央经济工作会议",
+   "rating": "A",
+   "score": 80.35,
+   "angle": "拆解会议核心词，预判2024年哪些行业将迎红利期，个人财富如何布局",
+   "hook_reason": "解读最高规格会议，事关明年钱包与行业风向",
+   "url": "https://s.weibo.com/weibo?q=数读中央经济工作会议",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:中央经济工作会议在京举行"
+  },
+  "b站因电诈问题被约谈": {
+   "key": "b站因电诈问题被约谈",
+   "title": "B站因电诈问题被约谈",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "B站合规危机：电诈关联对平台生态及用户信任的冲击与应对",
+   "hook_reason": "头部平台突发监管约谈，涉及安全红线与合规风险",
+   "url": "https://s.weibo.com/weibo?q=B站因电诈问题被约谈",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:b站因电诈问题被约谈"
+  },
+  "a股上演奇迹日": {
+   "key": "a股上演奇迹日",
+   "title": "A股上演奇迹日",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "复盘奇迹日背后资金异动与板块逻辑，预测明日走势",
+   "hook_reason": "A股奇迹日引发全民好奇，强情绪驱动点击",
+   "url": "https://www.toutiao.com/trending/7717939426605351474/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股上演奇迹日"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 18
+ "a_pushed_window": 19
 }
