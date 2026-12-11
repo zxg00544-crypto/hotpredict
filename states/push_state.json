@@ -3000,19 +3000,6 @@
    "batch_window": 9
   },
   {
-   "key": "wallhop12ftioisgonesoibuiltareplacement",
-   "title": "WallHop – 12ft.io is gone, so I built a replacement",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "12ft.io关停后，开发者48小时内做出替代工具登顶HN，一周营收破万美金——爆款短内容",
-   "hook_reason": "12ft.io被封，开发者做出替代工具，Hacker News登顶",
-   "url": "https://wallhop.io/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:wallhop12ftioisgonesoibuiltareplacement",
-   "batch_window": 10
-  },
-  {
    "key": "500btokenslaterlettingaiagentsdebf5454c8",
    "title": "500B Tokens Later: Letting AI Agents Decompile a First-Person Shooter",
    "rating": "A",
@@ -23057,6 +23044,19 @@
    "breaking": true,
    "event_id": "e:openai据悉寻求最早于2027年初ipo",
    "batch_window": 6
+  },
+  {
+   "key": "openaisgpt63astrais1pointbehindcc37334b5",
+   "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "解析GPT-6.3“降本增效”对AI商业应用落地及SaaS定价策略的冲击",
+   "hook_reason": "GPT-6.3成本仅为Claude的1/4，性能却接近，技术格局生变。",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openaisgpt63astrais1pointbehindclaudefab",
+   "batch_window": 7
   }
  ],
  "pushed": [
@@ -25469,7 +25469,8 @@
   "时代峰峻骂人客服被开除",
   "denoisjoiningcloudflare",
   "youtubersayscopsvisitedhimafterhc5c1601f",
-  "123456passwordusedindanishcprdatabreach"
+  "123456passwordusedindanishcprdatabreach",
+  "wallhop12ftioisgonesoibuiltareplacement"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27818,7 +27819,8 @@
   "e:时代峰峻骂人客服被开除": "时代峰峻骂人客服被开除",
   "e:denoisjoiningcloudflare": "Deno Is Joining Cloudflare",
   "e:youtubersayscopsvisitedhimafterhebuiltaf": "YouTuber Says Cops Visited Him After He Built a Flock-Style Camera to Track Cops",
-  "e:123456passwordusedindanishcprdatabreach": "`123456' password used in Danish CPR data breach"
+  "e:123456passwordusedindanishcprdatabreach": "`123456' password used in Danish CPR data breach",
+  "e:wallhop12ftioisgonesoibuiltareplacement": "WallHop – 12ft.io is gone, so I built a replacement"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -27916,8 +27918,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:openai据悉寻求最早于2027年初ipo"
+  },
+  "openaisgpt63astrais1pointbehindcc37334b5": {
+   "key": "openaisgpt63astrais1pointbehindcc37334b5",
+   "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "解析GPT-6.3“降本增效”对AI商业应用落地及SaaS定价策略的冲击",
+   "hook_reason": "GPT-6.3成本仅为Claude的1/4，性能却接近，技术格局生变。",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openaisgpt63astrais1pointbehindclaudefab"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
