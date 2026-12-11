@@ -2415,19 +2415,6 @@
    "batch_window": 6
   },
   {
-   "key": "youtubersayscopsvisitedhimafterhc5c1601f",
-   "title": "YouTuber Says Cops Visited Him After He Built a Flock-Style Camera to Track Cops",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "从公民使用科技监控执法者角度切入，探讨'监控谁'的权力博弈与法律边界",
-   "hook_reason": "警察拜访监控自己的YouTuber，公民监督执法的冲突叙事引爆情绪",
-   "url": "https://gizmodo.com/youtuber-says-cops-paid-him-a-visit-after-he-built-flock-style-camera-to-track-cops-2000824306",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:youtubersayscopsvisitedhimafterhebuiltaf",
-   "batch_window": 7
-  },
-  {
    "key": "anthropic欺诈性使用政府系统促使白宫出台ai报告强制令",
    "title": "Anthropic“欺诈性”使用政府系统促使白宫出台AI报告强制令",
    "rating": "A",
@@ -25480,7 +25467,8 @@
   "特朗普就梁杰财案致电中方",
   "anthropicceodarioamodeiwantstodea40a8259",
   "时代峰峻骂人客服被开除",
-  "denoisjoiningcloudflare"
+  "denoisjoiningcloudflare",
+  "youtubersayscopsvisitedhimafterhc5c1601f"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27827,7 +27815,8 @@
   "e:特朗普就梁杰财案致电中方": "特朗普就梁杰财案致电中方",
   "e:anthropicceodarioamodeiwantstodestroyope": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
   "e:时代峰峻骂人客服被开除": "时代峰峻骂人客服被开除",
-  "e:denoisjoiningcloudflare": "Deno Is Joining Cloudflare"
+  "e:denoisjoiningcloudflare": "Deno Is Joining Cloudflare",
+  "e:youtubersayscopsvisitedhimafterhebuiltaf": "YouTuber Says Cops Visited Him After He Built a Flock-Style Camera to Track Cops"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -27892,5 +27881,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
