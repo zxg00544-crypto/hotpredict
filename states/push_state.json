@@ -22695,19 +22695,6 @@
    "batch_window": 11
   },
   {
-   "key": "metasuniversalbrainmodeloneencodaa965dbb",
-   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-   "rating": "A",
-   "score": 78.5,
-   "angle": "剖析通用脑模型技术路径，预判脑机接口商业化加速对科技板块的长期利好",
-   "hook_reason": "一个模型搞定五类脑机接口，算力与医疗突破",
-   "url": "https://github.com/facebookresearch/universal-brain",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:metasuniversalbrainmodeloneencoderforfiv",
-   "batch_window": 12
-  },
-  {
    "key": "谁在批量生产苦命人",
    "title": "谁在批量生产“苦命人”",
    "rating": "A",
@@ -22966,6 +22953,19 @@
    "breaking": true,
    "event_id": "e:usgovtandfrontierailabsplottingtokilloff",
    "batch_window": 15
+  },
+  {
+   "key": "英伟达芯片改售为租",
+   "title": "英伟达芯片改售为租",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "英伟达转向租赁模式，解读算力经济从资产持有向服务订阅的底层逻辑重构",
+   "hook_reason": "巨头商业模式突变，算力稀缺下的商业逻辑颠覆",
+   "url": "https://s.weibo.com/weibo?q=英伟达芯片改售为租",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达芯片改售为租",
+   "batch_window": 17
   }
  ],
  "pushed": [
@@ -25354,7 +25354,8 @@
   "34年前钱学森写下新能源汽车神预言",
   "家长称女儿学号14不吉利举报老师",
   "被解聘老师称感到寒心丢人",
-  "小米18唯一2nm国产旗舰"
+  "小米18唯一2nm国产旗舰",
+  "metasuniversalbrainmodeloneencodaa965dbb"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27679,7 +27680,8 @@
   "e:34年前钱学森写下新能源汽车神预言": "34年前钱学森写下新能源汽车神预言",
   "e:家长称女儿学号14不吉利举报老师": "家长称女儿学号14不吉利举报老师",
   "e:被解聘老师称感到寒心丢人": "被解聘老师称感到寒心丢人",
-  "e:小米18唯一2nm国产旗舰": "小米18唯一2nm国产旗舰"
+  "e:小米18唯一2nm国产旗舰": "小米18唯一2nm国产旗舰",
+  "e:metasuniversalbrainmodeloneencoderforfiv": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours"
  },
  "a_seen": {
   "小米1用户换小米18": {
@@ -28017,8 +28019,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:usgovtandfrontierailabsplottingtokilloff"
+  },
+  "英伟达芯片改售为租": {
+   "key": "英伟达芯片改售为租",
+   "title": "英伟达芯片改售为租",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "英伟达转向租赁模式，解读算力经济从资产持有向服务订阅的底层逻辑重构",
+   "hook_reason": "巨头商业模式突变，算力稀缺下的商业逻辑颠覆",
+   "url": "https://s.weibo.com/weibo?q=英伟达芯片改售为租",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达芯片改售为租"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 16
+ "a_pushed_window": 17
 }
