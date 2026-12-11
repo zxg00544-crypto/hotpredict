@@ -22760,19 +22760,6 @@
    "batch_window": 18
   },
   {
-   "key": "被解聘老师称感到寒心丢人",
-   "title": "被解聘老师称感到寒心丢人",
-   "rating": "A",
-   "score": 83.5,
-   "angle": "从'被解聘老师称寒心丢人'切入，分析当下教师职业安全感与职场情绪，探讨教育行业高压下的身份焦虑",
-   "hook_reason": "体制内教师被解聘，'寒心丢人'引教育圈职场共鸣",
-   "url": "https://s.weibo.com/weibo?q=被解聘老师称感到寒心丢人",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:被解聘老师称感到寒心丢人",
-   "batch_window": 19
-  },
-  {
    "key": "适当提高城乡居民基础养老金",
    "title": "适当提高城乡居民基础养老金",
    "rating": "A",
@@ -22966,6 +22953,32 @@
    "breaking": true,
    "event_id": "e:奥迪l3全球首款车型落地中国",
    "batch_window": 14
+  },
+  {
+   "key": "我们可能低估了ai的影响",
+   "title": "我们可能低估了AI的影响",
+   "rating": "A",
+   "score": 44.55,
+   "angle": "剖析被低估的AI隐性影响，揭示技术黑箱下的社会重构风险。",
+   "hook_reason": "直击焦虑，预判AI颠覆力，引发对未来的强烈好奇与担忧。",
+   "url": "https://s.weibo.com/weibo?q=我们可能低估了AI的影响",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:我们可能低估了ai的影响",
+   "batch_window": 15
+  },
+  {
+   "key": "usgovtandfrontierailabsplottingt2d926eea",
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "rating": "A",
+   "score": 40.7,
+   "angle": "深挖政策黑幕：硅谷巨头与白宫的“开源清洗”计划",
+   "hook_reason": "美政府联手封杀开源模型，AI 权力格局剧变",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:usgovtandfrontierailabsplottingtokilloff",
+   "batch_window": 15
   }
  ],
  "pushed": [
@@ -25352,7 +25365,8 @@
   "中央经济工作会议在北京举行部署2027年经济工作有哪些重要信息值得关注",
   "公司承诺工作满十年发黄金胸章拖了半年没发女子称金价降了已亏几千块希望把差价补上公司应该补吗",
   "34年前钱学森写下新能源汽车神预言",
-  "家长称女儿学号14不吉利举报老师"
+  "家长称女儿学号14不吉利举报老师",
+  "被解聘老师称感到寒心丢人"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27675,7 +27689,8 @@
   "e:中央经济工作会议在北京举行部署2027年经济工作有哪些重要信息值得关注": "中央经济工作会议在北京举行，部署2027年经济工作，有哪些重要信息值得关注？",
   "e:公司承诺工作满十年发黄金胸章拖了半年没发女子称金价降了已亏几千块希望把差价补上公": "公司承诺工作满十年发黄金胸章，拖了半年没发，女子称金价降了已亏几千块，希望把差价补上，公司应该补吗？",
   "e:34年前钱学森写下新能源汽车神预言": "34年前钱学森写下新能源汽车神预言",
-  "e:家长称女儿学号14不吉利举报老师": "家长称女儿学号14不吉利举报老师"
+  "e:家长称女儿学号14不吉利举报老师": "家长称女儿学号14不吉利举报老师",
+  "e:被解聘老师称感到寒心丢人": "被解聘老师称感到寒心丢人"
  },
  "a_seen": {
   "小米1用户换小米18": {
@@ -27977,8 +27992,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:奥迪l3全球首款车型落地中国"
+  },
+  "2027经济工作这么干": {
+   "key": "2027经济工作这么干",
+   "title": "2027经济工作这么干",
+   "rating": "A",
+   "score": 45.35,
+   "angle": "拆解2027目标背后的产业机遇与避坑指南，普通家庭如何调整资产配置。",
+   "hook_reason": "2027经济风向标已出，关乎未来三年财富与就业，必须看懂。",
+   "url": "https://s.weibo.com/weibo?q=2027经济工作这么干",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:中央经济工作会议在京举行"
+  },
+  "我们可能低估了ai的影响": {
+   "key": "我们可能低估了ai的影响",
+   "title": "我们可能低估了AI的影响",
+   "rating": "A",
+   "score": 44.55,
+   "angle": "剖析被低估的AI隐性影响，揭示技术黑箱下的社会重构风险。",
+   "hook_reason": "直击焦虑，预判AI颠覆力，引发对未来的强烈好奇与担忧。",
+   "url": "https://s.weibo.com/weibo?q=我们可能低估了AI的影响",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:我们可能低估了ai的影响"
+  },
+  "usgovtandfrontierailabsplottingt2d926eea": {
+   "key": "usgovtandfrontierailabsplottingt2d926eea",
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "rating": "A",
+   "score": 40.7,
+   "angle": "深挖政策黑幕：硅谷巨头与白宫的“开源清洗”计划",
+   "hook_reason": "美政府联手封杀开源模型，AI 权力格局剧变",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:usgovtandfrontierailabsplottingtokilloff"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 14
+ "a_pushed_window": 15
 }
