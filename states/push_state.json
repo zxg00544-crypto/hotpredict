@@ -13231,19 +13231,6 @@
    "batch_window": 18
   },
   {
-   "key": "时代峰峻骂人客服被开除",
-   "title": "时代峰峻骂人客服被开除",
-   "rating": "A",
-   "score": 75.96,
-   "angle": "从企业公关视角切入，深挖粉丝文化与公司危机管理的博弈，结合客服道歉视频做舆情复盘",
-   "hook_reason": "粉圈震怒+品牌危机，打粉维权情绪高，围观群众吃瓜欲强",
-   "url": "https://s.weibo.com/weibo?q=时代峰峻骂人客服被开除",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:时代峰峻骂人客服被开除",
-   "batch_window": 19
-  },
-  {
    "key": "汪峰发长文谈儿女",
    "title": "汪峰发长文谈儿女",
    "rating": "A",
@@ -23057,6 +23044,32 @@
    "breaking": true,
    "event_id": "e:meta首席ai官alexandrwang我们推出psival这是一个面",
    "batch_window": 2
+  },
+  {
+   "key": "gpt63astra",
+   "title": "GPT-6.3 Astra",
+   "rating": "A",
+   "score": 40.95,
+   "angle": "深度解读GPT-6.3核心能力跃升及对各行业的技术冲击",
+   "hook_reason": "OpenAI突发发布GPT-6.3，刷新AI性能认知",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:gpt63astra",
+   "batch_window": 3
+  },
+  {
+   "key": "美国联邦公报美国对某些关键量子和半导体商品软件和技术实施许可要求这些商品",
+   "title": "美国联邦公报：美国对某些关键量子和半导体商品、软件和技术实施许可要求，这些商品、",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "解析联邦公报细节，评估对国内半导体及量子产业的具体阻断效应",
+   "hook_reason": "美对华量子芯片全面管制，供应链面临断崖式冲击",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvccc6112930.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:美国联邦公报美国对某些关键量子和半导体商品软件和技术实施许可要求这些商品",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -25465,7 +25478,8 @@
   "德国博主试驾中国车路过福特工厂落泪",
   "radius",
   "特朗普就梁杰财案致电中方",
-  "anthropicceodarioamodeiwantstodea40a8259"
+  "anthropicceodarioamodeiwantstodea40a8259",
+  "时代峰峻骂人客服被开除"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27810,7 +27824,8 @@
   "e:德国博主试驾中国车路过福特工厂落泪": "德国博主试驾中国车路过福特工厂落泪",
   "e:radius": "Radius",
   "e:特朗普就梁杰财案致电中方": "特朗普就梁杰财案致电中方",
-  "e:anthropicceodarioamodeiwantstodestroyope": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act"
+  "e:anthropicceodarioamodeiwantstodestroyope": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+  "e:时代峰峻骂人客服被开除": "时代峰峻骂人客服被开除"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -27836,8 +27851,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:meta首席ai官alexandrwang我们推出psival这是一个面"
+  },
+  "gpt63astra": {
+   "key": "gpt63astra",
+   "title": "GPT-6.3 Astra",
+   "rating": "A",
+   "score": 40.95,
+   "angle": "深度解读GPT-6.3核心能力跃升及对各行业的技术冲击",
+   "hook_reason": "OpenAI突发发布GPT-6.3，刷新AI性能认知",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:gpt63astra"
+  },
+  "美国联邦公报美国对某些关键量子和半导体商品软件和技术实施许可要求这些商品": {
+   "key": "美国联邦公报美国对某些关键量子和半导体商品软件和技术实施许可要求这些商品",
+   "title": "美国联邦公报：美国对某些关键量子和半导体商品、软件和技术实施许可要求，这些商品、",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "解析联邦公报细节，评估对国内半导体及量子产业的具体阻断效应",
+   "hook_reason": "美对华量子芯片全面管制，供应链面临断崖式冲击",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvccc6112930.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:美国联邦公报美国对某些关键量子和半导体商品软件和技术实施许可要求这些商品"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
