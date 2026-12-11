@@ -2246,19 +2246,6 @@
    "batch_window": 21
   },
   {
-   "key": "denoisjoiningcloudflare",
-   "title": "Deno Is Joining Cloudflare",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "从开源生态格局切入，解读Cloudflare收购Deno对JS/TS开发者及Rust技术栈的深远影响",
-   "hook_reason": "Deno被Cloudflare收购，开发者社区震动，技术版图再洗牌",
-   "url": "https://deno.com/blog/cloudflare",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:denoisjoiningcloudflare",
-   "batch_window": 23
-  },
-  {
    "key": "our445mseriesd",
    "title": "Our $445M Series D",
    "rating": "A",
@@ -23070,6 +23057,19 @@
    "breaking": true,
    "event_id": "e:美国联邦公报美国对某些关键量子和半导体商品软件和技术实施许可要求这些商品",
    "batch_window": 3
+  },
+  {
+   "key": "美联储理事库克至少还有两到三次加息是必要的",
+   "title": "美联储理事库克：至少还有两到三次加息是必要的。",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "深度解析库克讲话信号：为何坚持多轮加息？对中美资本流动及A股港股的即时冲击与中长期逻辑推演。",
+   "hook_reason": "美联储放鹰加息，全球资产价格面临剧烈波动，投资者需警惕。",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvcaw5701323.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美联储理事库克至少还有两到三次加息是必要的",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -25479,7 +25479,8 @@
   "radius",
   "特朗普就梁杰财案致电中方",
   "anthropicceodarioamodeiwantstodea40a8259",
-  "时代峰峻骂人客服被开除"
+  "时代峰峻骂人客服被开除",
+  "denoisjoiningcloudflare"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27825,7 +27826,8 @@
   "e:radius": "Radius",
   "e:特朗普就梁杰财案致电中方": "特朗普就梁杰财案致电中方",
   "e:anthropicceodarioamodeiwantstodestroyope": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-  "e:时代峰峻骂人客服被开除": "时代峰峻骂人客服被开除"
+  "e:时代峰峻骂人客服被开除": "时代峰峻骂人客服被开除",
+  "e:denoisjoiningcloudflare": "Deno Is Joining Cloudflare"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -27856,9 +27858,9 @@
    "key": "gpt63astra",
    "title": "GPT-6.3 Astra",
    "rating": "A",
-   "score": 40.95,
-   "angle": "深度解读GPT-6.3核心能力跃升及对各行业的技术冲击",
-   "hook_reason": "OpenAI突发发布GPT-6.3，刷新AI性能认知",
+   "score": 75.95,
+   "angle": "深度解析GPT-6.3 Astra技术突破与行业冲击",
+   "hook_reason": "GPT-6.3突发登顶，增速100%引爆科技圈",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
    "track": "科技",
    "breaking": true,
@@ -27875,8 +27877,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:美国联邦公报美国对某些关键量子和半导体商品软件和技术实施许可要求这些商品"
+  },
+  "美联储理事库克至少还有两到三次加息是必要的": {
+   "key": "美联储理事库克至少还有两到三次加息是必要的",
+   "title": "美联储理事库克：至少还有两到三次加息是必要的。",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "深度解析库克讲话信号：为何坚持多轮加息？对中美资本流动及A股港股的即时冲击与中长期逻辑推演。",
+   "hook_reason": "美联储放鹰加息，全球资产价格面临剧烈波动，投资者需警惕。",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvcaw5701323.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美联储理事库克至少还有两到三次加息是必要的"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
