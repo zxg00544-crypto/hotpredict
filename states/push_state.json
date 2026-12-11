@@ -2597,19 +2597,6 @@
    "batch_window": 16
   },
   {
-   "key": "123456passwordusedindanishcprdatabreach",
-   "title": "`123456' password used in Danish CPR data breach",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "从弱密码导致丹麦CPR数据泄露切入，科普企业/政府数据防护漏洞，呼吁密码安全意识",
-   "hook_reason": "国家级数据泄露竟因123456密码，引发全民安全焦虑",
-   "url": "https://cphpost.dk/2026-10-10/news/round-up/123456-password-used-in-massive-danish-cpr-data-breach/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:123456passwordusedindanishcprdatabreach",
-   "batch_window": 19
-  },
-  {
    "key": "applemacossilentlyremovedfromoff5cb0819a",
    "title": "Apple/macOS silently removed from official Unix registry",
    "rating": "A",
@@ -23057,6 +23044,19 @@
    "breaking": true,
    "event_id": "e:美联储理事库克至少还有两到三次加息是必要的",
    "batch_window": 4
+  },
+  {
+   "key": "openai据悉寻求最早于2027年初ipo",
+   "title": "OpenAI据悉寻求最早于2027年初IPO",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解析AI估值逻辑与IPO时间表的行业信号意义",
+   "hook_reason": "OpenAI上市在即，科技巨头资本化拐点",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvikz6060516.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openai据悉寻求最早于2027年初ipo",
+   "batch_window": 6
   }
  ],
  "pushed": [
@@ -25468,7 +25468,8 @@
   "anthropicceodarioamodeiwantstodea40a8259",
   "时代峰峻骂人客服被开除",
   "denoisjoiningcloudflare",
-  "youtubersayscopsvisitedhimafterhc5c1601f"
+  "youtubersayscopsvisitedhimafterhc5c1601f",
+  "123456passwordusedindanishcprdatabreach"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27816,7 +27817,8 @@
   "e:anthropicceodarioamodeiwantstodestroyope": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
   "e:时代峰峻骂人客服被开除": "时代峰峻骂人客服被开除",
   "e:denoisjoiningcloudflare": "Deno Is Joining Cloudflare",
-  "e:youtubersayscopsvisitedhimafterhebuiltaf": "YouTuber Says Cops Visited Him After He Built a Flock-Style Camera to Track Cops"
+  "e:youtubersayscopsvisitedhimafterhebuiltaf": "YouTuber Says Cops Visited Him After He Built a Flock-Style Camera to Track Cops",
+  "e:123456passwordusedindanishcprdatabreach": "`123456' password used in Danish CPR data breach"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -27878,8 +27880,44 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:美联储理事库克至少还有两到三次加息是必要的"
+  },
+  "openai据悉寻求最早于2027年初ipo": {
+   "key": "openai据悉寻求最早于2027年初ipo",
+   "title": "OpenAI据悉寻求最早于2027年初IPO",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解析AI估值逻辑与IPO时间表的行业信号意义",
+   "hook_reason": "OpenAI上市在即，科技巨头资本化拐点",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvikz6060516.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openai据悉寻求最早于2027年初ipo"
+  },
+  "有知情人士称openai已向ipo行业人士作出通报": {
+   "key": "有知情人士称openai已向ipo行业人士作出通报",
+   "title": "有知情人士称，OpenAI已向IPO行业人士作出通报。",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "深度解读OpenAI IPO传闻背后的资本逻辑与市场冲击",
+   "hook_reason": "OpenAI上市信号释放，万亿估值重塑科技股格局",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvikx4633524.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:openai据悉寻求最早于2027年初ipo"
+  },
+  "openai内部人士表示该公司对2027年上半年上市持乐观态度": {
+   "key": "openai内部人士表示该公司对2027年上半年上市持乐观态度",
+   "title": "OpenAI内部人士表示，该公司对2027年上半年上市持乐观态度。",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "剖析OpenAI上市背后的资本狂热与估值逻辑，预警AI泡沫",
+   "hook_reason": "OpenAI上市预期引发万亿估值狂想与AI泡沫担忧",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvikr3103580.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openai据悉寻求最早于2027年初ipo"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
