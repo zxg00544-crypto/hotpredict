@@ -22955,17 +22955,30 @@
    "batch_window": 15
   },
   {
-   "key": "英伟达芯片改售为租",
-   "title": "英伟达芯片改售为租",
+   "key": "deepseekweighs250bipofilingbyfebruary",
+   "title": "DeepSeek weighs $250B IPO, filing by February",
    "rating": "A",
-   "score": 90.5,
-   "angle": "英伟达转向租赁模式，解读算力经济从资产持有向服务订阅的底层逻辑重构",
-   "hook_reason": "巨头商业模式突变，算力稀缺下的商业逻辑颠覆",
-   "url": "https://s.weibo.com/weibo?q=英伟达芯片改售为租",
+   "score": 60.73,
+   "angle": "拆解2500亿估值背后的技术壁垒与资本市场对中国AI的新定价逻辑",
+   "hook_reason": "国产AI巨头冲刺2500亿IPO，全球资本博弈焦点",
+   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
    "track": "科技",
    "breaking": true,
-   "event_id": "e:英伟达芯片改售为租",
-   "batch_window": 17
+   "event_id": "e:deepseekweighs250bipofilingbyfebruary",
+   "batch_window": 18
+  },
+  {
+   "key": "幼儿园要招2岁娃了",
+   "title": "幼儿园要招2岁娃了",
+   "rating": "A",
+   "score": 81.9,
+   "angle": "深度剖析2岁入园背后的经济账与心理发育争议，预判政策走向",
+   "hook_reason": "育儿焦虑与教育公平碰撞，2岁入园引发家长强烈共鸣",
+   "url": "https://www.baidu.com/s?wd=%E5%B9%BC%E5%84%BF%E5%9B%AD%E8%A6%81%E6%8B%9B2%E5%B2%81%E5%A8%83%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:幼儿园要招2岁娃了",
+   "batch_window": 18
   }
  ],
  "pushed": [
@@ -25355,7 +25368,8 @@
   "家长称女儿学号14不吉利举报老师",
   "被解聘老师称感到寒心丢人",
   "小米18唯一2nm国产旗舰",
-  "metasuniversalbrainmodeloneencodaa965dbb"
+  "metasuniversalbrainmodeloneencodaa965dbb",
+  "英伟达芯片改售为租"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27681,7 +27695,8 @@
   "e:家长称女儿学号14不吉利举报老师": "家长称女儿学号14不吉利举报老师",
   "e:被解聘老师称感到寒心丢人": "被解聘老师称感到寒心丢人",
   "e:小米18唯一2nm国产旗舰": "小米18唯一2nm国产旗舰",
-  "e:metasuniversalbrainmodeloneencoderforfiv": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours"
+  "e:metasuniversalbrainmodeloneencoderforfiv": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+  "e:英伟达芯片改售为租": "英伟达芯片改售为租"
  },
  "a_seen": {
   "小米1用户换小米18": {
@@ -28031,8 +28046,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:英伟达芯片改售为租"
+  },
+  "deepseekweighs250bipofilingbyfebruary": {
+   "key": "deepseekweighs250bipofilingbyfebruary",
+   "title": "DeepSeek weighs $250B IPO, filing by February",
+   "rating": "A",
+   "score": 60.73,
+   "angle": "拆解2500亿估值背后的技术壁垒与资本市场对中国AI的新定价逻辑",
+   "hook_reason": "国产AI巨头冲刺2500亿IPO，全球资本博弈焦点",
+   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseekweighs250bipofilingbyfebruary"
+  },
+  "幼儿园要招2岁娃了": {
+   "key": "幼儿园要招2岁娃了",
+   "title": "幼儿园要招2岁娃了",
+   "rating": "A",
+   "score": 81.9,
+   "angle": "深度剖析2岁入园背后的经济账与心理发育争议，预判政策走向",
+   "hook_reason": "育儿焦虑与教育公平碰撞，2岁入园引发家长强烈共鸣",
+   "url": "https://www.baidu.com/s?wd=%E5%B9%BC%E5%84%BF%E5%9B%AD%E8%A6%81%E6%8B%9B2%E5%B2%81%E5%A8%83%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:幼儿园要招2岁娃了"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 17
+ "a_pushed_window": 18
 }
