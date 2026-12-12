@@ -23072,19 +23072,6 @@
    "batch_window": 8
   },
   {
-   "key": "六个会字把美国人整懵了",
-   "title": "六个会字把美国人整懵了",
-   "rating": "A",
-   "score": 76.79,
-   "angle": "解析“六个会”语言梗如何折射中美文化差异与网络传播机制",
-   "hook_reason": "六个会字成梗，文化反差幽默吸引点击",
-   "url": "https://s.weibo.com/weibo?q=六个会字把美国人整懵了",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:六个会字把美国人整懵了",
-   "batch_window": 10
-  },
-  {
    "key": "万斯支持对把工作岗位外迁的企业提高税负",
    "title": "万斯：支持对把工作岗位外迁的企业提高税负",
    "rating": "A",
@@ -25525,7 +25512,8 @@
   "wallhop12ftioisgonesoibuiltareplacement",
   "3rdyandexclouddatacenterwashit",
   "internalfilesaddtoevidenceofanex292763fd",
-  "娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后列车仍能启动"
+  "娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后列车仍能启动",
+  "六个会字把美国人整懵了"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27878,7 +27866,8 @@
   "e:wallhop12ftioisgonesoibuiltareplacement": "WallHop – 12ft.io is gone, so I built a replacement",
   "e:3rdyandexclouddatacenterwashit": "3rd Yandex Cloud Data Center Was Hit",
   "e:internalfilesaddtoevidenceofanexxonmobil": "Internal files add to evidence of an ExxonMobil climate deception campaign",
-  "e:娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后": "娄底南站一乘客衣服被夹遭高铁拖行，广铁称其系上错车后强行下车所致，为何车门夹住异物后列车仍能启动？"
+  "e:娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后": "娄底南站一乘客衣服被夹遭高铁拖行，广铁称其系上错车后强行下车所致，为何车门夹住异物后列车仍能启动？",
+  "e:六个会字把美国人整懵了": "六个会字把美国人整懵了"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -28087,5 +28076,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
