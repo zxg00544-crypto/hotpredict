@@ -6471,19 +6471,6 @@
    "batch_window": 10
   },
   {
-   "key": "zuckerbergsmetatakesdownnokingsib7148f66",
-   "title": "Zuckerberg's Meta Takes Down No Kings Instagram During Protest Day",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "从平台权力边界切入，科技巨头如何决定什么声音能传播",
-   "hook_reason": "扎克伯格亲自下场删号，科技大佬与抗议者正面刚",
-   "url": "https://meidasnews.com/news/zuckerbergs-meta-takes-down-no-kings-instagram-during-massive-protest-day",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:zuckerbergsmetatakesdownnokingsinstagram",
-   "batch_window": 11
-  },
-  {
    "key": "小米18fold首款小米手机搭载玄戒o3旗舰处理器推荐大家去体验下",
    "title": "#小米18Fold# 首款小米手机搭载玄戒O3旗舰处理器，推荐大家去体验下",
    "rating": "A",
@@ -23083,6 +23070,32 @@
    "breaking": true,
    "event_id": "e:定调2027中国经济这样干",
    "batch_window": 15
+  },
+  {
+   "key": "付费ai短剧",
+   "title": "付费AI短剧",
+   "rating": "A",
+   "score": 90.0,
+   "angle": "拆解AI短剧成本结构与变现逻辑，判断泡沫与机会",
+   "hook_reason": "AI造片是否取代真人？付费模式能否跑通？",
+   "url": "https://s.weibo.com/weibo?q=付费AI短剧",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:付费ai短剧",
+   "batch_window": 17
+  },
+  {
+   "key": "humanshaverightsmachinesdonot",
+   "title": "Humans Have Rights. Machines Do Not",
+   "rating": "A",
+   "score": 77.0,
+   "angle": "从法律主体性角度拆解 AI 权利困境，探讨‘机器奴隶’时代的伦理边界",
+   "hook_reason": "AI 是否拥有权利引发存在主义恐慌与法律伦理激烈冲突",
+   "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:humanshaverightsmachinesdonot",
+   "batch_window": 17
   }
  ],
  "pushed": [
@@ -25505,7 +25518,8 @@
   "15亿养老金账户为什么大多躺平了",
   "11yearoldunsoundnessbugsfoundinrustborrowchecker",
   "ultramarine1flash",
-  "国家医保局已追回医保基金312亿"
+  "国家医保局已追回医保基金312亿",
+  "zuckerbergsmetatakesdownnokingsib7148f66"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27864,7 +27878,8 @@
   "e:15亿养老金账户为什么大多躺平了": "1.5亿养老金账户 为什么大多躺平了",
   "e:11yearoldunsoundnessbugsfoundinrustborro": "11 year old unsoundness bugs found in Rust borrow checker",
   "e:ultramarine1flash": "Ultramarine 1 Flash",
-  "e:国家医保局已追回医保基金312亿": "国家医保局：已追回医保基金312亿"
+  "e:国家医保局已追回医保基金312亿": "国家医保局：已追回医保基金312亿",
+  "e:zuckerbergsmetatakesdownnokingsinstagram": "Zuckerberg's Meta Takes Down No Kings Instagram During Protest Day"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -28118,8 +28133,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:国家医保局已追回医保基金312亿"
+  },
+  "付费ai短剧": {
+   "key": "付费ai短剧",
+   "title": "付费AI短剧",
+   "rating": "A",
+   "score": 90.0,
+   "angle": "拆解AI短剧成本结构与变现逻辑，判断泡沫与机会",
+   "hook_reason": "AI造片是否取代真人？付费模式能否跑通？",
+   "url": "https://s.weibo.com/weibo?q=付费AI短剧",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:付费ai短剧"
+  },
+  "humanshaverightsmachinesdonot": {
+   "key": "humanshaverightsmachinesdonot",
+   "title": "Humans Have Rights. Machines Do Not",
+   "rating": "A",
+   "score": 77.0,
+   "angle": "从法律主体性角度拆解 AI 权利困境，探讨‘机器奴隶’时代的伦理边界",
+   "hook_reason": "AI 是否拥有权利引发存在主义恐慌与法律伦理激烈冲突",
+   "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:humanshaverightsmachinesdonot"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 16
+ "a_pushed_window": 17
 }
