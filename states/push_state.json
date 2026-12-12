@@ -23083,19 +23083,6 @@
    "breaking": true,
    "event_id": "e:警方通报女生遭7人殴打",
    "batch_window": 20
-  },
-  {
-   "key": "央视曝光康养水骗局",
-   "title": "央视曝光康养水骗局",
-   "rating": "A",
-   "score": 81.9,
-   "angle": "拆解康养水伪科学逻辑，揭秘如何利用情感操控收割焦虑老年群体。",
-   "hook_reason": "央视曝光直击老年人钱包，揭秘天价水骗局，引发全民愤怒与警惕。",
-   "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%BA%B7%E5%85%BB%E6%B0%B4%E9%AA%97%E5%B1%80&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:央视曝光康养水骗局",
-   "batch_window": 23
   }
  ],
  "pushed": [
@@ -25535,7 +25522,9 @@
   "45岁男子在公厕去世65小时后被发现",
   "云旗郝熠然羽绒服届双子星",
   "以色列总理艾森科特将与国防部长会面举行安全议题磋商",
-  "中国电车渗透率破72意味着什么"
+  "中国电车渗透率破72意味着什么",
+  "ptolemya3dacceleratedmacos9andxe8a98412d",
+  "央视曝光康养水骗局"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27911,7 +27900,9 @@
   "e:45岁男子在公厕去世65小时后被发现": "45岁男子在公厕去世65小时后被发现",
   "e:云旗郝熠然羽绒服届双子星": "云旗郝熠然羽绒服届双子星",
   "e:以色列总理艾森科特将与国防部长会面举行安全议题磋商": "以色列总理艾森科特将与国防部长会面，举行安全议题磋商。",
-  "e:中国电车渗透率破72意味着什么": "中国电车渗透率破72%意味着什么"
+  "e:中国电车渗透率破72意味着什么": "中国电车渗透率破72%意味着什么",
+  "e:ptolemya3dacceleratedmacos9andxemulatorf": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+  "e:央视曝光康养水骗局": "央视曝光康养水骗局"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -27927,6 +27918,6 @@
    "event_id": "e:顺丰真正的问题是什么"
   }
  },
- "breaking_count": 9,
- "a_pushed_window": 0
+ "breaking_count": 10,
+ "a_pushed_window": 1
 }
