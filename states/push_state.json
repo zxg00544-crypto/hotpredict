@@ -23085,17 +23085,43 @@
    "batch_window": 17
   },
   {
-   "key": "现发4不收官",
-   "title": "现发4不收官",
+   "key": "韩国30万个体户倒闭",
+   "title": "韩国30万个体户倒闭",
    "rating": "A",
-   "score": 88.0,
-   "angle": "深度解析“不收官”背后的职场生存法则，揭秘为何越努力越焦虑",
-   "hook_reason": "“现发4不收官”直击打工人焦虑，悬念感拉满，引发共鸣",
-   "url": "https://s.weibo.com/weibo?q=现发4不收官",
-   "track": "社会热点",
+   "score": 89.73,
+   "angle": "对比中韩个体户生存现状，解析韩国经济结构性危机及启示",
+   "hook_reason": "30万倒闭数据惊人，引发经济寒冬焦虑与生存共鸣",
+   "url": "https://s.weibo.com/weibo?q=韩国30万个体户倒闭",
+   "track": "财经",
    "breaking": true,
-   "event_id": "e:现发4不收官",
-   "batch_window": 18
+   "event_id": "e:韩国30万个体户倒闭",
+   "batch_window": 19
+  },
+  {
+   "key": "市场消息知名对冲基金coatue联席总裁兼私募投资主管彼得华莱士pet",
+   "title": "市场消息：知名对冲基金 Coatue 联席总裁兼私募投资主管彼得·华莱士（Pet",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "Coatue核心掌舵人彼得·华莱士离职，解读顶级对冲基金变阵信号",
+   "hook_reason": "顶级对冲基金大佬离职，市场风向标生变",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwrei4268774.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:市场消息知名对冲基金coatue联席总裁兼私募投资主管彼得华莱士pet",
+   "batch_window": 19
+  },
+  {
+   "key": "珠海华发债务逾期后信用债市场出现多年来最大规模抛售投资者为何担忧风险蔓延",
+   "title": "珠海华发债务逾期后，信用债市场出现多年来最大规模抛售，投资者为何担忧风险蔓延？",
+   "rating": "A",
+   "score": 67.57,
+   "angle": "深度解析华发债务逾期如何引发信用债市场恐慌及传导机制",
+   "hook_reason": "信用债最大规模抛售，风险蔓延预警",
+   "url": "https://www.zhihu.com/question/2114297231058794488",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:珠海华发债务逾期后信用债市场出现多年来最大规模抛售投资者为何担忧风险蔓延",
+   "batch_window": 19
   }
  ],
  "pushed": [
@@ -25520,7 +25546,8 @@
   "ultramarine1flash",
   "国家医保局已追回医保基金312亿",
   "zuckerbergsmetatakesdownnokingsib7148f66",
-  "付费ai短剧"
+  "付费ai短剧",
+  "现发4不收官"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27881,7 +27908,8 @@
   "e:ultramarine1flash": "Ultramarine 1 Flash",
   "e:国家医保局已追回医保基金312亿": "国家医保局：已追回医保基金312亿",
   "e:zuckerbergsmetatakesdownnokingsinstagram": "Zuckerberg's Meta Takes Down No Kings Instagram During Protest Day",
-  "e:付费ai短剧": "付费AI短剧"
+  "e:付费ai短剧": "付费AI短剧",
+  "e:现发4不收官": "现发4不收官"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -28171,8 +28199,44 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:现发4不收官"
+  },
+  "韩国30万个体户倒闭": {
+   "key": "韩国30万个体户倒闭",
+   "title": "韩国30万个体户倒闭",
+   "rating": "A",
+   "score": 89.73,
+   "angle": "对比中韩个体户生存现状，解析韩国经济结构性危机及启示",
+   "hook_reason": "30万倒闭数据惊人，引发经济寒冬焦虑与生存共鸣",
+   "url": "https://s.weibo.com/weibo?q=韩国30万个体户倒闭",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:韩国30万个体户倒闭"
+  },
+  "市场消息知名对冲基金coatue联席总裁兼私募投资主管彼得华莱士pet": {
+   "key": "市场消息知名对冲基金coatue联席总裁兼私募投资主管彼得华莱士pet",
+   "title": "市场消息：知名对冲基金 Coatue 联席总裁兼私募投资主管彼得·华莱士（Pet",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "Coatue核心掌舵人彼得·华莱士离职，解读顶级对冲基金变阵信号",
+   "hook_reason": "顶级对冲基金大佬离职，市场风向标生变",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwrei4268774.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:市场消息知名对冲基金coatue联席总裁兼私募投资主管彼得华莱士pet"
+  },
+  "珠海华发债务逾期后信用债市场出现多年来最大规模抛售投资者为何担忧风险蔓延": {
+   "key": "珠海华发债务逾期后信用债市场出现多年来最大规模抛售投资者为何担忧风险蔓延",
+   "title": "珠海华发债务逾期后，信用债市场出现多年来最大规模抛售，投资者为何担忧风险蔓延？",
+   "rating": "A",
+   "score": 67.57,
+   "angle": "深度解析华发债务逾期如何引发信用债市场恐慌及传导机制",
+   "hook_reason": "信用债最大规模抛售，风险蔓延预警",
+   "url": "https://www.zhihu.com/question/2114297231058794488",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:珠海华发债务逾期后信用债市场出现多年来最大规模抛售投资者为何担忧风险蔓延"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 18
+ "a_pushed_window": 19
 }
