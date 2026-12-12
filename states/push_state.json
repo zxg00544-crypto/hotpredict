@@ -23057,6 +23057,32 @@
    "breaking": true,
    "event_id": "e:openaiclaimsaproofofschanuelsconjecturep",
    "batch_window": 6
+  },
+  {
+   "key": "专家解读中央经济工作会议",
+   "title": "专家解读中央经济工作会议",
+   "rating": "A",
+   "score": 80.35,
+   "angle": "拆解会议关键词，预判2025年政策风口与行业红利",
+   "hook_reason": "顶层政策定调，直接影响明年投资与经济走向",
+   "url": "https://s.weibo.com/weibo?q=专家解读中央经济工作会议",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:专家解读中央经济工作会议",
+   "batch_window": 7
+  },
+  {
+   "key": "昇腾芯片国产替代机会",
+   "title": "昇腾芯片国产替代机会",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "深度解析昇腾在AI算力封锁下的突围路径，探讨其对国产科技产业链的重构逻辑。",
+   "hook_reason": "国产芯片替代窗口期，涉及供应链安全与产业机会，情绪共鸣强。",
+   "url": "https://s.weibo.com/weibo?q=昇腾芯片国产替代机会",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:昇腾芯片国产替代机会",
+   "batch_window": 7
   }
  ],
  "pushed": [
@@ -27950,6 +27976,30 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:openaiclaimsaproofofschanuelsconjecturep"
+  },
+  "专家解读中央经济工作会议": {
+   "key": "专家解读中央经济工作会议",
+   "title": "专家解读中央经济工作会议",
+   "rating": "A",
+   "score": 80.35,
+   "angle": "拆解会议关键词，预判2025年政策风口与行业红利",
+   "hook_reason": "顶层政策定调，直接影响明年投资与经济走向",
+   "url": "https://s.weibo.com/weibo?q=专家解读中央经济工作会议",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:专家解读中央经济工作会议"
+  },
+  "昇腾芯片国产替代机会": {
+   "key": "昇腾芯片国产替代机会",
+   "title": "昇腾芯片国产替代机会",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "深度解析昇腾在AI算力封锁下的突围路径，探讨其对国产科技产业链的重构逻辑。",
+   "hook_reason": "国产芯片替代窗口期，涉及供应链安全与产业机会，情绪共鸣强。",
+   "url": "https://s.weibo.com/weibo?q=昇腾芯片国产替代机会",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:昇腾芯片国产替代机会"
   }
  },
  "breaking_count": 10,
