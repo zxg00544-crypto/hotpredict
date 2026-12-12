@@ -10826,19 +10826,6 @@
    "batch_window": 11
   },
   {
-   "key": "gitforuslegislation",
-   "title": "Git for US Legislation",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "从程序员视角切入：代码能版本管理，法律怎么管？科技改变立法效率的想象空间",
-   "hook_reason": "美国立法首次用Git版本控制，程序员的天堂新闻",
-   "url": "https://lexifina.com/blog/git-for-the-us-code",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:gitforuslegislation",
-   "batch_window": 12
-  },
-  {
    "key": "罗翔用ai做了个视频",
    "title": "罗翔用AI做了个视频",
    "rating": "A",
@@ -25514,7 +25501,8 @@
   "央视曝光康养水骗局",
   "fiveqwen3827bmodelsmatchfable5usinggvs5hharness",
   "metaignoresbraziliancourtorderto081a9412",
-  "workingwithacademiccommunitiesto7777298b"
+  "workingwithacademiccommunitiesto7777298b",
+  "gitforuslegislation"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27895,7 +27883,8 @@
   "e:央视曝光康养水骗局": "央视曝光康养水骗局",
   "e:fiveqwen3827bmodelsmatchfable5usinggvs5h": "Five Qwen3.8-27B models match Fable 5 Using GVS5H Harness",
   "e:metaignoresbraziliancourtordertoendbolso": "Meta Ignores Brazilian Court Order to End Bolsonaro Favoritism",
-  "e:workingwithacademiccommunitiestobuildsci": "Working with academic communities to build scientific understanding"
+  "e:workingwithacademiccommunitiestobuildsci": "Working with academic communities to build scientific understanding",
+  "e:gitforuslegislation": "Git for US Legislation"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -27936,5 +27925,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
