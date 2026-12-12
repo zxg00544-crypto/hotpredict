@@ -3039,19 +3039,6 @@
    "batch_window": 12
   },
   {
-   "key": "3rdyandexclouddatacenterwashit",
-   "title": "3rd Yandex Cloud Data Center Was Hit",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "聚焦俄科技基础设施安全态势，云厂商抗打击能力与企业数据风险",
-   "hook_reason": "俄最大云服务商数据中心突遭攻击，地缘+科技双重热点",
-   "url": "https://status.yandex.cloud/en/incidents/2136",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:3rdyandexclouddatacenterwashit",
-   "batch_window": 16
-  },
-  {
    "key": "decadeoldramismakingacomeback",
    "title": "Decade-old RAM is making a comeback",
    "rating": "A",
@@ -23057,6 +23044,45 @@
    "breaking": true,
    "event_id": "e:openaisgpt63astrais1pointbehindclaudefab",
    "batch_window": 7
+  },
+  {
+   "key": "中国反无人机体系有多强",
+   "title": "中国反无人机体系有多强",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解析中国反无人机体系技术架构与实战优势，展现国防科技实力",
+   "hook_reason": "揭秘中国反无人机黑科技，国家安全硬核实力",
+   "url": "https://www.toutiao.com/trending/7718062578408099355/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:中国反无人机体系有多强",
+   "batch_window": 8
+  },
+  {
+   "key": "吉隆坡强调主权独立与中国合作不受干涉马来西亚总理给美对华芯片管制划红线",
+   "title": "吉隆坡强调“主权独立”，与中国合作不受干涉，马来西亚总理给美对华芯片管制“划红线”",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "剖析马来总理“主权红线”对中美科技脱钩的影响及东南亚外交新平衡",
+   "hook_reason": "马总理公然给美国芯片管制划红线，反美独立姿态引热议",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvpss5545006.d.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:吉隆坡强调主权独立与中国合作不受干涉马来西亚总理给美对华芯片管制划红线",
+   "batch_window": 8
+  },
+  {
+   "key": "如何评价openai发布的gpt63astra",
+   "title": "如何评价OpenAI 发布的 GPT-6.3 Astra？",
+   "rating": "A",
+   "score": 43.95,
+   "angle": "深度解析GPT-6.3技术突破及对各行业的具体影响",
+   "hook_reason": "GPT-6.3新模型发布，引发技术圈热议",
+   "url": "https://www.zhihu.com/question/2114922307508494984",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何评价openai发布的gpt63astra",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -25470,7 +25496,8 @@
   "denoisjoiningcloudflare",
   "youtubersayscopsvisitedhimafterhc5c1601f",
   "123456passwordusedindanishcprdatabreach",
-  "wallhop12ftioisgonesoibuiltareplacement"
+  "wallhop12ftioisgonesoibuiltareplacement",
+  "3rdyandexclouddatacenterwashit"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27820,7 +27847,8 @@
   "e:denoisjoiningcloudflare": "Deno Is Joining Cloudflare",
   "e:youtubersayscopsvisitedhimafterhebuiltaf": "YouTuber Says Cops Visited Him After He Built a Flock-Style Camera to Track Cops",
   "e:123456passwordusedindanishcprdatabreach": "`123456' password used in Danish CPR data breach",
-  "e:wallhop12ftioisgonesoibuiltareplacement": "WallHop – 12ft.io is gone, so I built a replacement"
+  "e:wallhop12ftioisgonesoibuiltareplacement": "WallHop – 12ft.io is gone, so I built a replacement",
+  "e:3rdyandexclouddatacenterwashit": "3rd Yandex Cloud Data Center Was Hit"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -27930,8 +27958,56 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:openaisgpt63astrais1pointbehindclaudefab"
+  },
+  "中国反无人机体系有多强": {
+   "key": "中国反无人机体系有多强",
+   "title": "中国反无人机体系有多强",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解析中国反无人机体系技术架构与实战优势，展现国防科技实力",
+   "hook_reason": "揭秘中国反无人机黑科技，国家安全硬核实力",
+   "url": "https://www.toutiao.com/trending/7718062578408099355/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:中国反无人机体系有多强"
+  },
+  "吉隆坡强调主权独立与中国合作不受干涉马来西亚总理给美对华芯片管制划红线": {
+   "key": "吉隆坡强调主权独立与中国合作不受干涉马来西亚总理给美对华芯片管制划红线",
+   "title": "吉隆坡强调“主权独立”，与中国合作不受干涉，马来西亚总理给美对华芯片管制“划红线”",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "剖析马来总理“主权红线”对中美科技脱钩的影响及东南亚外交新平衡",
+   "hook_reason": "马总理公然给美国芯片管制划红线，反美独立姿态引热议",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvpss5545006.d.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:吉隆坡强调主权独立与中国合作不受干涉马来西亚总理给美对华芯片管制划红线"
+  },
+  "如何评价openai发布的gpt63astra": {
+   "key": "如何评价openai发布的gpt63astra",
+   "title": "如何评价OpenAI 发布的 GPT-6.3 Astra？",
+   "rating": "A",
+   "score": 43.95,
+   "angle": "深度解析GPT-6.3技术突破及对各行业的具体影响",
+   "hook_reason": "GPT-6.3新模型发布，引发技术圈热议",
+   "url": "https://www.zhihu.com/question/2114922307508494984",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何评价openai发布的gpt63astra"
+  },
+  "openai正式发布gpt63": {
+   "key": "openai正式发布gpt63",
+   "title": "OpenAI 正式发布 GPT-6.3",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "GPT-6.3核心参数曝光，国产大模型迎生死局？",
+   "hook_reason": "GPT-6.3突袭发布，AI圈震动，吃瓜看剧透",
+   "url": "https://search.bilibili.com/all?keyword=OpenAI 正式发布 GPT-6.3",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何评价openai发布的gpt63astra"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
