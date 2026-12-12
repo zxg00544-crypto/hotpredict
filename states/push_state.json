@@ -9669,19 +9669,6 @@
    "batch_window": 18
   },
   {
-   "key": "metaignoresbraziliancourtorderto081a9412",
-   "title": "Meta Ignores Brazilian Court Order to End Bolsonaro Favoritism",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "科技巨头如何成为'数字主权'挑战者？Meta无视他国司法命令，平台权力与国家权力的边界在哪里？",
-   "hook_reason": "Meta硬刚巴西法院，科技巨头vs主权国家的正面冲突，读者关心平台权力边界",
-   "url": "https://www.panamericandispatch.org/p/meta-ignores-brazilian-court-order",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:metaignoresbraziliancourtordertoendbolso",
-   "batch_window": 19
-  },
-  {
    "key": "franceaskedispstopreparetemporar0939f85e",
    "title": "France asked ISPs to prepare temporary DNS blocks for major social platforms",
    "rating": "A",
@@ -23070,6 +23057,19 @@
    "breaking": true,
    "event_id": "e:警方通报女生遭7人殴打",
    "batch_window": 20
+  },
+  {
+   "key": "openaiprovestheabcconjecturepdf",
+   "title": "OpenAI proves the abc conjecture [pdf]",
+   "rating": "A",
+   "score": 40.95,
+   "angle": "OpenAI证明abc猜想：AI是否已超越人类数学家？",
+   "hook_reason": "AI攻克数学界世纪难题，颠覆认知，极具冲击力",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openaiprovestheabcconjecturepdf",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -25512,7 +25512,8 @@
   "中国电车渗透率破72意味着什么",
   "ptolemya3dacceleratedmacos9andxe8a98412d",
   "央视曝光康养水骗局",
-  "fiveqwen3827bmodelsmatchfable5usinggvs5hharness"
+  "fiveqwen3827bmodelsmatchfable5usinggvs5hharness",
+  "metaignoresbraziliancourtorderto081a9412"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27891,7 +27892,8 @@
   "e:中国电车渗透率破72意味着什么": "中国电车渗透率破72%意味着什么",
   "e:ptolemya3dacceleratedmacos9andxemulatorf": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
   "e:央视曝光康养水骗局": "央视曝光康养水骗局",
-  "e:fiveqwen3827bmodelsmatchfable5usinggvs5h": "Five Qwen3.8-27B models match Fable 5 Using GVS5H Harness"
+  "e:fiveqwen3827bmodelsmatchfable5usinggvs5h": "Five Qwen3.8-27B models match Fable 5 Using GVS5H Harness",
+  "e:metaignoresbraziliancourtordertoendbolso": "Meta Ignores Brazilian Court Order to End Bolsonaro Favoritism"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -27905,8 +27907,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:顺丰真正的问题是什么"
+  },
+  "openaiprovestheabcconjecturepdf": {
+   "key": "openaiprovestheabcconjecturepdf",
+   "title": "OpenAI proves the abc conjecture [pdf]",
+   "rating": "A",
+   "score": 40.95,
+   "angle": "OpenAI证明abc猜想：AI是否已超越人类数学家？",
+   "hook_reason": "AI攻克数学界世纪难题，颠覆认知，极具冲击力",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openaiprovestheabcconjecturepdf"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
