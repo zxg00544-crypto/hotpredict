@@ -23072,19 +23072,6 @@
    "batch_window": 15
   },
   {
-   "key": "付费ai短剧",
-   "title": "付费AI短剧",
-   "rating": "A",
-   "score": 90.0,
-   "angle": "拆解AI短剧成本结构与变现逻辑，判断泡沫与机会",
-   "hook_reason": "AI造片是否取代真人？付费模式能否跑通？",
-   "url": "https://s.weibo.com/weibo?q=付费AI短剧",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:付费ai短剧",
-   "batch_window": 17
-  },
-  {
    "key": "humanshaverightsmachinesdonot",
    "title": "Humans Have Rights. Machines Do Not",
    "rating": "A",
@@ -23096,6 +23083,19 @@
    "breaking": true,
    "event_id": "e:humanshaverightsmachinesdonot",
    "batch_window": 17
+  },
+  {
+   "key": "现发4不收官",
+   "title": "现发4不收官",
+   "rating": "A",
+   "score": 88.0,
+   "angle": "深度解析“不收官”背后的职场生存法则，揭秘为何越努力越焦虑",
+   "hook_reason": "“现发4不收官”直击打工人焦虑，悬念感拉满，引发共鸣",
+   "url": "https://s.weibo.com/weibo?q=现发4不收官",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:现发4不收官",
+   "batch_window": 18
   }
  ],
  "pushed": [
@@ -25519,7 +25519,8 @@
   "11yearoldunsoundnessbugsfoundinrustborrowchecker",
   "ultramarine1flash",
   "国家医保局已追回医保基金312亿",
-  "zuckerbergsmetatakesdownnokingsib7148f66"
+  "zuckerbergsmetatakesdownnokingsib7148f66",
+  "付费ai短剧"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27879,7 +27880,8 @@
   "e:11yearoldunsoundnessbugsfoundinrustborro": "11 year old unsoundness bugs found in Rust borrow checker",
   "e:ultramarine1flash": "Ultramarine 1 Flash",
   "e:国家医保局已追回医保基金312亿": "国家医保局：已追回医保基金312亿",
-  "e:zuckerbergsmetatakesdownnokingsinstagram": "Zuckerberg's Meta Takes Down No Kings Instagram During Protest Day"
+  "e:zuckerbergsmetatakesdownnokingsinstagram": "Zuckerberg's Meta Takes Down No Kings Instagram During Protest Day",
+  "e:付费ai短剧": "付费AI短剧"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -28157,8 +28159,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:humanshaverightsmachinesdonot"
+  },
+  "现发4不收官": {
+   "key": "现发4不收官",
+   "title": "现发4不收官",
+   "rating": "A",
+   "score": 88.0,
+   "angle": "深度解析“不收官”背后的职场生存法则，揭秘为何越努力越焦虑",
+   "hook_reason": "“现发4不收官”直击打工人焦虑，悬念感拉满，引发共鸣",
+   "url": "https://s.weibo.com/weibo?q=现发4不收官",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:现发4不收官"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 17
+ "a_pushed_window": 18
 }
