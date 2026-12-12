@@ -3533,19 +3533,6 @@
    "batch_window": 19
   },
   {
-   "key": "deloittefalsifieddocumentstoevad2edd0f48",
-   "title": "Deloitte falsified documents to evade tax on Abramovich's wealth",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "从德勤造假事件切入，剖析高净值人群税务合规风险与财务机构信任危机",
-   "hook_reason": "四大事务所卷入税务丑闻，触碰财富安全痛点",
-   "url": "https://www.bbc.com/news/articles/c64g1l5389kvo",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:deloittefalsifieddocumentstoevadetaxonab",
-   "batch_window": 20
-  },
-  {
    "key": "日本首相高市早苗日本财务大臣片山皋月将出任世界银行与国际货币基金组织imf",
    "title": "日本首相高市早苗：日本财务大臣片山皋月将出任世界银行与国际货币基金组织（IMF）",
    "rating": "A",
@@ -23096,6 +23083,19 @@
    "breaking": true,
    "event_id": "e:华为今年营收有望首次突破万亿元昇腾发货量已超百万",
    "batch_window": 10
+  },
+  {
+   "key": "15亿养老金账户为什么大多躺平了",
+   "title": "1.5亿养老金账户 为什么大多躺平了",
+   "rating": "A",
+   "score": 81.85,
+   "angle": "解读‘躺平’背后的人口结构困境与个人养老规划缺口，提供行动建议",
+   "hook_reason": "1.5亿人养老金未投资，直击全民财富焦虑与政策疑点",
+   "url": "https://www.baidu.com/s?wd=1.5%E4%BA%BF%E5%85%BB%E8%80%81%E9%87%91%E8%B4%A6%E6%88%B7+%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%A4%9A%E8%BA%BA%E5%B9%B3%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:15亿养老金账户为什么大多躺平了",
+   "batch_window": 12
   }
  ],
  "pushed": [
@@ -25513,7 +25513,8 @@
   "3rdyandexclouddatacenterwashit",
   "internalfilesaddtoevidenceofanex292763fd",
   "娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后列车仍能启动",
-  "六个会字把美国人整懵了"
+  "六个会字把美国人整懵了",
+  "deloittefalsifieddocumentstoevad2edd0f48"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27867,7 +27868,8 @@
   "e:3rdyandexclouddatacenterwashit": "3rd Yandex Cloud Data Center Was Hit",
   "e:internalfilesaddtoevidenceofanexxonmobil": "Internal files add to evidence of an ExxonMobil climate deception campaign",
   "e:娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后": "娄底南站一乘客衣服被夹遭高铁拖行，广铁称其系上错车后强行下车所致，为何车门夹住异物后列车仍能启动？",
-  "e:六个会字把美国人整懵了": "六个会字把美国人整懵了"
+  "e:六个会字把美国人整懵了": "六个会字把美国人整懵了",
+  "e:deloittefalsifieddocumentstoevadetaxonab": "Deloitte falsified documents to evade tax on Abramovich's wealth"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -28073,8 +28075,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:华为今年营收有望首次突破万亿元昇腾发货量已超百万"
+  },
+  "15亿养老金账户为什么大多躺平了": {
+   "key": "15亿养老金账户为什么大多躺平了",
+   "title": "1.5亿养老金账户 为什么大多躺平了",
+   "rating": "A",
+   "score": 81.85,
+   "angle": "解读‘躺平’背后的人口结构困境与个人养老规划缺口，提供行动建议",
+   "hook_reason": "1.5亿人养老金未投资，直击全民财富焦虑与政策疑点",
+   "url": "https://www.baidu.com/s?wd=1.5%E4%BA%BF%E5%85%BB%E8%80%81%E9%87%91%E8%B4%A6%E6%88%B7+%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%A4%9A%E8%BA%BA%E5%B9%B3%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:15亿养老金账户为什么大多躺平了"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
