@@ -11437,19 +11437,6 @@
    "batch_window": 4
   },
   {
-   "key": "patrickstewarthasdied",
-   "title": "Patrick Stewart has died",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "从《星际迷航》文化影响切入，回顾其演艺生涯与时代意义，唤醒集体记忆",
-   "hook_reason": "星际迷航X教授逝世，全球粉丝震惊缅怀",
-   "url": "https://www.nytimes.com/2026/10/29/arts/television/patrick-stewart-dead.html",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:patrickstewarthasdied",
-   "batch_window": 5
-  },
-  {
    "key": "光通信易中天集体就业绩预期作出最新回应",
    "title": "光通信“易中天”集体就业绩预期作出最新回应",
    "rating": "A",
@@ -23057,6 +23044,32 @@
    "breaking": true,
    "event_id": "e:为30多万南京大屠杀死难者默哀",
    "batch_window": 4
+  },
+  {
+   "key": "openaiceo奥特曼63版astra能够构建复杂软件系统发现新的数学",
+   "title": "OpenAI CEO奥特曼：6.3版Astra能够构建复杂软件系统、发现新的数学",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "奥特曼激进言论：AI超越人类极限？解析Astra版模型在科研领域的颠覆性意义。",
+   "hook_reason": "奥特曼预言AI发现新数学，颠覆认知，引发技术焦虑与未来想象。",
+   "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcxsrp2394877.d.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:openaiceo奥特曼63版astra能够构建复杂软件系统发现新的数学",
+   "batch_window": 6
+  },
+  {
+   "key": "openaiclaimsaproofofschanuelsconjecturepdf",
+   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+   "rating": "A",
+   "score": 40.8,
+   "angle": "解析OpenAI证明Schanuel猜想的技术路径及其对通用人工智能的里程碑意义",
+   "hook_reason": "OpenAI攻克百年数学难题，AI能力边界再突破",
+   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openaiclaimsaproofofschanuelsconjecturep",
+   "batch_window": 6
   }
  ],
  "pushed": [
@@ -25502,7 +25515,8 @@
   "fiveqwen3827bmodelsmatchfable5usinggvs5hharness",
   "metaignoresbraziliancourtorderto081a9412",
   "workingwithacademiccommunitiesto7777298b",
-  "gitforuslegislation"
+  "gitforuslegislation",
+  "patrickstewarthasdied"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27884,7 +27898,8 @@
   "e:fiveqwen3827bmodelsmatchfable5usinggvs5h": "Five Qwen3.8-27B models match Fable 5 Using GVS5H Harness",
   "e:metaignoresbraziliancourtordertoendbolso": "Meta Ignores Brazilian Court Order to End Bolsonaro Favoritism",
   "e:workingwithacademiccommunitiestobuildsci": "Working with academic communities to build scientific understanding",
-  "e:gitforuslegislation": "Git for US Legislation"
+  "e:gitforuslegislation": "Git for US Legislation",
+  "e:patrickstewarthasdied": "Patrick Stewart has died"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -27922,8 +27937,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:为30多万南京大屠杀死难者默哀"
+  },
+  "openaiceo奥特曼63版astra能够构建复杂软件系统发现新的数学": {
+   "key": "openaiceo奥特曼63版astra能够构建复杂软件系统发现新的数学",
+   "title": "OpenAI CEO奥特曼：6.3版Astra能够构建复杂软件系统、发现新的数学",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "奥特曼激进言论：AI超越人类极限？解析Astra版模型在科研领域的颠覆性意义。",
+   "hook_reason": "奥特曼预言AI发现新数学，颠覆认知，引发技术焦虑与未来想象。",
+   "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcxsrp2394877.d.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:openaiceo奥特曼63版astra能够构建复杂软件系统发现新的数学"
+  },
+  "openaiclaimsaproofofschanuelsconjecturepdf": {
+   "key": "openaiclaimsaproofofschanuelsconjecturepdf",
+   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+   "rating": "A",
+   "score": 40.8,
+   "angle": "解析OpenAI证明Schanuel猜想的技术路径及其对通用人工智能的里程碑意义",
+   "hook_reason": "OpenAI攻克百年数学难题，AI能力边界再突破",
+   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openaiclaimsaproofofschanuelsconjecturep"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
