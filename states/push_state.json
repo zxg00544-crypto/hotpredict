@@ -23085,19 +23085,6 @@
    "batch_window": 17
   },
   {
-   "key": "韩国30万个体户倒闭",
-   "title": "韩国30万个体户倒闭",
-   "rating": "A",
-   "score": 89.73,
-   "angle": "对比中韩个体户生存现状，解析韩国经济结构性危机及启示",
-   "hook_reason": "30万倒闭数据惊人，引发经济寒冬焦虑与生存共鸣",
-   "url": "https://s.weibo.com/weibo?q=韩国30万个体户倒闭",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:韩国30万个体户倒闭",
-   "batch_window": 19
-  },
-  {
    "key": "市场消息知名对冲基金coatue联席总裁兼私募投资主管彼得华莱士pet",
    "title": "市场消息：知名对冲基金 Coatue 联席总裁兼私募投资主管彼得·华莱士（Pet",
    "rating": "A",
@@ -23122,6 +23109,19 @@
    "breaking": true,
    "event_id": "e:珠海华发债务逾期后信用债市场出现多年来最大规模抛售投资者为何担忧风险蔓延",
    "batch_window": 19
+  },
+  {
+   "key": "警方通报女生遭7人殴打",
+   "title": "警方通报女生遭7人殴打",
+   "rating": "A",
+   "score": 43.75,
+   "angle": "聚焦性别暴力与法律追责，探讨个体在群体冲突中的生存策略与维权边界",
+   "hook_reason": "7对1暴力反差，正义感与安全感双重焦虑引爆",
+   "url": "https://s.weibo.com/weibo?q=警方通报女生遭7人殴打",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:警方通报女生遭7人殴打",
+   "batch_window": 20
   }
  ],
  "pushed": [
@@ -25547,7 +25547,8 @@
   "国家医保局已追回医保基金312亿",
   "zuckerbergsmetatakesdownnokingsib7148f66",
   "付费ai短剧",
-  "现发4不收官"
+  "现发4不收官",
+  "韩国30万个体户倒闭"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27909,7 +27910,8 @@
   "e:国家医保局已追回医保基金312亿": "国家医保局：已追回医保基金312亿",
   "e:zuckerbergsmetatakesdownnokingsinstagram": "Zuckerberg's Meta Takes Down No Kings Instagram During Protest Day",
   "e:付费ai短剧": "付费AI短剧",
-  "e:现发4不收官": "现发4不收官"
+  "e:现发4不收官": "现发4不收官",
+  "e:韩国30万个体户倒闭": "韩国30万个体户倒闭"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -28235,8 +28237,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:珠海华发债务逾期后信用债市场出现多年来最大规模抛售投资者为何担忧风险蔓延"
+  },
+  "警方通报女生遭7人殴打": {
+   "key": "警方通报女生遭7人殴打",
+   "title": "警方通报女生遭7人殴打",
+   "rating": "A",
+   "score": 43.75,
+   "angle": "聚焦性别暴力与法律追责，探讨个体在群体冲突中的生存策略与维权边界",
+   "hook_reason": "7对1暴力反差，正义感与安全感双重焦虑引爆",
+   "url": "https://s.weibo.com/weibo?q=警方通报女生遭7人殴打",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:警方通报女生遭7人殴打"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
