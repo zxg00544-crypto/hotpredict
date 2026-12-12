@@ -10306,19 +10306,6 @@
    "batch_window": 4
   },
   {
-   "key": "workingwithacademiccommunitiesto7777298b",
-   "title": "Working with academic communities to build scientific understanding",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "从OpenAI视角拆解AI科研开放策略，探讨大厂与学术界合作模式对AI发展的深远影响",
-   "hook_reason": "OpenAI官宣与学术圈合作，AI前沿动向+行业大佬发声双重吸引力",
-   "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:workingwithacademiccommunitiestobuildsci",
-   "batch_window": 6
-  },
-  {
    "key": "630亿美元anthropic再获华尔街算力融资支持",
    "title": "630亿美元！Anthropic再获华尔街算力融资支持",
    "rating": "A",
@@ -23070,6 +23057,19 @@
    "breaking": true,
    "event_id": "e:openaiprovestheabcconjecturepdf",
    "batch_window": 3
+  },
+  {
+   "key": "为30多万南京大屠杀死难者默哀",
+   "title": "为30多万南京大屠杀死难者默哀",
+   "rating": "A",
+   "score": 45.75,
+   "angle": "公祭日默哀，铭记历史，警示未来",
+   "hook_reason": "国家公祭日，30万同胞，全民默哀",
+   "url": "https://s.weibo.com/weibo?q=为30多万南京大屠杀死难者默哀",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:为30多万南京大屠杀死难者默哀",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -25513,7 +25513,8 @@
   "ptolemya3dacceleratedmacos9andxe8a98412d",
   "央视曝光康养水骗局",
   "fiveqwen3827bmodelsmatchfable5usinggvs5hharness",
-  "metaignoresbraziliancourtorderto081a9412"
+  "metaignoresbraziliancourtorderto081a9412",
+  "workingwithacademiccommunitiesto7777298b"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27893,7 +27894,8 @@
   "e:ptolemya3dacceleratedmacos9andxemulatorf": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
   "e:央视曝光康养水骗局": "央视曝光康养水骗局",
   "e:fiveqwen3827bmodelsmatchfable5usinggvs5h": "Five Qwen3.8-27B models match Fable 5 Using GVS5H Harness",
-  "e:metaignoresbraziliancourtordertoendbolso": "Meta Ignores Brazilian Court Order to End Bolsonaro Favoritism"
+  "e:metaignoresbraziliancourtordertoendbolso": "Meta Ignores Brazilian Court Order to End Bolsonaro Favoritism",
+  "e:workingwithacademiccommunitiestobuildsci": "Working with academic communities to build scientific understanding"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -27919,8 +27921,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:openaiprovestheabcconjecturepdf"
+  },
+  "为30多万南京大屠杀死难者默哀": {
+   "key": "为30多万南京大屠杀死难者默哀",
+   "title": "为30多万南京大屠杀死难者默哀",
+   "rating": "A",
+   "score": 45.75,
+   "angle": "公祭日默哀，铭记历史，警示未来",
+   "hook_reason": "国家公祭日，30万同胞，全民默哀",
+   "url": "https://s.weibo.com/weibo?q=为30多万南京大屠杀死难者默哀",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:为30多万南京大屠杀死难者默哀"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
