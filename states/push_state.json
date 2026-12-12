@@ -9565,19 +9565,6 @@
    "batch_window": 13
   },
   {
-   "key": "fiveqwen3827bmodelsmatchfable5usinggvs5hharness",
-   "title": "Five Qwen3.8-27B models match Fable 5 Using GVS5H Harness",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "解析Qwen3.8-27B在GVS5H上逼近Fable 5的技术路径与产业意义",
-   "hook_reason": "国产AI模型性能突破，逼近顶级水平引关注",
-   "url": "https://github.com/slee-persis/GVS5H",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:fiveqwen3827bmodelsmatchfable5usinggvs5h",
-   "batch_window": 13
-  },
-  {
    "key": "上海90岁老人在公共楼道住近一年三名女儿因赡养问题互相推诿该怎样破局如何从法律角度解读",
    "title": "上海 90 岁老人在公共楼道住近一年，三名女儿因赡养问题互相推诿，该怎样破局？如何从法律角度解读？",
    "rating": "A",
@@ -25524,7 +25511,8 @@
   "以色列总理艾森科特将与国防部长会面举行安全议题磋商",
   "中国电车渗透率破72意味着什么",
   "ptolemya3dacceleratedmacos9andxe8a98412d",
-  "央视曝光康养水骗局"
+  "央视曝光康养水骗局",
+  "fiveqwen3827bmodelsmatchfable5usinggvs5hharness"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27902,7 +27890,8 @@
   "e:以色列总理艾森科特将与国防部长会面举行安全议题磋商": "以色列总理艾森科特将与国防部长会面，举行安全议题磋商。",
   "e:中国电车渗透率破72意味着什么": "中国电车渗透率破72%意味着什么",
   "e:ptolemya3dacceleratedmacos9andxemulatorf": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-  "e:央视曝光康养水骗局": "央视曝光康养水骗局"
+  "e:央视曝光康养水骗局": "央视曝光康养水骗局",
+  "e:fiveqwen3827bmodelsmatchfable5usinggvs5h": "Five Qwen3.8-27B models match Fable 5 Using GVS5H Harness"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -27919,5 +27908,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
