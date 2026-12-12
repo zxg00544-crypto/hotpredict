@@ -6770,19 +6770,6 @@
    "batch_window": 6
   },
   {
-   "key": "hybridreasoningagentsllmagentsth1925c1d0",
-   "title": "Hybrid Reasoning Agents: LLM agents that think in latent space, act through text",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "从技术突破角度切入，解析混合推理Agent如何重新定义LLM智能边界",
-   "hook_reason": "AI推理新范式登顶HN，技术圈热议LLM如何在潜在空间思考",
-   "url": "https://arxiv.org/abs/2610.18861",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:hybridreasoningagentsllmagentsthatthinki",
-   "batch_window": 7
-  },
-  {
    "key": "没退休就意外离世交的社保怎么办",
    "title": "没退休就意外离世交的社保怎么办",
    "rating": "A",
@@ -25536,7 +25523,8 @@
   "付费ai短剧",
   "现发4不收官",
   "韩国30万个体户倒闭",
-  "humanshaverightsmachinesdonot"
+  "humanshaverightsmachinesdonot",
+  "hybridreasoningagentsllmagentsth1925c1d0"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27900,7 +27888,8 @@
   "e:付费ai短剧": "付费AI短剧",
   "e:现发4不收官": "现发4不收官",
   "e:韩国30万个体户倒闭": "韩国30万个体户倒闭",
-  "e:humanshaverightsmachinesdonot": "Humans Have Rights. Machines Do Not"
+  "e:humanshaverightsmachinesdonot": "Humans Have Rights. Machines Do Not",
+  "e:hybridreasoningagentsllmagentsthatthinki": "Hybrid Reasoning Agents: LLM agents that think in latent space, act through text"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -28243,15 +28232,15 @@
    "key": "英伟达抹去黄仁勋回归以来所有涨幅是否意味着资本并不看好黄仁勋在英伟达的前景",
    "title": "英伟达抹去「黄仁勋回归」以来所有涨幅，是否意味着资本并不看好黄仁勋在英伟达的前景？",
    "rating": "A",
-   "score": 43.45,
-   "angle": "拆解英伟达抹去涨幅背后：是市场情绪反转还是对黄仁勋战略的深层质疑？",
-   "hook_reason": "黄仁勋个人IP与股价背离，探讨资本对顶级大佬真实看法",
+   "score": 48.56,
+   "angle": "深度拆解：为何‘回归’叙事失效？是宏观流动性枯竭还是AI泡沫破裂前兆？",
+   "hook_reason": "黄仁勋回归后股价全跌，资本用脚投票，打脸预期强烈。",
    "url": "https://www.zhihu.com/question/2115038603470566057",
    "track": "财经",
    "breaking": true,
-   "event_id": "e:经历了昨天之后英伟达的市值从顶峰缩水了15万亿美元约十万亿人民币比腾讯阿里宁德中"
+   "event_id": "e:黄仁勋回归最大受害者出现"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 21
+ "a_pushed_window": 22
 }
