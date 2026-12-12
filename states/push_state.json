@@ -4053,19 +4053,6 @@
    "batch_window": 19
   },
   {
-   "key": "11yearoldunsoundnessbugsfoundinrustborrowchecker",
-   "title": "11 year old unsoundness bugs found in Rust borrow checker",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "从系统性风险角度切入，探讨Rust语言安全承诺的真实性及技术债务的隐性成本",
-   "hook_reason": "Rust语言重大漏洞：11年未被发现的借用检查器缺陷，引发开发者社区震动",
-   "url": "https://github.com/rust-lang/rust/issues/164250",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:11yearoldunsoundnessbugsfoundinrustborro",
-   "batch_window": 20
-  },
-  {
    "key": "习近平出席全国卫生与健康大会",
    "title": "习近平出席全国卫生与健康大会",
    "rating": "A",
@@ -23083,6 +23070,19 @@
    "breaking": true,
    "event_id": "e:华为今年营收有望首次突破万亿元昇腾发货量已超百万",
    "batch_window": 10
+  },
+  {
+   "key": "华为今年营收有望首次突破万亿元",
+   "title": "华为今年营收有望首次突破万亿元",
+   "rating": "A",
+   "score": 55.5,
+   "angle": "解析华为万亿营收背后的高研发投入与芯片突围逻辑，对比友商看科技自立自强趋势。",
+   "hook_reason": "首次破万亿里程碑，民族品牌科技实力印证",
+   "url": "https://s.weibo.com/weibo?q=华为今年营收有望首次突破万亿元",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:华为今年营收有望首次突破万亿元",
+   "batch_window": 14
   }
  ],
  "pushed": [
@@ -25502,7 +25502,8 @@
   "娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后列车仍能启动",
   "六个会字把美国人整懵了",
   "deloittefalsifieddocumentstoevad2edd0f48",
-  "15亿养老金账户为什么大多躺平了"
+  "15亿养老金账户为什么大多躺平了",
+  "11yearoldunsoundnessbugsfoundinrustborrowchecker"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27858,7 +27859,8 @@
   "e:娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后": "娄底南站一乘客衣服被夹遭高铁拖行，广铁称其系上错车后强行下车所致，为何车门夹住异物后列车仍能启动？",
   "e:六个会字把美国人整懵了": "六个会字把美国人整懵了",
   "e:deloittefalsifieddocumentstoevadetaxonab": "Deloitte falsified documents to evade tax on Abramovich's wealth",
-  "e:15亿养老金账户为什么大多躺平了": "1.5亿养老金账户 为什么大多躺平了"
+  "e:15亿养老金账户为什么大多躺平了": "1.5亿养老金账户 为什么大多躺平了",
+  "e:11yearoldunsoundnessbugsfoundinrustborro": "11 year old unsoundness bugs found in Rust borrow checker"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -28076,8 +28078,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:15亿养老金账户为什么大多躺平了"
+  },
+  "华为今年营收有望首次突破万亿元": {
+   "key": "华为今年营收有望首次突破万亿元",
+   "title": "华为今年营收有望首次突破万亿元",
+   "rating": "A",
+   "score": 55.5,
+   "angle": "解析华为万亿营收背后的高研发投入与芯片突围逻辑，对比友商看科技自立自强趋势。",
+   "hook_reason": "首次破万亿里程碑，民族品牌科技实力印证",
+   "url": "https://s.weibo.com/weibo?q=华为今年营收有望首次突破万亿元",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:华为今年营收有望首次突破万亿元"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 13
+ "a_pushed_window": 14
 }
