@@ -11840,19 +11840,6 @@
    "batch_window": 2
   },
   {
-   "key": "a股暖性因子吹响集结号",
-   "title": "A股暖性因子吹响集结号",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "解读暖性因子含义，分析对A股后市影响，提示投资机会与风险",
-   "hook_reason": "股市新利好迹象，投资者必看",
-   "url": "https://www.toutiao.com/trending/7701501470465720358/",
-   "track": "财经",
-   "breaking": false,
-   "event_id": "e:a股暖性因子吹响集结号",
-   "batch_window": 2
-  },
-  {
    "key": "aiisntreplacingsresitsdeskillingthem",
    "title": "AI isn't replacing SREs, it's deskilling them",
    "rating": "A",
@@ -25516,7 +25503,8 @@
   "metaignoresbraziliancourtorderto081a9412",
   "workingwithacademiccommunitiesto7777298b",
   "gitforuslegislation",
-  "patrickstewarthasdied"
+  "patrickstewarthasdied",
+  "a股暖性因子吹响集结号"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27899,7 +27887,8 @@
   "e:metaignoresbraziliancourtordertoendbolso": "Meta Ignores Brazilian Court Order to End Bolsonaro Favoritism",
   "e:workingwithacademiccommunitiestobuildsci": "Working with academic communities to build scientific understanding",
   "e:gitforuslegislation": "Git for US Legislation",
-  "e:patrickstewarthasdied": "Patrick Stewart has died"
+  "e:patrickstewarthasdied": "Patrick Stewart has died",
+  "e:a股暖性因子吹响集结号": "A股暖性因子吹响集结号"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -27954,9 +27943,9 @@
    "key": "openaiclaimsaproofofschanuelsconjecturepdf",
    "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
    "rating": "A",
-   "score": 40.8,
-   "angle": "解析OpenAI证明Schanuel猜想的技术路径及其对通用人工智能的里程碑意义",
-   "hook_reason": "OpenAI攻克百年数学难题，AI能力边界再突破",
+   "score": 76.5,
+   "angle": "AI数学能力再突破,Schanuel猜想对AGI的意义",
+   "hook_reason": "OpenAI证数学猜想,AGI里程碑?颠覆认知,必看!",
    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
    "track": "科技",
    "breaking": true,
@@ -27964,5 +27953,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
