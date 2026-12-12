@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-12",
  "a_pending": [
   {
@@ -23072,19 +23072,6 @@
    "batch_window": 15
   },
   {
-   "key": "humanshaverightsmachinesdonot",
-   "title": "Humans Have Rights. Machines Do Not",
-   "rating": "A",
-   "score": 77.0,
-   "angle": "从法律主体性角度拆解 AI 权利困境，探讨‘机器奴隶’时代的伦理边界",
-   "hook_reason": "AI 是否拥有权利引发存在主义恐慌与法律伦理激烈冲突",
-   "url": "https://spectrum.ieee.org/human-vs-machine-rights",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:humanshaverightsmachinesdonot",
-   "batch_window": 17
-  },
-  {
    "key": "市场消息知名对冲基金coatue联席总裁兼私募投资主管彼得华莱士pet",
    "title": "市场消息：知名对冲基金 Coatue 联席总裁兼私募投资主管彼得·华莱士（Pet",
    "rating": "A",
@@ -25548,7 +25535,8 @@
   "zuckerbergsmetatakesdownnokingsib7148f66",
   "付费ai短剧",
   "现发4不收官",
-  "韩国30万个体户倒闭"
+  "韩国30万个体户倒闭",
+  "humanshaverightsmachinesdonot"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27911,7 +27899,8 @@
   "e:zuckerbergsmetatakesdownnokingsinstagram": "Zuckerberg's Meta Takes Down No Kings Instagram During Protest Day",
   "e:付费ai短剧": "付费AI短剧",
   "e:现发4不收官": "现发4不收官",
-  "e:韩国30万个体户倒闭": "韩国30万个体户倒闭"
+  "e:韩国30万个体户倒闭": "韩国30万个体户倒闭",
+  "e:humanshaverightsmachinesdonot": "Humans Have Rights. Machines Do Not"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -28249,8 +28238,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:警方通报女生遭7人殴打"
+  },
+  "英伟达抹去黄仁勋回归以来所有涨幅是否意味着资本并不看好黄仁勋在英伟达的前景": {
+   "key": "英伟达抹去黄仁勋回归以来所有涨幅是否意味着资本并不看好黄仁勋在英伟达的前景",
+   "title": "英伟达抹去「黄仁勋回归」以来所有涨幅，是否意味着资本并不看好黄仁勋在英伟达的前景？",
+   "rating": "A",
+   "score": 43.45,
+   "angle": "拆解英伟达抹去涨幅背后：是市场情绪反转还是对黄仁勋战略的深层质疑？",
+   "hook_reason": "黄仁勋个人IP与股价背离，探讨资本对顶级大佬真实看法",
+   "url": "https://www.zhihu.com/question/2115038603470566057",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:经历了昨天之后英伟达的市值从顶峰缩水了15万亿美元约十万亿人民币比腾讯阿里宁德中"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
