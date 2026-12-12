@@ -7862,19 +7862,6 @@
    "batch_window": 6
   },
   {
-   "key": "railwaysecuritydisclosure",
-   "title": "Railway Security Disclosure",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "Railway作为新兴云平台披露安全事件，对开发者生态信任链与云基础设施安全现状的深度解读",
-   "hook_reason": "云服务商爆发安全事件，开发者社区高度关注",
-   "url": "https://blog.railway.com/p/security-disclosure-wednesday-october-21st",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:railwaysecuritydisclosure",
-   "batch_window": 8
-  },
-  {
    "key": "泽连斯基做出重大让步释放什么信号",
    "title": "泽连斯基做出重大让步释放什么信号",
    "rating": "A",
@@ -23096,6 +23083,32 @@
    "breaking": true,
    "event_id": "e:警方通报女生遭7人殴打",
    "batch_window": 20
+  },
+  {
+   "key": "央视曝光康养水骗局",
+   "title": "央视曝光康养水骗局",
+   "rating": "A",
+   "score": 81.9,
+   "angle": "拆解康养水伪科学逻辑，揭秘如何利用情感操控收割焦虑老年群体。",
+   "hook_reason": "央视曝光直击老年人钱包，揭秘天价水骗局，引发全民愤怒与警惕。",
+   "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%BA%B7%E5%85%BB%E6%B0%B4%E9%AA%97%E5%B1%80&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:央视曝光康养水骗局",
+   "batch_window": 23
+  },
+  {
+   "key": "中国电车渗透率破72意味着什么",
+   "title": "中国电车渗透率破72%意味着什么",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "解析72%渗透率背后的产业链变局：燃油车生存空间被压缩至何种程度，以及投资逻辑的颠覆性转变",
+   "hook_reason": "72%渗透率打破旧认知，揭示燃油车终结与行业大洗牌",
+   "url": "https://www.toutiao.com/trending/7718401526770699830/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:中国电车渗透率破72意味着什么",
+   "batch_window": 23
   }
  ],
  "pushed": [
@@ -25524,7 +25537,8 @@
   "现发4不收官",
   "韩国30万个体户倒闭",
   "humanshaverightsmachinesdonot",
-  "hybridreasoningagentsllmagentsth1925c1d0"
+  "hybridreasoningagentsllmagentsth1925c1d0",
+  "railwaysecuritydisclosure"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27889,7 +27903,8 @@
   "e:现发4不收官": "现发4不收官",
   "e:韩国30万个体户倒闭": "韩国30万个体户倒闭",
   "e:humanshaverightsmachinesdonot": "Humans Have Rights. Machines Do Not",
-  "e:hybridreasoningagentsllmagentsthatthinki": "Hybrid Reasoning Agents: LLM agents that think in latent space, act through text"
+  "e:hybridreasoningagentsllmagentsthatthinki": "Hybrid Reasoning Agents: LLM agents that think in latent space, act through text",
+  "e:railwaysecuritydisclosure": "Railway Security Disclosure"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -28239,8 +28254,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:黄仁勋回归最大受害者出现"
+  },
+  "央视曝光康养水骗局": {
+   "key": "央视曝光康养水骗局",
+   "title": "央视曝光康养水骗局",
+   "rating": "A",
+   "score": 81.9,
+   "angle": "拆解康养水伪科学逻辑，揭秘如何利用情感操控收割焦虑老年群体。",
+   "hook_reason": "央视曝光直击老年人钱包，揭秘天价水骗局，引发全民愤怒与警惕。",
+   "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%BA%B7%E5%85%BB%E6%B0%B4%E9%AA%97%E5%B1%80&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:央视曝光康养水骗局"
+  },
+  "中国电车渗透率破72意味着什么": {
+   "key": "中国电车渗透率破72意味着什么",
+   "title": "中国电车渗透率破72%意味着什么",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "解析72%渗透率背后的产业链变局：燃油车生存空间被压缩至何种程度，以及投资逻辑的颠覆性转变",
+   "hook_reason": "72%渗透率打破旧认知，揭示燃油车终结与行业大洗牌",
+   "url": "https://www.toutiao.com/trending/7718401526770699830/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:中国电车渗透率破72意味着什么"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
