@@ -3182,19 +3182,6 @@
    "batch_window": 23
   },
   {
-   "key": "internalfilesaddtoevidenceofanex292763fd",
-   "title": "Internal files add to evidence of an ExxonMobil climate deception campaign",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "埃克森美孚内部文件实锤气候欺骗，跨国企业如何用谎言收割公众信任",
-   "hook_reason": "石油巨头内部文件证实数十年气候欺骗，公众愤怒+维权情绪强",
-   "url": "https://insideclimatenews.org/news/07102026/exxonmobil-climate-deception-new-evidence/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:internalfilesaddtoevidenceofanexxonmobil",
-   "batch_window": 23
-  },
-  {
    "key": "小米yu7gt小米蛟龙底盘搭载闭式双腔空气弹簧与双阀cdc连续阻尼可变减振器在连续通",
    "title": "#小米YU7GT# 小米蛟龙底盘 搭载闭式双腔空气弹簧与双阀CDC®连续阻尼可变减振器，在连续通",
    "rating": "A",
@@ -23083,6 +23070,19 @@
    "breaking": true,
    "event_id": "e:如何评价openai发布的gpt63astra",
    "batch_window": 8
+  },
+  {
+   "key": "娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后列车仍能启动",
+   "title": "娄底南站一乘客衣服被夹遭高铁拖行，广铁称其系上错车后强行下车所致，为何车门夹住异物后列车仍能启动？",
+   "rating": "A",
+   "score": 81.5,
+   "angle": "深挖高铁安全协议漏洞，对比国内外异物检测机制",
+   "hook_reason": "高铁夹人拖行，质疑安全逻辑，情绪对立强烈",
+   "url": "https://www.zhihu.com/question/2114851970754406134",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -25497,7 +25497,8 @@
   "youtubersayscopsvisitedhimafterhc5c1601f",
   "123456passwordusedindanishcprdatabreach",
   "wallhop12ftioisgonesoibuiltareplacement",
-  "3rdyandexclouddatacenterwashit"
+  "3rdyandexclouddatacenterwashit",
+  "internalfilesaddtoevidenceofanex292763fd"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27848,7 +27849,8 @@
   "e:youtubersayscopsvisitedhimafterhebuiltaf": "YouTuber Says Cops Visited Him After He Built a Flock-Style Camera to Track Cops",
   "e:123456passwordusedindanishcprdatabreach": "`123456' password used in Danish CPR data breach",
   "e:wallhop12ftioisgonesoibuiltareplacement": "WallHop – 12ft.io is gone, so I built a replacement",
-  "e:3rdyandexclouddatacenterwashit": "3rd Yandex Cloud Data Center Was Hit"
+  "e:3rdyandexclouddatacenterwashit": "3rd Yandex Cloud Data Center Was Hit",
+  "e:internalfilesaddtoevidenceofanexxonmobil": "Internal files add to evidence of an ExxonMobil climate deception campaign"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -27987,9 +27989,9 @@
    "key": "如何评价openai发布的gpt63astra",
    "title": "如何评价OpenAI 发布的 GPT-6.3 Astra？",
    "rating": "A",
-   "score": 43.95,
-   "angle": "深度解析GPT-6.3技术突破及对各行业的具体影响",
-   "hook_reason": "GPT-6.3新模型发布，引发技术圈热议",
+   "score": 78.95,
+   "angle": "解析GPT-6.3参数与性能跃升，评估其对全球开发者生态及中国AI产业的冲击",
+   "hook_reason": "GPT-6.3命名引发全网猜测，AI新王降临，颠覆认知",
    "url": "https://www.zhihu.com/question/2114922307508494984",
    "track": "科技",
    "breaking": true,
@@ -28006,8 +28008,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:如何评价openai发布的gpt63astra"
+  },
+  "娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后列车仍能启动": {
+   "key": "娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后列车仍能启动",
+   "title": "娄底南站一乘客衣服被夹遭高铁拖行，广铁称其系上错车后强行下车所致，为何车门夹住异物后列车仍能启动？",
+   "rating": "A",
+   "score": 81.5,
+   "angle": "深挖高铁安全协议漏洞，对比国内外异物检测机制",
+   "hook_reason": "高铁夹人拖行，质疑安全逻辑，情绪对立强烈",
+   "url": "https://www.zhihu.com/question/2114851970754406134",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
