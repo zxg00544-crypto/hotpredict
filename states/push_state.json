@@ -23072,17 +23072,43 @@
    "batch_window": 8
   },
   {
-   "key": "娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后列车仍能启动",
-   "title": "娄底南站一乘客衣服被夹遭高铁拖行，广铁称其系上错车后强行下车所致，为何车门夹住异物后列车仍能启动？",
+   "key": "六个会字把美国人整懵了",
+   "title": "六个会字把美国人整懵了",
    "rating": "A",
-   "score": 81.5,
-   "angle": "深挖高铁安全协议漏洞，对比国内外异物检测机制",
-   "hook_reason": "高铁夹人拖行，质疑安全逻辑，情绪对立强烈",
-   "url": "https://www.zhihu.com/question/2114851970754406134",
+   "score": 76.79,
+   "angle": "解析“六个会”语言梗如何折射中美文化差异与网络传播机制",
+   "hook_reason": "六个会字成梗，文化反差幽默吸引点击",
+   "url": "https://s.weibo.com/weibo?q=六个会字把美国人整懵了",
    "track": "社会热点",
    "breaking": true,
-   "event_id": "e:娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后",
-   "batch_window": 9
+   "event_id": "e:六个会字把美国人整懵了",
+   "batch_window": 10
+  },
+  {
+   "key": "万斯支持对把工作岗位外迁的企业提高税负",
+   "title": "万斯：支持对把工作岗位外迁的企业提高税负",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "万斯新政信号：提高外迁企业税负，重塑美国制造业版图",
+   "hook_reason": "万斯重磅表态，直击制造业回流与税负痛点",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvtym2989357.d.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:万斯支持对把工作岗位外迁的企业提高税负",
+   "batch_window": 10
+  },
+  {
+   "key": "华为今年营收有望首次突破万亿元昇腾发货量已超百万",
+   "title": "华为今年营收有望首次突破万亿元，昇腾发货量已超百万",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "解析华为营收破万亿背后的昇腾算力生态爆发，以及国产芯片在AI时代的突围路径",
+   "hook_reason": "华为万亿营收首破纪录，昇腾百万发货，国产算力里程碑时刻",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvtym2989285.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:华为今年营收有望首次突破万亿元昇腾发货量已超百万",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -25498,7 +25524,8 @@
   "123456passwordusedindanishcprdatabreach",
   "wallhop12ftioisgonesoibuiltareplacement",
   "3rdyandexclouddatacenterwashit",
-  "internalfilesaddtoevidenceofanex292763fd"
+  "internalfilesaddtoevidenceofanex292763fd",
+  "娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后列车仍能启动"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27850,7 +27877,8 @@
   "e:123456passwordusedindanishcprdatabreach": "`123456' password used in Danish CPR data breach",
   "e:wallhop12ftioisgonesoibuiltareplacement": "WallHop – 12ft.io is gone, so I built a replacement",
   "e:3rdyandexclouddatacenterwashit": "3rd Yandex Cloud Data Center Was Hit",
-  "e:internalfilesaddtoevidenceofanexxonmobil": "Internal files add to evidence of an ExxonMobil climate deception campaign"
+  "e:internalfilesaddtoevidenceofanexxonmobil": "Internal files add to evidence of an ExxonMobil climate deception campaign",
+  "e:娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后": "娄底南站一乘客衣服被夹遭高铁拖行，广铁称其系上错车后强行下车所致，为何车门夹住异物后列车仍能启动？"
  },
  "a_seen": {
   "darioamodeiwantstodestroyopenllm84f219a5": {
@@ -28020,8 +28048,44 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:娄底南站一乘客衣服被夹遭高铁拖行广铁称其系上错车后强行下车所致为何车门夹住异物后"
+  },
+  "六个会字把美国人整懵了": {
+   "key": "六个会字把美国人整懵了",
+   "title": "六个会字把美国人整懵了",
+   "rating": "A",
+   "score": 76.79,
+   "angle": "解析“六个会”语言梗如何折射中美文化差异与网络传播机制",
+   "hook_reason": "六个会字成梗，文化反差幽默吸引点击",
+   "url": "https://s.weibo.com/weibo?q=六个会字把美国人整懵了",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:六个会字把美国人整懵了"
+  },
+  "万斯支持对把工作岗位外迁的企业提高税负": {
+   "key": "万斯支持对把工作岗位外迁的企业提高税负",
+   "title": "万斯：支持对把工作岗位外迁的企业提高税负",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "万斯新政信号：提高外迁企业税负，重塑美国制造业版图",
+   "hook_reason": "万斯重磅表态，直击制造业回流与税负痛点",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvtym2989357.d.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:万斯支持对把工作岗位外迁的企业提高税负"
+  },
+  "华为今年营收有望首次突破万亿元昇腾发货量已超百万": {
+   "key": "华为今年营收有望首次突破万亿元昇腾发货量已超百万",
+   "title": "华为今年营收有望首次突破万亿元，昇腾发货量已超百万",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "解析华为营收破万亿背后的昇腾算力生态爆发，以及国产芯片在AI时代的突围路径",
+   "hook_reason": "华为万亿营收首破纪录，昇腾百万发货，国产算力里程碑时刻",
+   "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvtym2989285.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:华为今年营收有望首次突破万亿元昇腾发货量已超百万"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
