@@ -23085,19 +23085,6 @@
    "batch_window": 15
   },
   {
-   "key": "加沙孕妇被炸死医生剖腹救出婴儿",
-   "title": "加沙孕妇被炸死 医生剖腹救出婴儿",
-   "rating": "A",
-   "score": 86.3,
-   "angle": "从生命尊严角度反思人道底线，结合救援细节讲述人性光辉，避免单纯猎奇。",
-   "hook_reason": "极端人道主义悲剧与生死悬念，情绪浓度极高，易引发广泛共情。",
-   "url": "https://s.weibo.com/weibo?q=加沙孕妇被炸死医生剖腹救出婴儿",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:加沙孕妇被炸死医生剖腹救出婴儿",
-   "batch_window": 17
-  },
-  {
    "key": "徐直军称华为终端或遇困难",
    "title": "徐直军称华为终端或遇困难",
    "rating": "A",
@@ -23109,6 +23096,19 @@
    "breaking": true,
    "event_id": "e:徐直军称华为终端或遇困难",
    "batch_window": 17
+  },
+  {
+   "key": "ai短剧编剧不想做鄙视链底端",
+   "title": "AI短剧编剧不想做鄙视链底端",
+   "rating": "A",
+   "score": 44.5,
+   "angle": "深度解析AI短剧编剧的职业危机，探讨技术迭代下传统创意岗位的生存策略与转型路径。",
+   "hook_reason": "直击AI冲击就业痛点，揭示行业新鄙视链，引发从业者共鸣与恐慌。",
+   "url": "https://s.weibo.com/weibo?q=AI短剧编剧不想做鄙视链底端",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:ai短剧编剧不想做鄙视链底端",
+   "batch_window": 18
   }
  ],
  "pushed": [
@@ -25566,7 +25566,8 @@
   "postmansilentlyautoinstallsaiplu17fdb0ef",
   "residentialproxiesdetectedonwhitehousenetwork",
   "国家公祭日南京地铁有1站只过不停",
-  "丈母娘疯抢的ai从业者不受大厂待见了"
+  "丈母娘疯抢的ai从业者不受大厂待见了",
+  "加沙孕妇被炸死医生剖腹救出婴儿"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27960,7 +27961,8 @@
   "e:postmansilentlyautoinstallsaipluginsanda": "Postman silently auto-installs AI plugins and attempts to share all API data",
   "e:residentialproxiesdetectedonwhitehousene": "Residential Proxies Detected on White House Network",
   "e:国家公祭日南京地铁有1站只过不停": "国家公祭日南京地铁有1站只过不停",
-  "e:丈母娘疯抢的ai从业者不受大厂待见了": "丈母娘疯抢的AI从业者不受大厂待见了"
+  "e:丈母娘疯抢的ai从业者不受大厂待见了": "丈母娘疯抢的AI从业者不受大厂待见了",
+  "e:加沙孕妇被炸死医生剖腹救出婴儿": "加沙孕妇被炸死 医生剖腹救出婴儿"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -28214,8 +28216,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:徐直军称华为终端或遇困难"
+  },
+  "ai短剧编剧不想做鄙视链底端": {
+   "key": "ai短剧编剧不想做鄙视链底端",
+   "title": "AI短剧编剧不想做鄙视链底端",
+   "rating": "A",
+   "score": 44.5,
+   "angle": "深度解析AI短剧编剧的职业危机，探讨技术迭代下传统创意岗位的生存策略与转型路径。",
+   "hook_reason": "直击AI冲击就业痛点，揭示行业新鄙视链，引发从业者共鸣与恐慌。",
+   "url": "https://s.weibo.com/weibo?q=AI短剧编剧不想做鄙视链底端",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:ai短剧编剧不想做鄙视链底端"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 17
+ "a_pushed_window": 18
 }
