@@ -12932,19 +12932,6 @@
    "batch_window": 15
   },
   {
-   "key": "showhnwikihackhackertubebutforwi631ba05b",
-   "title": "Show HN: Wikihack – HackerTube, but for Wikipedia articles mentioned on HN",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "从HN工具创新切入，分析独立开发者如何用AI重构传统信息聚合场景",
-   "hook_reason": "HN开发者推出Wikipedia信息聚合工具，技术圈关注独立开发创新",
-   "url": "https://wikihack.netlify.app",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:showhnwikihackhackertubebutforwikipediaa",
-   "batch_window": 16
-  },
-  {
    "key": "马斯克称别逼我买下微软",
    "title": "马斯克称别逼我买下微软",
    "rating": "A",
@@ -23057,6 +23044,45 @@
    "breaking": true,
    "event_id": "e:openaiclaimsaproofofschanuelsconjecturep",
    "batch_window": 6
+  },
+  {
+   "key": "gpt635分钟搓出王者荣耀",
+   "title": "GPT6.3 5分钟搓出王者荣耀",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "拆解AI生成游戏原理，验证是否真能玩，探讨AI对游戏行业降本增效的影响。",
+   "hook_reason": "5分钟搓王者荣耀？颠覆认知，挑战游戏开发常识，极度吸睛。",
+   "url": "https://s.weibo.com/weibo?q=GPT6.3 5分钟搓出王者荣耀",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:gpt635分钟搓出王者荣耀",
+   "batch_window": 10
+  },
+  {
+   "key": "孟晓苏一线城市已出现房价见底",
+   "title": "孟晓苏：一线城市已出现房价见底",
+   "rating": "A",
+   "score": 52.07,
+   "angle": "解读孟晓苏言论背后的政策信号与一线楼市真实冷暖，给普通人的居住建议。",
+   "hook_reason": "知名专家定调楼市拐点，直击大众资产焦虑与购房决策。",
+   "url": "https://www.toutiao.com/trending/7718417707548934694/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:孟晓苏一线城市已出现房价见底",
+   "batch_window": 10
+  },
+  {
+   "key": "马光远问90以上散户为何进股市",
+   "title": "马光远问90%以上散户为何进股市",
+   "rating": "A",
+   "score": 44.5,
+   "angle": "解析马光远质问背后的散户心理误区，探讨A股生存法则与认知偏差。",
+   "hook_reason": "直击散户亏损痛点，马光远犀利质问引发身份焦虑与共鸣。",
+   "url": "https://s.weibo.com/weibo?q=马光远问90%以上散户为何进股市",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:马光远问90以上散户为何进股市",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -25506,7 +25532,8 @@
   "patrickstewarthasdied",
   "a股暖性因子吹响集结号",
   "专家解读中央经济工作会议",
-  "昇腾芯片国产替代机会"
+  "昇腾芯片国产替代机会",
+  "showhnwikihackhackertubebutforwi631ba05b"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27892,7 +27919,8 @@
   "e:patrickstewarthasdied": "Patrick Stewart has died",
   "e:a股暖性因子吹响集结号": "A股暖性因子吹响集结号",
   "e:专家解读中央经济工作会议": "专家解读中央经济工作会议",
-  "e:昇腾芯片国产替代机会": "昇腾芯片国产替代机会"
+  "e:昇腾芯片国产替代机会": "昇腾芯片国产替代机会",
+  "e:showhnwikihackhackertubebutforwikipediaa": "Show HN: Wikihack – HackerTube, but for Wikipedia articles mentioned on HN"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -27978,8 +28006,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:昇腾芯片国产替代机会"
+  },
+  "gpt635分钟搓出王者荣耀": {
+   "key": "gpt635分钟搓出王者荣耀",
+   "title": "GPT6.3 5分钟搓出王者荣耀",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "拆解AI生成游戏原理，验证是否真能玩，探讨AI对游戏行业降本增效的影响。",
+   "hook_reason": "5分钟搓王者荣耀？颠覆认知，挑战游戏开发常识，极度吸睛。",
+   "url": "https://s.weibo.com/weibo?q=GPT6.3 5分钟搓出王者荣耀",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:gpt635分钟搓出王者荣耀"
+  },
+  "孟晓苏一线城市已出现房价见底": {
+   "key": "孟晓苏一线城市已出现房价见底",
+   "title": "孟晓苏：一线城市已出现房价见底",
+   "rating": "A",
+   "score": 52.07,
+   "angle": "解读孟晓苏言论背后的政策信号与一线楼市真实冷暖，给普通人的居住建议。",
+   "hook_reason": "知名专家定调楼市拐点，直击大众资产焦虑与购房决策。",
+   "url": "https://www.toutiao.com/trending/7718417707548934694/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:孟晓苏一线城市已出现房价见底"
+  },
+  "马光远问90以上散户为何进股市": {
+   "key": "马光远问90以上散户为何进股市",
+   "title": "马光远问90%以上散户为何进股市",
+   "rating": "A",
+   "score": 44.5,
+   "angle": "解析马光远质问背后的散户心理误区，探讨A股生存法则与认知偏差。",
+   "hook_reason": "直击散户亏损痛点，马光远犀利质问引发身份焦虑与共鸣。",
+   "url": "https://s.weibo.com/weibo?q=马光远问90%以上散户为何进股市",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:马光远问90以上散户为何进股市"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
