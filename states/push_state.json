@@ -13153,19 +13153,6 @@
    "batch_window": 2
   },
   {
-   "key": "showhnsubvocaltalktoyourcomputer00af79be",
-   "title": "Show HN: Subvocal – Talk to your computer without making noise",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "无发声交互技术能否突破传统语音助手的局限，重新定义人机交互方式",
-   "hook_reason": "不说话就能操控电脑？技术突破引发好奇",
-   "url": "https://subvocal.company/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:showhnsubvocaltalktoyourcomputerwithoutm",
-   "batch_window": 3
-  },
-  {
    "key": "嫁金钗",
    "title": "嫁金钗",
    "rating": "A",
@@ -23070,6 +23057,19 @@
    "breaking": true,
    "event_id": "e:马光远问90以上散户为何进股市",
    "batch_window": 10
+  },
+  {
+   "key": "90后靠ai宠物视频月入超10万元",
+   "title": "90后靠AI宠物视频月入超10万元",
+   "rating": "A",
+   "score": 89.5,
+   "angle": "拆解AI宠物视频爆款逻辑与收益结构，探讨副业新风口",
+   "hook_reason": "AI变现新赛道，月入10万引发焦虑与好奇",
+   "url": "https://s.weibo.com/weibo?q=90后靠AI宠物视频月入超10万元",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:90后靠ai宠物视频月入超10万元",
+   "batch_window": 12
   }
  ],
  "pushed": [
@@ -25521,7 +25521,8 @@
   "专家解读中央经济工作会议",
   "昇腾芯片国产替代机会",
   "showhnwikihackhackertubebutforwi631ba05b",
-  "gpt635分钟搓出王者荣耀"
+  "gpt635分钟搓出王者荣耀",
+  "showhnsubvocaltalktoyourcomputer00af79be"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27909,7 +27910,8 @@
   "e:专家解读中央经济工作会议": "专家解读中央经济工作会议",
   "e:昇腾芯片国产替代机会": "昇腾芯片国产替代机会",
   "e:showhnwikihackhackertubebutforwikipediaa": "Show HN: Wikihack – HackerTube, but for Wikipedia articles mentioned on HN",
-  "e:gpt635分钟搓出王者荣耀": "GPT6.3 5分钟搓出王者荣耀"
+  "e:gpt635分钟搓出王者荣耀": "GPT6.3 5分钟搓出王者荣耀",
+  "e:showhnsubvocaltalktoyourcomputerwithoutm": "Show HN: Subvocal – Talk to your computer without making noise"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -28031,8 +28033,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:马光远问90以上散户为何进股市"
+  },
+  "90后靠ai宠物视频月入超10万元": {
+   "key": "90后靠ai宠物视频月入超10万元",
+   "title": "90后靠AI宠物视频月入超10万元",
+   "rating": "A",
+   "score": 89.5,
+   "angle": "拆解AI宠物视频爆款逻辑与收益结构，探讨副业新风口",
+   "hook_reason": "AI变现新赛道，月入10万引发焦虑与好奇",
+   "url": "https://s.weibo.com/weibo?q=90后靠AI宠物视频月入超10万元",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:90后靠ai宠物视频月入超10万元"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
