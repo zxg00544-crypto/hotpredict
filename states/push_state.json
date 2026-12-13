@@ -15571,19 +15571,6 @@
    "batch_window": 21
   },
   {
-   "key": "googleswepoints48aiagentsatnasala50d1d36",
-   "title": "Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "AI代理集群（Multi-Agent）在考古领域的首次实战，标志AI从生成转向探索发现。",
-   "hook_reason": "48个AI智能体72小时破解玛雅金字塔，颠覆人类认知",
-   "url": "https://pietromiotti.com/latest/maya-site/?maya",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:googleswepoints48aiagentsatnasalidarfind",
-   "batch_window": 22
-  },
-  {
    "key": "曝黄仁勋闭门会道歉后迅速转谈业务",
    "title": "曝黄仁勋闭门会道歉后迅速转谈业务",
    "rating": "A",
@@ -23096,6 +23083,32 @@
    "breaking": true,
    "event_id": "e:g20迈阿密峰会",
    "batch_window": 2
+  },
+  {
+   "key": "aihuludalivemaliciouscampaigntaree8cfaa6",
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "剖析AI Hulud攻击机制，揭示大模型时代Agent安全漏洞与防御新范式",
+   "hook_reason": "AI代理遭遇恶意病毒攻击，颠覆传统网络安全认知，引发技术圈强烈关注",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:aihuludalivemaliciouscampaigntargetingai",
+   "batch_window": 3
+  },
+  {
+   "key": "习近平抵达美国迈阿密出席g20峰会",
+   "title": "习近平抵达美国迈阿密出席G20峰会",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "G20选迈阿密非华盛顿，信号解读及对中国商界影响",
+   "hook_reason": "G20罕见定址迈阿密，中美关系风向标，关注度极高",
+   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:习近平抵达美国迈阿密出席g20峰会",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -25572,7 +25585,8 @@
   "数学家如何应对ai发明新工具",
   "央视曝光成瘾药网上暗语交易",
   "买黄金是有风险的",
-  "alphaproofcode"
+  "alphaproofcode",
+  "googleswepoints48aiagentsatnasala50d1d36"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27985,7 +27999,8 @@
   "e:数学家如何应对ai发明新工具": "数学家如何应对AI发明新工具",
   "e:央视曝光成瘾药网上暗语交易": "央视曝光成瘾药网上暗语交易",
   "e:买黄金是有风险的": "买黄金是有风险的",
-  "e:alphaproofcode": "AlphaProof Code"
+  "e:alphaproofcode": "AlphaProof Code",
+  "e:googleswepoints48aiagentsatnasalidarfind": "Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h"
  },
  "a_seen": {
   "如何评价openai提出算术张量几何解决了包括abcerh沙努尔猜想等一众难题": {
@@ -28047,8 +28062,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:g20迈阿密峰会"
+  },
+  "aihuludalivemaliciouscampaigntaree8cfaa6": {
+   "key": "aihuludalivemaliciouscampaigntaree8cfaa6",
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "剖析AI Hulud攻击机制，揭示大模型时代Agent安全漏洞与防御新范式",
+   "hook_reason": "AI代理遭遇恶意病毒攻击，颠覆传统网络安全认知，引发技术圈强烈关注",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:aihuludalivemaliciouscampaigntargetingai"
+  },
+  "习近平抵达美国迈阿密出席g20峰会": {
+   "key": "习近平抵达美国迈阿密出席g20峰会",
+   "title": "习近平抵达美国迈阿密出席G20峰会",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "G20选迈阿密非华盛顿，信号解读及对中国商界影响",
+   "hook_reason": "G20罕见定址迈阿密，中美关系风向标，关注度极高",
+   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:习近平抵达美国迈阿密出席g20峰会"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
