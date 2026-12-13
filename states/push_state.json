@@ -23098,17 +23098,17 @@
    "batch_window": 21
   },
   {
-   "key": "我是人民警察不会害你",
-   "title": "“我是人民警察 不会害你”",
+   "key": "asmedicalbillscrushamericanshealb1090a18",
+   "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
    "rating": "A",
-   "score": 92.0,
-   "angle": "解析'不会害你'背后的执法温度与信任重建",
-   "hook_reason": "警民冲突反转，打破刻板印象，情绪共鸣极强",
-   "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E6%98%AF%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F+%E4%B8%8D%E4%BC%9A%E5%AE%B3%E4%BD%A0%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "社会热点",
+   "score": 75.45,
+   "angle": "深度解析：为何美国医疗CEO薪酬暴涨19%？揭秘资本如何掏空医疗体系",
+   "hook_reason": "天价CEO薪酬与看病难形成极致冲突，引发对医疗资本化的愤怒",
+   "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+   "track": "财经",
    "breaking": true,
-   "event_id": "e:我是人民警察不会害你",
-   "batch_window": 22
+   "event_id": "e:asmedicalbillscrushamericanshealthcarece",
+   "batch_window": 23
   }
  ],
  "pushed": [
@@ -25571,7 +25571,8 @@
   "memorysafecandccheckedatcompiletime",
   "goldmansachsispullingclaudecodef7bb55130",
   "amazonsavesmillionsbyreplacingsoc38abf23",
-  "医保不再为价高药多付费"
+  "医保不再为价高药多付费",
+  "我是人民警察不会害你"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27970,7 +27971,8 @@
   "e:memorysafecandccheckedatcompiletime": "Memory safe C and C++, checked at compile time",
   "e:goldmansachsispullingclaudecodefromitsba": "Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders",
   "e:amazonsavesmillionsbyreplacingsonnet46wi": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
-  "e:医保不再为价高药多付费": "医保不再为价高药多付费"
+  "e:医保不再为价高药多付费": "医保不再为价高药多付费",
+  "e:我是人民警察不会害你": "“我是人民警察 不会害你”"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -28296,8 +28298,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:我是人民警察不会害你"
+  },
+  "asmedicalbillscrushamericanshealb1090a18": {
+   "key": "asmedicalbillscrushamericanshealb1090a18",
+   "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+   "rating": "A",
+   "score": 75.45,
+   "angle": "深度解析：为何美国医疗CEO薪酬暴涨19%？揭秘资本如何掏空医疗体系",
+   "hook_reason": "天价CEO薪酬与看病难形成极致冲突，引发对医疗资本化的愤怒",
+   "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:asmedicalbillscrushamericanshealthcarece"
+  },
+  "90后女子靠ai宠物视频月入超10万": {
+   "key": "90后女子靠ai宠物视频月入超10万",
+   "title": "90后女子靠AI宠物视频月入超10万",
+   "rating": "A",
+   "score": 53.38,
+   "angle": "拆解AI宠物视频爆款逻辑，普通人如何利用生成式AI实现低成本副业变现",
+   "hook_reason": "AI变现天花板？90后靠宠物视频月入10万",
+   "url": "https://www.toutiao.com/trending/7718646409906520627/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:90后靠ai宠物视频月入超10万元"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
