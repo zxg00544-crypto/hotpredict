@@ -23059,19 +23059,6 @@
    "batch_window": 14
   },
   {
-   "key": "国家公祭日南京地铁有1站只过不停",
-   "title": "国家公祭日南京地铁有1站只过不停",
-   "rating": "A",
-   "score": 89.5,
-   "angle": "借南京地铁“过站不停”细节，深度解析公祭日仪式感背后的城市记忆与集体共情",
-   "hook_reason": "公祭日地铁过站细节引爆全网，情感共鸣极强，极具爆款潜质",
-   "url": "https://s.weibo.com/weibo?q=国家公祭日南京地铁有1站只过不停",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:国家公祭日南京地铁有1站只过不停",
-   "batch_window": 15
-  },
-  {
    "key": "memorysafecandccheckedatcompiletime",
    "title": "Memory safe C and C++, checked at compile time",
    "rating": "A",
@@ -23096,6 +23083,19 @@
    "breaking": true,
    "event_id": "e:丈夫边家暴边出轨妻子发声",
    "batch_window": 15
+  },
+  {
+   "key": "丈母娘疯抢的ai从业者不受大厂待见了",
+   "title": "丈母娘疯抢的AI从业者不受大厂待见了",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "拆解AI人才供需失衡：为何“丈母娘认证”的高薪岗位正在失效？大厂为何停止扩张AI编制？",
+   "hook_reason": "丈母娘疯抢的AI岗突然遇冷？揭秘大厂裁员背后的残酷真相",
+   "url": "https://www.baidu.com/s?wd=%E4%B8%88%E6%AF%8D%E5%A8%98%E7%96%AF%E6%8A%A2%E7%9A%84AI%E4%BB%8E%E4%B8%9A%E8%80%85%E4%B8%8D%E5%8F%97%E5%A4%A7%E5%8E%82%E5%BE%85%E8%A7%81%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:丈母娘疯抢的ai从业者不受大厂待见了",
+   "batch_window": 16
   }
  ],
  "pushed": [
@@ -25551,7 +25551,8 @@
   "showhnsubvocaltalktoyourcomputer00af79be",
   "90后靠ai宠物视频月入超10万元",
   "postmansilentlyautoinstallsaiplu17fdb0ef",
-  "residentialproxiesdetectedonwhitehousenetwork"
+  "residentialproxiesdetectedonwhitehousenetwork",
+  "国家公祭日南京地铁有1站只过不停"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27943,7 +27944,8 @@
   "e:showhnsubvocaltalktoyourcomputerwithoutm": "Show HN: Subvocal – Talk to your computer without making noise",
   "e:90后靠ai宠物视频月入超10万元": "90后靠AI宠物视频月入超10万元",
   "e:postmansilentlyautoinstallsaipluginsanda": "Postman silently auto-installs AI plugins and attempts to share all API data",
-  "e:residentialproxiesdetectedonwhitehousene": "Residential Proxies Detected on White House Network"
+  "e:residentialproxiesdetectedonwhitehousene": "Residential Proxies Detected on White House Network",
+  "e:国家公祭日南京地铁有1站只过不停": "国家公祭日南京地铁有1站只过不停"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -28149,8 +28151,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:丈夫边家暴边出轨妻子发声"
+  },
+  "丈母娘疯抢的ai从业者不受大厂待见了": {
+   "key": "丈母娘疯抢的ai从业者不受大厂待见了",
+   "title": "丈母娘疯抢的AI从业者不受大厂待见了",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "拆解AI人才供需失衡：为何“丈母娘认证”的高薪岗位正在失效？大厂为何停止扩张AI编制？",
+   "hook_reason": "丈母娘疯抢的AI岗突然遇冷？揭秘大厂裁员背后的残酷真相",
+   "url": "https://www.baidu.com/s?wd=%E4%B8%88%E6%AF%8D%E5%A8%98%E7%96%AF%E6%8A%A2%E7%9A%84AI%E4%BB%8E%E4%B8%9A%E8%80%85%E4%B8%8D%E5%8F%97%E5%A4%A7%E5%8E%82%E5%BE%85%E8%A7%81%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:丈母娘疯抢的ai从业者不受大厂待见了"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 15
+ "a_pushed_window": 16
 }
