@@ -13556,19 +13556,6 @@
    "batch_window": 1
   },
   {
-   "key": "postmansilentlyautoinstallsaiplu17fdb0ef",
-   "title": "Postman silently auto-installs AI plugins and attempts to share all API data",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "从'开发者工具信任崩塌'切入，揭示AI插件背后的数据滥用潜规则，警示行业乱象",
-   "hook_reason": "开发者信仰崩塌：最信任的工具静默上传数据，隐私危机引爆全网愤怒",
-   "url": "https://github.com/postmanlabs/postman-app-support/issues/14370",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:postmansilentlyautoinstallsaipluginsanda",
-   "batch_window": 2
-  },
-  {
    "key": "杂交水稻专家邓国富被开除党籍",
    "title": "杂交水稻专家邓国富被开除党籍",
    "rating": "A",
@@ -23057,6 +23044,32 @@
    "breaking": true,
    "event_id": "e:马光远问90以上散户为何进股市",
    "batch_window": 10
+  },
+  {
+   "key": "女主是真人男主是ai",
+   "title": "女主是真人男主是AI",
+   "rating": "A",
+   "score": 45.45,
+   "angle": "解析AI伴侣技术突破及社会伦理挑战，探讨未来交互形态",
+   "hook_reason": "人机边界模糊，引发伦理与行业冲击讨论",
+   "url": "https://s.weibo.com/weibo?q=女主是真人男主是AI",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:女主是真人男主是ai",
+   "batch_window": 14
+  },
+  {
+   "key": "英伟达下代ai计算卡只租不售",
+   "title": "英伟达下代AI计算卡只租不售",
+   "rating": "A",
+   "score": 40.8,
+   "angle": "解析'只租不售'背后算力垄断逻辑，预测AI应用层成本结构剧变",
+   "hook_reason": "算力巨头商业模式剧变，AI基础设施成本或大洗牌",
+   "url": "https://search.bilibili.com/all?keyword=英伟达下代AI计算卡只租不售",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达下代ai计算卡只租不售",
+   "batch_window": 14
   }
  ],
  "pushed": [
@@ -25510,7 +25523,8 @@
   "showhnwikihackhackertubebutforwi631ba05b",
   "gpt635分钟搓出王者荣耀",
   "showhnsubvocaltalktoyourcomputer00af79be",
-  "90后靠ai宠物视频月入超10万元"
+  "90后靠ai宠物视频月入超10万元",
+  "postmansilentlyautoinstallsaiplu17fdb0ef"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27900,7 +27914,8 @@
   "e:showhnwikihackhackertubebutforwikipediaa": "Show HN: Wikihack – HackerTube, but for Wikipedia articles mentioned on HN",
   "e:gpt635分钟搓出王者荣耀": "GPT6.3 5分钟搓出王者荣耀",
   "e:showhnsubvocaltalktoyourcomputerwithoutm": "Show HN: Subvocal – Talk to your computer without making noise",
-  "e:90后靠ai宠物视频月入超10万元": "90后靠AI宠物视频月入超10万元"
+  "e:90后靠ai宠物视频月入超10万元": "90后靠AI宠物视频月入超10万元",
+  "e:postmansilentlyautoinstallsaipluginsanda": "Postman silently auto-installs AI plugins and attempts to share all API data"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -28034,8 +28049,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:90后靠ai宠物视频月入超10万元"
+  },
+  "女主是真人男主是ai": {
+   "key": "女主是真人男主是ai",
+   "title": "女主是真人男主是AI",
+   "rating": "A",
+   "score": 45.45,
+   "angle": "解析AI伴侣技术突破及社会伦理挑战，探讨未来交互形态",
+   "hook_reason": "人机边界模糊，引发伦理与行业冲击讨论",
+   "url": "https://s.weibo.com/weibo?q=女主是真人男主是AI",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:女主是真人男主是ai"
+  },
+  "英伟达下代ai计算卡只租不售": {
+   "key": "英伟达下代ai计算卡只租不售",
+   "title": "英伟达下代AI计算卡只租不售",
+   "rating": "A",
+   "score": 40.8,
+   "angle": "解析'只租不售'背后算力垄断逻辑，预测AI应用层成本结构剧变",
+   "hook_reason": "算力巨头商业模式剧变，AI基础设施成本或大洗牌",
+   "url": "https://search.bilibili.com/all?keyword=英伟达下代AI计算卡只租不售",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达下代ai计算卡只租不售"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 13
+ "a_pushed_window": 14
 }
