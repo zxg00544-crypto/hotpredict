@@ -15077,19 +15077,6 @@
    "batch_window": 3
   },
   {
-   "key": "goldmansachsispullingclaudecodef7bb55130",
-   "title": "Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "解析GS撤下Claude Code的底层逻辑：是安全合规阵痛还是商业策略？揭秘金融机构AI落地的真实困境与未来走向。",
-   "hook_reason": "华尔街顶级投行竟弃用最强AI代码助手？内幕令人细思极恐",
-   "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:goldmansachsispullingclaudecodefromitsba",
-   "batch_window": 4
-  },
-  {
    "key": "英伟达ceo黄仁勋在发给全体员工的邮件中就婚外情一事致歉",
    "title": "英伟达CEO黄仁勋在发给全体员工的邮件中，就婚外情一事致歉。",
    "rating": "A",
@@ -25555,7 +25542,8 @@
   "国家公祭日南京地铁有1站只过不停",
   "丈母娘疯抢的ai从业者不受大厂待见了",
   "加沙孕妇被炸死医生剖腹救出婴儿",
-  "memorysafecandccheckedatcompiletime"
+  "memorysafecandccheckedatcompiletime",
+  "goldmansachsispullingclaudecodef7bb55130"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27951,7 +27939,8 @@
   "e:国家公祭日南京地铁有1站只过不停": "国家公祭日南京地铁有1站只过不停",
   "e:丈母娘疯抢的ai从业者不受大厂待见了": "丈母娘疯抢的AI从业者不受大厂待见了",
   "e:加沙孕妇被炸死医生剖腹救出婴儿": "加沙孕妇被炸死 医生剖腹救出婴儿",
-  "e:memorysafecandccheckedatcompiletime": "Memory safe C and C++, checked at compile time"
+  "e:memorysafecandccheckedatcompiletime": "Memory safe C and C++, checked at compile time",
+  "e:goldmansachsispullingclaudecodefromitsba": "Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -28220,5 +28209,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
