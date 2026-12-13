@@ -15805,19 +15805,6 @@
    "batch_window": 23
   },
   {
-   "key": "nvidiaannouncesceotransition",
-   "title": "NVIDIA Announces CEO Transition",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "深度解读CEO过渡对CUDA生态稳定性及AI算力垄断地位的影响",
-   "hook_reason": "英伟达换帅？芯片霸主变天，AI逻辑生变",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:nvidiaannouncesceotransition",
-   "batch_window": 23
-  },
-  {
    "key": "黄仁勋辞去英伟达ceo职务",
    "title": "黄仁勋辞去英伟达CEO职务",
    "rating": "A",
@@ -25589,7 +25576,8 @@
   "googleswepoints48aiagentsatnasala50d1d36",
   "afalsesmokealarmalmostdrownedjanba6c2ac2",
   "humblebundlejustkilledmostofthei881e22ca",
-  "linuxform4macswithvulkan14m5laun18c37ba7"
+  "linuxform4macswithvulkan14m5laun18c37ba7",
+  "nvidiaannouncesceotransition"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28006,7 +27994,8 @@
   "e:googleswepoints48aiagentsatnasalidarfind": "Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h",
   "e:afalsesmokealarmalmostdrownedjanestreets": "A false smoke alarm almost drowned Jane Street's only NYC datacenter",
   "e:humblebundlejustkilledmostoftheirsecurit": "Humble Bundle just killed most of their security through vibecoding",
-  "e:linuxform4macswithvulkan14m5launchimmine": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release"
+  "e:linuxform4macswithvulkan14m5launchimmine": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+  "e:nvidiaannouncesceotransition": "NVIDIA Announces CEO Transition"
  },
  "a_seen": {
   "如何评价openai提出算术张量几何解决了包括abcerh沙努尔猜想等一众难题": {
@@ -28131,5 +28120,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
