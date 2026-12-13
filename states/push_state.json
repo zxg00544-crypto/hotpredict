@@ -15480,19 +15480,6 @@
    "batch_window": 21
   },
   {
-   "key": "alphaproofcode",
-   "title": "AlphaProof Code",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "解析AlphaProof Code如何重塑软件验证逻辑，探讨AI在形式化验证中的颠覆性潜力",
-   "hook_reason": "DeepMind发布AlphaProof Code，AI自动证明数学代码引发热议",
-   "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:alphaproofcode",
-   "batch_window": 22
-  },
-  {
    "key": "amd宣布基于zen6架构的第六代epycsp7处理器已全面上市",
    "title": "AMD宣布，基于Zen 6架构的第六代EPYC SP7处理器已全面上市。",
    "rating": "A",
@@ -23083,6 +23070,32 @@
    "breaking": true,
    "event_id": "e:asmedicalbillscrushamericanshealthcarece",
    "batch_window": 23
+  },
+  {
+   "key": "央视曝光后苏州连夜核查处置",
+   "title": "央视曝光后苏州连夜核查处置",
+   "rating": "A",
+   "score": 43.5,
+   "angle": "解析央视曝光背后的监管逻辑与苏州“连夜”响应的体制特征",
+   "hook_reason": "央视点名+连夜核查，官方行动力引发好奇",
+   "url": "https://s.weibo.com/weibo?q=央视曝光后苏州连夜核查处置",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:央视曝光后苏州连夜核查处置",
+   "batch_window": 2
+  },
+  {
+   "key": "g20迈阿密峰会",
+   "title": "G20迈阿密峰会",
+   "rating": "A",
+   "score": 51.78,
+   "angle": "拆解G20迈阿密宣言核心条款，预测对华贸易政策转向及美股联动反应",
+   "hook_reason": "全球政经风向标，解读G20最新议程与对普通人的影响",
+   "url": "https://s.weibo.com/weibo?q=G20迈阿密峰会",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:g20迈阿密峰会",
+   "batch_window": 2
   }
  ],
  "pushed": [
@@ -25558,7 +25571,8 @@
   "火柴人vs索尼克",
   "数学家如何应对ai发明新工具",
   "央视曝光成瘾药网上暗语交易",
-  "买黄金是有风险的"
+  "买黄金是有风险的",
+  "alphaproofcode"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27970,7 +27984,8 @@
   "e:火柴人vs索尼克": "火柴人VS索尼克",
   "e:数学家如何应对ai发明新工具": "数学家如何应对AI发明新工具",
   "e:央视曝光成瘾药网上暗语交易": "央视曝光成瘾药网上暗语交易",
-  "e:买黄金是有风险的": "买黄金是有风险的"
+  "e:买黄金是有风险的": "买黄金是有风险的",
+  "e:alphaproofcode": "AlphaProof Code"
  },
  "a_seen": {
   "如何评价openai提出算术张量几何解决了包括abcerh沙努尔猜想等一众难题": {
@@ -27996,8 +28011,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:冯骥谈ai自主生成动画"
+  },
+  "2027年中国经济这样干": {
+   "key": "2027年中国经济这样干",
+   "title": "2027年中国经济这样干",
+   "rating": "A",
+   "score": 44.95,
+   "angle": "解读2027经济规划：哪些行业将迎来爆发期，普通人的财富密码藏在哪里？",
+   "hook_reason": "政策风向标，关乎未来5年钱包与行业机会",
+   "url": "https://s.weibo.com/weibo?q=2027年中国经济这样干",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:中央经济工作会议在北京举行部署2027年经济工作有哪些重要信息值得关注"
+  },
+  "央视曝光后苏州连夜核查处置": {
+   "key": "央视曝光后苏州连夜核查处置",
+   "title": "央视曝光后苏州连夜核查处置",
+   "rating": "A",
+   "score": 43.5,
+   "angle": "解析央视曝光背后的监管逻辑与苏州“连夜”响应的体制特征",
+   "hook_reason": "央视点名+连夜核查，官方行动力引发好奇",
+   "url": "https://s.weibo.com/weibo?q=央视曝光后苏州连夜核查处置",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:央视曝光后苏州连夜核查处置"
+  },
+  "g20迈阿密峰会": {
+   "key": "g20迈阿密峰会",
+   "title": "G20迈阿密峰会",
+   "rating": "A",
+   "score": 51.78,
+   "angle": "拆解G20迈阿密宣言核心条款，预测对华贸易政策转向及美股联动反应",
+   "hook_reason": "全球政经风向标，解读G20最新议程与对普通人的影响",
+   "url": "https://s.weibo.com/weibo?q=G20迈阿密峰会",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:g20迈阿密峰会"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
