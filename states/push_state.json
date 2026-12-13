@@ -15584,19 +15584,6 @@
    "batch_window": 2
   },
   {
-   "key": "afalsesmokealarmalmostdrownedjanba6c2ac2",
-   "title": "A false smoke alarm almost drowned Jane Street's only NYC datacenter",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "复盘Jane Street数据中心单点故障，探讨顶级机构的基础设施韧性与风控逻辑",
-   "hook_reason": "顶级量化公司数据中心险被误报烟火吞没",
-   "url": "https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:afalsesmokealarmalmostdrownedjanestreets",
-   "batch_window": 2
-  },
-  {
    "key": "网红打pk猝死母亲不知其做危险直播",
    "title": "网红打pk猝死母亲不知其做危险直播",
    "rating": "A",
@@ -23109,6 +23096,19 @@
    "breaking": true,
    "event_id": "e:习近平抵达美国迈阿密出席g20峰会",
    "batch_window": 3
+  },
+  {
+   "key": "aiiswritingtheequivalentofthepub148bae2c",
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "解析AI生成文本爆发式增长对信息生态与内容行业的冲击",
+   "hook_reason": "AI 15天产出量超人类互联网总量，数据震撼",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:aiiswritingtheequivalentofthepublicinter",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -25586,7 +25586,8 @@
   "央视曝光成瘾药网上暗语交易",
   "买黄金是有风险的",
   "alphaproofcode",
-  "googleswepoints48aiagentsatnasala50d1d36"
+  "googleswepoints48aiagentsatnasala50d1d36",
+  "afalsesmokealarmalmostdrownedjanba6c2ac2"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28000,7 +28001,8 @@
   "e:央视曝光成瘾药网上暗语交易": "央视曝光成瘾药网上暗语交易",
   "e:买黄金是有风险的": "买黄金是有风险的",
   "e:alphaproofcode": "AlphaProof Code",
-  "e:googleswepoints48aiagentsatnasalidarfind": "Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h"
+  "e:googleswepoints48aiagentsatnasalidarfind": "Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h",
+  "e:afalsesmokealarmalmostdrownedjanestreets": "A false smoke alarm almost drowned Jane Street's only NYC datacenter"
  },
  "a_seen": {
   "如何评价openai提出算术张量几何解决了包括abcerh沙努尔猜想等一众难题": {
@@ -28086,8 +28088,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:习近平抵达美国迈阿密出席g20峰会"
+  },
+  "aiiswritingtheequivalentofthepub148bae2c": {
+   "key": "aiiswritingtheequivalentofthepub148bae2c",
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "解析AI生成文本爆发式增长对信息生态与内容行业的冲击",
+   "hook_reason": "AI 15天产出量超人类互联网总量，数据震撼",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:aiiswritingtheequivalentofthepublicinter"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
