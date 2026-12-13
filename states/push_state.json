@@ -23059,19 +23059,6 @@
    "batch_window": 6
   },
   {
-   "key": "专家解读中央经济工作会议",
-   "title": "专家解读中央经济工作会议",
-   "rating": "A",
-   "score": 80.35,
-   "angle": "拆解会议关键词，预判2025年政策风口与行业红利",
-   "hook_reason": "顶层政策定调，直接影响明年投资与经济走向",
-   "url": "https://s.weibo.com/weibo?q=专家解读中央经济工作会议",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:专家解读中央经济工作会议",
-   "batch_window": 7
-  },
-  {
    "key": "昇腾芯片国产替代机会",
    "title": "昇腾芯片国产替代机会",
    "rating": "A",
@@ -25530,7 +25517,8 @@
   "workingwithacademiccommunitiesto7777298b",
   "gitforuslegislation",
   "patrickstewarthasdied",
-  "a股暖性因子吹响集结号"
+  "a股暖性因子吹响集结号",
+  "专家解读中央经济工作会议"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27914,7 +27902,8 @@
   "e:workingwithacademiccommunitiestobuildsci": "Working with academic communities to build scientific understanding",
   "e:gitforuslegislation": "Git for US Legislation",
   "e:patrickstewarthasdied": "Patrick Stewart has died",
-  "e:a股暖性因子吹响集结号": "A股暖性因子吹响集结号"
+  "e:a股暖性因子吹响集结号": "A股暖性因子吹响集结号",
+  "e:专家解读中央经济工作会议": "专家解读中央经济工作会议"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -27982,10 +27971,10 @@
    "title": "专家解读中央经济工作会议",
    "rating": "A",
    "score": 80.35,
-   "angle": "拆解会议关键词，预判2025年政策风口与行业红利",
-   "hook_reason": "顶层政策定调，直接影响明年投资与经济走向",
+   "angle": "拆解会议通稿关键词，预判2025年哪些行业迎风口、哪些踩雷。",
+   "hook_reason": "顶层政策风向标，直接影响明年钱袋子与行业布局。",
    "url": "https://s.weibo.com/weibo?q=专家解读中央经济工作会议",
-   "track": "财经",
+   "track": "大咖发言",
    "breaking": true,
    "event_id": "e:专家解读中央经济工作会议"
   },
@@ -27993,9 +27982,9 @@
    "key": "昇腾芯片国产替代机会",
    "title": "昇腾芯片国产替代机会",
    "rating": "A",
-   "score": 79.5,
-   "angle": "深度解析昇腾在AI算力封锁下的突围路径，探讨其对国产科技产业链的重构逻辑。",
-   "hook_reason": "国产芯片替代窗口期，涉及供应链安全与产业机会，情绪共鸣强。",
+   "score": 79.2,
+   "angle": "昇腾910B实战落地，对比H20差距，谁在买单，谁在接盘，资本暗流涌动",
+   "hook_reason": "国产芯片替代英伟达，产业链大洗牌，关乎投资与产业安全",
    "url": "https://s.weibo.com/weibo?q=昇腾芯片国产替代机会",
    "track": "科技",
    "breaking": true,
@@ -28003,5 +27992,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
