@@ -23072,19 +23072,6 @@
    "batch_window": 18
   },
   {
-   "key": "买黄金是有风险的",
-   "title": "买黄金是有风险的",
-   "rating": "A",
-   "score": 80.14,
-   "angle": "揭秘黄金波动真相，警示盲目追涨风险，提供理性投资视角",
-   "hook_reason": "打破黄金避险神话，直击散户投资痛点",
-   "url": "https://s.weibo.com/weibo?q=买黄金是有风险的",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:买黄金是有风险的",
-   "batch_window": 21
-  },
-  {
    "key": "asmedicalbillscrushamericanshealb1090a18",
    "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
    "rating": "A",
@@ -25570,7 +25557,8 @@
   "冯骥谈ai自主生成动画",
   "火柴人vs索尼克",
   "数学家如何应对ai发明新工具",
-  "央视曝光成瘾药网上暗语交易"
+  "央视曝光成瘾药网上暗语交易",
+  "买黄金是有风险的"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27981,7 +27969,8 @@
   "e:冯骥谈ai自主生成动画": "冯骥谈AI自主生成动画",
   "e:火柴人vs索尼克": "火柴人VS索尼克",
   "e:数学家如何应对ai发明新工具": "数学家如何应对AI发明新工具",
-  "e:央视曝光成瘾药网上暗语交易": "央视曝光成瘾药网上暗语交易"
+  "e:央视曝光成瘾药网上暗语交易": "央视曝光成瘾药网上暗语交易",
+  "e:买黄金是有风险的": "买黄金是有风险的"
  },
  "a_seen": {
   "如何评价openai提出算术张量几何解决了包括abcerh沙努尔猜想等一众难题": {
@@ -28010,5 +27999,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
