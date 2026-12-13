@@ -23059,19 +23059,6 @@
    "batch_window": 14
   },
   {
-   "key": "memorysafecandccheckedatcompiletime",
-   "title": "Memory safe C and C++, checked at compile time",
-   "rating": "A",
-   "score": 77.0,
-   "angle": "深度解析编译期内存安全：C/C++如何终结段错误与缓冲区溢出",
-   "hook_reason": "告别野指针崩溃，C++安全新标准引发开发者狂欢",
-   "url": "https://safe-c-project.github.io/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:memorysafecandccheckedatcompiletime",
-   "batch_window": 15
-  },
-  {
    "key": "丈夫边家暴边出轨妻子发声",
    "title": "丈夫边家暴边出轨妻子发声",
    "rating": "A",
@@ -25567,7 +25554,8 @@
   "residentialproxiesdetectedonwhitehousenetwork",
   "国家公祭日南京地铁有1站只过不停",
   "丈母娘疯抢的ai从业者不受大厂待见了",
-  "加沙孕妇被炸死医生剖腹救出婴儿"
+  "加沙孕妇被炸死医生剖腹救出婴儿",
+  "memorysafecandccheckedatcompiletime"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27962,7 +27950,8 @@
   "e:residentialproxiesdetectedonwhitehousene": "Residential Proxies Detected on White House Network",
   "e:国家公祭日南京地铁有1站只过不停": "国家公祭日南京地铁有1站只过不停",
   "e:丈母娘疯抢的ai从业者不受大厂待见了": "丈母娘疯抢的AI从业者不受大厂待见了",
-  "e:加沙孕妇被炸死医生剖腹救出婴儿": "加沙孕妇被炸死 医生剖腹救出婴儿"
+  "e:加沙孕妇被炸死医生剖腹救出婴儿": "加沙孕妇被炸死 医生剖腹救出婴儿",
+  "e:memorysafecandccheckedatcompiletime": "Memory safe C and C++, checked at compile time"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -28231,5 +28220,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 18
+ "a_pushed_window": 19
 }
