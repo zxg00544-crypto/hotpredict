@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-13",
  "a_pending": [
   {
@@ -15454,19 +15454,6 @@
    "batch_window": 12
   },
   {
-   "key": "amazonsavesmillionsbyreplacingsoc38abf23",
-   "title": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "解析亚马逊如何用Strands Decider替代Sonnet 4.6，揭示AI架构从“大而全”转向“小而精”的降本逻辑，预判未来企业级AI选型风向。",
-   "hook_reason": "亚马逊弃用顶级模型，成本剧降，AI降本增效新范式",
-   "url": "https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:amazonsavesmillionsbyreplacingsonnet46wi",
-   "batch_window": 16
-  },
-  {
    "key": "连续冲高回落a股在等什么",
    "title": "连续冲高回落A股在等什么",
    "rating": "A",
@@ -23083,6 +23070,45 @@
    "breaking": true,
    "event_id": "e:ai短剧编剧不想做鄙视链底端",
    "batch_window": 18
+  },
+  {
+   "key": "医保不再为价高药多付费",
+   "title": "医保不再为价高药多付费",
+   "rating": "A",
+   "score": 96.0,
+   "angle": "深度解析医保DRG改革对高值耗材与特药产业链的重构",
+   "hook_reason": "关乎药企生死与医保钱包，利益冲突强烈",
+   "url": "https://s.weibo.com/weibo?q=医保不再为价高药多付费",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:医保不再为价高药多付费",
+   "batch_window": 21
+  },
+  {
+   "key": "女大学生在遇难同胞纪念馆外痛哭",
+   "title": "女大学生在遇难同胞纪念馆外痛哭",
+   "rating": "A",
+   "score": 91.5,
+   "angle": "从历史记忆的代际传承切入，探讨当代青年在历史教育中的情感共振与身份认同。",
+   "hook_reason": "青年学子在历史痛处前的真情流露，极易引发集体共情与代际反思。",
+   "url": "https://s.weibo.com/weibo?q=女大学生在遇难同胞纪念馆外痛哭",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:女大学生在遇难同胞纪念馆外痛哭",
+   "batch_window": 21
+  },
+  {
+   "key": "中央经济工作会议五个深意",
+   "title": "中央经济工作会议五个深意",
+   "rating": "A",
+   "score": 45.35,
+   "angle": "拆解“五个深意”背后的政策红利，精准定位明年个人理财与行业避坑指南。",
+   "hook_reason": "顶层信号释放，预判明年钱包与行业风向。",
+   "url": "https://s.weibo.com/weibo?q=中央经济工作会议五个深意",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:中央经济工作会议五个深意",
+   "batch_window": 21
   }
  ],
  "pushed": [
@@ -25543,7 +25569,8 @@
   "丈母娘疯抢的ai从业者不受大厂待见了",
   "加沙孕妇被炸死医生剖腹救出婴儿",
   "memorysafecandccheckedatcompiletime",
-  "goldmansachsispullingclaudecodef7bb55130"
+  "goldmansachsispullingclaudecodef7bb55130",
+  "amazonsavesmillionsbyreplacingsoc38abf23"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -27940,7 +27967,8 @@
   "e:丈母娘疯抢的ai从业者不受大厂待见了": "丈母娘疯抢的AI从业者不受大厂待见了",
   "e:加沙孕妇被炸死医生剖腹救出婴儿": "加沙孕妇被炸死 医生剖腹救出婴儿",
   "e:memorysafecandccheckedatcompiletime": "Memory safe C and C++, checked at compile time",
-  "e:goldmansachsispullingclaudecodefromitsba": "Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders"
+  "e:goldmansachsispullingclaudecodefromitsba": "Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders",
+  "e:amazonsavesmillionsbyreplacingsonnet46wi": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider"
  },
  "a_seen": {
   "顺丰真正的问题是什么": {
@@ -28206,8 +28234,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:ai短剧编剧不想做鄙视链底端"
+  },
+  "医保不再为价高药多付费": {
+   "key": "医保不再为价高药多付费",
+   "title": "医保不再为价高药多付费",
+   "rating": "A",
+   "score": 96.0,
+   "angle": "深度解析医保DRG改革对高值耗材与特药产业链的重构",
+   "hook_reason": "关乎药企生死与医保钱包，利益冲突强烈",
+   "url": "https://s.weibo.com/weibo?q=医保不再为价高药多付费",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:医保不再为价高药多付费"
+  },
+  "女大学生在遇难同胞纪念馆外痛哭": {
+   "key": "女大学生在遇难同胞纪念馆外痛哭",
+   "title": "女大学生在遇难同胞纪念馆外痛哭",
+   "rating": "A",
+   "score": 91.5,
+   "angle": "从历史记忆的代际传承切入，探讨当代青年在历史教育中的情感共振与身份认同。",
+   "hook_reason": "青年学子在历史痛处前的真情流露，极易引发集体共情与代际反思。",
+   "url": "https://s.weibo.com/weibo?q=女大学生在遇难同胞纪念馆外痛哭",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:女大学生在遇难同胞纪念馆外痛哭"
+  },
+  "中央经济工作会议五个深意": {
+   "key": "中央经济工作会议五个深意",
+   "title": "中央经济工作会议五个深意",
+   "rating": "A",
+   "score": 45.35,
+   "angle": "拆解“五个深意”背后的政策红利，精准定位明年个人理财与行业避坑指南。",
+   "hook_reason": "顶层信号释放，预判明年钱包与行业风向。",
+   "url": "https://s.weibo.com/weibo?q=中央经济工作会议五个深意",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:中央经济工作会议五个深意"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
