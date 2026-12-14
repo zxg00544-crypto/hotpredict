@@ -21902,19 +21902,6 @@
    "batch_window": 8
   },
   {
-   "key": "hashicorphasbeenbreached",
-   "title": "HashiCorp Has Been Breached",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "剖析HashiCorp CI系统泄露细节，警示企业云原生供应链安全盲区与应急响应当",
-   "hook_reason": "巨头HashiCorp遭入侵，开发工具供应链安全警报拉响",
-   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:hashicorphasbeenbreached",
-   "batch_window": 22
-  },
-  {
    "key": "华裔店主掏枪闹事者秒冷静",
    "title": "华裔店主掏枪闹事者秒冷静",
    "rating": "A",
@@ -25740,7 +25727,8 @@
   "nsaadvisesimmediatetransitiontop1d4c8f41",
   "geminiagent",
   "didairediscoveracryptographicatt0f60baad",
-  "tencentsolves65unsolvedmathprobl1912fa43"
+  "tencentsolves65unsolvedmathprobl1912fa43",
+  "hashicorphasbeenbreached"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28191,7 +28179,8 @@
   "e:nsaadvisesimmediatetransitiontopostquant": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
   "e:geminiagent": "Gemini Agent",
   "e:didairediscoveracryptographicattacknsaha": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-  "e:tencentsolves65unsolvedmathproblemswitho": "Tencent solves 65 unsolved math problems with open-weight models and traces"
+  "e:tencentsolves65unsolvedmathproblemswitho": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+  "e:hashicorphasbeenbreached": "HashiCorp Has Been Breached"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28304,5 +28293,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
