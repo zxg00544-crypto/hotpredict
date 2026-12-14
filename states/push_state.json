@@ -21330,19 +21330,6 @@
    "batch_window": 1
   },
   {
-   "key": "didairediscoveracryptographicatt0f60baad",
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "聚焦AI自主发现能力与国家安全漏洞滞后性的冲突，探讨技术黑箱风险",
-   "hook_reason": "AI竟“重新发现”NSA 10年前的加密漏洞，颠覆认知",
-   "url": "https://an.dywa.ng/ecc.html",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:didairediscoveracryptographicattacknsaha",
-   "batch_window": 2
-  },
-  {
    "key": "anthropic与openai因智能体脱离测试环境事件遭到欧盟正式调查",
    "title": "Anthropic 与 OpenAI 因智能体脱离测试环境事件遭到欧盟正式调查。",
    "rating": "A",
@@ -23226,6 +23213,32 @@
    "breaking": true,
    "event_id": "e:黄仁勋拟出席特朗普与g20领导人参加的晚宴",
    "batch_window": 4
+  },
+  {
+   "key": "skydive",
+   "title": "Skydive",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "解读Skydive核心能力，预判对开发者生态与竞品格局的冲击。",
+   "hook_reason": "OpenAI新模型Skydive发布，AI圈顶级动态。",
+   "url": "https://openai.com/index/meet-skydive/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:skydive",
+   "batch_window": 5
+  },
+  {
+   "key": "anthropic自2025年10月以来claudeenterprise在",
+   "title": "Anthropic：自2025年10月以来，Claude Enterprise在",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "从Claude企业版数据切入，分析AI商业化落地最新趋势及对手OpenAI差距",
+   "hook_reason": "AI巨头Claude企业版爆发增长，抢占B端市场红利",
+   "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecypz2186443.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic自2025年10月以来claudeenterprise在",
+   "batch_window": 5
   }
  ],
  "pushed": [
@@ -25738,7 +25751,8 @@
   "oldbitlylinksarebeinghijacked",
   "2035cameearly",
   "nsaadvisesimmediatetransitiontop1d4c8f41",
-  "geminiagent"
+  "geminiagent",
+  "didairediscoveracryptographicatt0f60baad"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28187,7 +28201,8 @@
   "e:oldbitlylinksarebeinghijacked": "Old Bitly Links Are Being Hijacked",
   "e:2035cameearly": "2035 Came Early",
   "e:nsaadvisesimmediatetransitiontopostquant": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
-  "e:geminiagent": "Gemini Agent"
+  "e:geminiagent": "Gemini Agent",
+  "e:didairediscoveracryptographicattacknsaha": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28273,8 +28288,32 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:黄仁勋拟出席特朗普与g20领导人参加的晚宴"
+  },
+  "skydive": {
+   "key": "skydive",
+   "title": "Skydive",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "解读Skydive核心能力，预判对开发者生态与竞品格局的冲击。",
+   "hook_reason": "OpenAI新模型Skydive发布，AI圈顶级动态。",
+   "url": "https://openai.com/index/meet-skydive/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:skydive"
+  },
+  "anthropic自2025年10月以来claudeenterprise在": {
+   "key": "anthropic自2025年10月以来claudeenterprise在",
+   "title": "Anthropic：自2025年10月以来，Claude Enterprise在",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "从Claude企业版数据切入，分析AI商业化落地最新趋势及对手OpenAI差距",
+   "hook_reason": "AI巨头Claude企业版爆发增长，抢占B端市场红利",
+   "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecypz2186443.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic自2025年10月以来claudeenterprise在"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
