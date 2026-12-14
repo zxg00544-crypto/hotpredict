@@ -23111,19 +23111,6 @@
    "batch_window": 9
   },
   {
-   "key": "甘肃会宁地震已致甘肃14人遇难",
-   "title": "甘肃会宁地震已致甘肃14人遇难",
-   "rating": "A",
-   "score": 88.5,
-   "angle": "紧急辟谣与救援进展，聚焦官方通报与民间互助的温情反差",
-   "hook_reason": "突发重大伤亡，14人遇难，恐慌与关怀情绪极度高",
-   "url": "https://s.weibo.com/weibo?q=甘肃会宁地震已致甘肃14人遇难",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:甘肃会宁地震已致甘肃14人遇难",
-   "batch_window": 10
-  },
-  {
    "key": "cve2026146431dropbearsshtimingle51644bea",
    "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
    "rating": "A",
@@ -23187,6 +23174,19 @@
    "breaking": true,
    "event_id": "e:3年期和5年期银行定期存款利率降了",
    "batch_window": 15
+  },
+  {
+   "key": "甘肃会宁震区急需帐篷和取暖火炉",
+   "title": "甘肃会宁震区急需帐篷和取暖火炉",
+   "rating": "A",
+   "score": 70.37,
+   "angle": "梳理震区急需物资清单及最新救援动态，呼吁社会关注",
+   "hook_reason": "突发地震急需物资，生命至上，全网关注救援进度",
+   "url": "https://s.weibo.com/weibo?q=甘肃会宁震区急需帐篷和取暖火炉",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:甘肃会宁震区急需帐篷和取暖火炉",
+   "batch_window": 16
   }
  ],
  "pushed": [
@@ -25676,7 +25676,8 @@
   "甘肃会宁地震已致39人遇难",
   "特斯拉fsd遭俄罗斯车主破解",
   "家长群里一句精神疾病致孩子被迫休学",
-  "gpt63复原圆明园"
+  "gpt63复原圆明园",
+  "甘肃会宁地震已致甘肃14人遇难"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28102,7 +28103,8 @@
   "e:甘肃会宁地震已致39人遇难": "甘肃会宁地震已致39人遇难",
   "e:特斯拉fsd遭俄罗斯车主破解": "特斯拉FSD遭俄罗斯车主破解",
   "e:家长群里一句精神疾病致孩子被迫休学": "家长群里一句精神疾病致孩子被迫休学",
-  "e:gpt63复原圆明园": "GPT6.3复原圆明园"
+  "e:gpt63复原圆明园": "GPT6.3复原圆明园",
+  "e:甘肃会宁地震已致甘肃14人遇难": "甘肃会宁地震已致甘肃14人遇难"
  },
  "a_seen": {
   "如何评价openai提出算术张量几何解决了包括abcerh沙努尔猜想等一众难题": {
@@ -28416,8 +28418,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:3年期和5年期银行定期存款利率降了"
+  },
+  "甘肃会宁震区急需帐篷和取暖火炉": {
+   "key": "甘肃会宁震区急需帐篷和取暖火炉",
+   "title": "甘肃会宁震区急需帐篷和取暖火炉",
+   "rating": "A",
+   "score": 70.37,
+   "angle": "梳理震区急需物资清单及最新救援动态，呼吁社会关注",
+   "hook_reason": "突发地震急需物资，生命至上，全网关注救援进度",
+   "url": "https://s.weibo.com/weibo?q=甘肃会宁震区急需帐篷和取暖火炉",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:甘肃会宁震区急需帐篷和取暖火炉"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 15
+ "a_pushed_window": 16
 }
