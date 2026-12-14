@@ -23202,19 +23202,6 @@
    "batch_window": 21
   },
   {
-   "key": "财政部明年适当提高养老金",
-   "title": "财政部：明年适当提高养老金",
-   "rating": "A",
-   "score": 81.95,
-   "angle": "解读“适当提高”背后的财政压力与民生平衡，算清退休账户里能多拿多少钱",
-   "hook_reason": "养老金上调直接关系钱袋子，全民关注的民生重磅利好",
-   "url": "https://www.toutiao.com/trending/7718958148417896970/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:财政部明年适当提高养老金",
-   "batch_window": 22
-  },
-  {
    "key": "deepseekv41flash1214",
    "title": "DeepSeek-v4.1-Flash-1214",
    "rating": "A",
@@ -25722,7 +25709,8 @@
   "多家跨界车企退出造车",
   "3年期和5年期银行定期存款利率降了",
   "深圳恒大首轮债权清偿率仅0027欠1万还27元对普通债权人意味着什么",
-  "cve2026146431dropbearsshtimingle51644bea"
+  "cve2026146431dropbearsshtimingle51644bea",
+  "财政部明年适当提高养老金"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28155,7 +28143,8 @@
   "e:多家跨界车企退出造车": "多家跨界车企退出造车",
   "e:3年期和5年期银行定期存款利率降了": "3年期和5年期银行定期存款利率降了",
   "e:深圳恒大首轮债权清偿率仅0027欠1万还27元对普通债权人意味着什么": "深圳恒大首轮债权清偿率仅 0.027% ，欠 1 万还 2.7 元，对普通债权人意味着什么？",
-  "e:cve2026146431dropbearsshtimingleakallows": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key"
+  "e:cve2026146431dropbearsshtimingleakallows": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+  "e:财政部明年适当提高养老金": "财政部：明年适当提高养老金"
  },
  "a_seen": {
   "如何评价openai提出算术张量几何解决了包括abcerh沙努尔猜想等一众难题": {
@@ -28592,5 +28581,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
