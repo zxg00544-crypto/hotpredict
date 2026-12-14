@@ -20641,19 +20641,6 @@
    "batch_window": 23
   },
   {
-   "key": "nsaadvisesimmediatetransitiontop1d4c8f41",
-   "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "解读NSA紧急通告，科普量子计算如何破解传统密码及影响",
-   "hook_reason": "国家安全局警告量子威胁迫近，关乎所有数字隐私",
-   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:nsaadvisesimmediatetransitiontopostquant",
-   "batch_window": 1
-  },
-  {
    "key": "任正非特朗普",
    "title": "任正非 特朗普",
    "rating": "A",
@@ -23213,6 +23200,32 @@
    "breaking": true,
    "event_id": "e:习近平出席g20峰会并发表重要讲话",
    "batch_window": 1
+  },
+  {
+   "key": "geminiagent",
+   "title": "Gemini Agent",
+   "rating": "A",
+   "score": 83.5,
+   "angle": "从 Gemini Agent 突破分析，探讨 AI 从‘工具’向‘代理人’范式转移对就业与商业逻辑的颠覆",
+   "hook_reason": "Gemini Agent 登顶 HN，AI 自主性临界点引发热议",
+   "url": "https://gemini.google/overview/agent/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:geminiagent",
+   "batch_window": 3
+  },
+  {
+   "key": "openai将允许用户以人类语速通过语音操控电脑",
+   "title": "OpenAI将允许用户以人类语速通过语音操控电脑。",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "OpenAI语音操控新特性，人类语速交互将如何重塑办公效率与无障碍科技",
+   "hook_reason": "AI语音操控电脑提速，未来交互革命",
+   "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecufz4553704.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openai推出skydive计算机使用界面向欧洲经济区英国瑞士以外的c",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -25723,7 +25736,8 @@
   "证监会研究投融资改革跨部委机制",
   "deepseekv41flash1214",
   "oldbitlylinksarebeinghijacked",
-  "2035cameearly"
+  "2035cameearly",
+  "nsaadvisesimmediatetransitiontop1d4c8f41"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28170,7 +28184,8 @@
   "e:证监会研究投融资改革跨部委机制": "证监会研究投融资改革跨部委机制",
   "e:如何评价deepseekv41flash1214": "DeepSeek-v4.1-Flash-1214",
   "e:oldbitlylinksarebeinghijacked": "Old Bitly Links Are Being Hijacked",
-  "e:2035cameearly": "2035 Came Early"
+  "e:2035cameearly": "2035 Came Early",
+  "e:nsaadvisesimmediatetransitiontopostquant": "NSA Advises Immediate Transition to Post-Quantum Cryptography"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28220,8 +28235,32 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:g20迈阿密峰会开幕"
+  },
+  "geminiagent": {
+   "key": "geminiagent",
+   "title": "Gemini Agent",
+   "rating": "A",
+   "score": 83.5,
+   "angle": "从 Gemini Agent 突破分析，探讨 AI 从‘工具’向‘代理人’范式转移对就业与商业逻辑的颠覆",
+   "hook_reason": "Gemini Agent 登顶 HN，AI 自主性临界点引发热议",
+   "url": "https://gemini.google/overview/agent/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:geminiagent"
+  },
+  "openai将允许用户以人类语速通过语音操控电脑": {
+   "key": "openai将允许用户以人类语速通过语音操控电脑",
+   "title": "OpenAI将允许用户以人类语速通过语音操控电脑。",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "OpenAI语音操控新特性，人类语速交互将如何重塑办公效率与无障碍科技",
+   "hook_reason": "AI语音操控电脑提速，未来交互革命",
+   "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecufz4553704.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openai推出skydive计算机使用界面向欧洲经济区英国瑞士以外的c"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
