@@ -23202,19 +23202,6 @@
    "batch_window": 1
   },
   {
-   "key": "geminiagent",
-   "title": "Gemini Agent",
-   "rating": "A",
-   "score": 83.5,
-   "angle": "从 Gemini Agent 突破分析，探讨 AI 从‘工具’向‘代理人’范式转移对就业与商业逻辑的颠覆",
-   "hook_reason": "Gemini Agent 登顶 HN，AI 自主性临界点引发热议",
-   "url": "https://gemini.google/overview/agent/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:geminiagent",
-   "batch_window": 3
-  },
-  {
    "key": "openai将允许用户以人类语速通过语音操控电脑",
    "title": "OpenAI将允许用户以人类语速通过语音操控电脑。",
    "rating": "A",
@@ -23226,6 +23213,19 @@
    "breaking": true,
    "event_id": "e:openai推出skydive计算机使用界面向欧洲经济区英国瑞士以外的c",
    "batch_window": 3
+  },
+  {
+   "key": "黄仁勋拟出席特朗普与g20领导人参加的晚宴",
+   "title": "黄仁勋拟出席特朗普与G20领导人参加的晚宴",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "解析黄仁勋出席G20晚宴背后的科技外交信号，及对中国半导体产业的潜在影响。",
+   "hook_reason": "黄仁勋现身顶级政治晚宴，科技与权力交汇，极具看点。",
+   "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecypv2726010.d.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:黄仁勋拟出席特朗普与g20领导人参加的晚宴",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -25737,7 +25737,8 @@
   "deepseekv41flash1214",
   "oldbitlylinksarebeinghijacked",
   "2035cameearly",
-  "nsaadvisesimmediatetransitiontop1d4c8f41"
+  "nsaadvisesimmediatetransitiontop1d4c8f41",
+  "geminiagent"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28185,7 +28186,8 @@
   "e:如何评价deepseekv41flash1214": "DeepSeek-v4.1-Flash-1214",
   "e:oldbitlylinksarebeinghijacked": "Old Bitly Links Are Being Hijacked",
   "e:2035cameearly": "2035 Came Early",
-  "e:nsaadvisesimmediatetransitiontopostquant": "NSA Advises Immediate Transition to Post-Quantum Cryptography"
+  "e:nsaadvisesimmediatetransitiontopostquant": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+  "e:geminiagent": "Gemini Agent"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28259,8 +28261,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:openai推出skydive计算机使用界面向欧洲经济区英国瑞士以外的c"
+  },
+  "黄仁勋拟出席特朗普与g20领导人参加的晚宴": {
+   "key": "黄仁勋拟出席特朗普与g20领导人参加的晚宴",
+   "title": "黄仁勋拟出席特朗普与G20领导人参加的晚宴",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "解析黄仁勋出席G20晚宴背后的科技外交信号，及对中国半导体产业的潜在影响。",
+   "hook_reason": "黄仁勋现身顶级政治晚宴，科技与权力交汇，极具看点。",
+   "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecypv2726010.d.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:黄仁勋拟出席特朗普与g20领导人参加的晚宴"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
