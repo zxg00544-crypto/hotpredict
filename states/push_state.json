@@ -23137,19 +23137,6 @@
    "batch_window": 10
   },
   {
-   "key": "甘肃会宁地震已致39人遇难",
-   "title": "甘肃会宁地震已致39人遇难",
-   "rating": "A",
-   "score": 92.25,
-   "angle": "聚焦震后紧急救援进展与次生灾害预警，结合地质科普解析黄土高原震源机制",
-   "hook_reason": "突发特大伤亡地震，39人遇难，生死悬念与救灾紧迫性引发全民关注",
-   "url": "https://search.bilibili.com/all?keyword=甘肃会宁地震已致39人遇难",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:甘肃会宁地震已致39人遇难",
-   "batch_window": 11
-  },
-  {
    "key": "特斯拉fsd遭俄罗斯车主破解",
    "title": "特斯拉FSD遭俄罗斯车主破解",
    "rating": "A",
@@ -23161,6 +23148,19 @@
    "breaking": true,
    "event_id": "e:特斯拉fsd遭俄罗斯车主破解",
    "batch_window": 11
+  },
+  {
+   "key": "家长群里一句精神疾病致孩子被迫休学",
+   "title": "家长群里一句精神疾病致孩子被迫休学",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "家长群隐私边界与未成年人保护，探讨学校、家长与平台的责任",
+   "hook_reason": "家长群隐私泄露致孩子休学，戳中千万家庭痛点",
+   "url": "https://s.weibo.com/weibo?q=家长群里一句精神疾病致孩子被迫休学",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:家长群里一句精神疾病致孩子被迫休学",
+   "batch_window": 12
   }
  ],
  "pushed": [
@@ -25646,7 +25646,8 @@
   "anthropichits2tinnasdaqdebut",
   "甘肃会宁58级地震",
   "中美元首将历史性实现年内四次会晤",
-  "班级群接龙驱逐9岁学生"
+  "班级群接龙驱逐9岁学生",
+  "甘肃会宁地震已致39人遇难"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28068,7 +28069,8 @@
   "e:anthropichits2tinnasdaqdebut": "Anthropic hits $2T in Nasdaq debut",
   "e:甘肃会宁58级地震": "甘肃会宁5.8级地震",
   "e:中美元首将历史性实现年内四次会晤": "中美元首将历史性实现年内四次会晤",
-  "e:班级群接龙驱逐9岁学生": "班级群接龙驱逐9岁学生"
+  "e:班级群接龙驱逐9岁学生": "班级群接龙驱逐9岁学生",
+  "e:甘肃会宁地震已致39人遇难": "甘肃会宁地震已致39人遇难"
  },
  "a_seen": {
   "如何评价openai提出算术张量几何解决了包括abcerh沙努尔猜想等一众难题": {
@@ -28298,8 +28300,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:特斯拉fsd遭俄罗斯车主破解"
+  },
+  "家长群里一句精神疾病致孩子被迫休学": {
+   "key": "家长群里一句精神疾病致孩子被迫休学",
+   "title": "家长群里一句精神疾病致孩子被迫休学",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "家长群隐私边界与未成年人保护，探讨学校、家长与平台的责任",
+   "hook_reason": "家长群隐私泄露致孩子休学，戳中千万家庭痛点",
+   "url": "https://s.weibo.com/weibo?q=家长群里一句精神疾病致孩子被迫休学",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:家长群里一句精神疾病致孩子被迫休学"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
