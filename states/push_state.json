@@ -23137,19 +23137,6 @@
    "batch_window": 12
   },
   {
-   "key": "3年期和5年期银行定期存款利率降了",
-   "title": "3年期和5年期银行定期存款利率降了",
-   "rating": "A",
-   "score": 80.26,
-   "angle": "降息后普通人的财富保卫战：别只盯存款，看看这些新出路。",
-   "hook_reason": "存款利息变少，关乎钱包，焦虑感强。",
-   "url": "https://www.baidu.com/s?wd=3%E5%B9%B4%E6%9C%9F%E5%92%8C5%E5%B9%B4%E6%9C%9F%E9%93%B6%E8%A1%8C%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E9%99%8D%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:3年期和5年期银行定期存款利率降了",
-   "batch_window": 15
-  },
-  {
    "key": "甘肃会宁震区急需帐篷和取暖火炉",
    "title": "甘肃会宁震区急需帐篷和取暖火炉",
    "rating": "A",
@@ -23174,6 +23161,45 @@
    "breaking": true,
    "event_id": "e:中央财办有关负责同志详解2026年中央经济工作会议精神",
    "batch_window": 17
+  },
+  {
+   "key": "地震母子雪地避难儿子脱衣让母亲垫脚",
+   "title": "地震母子雪地避难儿子脱衣让母亲垫脚",
+   "rating": "A",
+   "score": 63.03,
+   "angle": "剖析灾难中人性光辉与生存本能，引发关于爱与牺牲的深度共鸣",
+   "hook_reason": "极端绝境下的亲情抉择，泪目瞬间引发强烈共情",
+   "url": "https://s.weibo.com/weibo?q=地震母子雪地避难儿子脱衣让母亲垫脚",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:地震母子雪地避难儿子脱衣让母亲垫脚",
+   "batch_window": 20
+  },
+  {
+   "key": "vivo发布会",
+   "title": "vivo发布会",
+   "rating": "A",
+   "score": 44.2,
+   "angle": "深度解析vivo发布会核心产品技术突破与市场策略",
+   "hook_reason": "vivo新机发布，数码圈顶流，围观吃瓜与参数党狂欢。",
+   "url": "https://s.weibo.com/weibo?q=vivo发布会",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:vivo发布会",
+   "batch_window": 20
+  },
+  {
+   "key": "小泡芙疑因月嫂呛奶离世",
+   "title": "小泡芙疑因月嫂呛奶离世",
+   "rating": "A",
+   "score": 49.5,
+   "angle": "聚焦家政行业信任危机与安全标准缺失，探讨如何避免悲剧重演",
+   "hook_reason": "婴儿死亡+失职指控，愤怒与焦虑情绪极度浓烈",
+   "url": "https://s.weibo.com/weibo?q=小泡芙疑因月嫂呛奶离世",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:小泡芙疑因月嫂呛奶离世",
+   "batch_window": 20
   }
  ],
  "pushed": [
@@ -25667,7 +25693,8 @@
   "甘肃会宁地震已致甘肃14人遇难",
   "长城汽车获41亿补贴引爆股价",
   "甘肃会宁地震致甘肃6380间房屋倒损",
-  "多家跨界车企退出造车"
+  "多家跨界车企退出造车",
+  "3年期和5年期银行定期存款利率降了"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28097,7 +28124,8 @@
   "e:甘肃会宁地震已致甘肃14人遇难": "甘肃会宁地震已致甘肃14人遇难",
   "e:长城汽车获41亿补贴引爆股价": "长城汽车获41亿补贴引爆股价",
   "e:甘肃宁夏各预拨2000万应对抗震救灾": "甘肃会宁地震致甘肃6380间房屋倒损",
-  "e:多家跨界车企退出造车": "多家跨界车企退出造车"
+  "e:多家跨界车企退出造车": "多家跨界车企退出造车",
+  "e:3年期和5年期银行定期存款利率降了": "3年期和5年期银行定期存款利率降了"
  },
  "a_seen": {
   "如何评价openai提出算术张量几何解决了包括abcerh沙努尔猜想等一众难题": {
@@ -28447,8 +28475,44 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:多家跨界车企退出造车"
+  },
+  "地震母子雪地避难儿子脱衣让母亲垫脚": {
+   "key": "地震母子雪地避难儿子脱衣让母亲垫脚",
+   "title": "地震母子雪地避难儿子脱衣让母亲垫脚",
+   "rating": "A",
+   "score": 63.03,
+   "angle": "剖析灾难中人性光辉与生存本能，引发关于爱与牺牲的深度共鸣",
+   "hook_reason": "极端绝境下的亲情抉择，泪目瞬间引发强烈共情",
+   "url": "https://s.weibo.com/weibo?q=地震母子雪地避难儿子脱衣让母亲垫脚",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:地震母子雪地避难儿子脱衣让母亲垫脚"
+  },
+  "vivo发布会": {
+   "key": "vivo发布会",
+   "title": "vivo发布会",
+   "rating": "A",
+   "score": 44.2,
+   "angle": "深度解析vivo发布会核心产品技术突破与市场策略",
+   "hook_reason": "vivo新机发布，数码圈顶流，围观吃瓜与参数党狂欢。",
+   "url": "https://s.weibo.com/weibo?q=vivo发布会",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:vivo发布会"
+  },
+  "小泡芙疑因月嫂呛奶离世": {
+   "key": "小泡芙疑因月嫂呛奶离世",
+   "title": "小泡芙疑因月嫂呛奶离世",
+   "rating": "A",
+   "score": 49.5,
+   "angle": "聚焦家政行业信任危机与安全标准缺失，探讨如何避免悲剧重演",
+   "hook_reason": "婴儿死亡+失职指控，愤怒与焦虑情绪极度浓烈",
+   "url": "https://s.weibo.com/weibo?q=小泡芙疑因月嫂呛奶离世",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:小泡芙疑因月嫂呛奶离世"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
