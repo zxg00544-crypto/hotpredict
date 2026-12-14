@@ -21681,19 +21681,6 @@
    "batch_window": 1
   },
   {
-   "key": "tencentsolves65unsolvedmathprobl1912fa43",
-   "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "解读腾讯Hymath如何填补逻辑推理空白，分析对大模型基准测试的颠覆意义。",
-   "hook_reason": "腾讯开源模型攻克65个数学难题，打破AI推理极限。",
-   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:tencentsolves65unsolvedmathproblemswitho",
-   "batch_window": 2
-  },
-  {
    "key": "国产旗舰总和不及iphone18",
    "title": "国产旗舰总和不及iPhone18",
    "rating": "A",
@@ -25752,7 +25739,8 @@
   "2035cameearly",
   "nsaadvisesimmediatetransitiontop1d4c8f41",
   "geminiagent",
-  "didairediscoveracryptographicatt0f60baad"
+  "didairediscoveracryptographicatt0f60baad",
+  "tencentsolves65unsolvedmathprobl1912fa43"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28202,7 +28190,8 @@
   "e:2035cameearly": "2035 Came Early",
   "e:nsaadvisesimmediatetransitiontopostquant": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
   "e:geminiagent": "Gemini Agent",
-  "e:didairediscoveracryptographicattacknsaha": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
+  "e:didairediscoveracryptographicattacknsaha": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "e:tencentsolves65unsolvedmathproblemswitho": "Tencent solves 65 unsolved math problems with open-weight models and traces"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28315,5 +28304,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
