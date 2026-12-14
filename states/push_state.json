@@ -16520,19 +16520,6 @@
    "batch_window": 6
   },
   {
-   "key": "oldbitlylinksarebeinghijacked",
-   "title": "Old Bitly Links Are Being Hijacked",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "技术拆解：Bitly劫持原理及用户即时自查指南",
-   "hook_reason": "经典短链被劫持，隐私安全重大隐患",
-   "url": "https://ransomnews.com/burger-king-tweet-bitly-link-hijack-2026/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:oldbitlylinksarebeinghijacked",
-   "batch_window": 8
-  },
-  {
    "key": "曝黄仁勋亲自为英伟达挑选ceo",
    "title": "曝黄仁勋亲自为英伟达挑选CEO",
    "rating": "A",
@@ -23200,6 +23187,45 @@
    "breaking": true,
    "event_id": "e:调整消费税",
    "batch_window": 21
+  },
+  {
+   "key": "deepseek成本仅gpt零头",
+   "title": "DeepSeek成本仅GPT零头",
+   "rating": "A",
+   "score": 43.4,
+   "angle": "DeepSeek低成本颠覆AI定价体系，探讨国产大模型如何实现极致性价比",
+   "hook_reason": "国产AI成本碾压GPT，打破技术垄断认知，引发行业震动",
+   "url": "https://s.weibo.com/weibo?q=DeepSeek成本仅GPT零头",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseek成本仅gpt零头",
+   "batch_window": 1
+  },
+  {
+   "key": "金价大跌有人3万多买金饰",
+   "title": "金价大跌 有人3万多买金饰",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解析金价回调下的散户心态与机构动向，探讨黄金作为避险资产的配置价值变化",
+   "hook_reason": "金价大跌引发抄底热潮，揭示普通人资产焦虑与套利逻辑",
+   "url": "https://www.toutiao.com/trending/7719129340735210022/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:金价大跌有人3万多买金饰",
+   "batch_window": 1
+  },
+  {
+   "key": "习近平出席g20峰会并发表重要讲话",
+   "title": "习近平出席G20峰会并发表重要讲话",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "解读G20讲话中的核心关键词，分析其对全球经济与地缘政治的深远影响",
+   "hook_reason": "元首外交定调，全球格局风向标",
+   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E5%B9%B6%E5%8F%91%E8%A1%A8%E9%87%8D%E8%A6%81%E8%AE%B2%E8%AF%9D&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:习近平出席g20峰会并发表重要讲话",
+   "batch_window": 1
   }
  ],
  "pushed": [
@@ -25708,7 +25734,8 @@
   "mingskr单挑王1v1获胜",
   "百事可乐股价上涨31有望结束连续七天的下跌走势此前有报道称董事会正在",
   "证监会研究投融资改革跨部委机制",
-  "deepseekv41flash1214"
+  "deepseekv41flash1214",
+  "oldbitlylinksarebeinghijacked"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28153,7 +28180,8 @@
   "e:mingskr单挑王1v1获胜": "MingSkr单挑王1v1获胜",
   "e:百事可乐股价上涨31有望结束连续七天的下跌走势此前有报道称董事会正在": "百事可乐股价上涨 3.1%，有望结束连续七天的下跌走势。此前有报道称，董事会正在",
   "e:证监会研究投融资改革跨部委机制": "证监会研究投融资改革跨部委机制",
-  "e:如何评价deepseekv41flash1214": "DeepSeek-v4.1-Flash-1214"
+  "e:如何评价deepseekv41flash1214": "DeepSeek-v4.1-Flash-1214",
+  "e:oldbitlylinksarebeinghijacked": "Old Bitly Links Are Being Hijacked"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28167,8 +28195,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:问gpt63如何毁掉年轻人"
+  },
+  "deepseek成本仅gpt零头": {
+   "key": "deepseek成本仅gpt零头",
+   "title": "DeepSeek成本仅GPT零头",
+   "rating": "A",
+   "score": 43.4,
+   "angle": "DeepSeek低成本颠覆AI定价体系，探讨国产大模型如何实现极致性价比",
+   "hook_reason": "国产AI成本碾压GPT，打破技术垄断认知，引发行业震动",
+   "url": "https://s.weibo.com/weibo?q=DeepSeek成本仅GPT零头",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseek成本仅gpt零头"
+  },
+  "金价大跌有人3万多买金饰": {
+   "key": "金价大跌有人3万多买金饰",
+   "title": "金价大跌 有人3万多买金饰",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解析金价回调下的散户心态与机构动向，探讨黄金作为避险资产的配置价值变化",
+   "hook_reason": "金价大跌引发抄底热潮，揭示普通人资产焦虑与套利逻辑",
+   "url": "https://www.toutiao.com/trending/7719129340735210022/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:金价大跌有人3万多买金饰"
+  },
+  "习近平出席g20峰会并发表重要讲话": {
+   "key": "习近平出席g20峰会并发表重要讲话",
+   "title": "习近平出席G20峰会并发表重要讲话",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "解读G20讲话中的核心关键词，分析其对全球经济与地缘政治的深远影响",
+   "hook_reason": "元首外交定调，全球格局风向标",
+   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E5%B9%B6%E5%8F%91%E8%A1%A8%E9%87%8D%E8%A6%81%E8%AE%B2%E8%AF%9D&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:习近平出席g20峰会并发表重要讲话"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
