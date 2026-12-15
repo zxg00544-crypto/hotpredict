@@ -22526,19 +22526,6 @@
    "batch_window": 21
   },
   {
-   "key": "whoopsweallreliedonmicrosoftandgotburnedagain",
-   "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "解析微软最新故障，探讨企业过度依赖单一技术栈的风险",
-   "hook_reason": "微软再次翻车，揭示技术依赖的脆弱性",
-   "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:whoopsweallreliedonmicrosoftandgotburned",
-   "batch_window": 22
-  },
-  {
    "key": "openai在华成立首家子公司",
    "title": "OpenAI在华成立首家子公司",
    "rating": "A",
@@ -23213,6 +23200,19 @@
    "breaking": true,
    "event_id": "e:anthropic自2025年10月以来claudeenterprise在",
    "batch_window": 5
+  },
+  {
+   "key": "ai数学能力发展是否超预期",
+   "title": "AI数学能力发展是否超预期",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "深度解析AI数学推理突破对高考及人类智力边界的冲击",
+   "hook_reason": "AI数学能力爆发是否标志AGI奇点临近，颠覆传统教育认知",
+   "url": "https://search.bilibili.com/all?keyword=AI数学能力发展是否超预期",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:ai数学能力发展是否超预期",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -25728,7 +25728,8 @@
   "geminiagent",
   "didairediscoveracryptographicatt0f60baad",
   "tencentsolves65unsolvedmathprobl1912fa43",
-  "hashicorphasbeenbreached"
+  "hashicorphasbeenbreached",
+  "whoopsweallreliedonmicrosoftandgotburnedagain"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28180,7 +28181,8 @@
   "e:geminiagent": "Gemini Agent",
   "e:didairediscoveracryptographicattacknsaha": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
   "e:tencentsolves65unsolvedmathproblemswitho": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-  "e:hashicorphasbeenbreached": "HashiCorp Has Been Breached"
+  "e:hashicorphasbeenbreached": "HashiCorp Has Been Breached",
+  "e:whoopsweallreliedonmicrosoftandgotburned": "Whoops We All Relied on Microsoft and Got Burned Again"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28290,8 +28292,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:anthropic自2025年10月以来claudeenterprise在"
+  },
+  "ai数学能力发展是否超预期": {
+   "key": "ai数学能力发展是否超预期",
+   "title": "AI数学能力发展是否超预期",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "深度解析AI数学推理突破对高考及人类智力边界的冲击",
+   "hook_reason": "AI数学能力爆发是否标志AGI奇点临近，颠覆传统教育认知",
+   "url": "https://search.bilibili.com/all?keyword=AI数学能力发展是否超预期",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:ai数学能力发展是否超预期"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
