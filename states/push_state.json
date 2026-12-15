@@ -23215,19 +23215,6 @@
    "batch_window": 9
   },
   {
-   "key": "deepseek新模型发布价格不变",
-   "title": "DeepSeek新模型发布价格不变",
-   "rating": "A",
-   "score": 86.05,
-   "angle": "深度解析DeepSeek新模型技术突破，分析其对国内AI大模型价格体系的冲击。",
-   "hook_reason": "AI巨头价格战，免费/低价红利持续，开发者与从业者直接相关。",
-   "url": "https://s.weibo.com/weibo?q=DeepSeek新模型发布价格不变",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:deepseek新模型发布价格不变",
-   "batch_window": 9
-  },
-  {
    "key": "gpt63astraisabeastatvideocreationand3dmodeling",
    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
    "rating": "A",
@@ -23265,6 +23252,45 @@
    "breaking": true,
    "event_id": "e:特朗普俄乌同意圣诞节短暂停火",
    "batch_window": 10
+  },
+  {
+   "key": "如何看待中芯国际谢志峰称中国不需要千百家ai芯片公司华为寒武纪足矣",
+   "title": "如何看待中芯国际谢志峰称：中国不需要千百家AI芯片公司，华为寒武纪足矣?",
+   "rating": "A",
+   "score": 55.29,
+   "angle": "借谢志峰言论揭示AI芯片从‘百花齐放’转向‘头部集中’的残酷现实，分析华为寒武纪的生态壁垒。",
+   "hook_reason": "大牛狠话打脸跟风者，AI芯片行业大洗牌预警",
+   "url": "https://www.zhihu.com/question/2115462933190816091",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:如何看待中芯国际谢志峰称中国不需要千百家ai芯片公司华为寒武纪足矣",
+   "batch_window": 11
+  },
+  {
+   "key": "央媒五问师生互扇耳光事件",
+   "title": "央媒五问师生互扇耳光事件",
+   "rating": "A",
+   "score": 43.65,
+   "angle": "解读央媒五问背后的教育底线：当权威开始愤怒，师生关系的边界在哪里？",
+   "hook_reason": "央媒罕见连发五问，权威媒体直接下场批评体罚，引发全网师德大审判。",
+   "url": "https://s.weibo.com/weibo?q=央媒五问师生互扇耳光事件",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:央媒五问师生互扇耳光事件",
+   "batch_window": 11
+  },
+  {
+   "key": "deepseek和gpt新模型同题实测",
+   "title": "DeepSeek和GPT新模型同题实测",
+   "rating": "A",
+   "score": 40.8,
+   "angle": "DeepSeek与GPT新模型同题实测：国产能否正面硬刚？实测结果背后的技术差距与追赶逻辑。",
+   "hook_reason": "国产对标GPT，同题实测结果悬念感强，关注AI前沿。",
+   "url": "https://search.bilibili.com/all?keyword=DeepSeek和GPT新模型同题实测",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseek和gpt新模型同题实测",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -25783,7 +25809,8 @@
   "hashicorphasbeenbreached",
   "whoopsweallreliedonmicrosoftandgotburnedagain",
   "skydive",
-  "苹果国行ai正式上线"
+  "苹果国行ai正式上线",
+  "deepseek新模型发布价格不变"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28238,7 +28265,8 @@
   "e:hashicorphasbeenbreached": "HashiCorp Has Been Breached",
   "e:whoopsweallreliedonmicrosoftandgotburned": "Whoops We All Relied on Microsoft and Got Burned Again",
   "e:skydive": "Skydive",
-  "e:苹果国行ai正式上线": "苹果国行AI正式上线"
+  "e:苹果国行ai正式上线": "苹果国行AI正式上线",
+  "e:deepseek新模型发布价格不变": "DeepSeek新模型发布价格不变"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28432,8 +28460,44 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:特朗普俄乌同意圣诞节短暂停火"
+  },
+  "如何看待中芯国际谢志峰称中国不需要千百家ai芯片公司华为寒武纪足矣": {
+   "key": "如何看待中芯国际谢志峰称中国不需要千百家ai芯片公司华为寒武纪足矣",
+   "title": "如何看待中芯国际谢志峰称：中国不需要千百家AI芯片公司，华为寒武纪足矣?",
+   "rating": "A",
+   "score": 55.29,
+   "angle": "借谢志峰言论揭示AI芯片从‘百花齐放’转向‘头部集中’的残酷现实，分析华为寒武纪的生态壁垒。",
+   "hook_reason": "大牛狠话打脸跟风者，AI芯片行业大洗牌预警",
+   "url": "https://www.zhihu.com/question/2115462933190816091",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:如何看待中芯国际谢志峰称中国不需要千百家ai芯片公司华为寒武纪足矣"
+  },
+  "央媒五问师生互扇耳光事件": {
+   "key": "央媒五问师生互扇耳光事件",
+   "title": "央媒五问师生互扇耳光事件",
+   "rating": "A",
+   "score": 43.65,
+   "angle": "解读央媒五问背后的教育底线：当权威开始愤怒，师生关系的边界在哪里？",
+   "hook_reason": "央媒罕见连发五问，权威媒体直接下场批评体罚，引发全网师德大审判。",
+   "url": "https://s.weibo.com/weibo?q=央媒五问师生互扇耳光事件",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:央媒五问师生互扇耳光事件"
+  },
+  "deepseek和gpt新模型同题实测": {
+   "key": "deepseek和gpt新模型同题实测",
+   "title": "DeepSeek和GPT新模型同题实测",
+   "rating": "A",
+   "score": 40.8,
+   "angle": "DeepSeek与GPT新模型同题实测：国产能否正面硬刚？实测结果背后的技术差距与追赶逻辑。",
+   "hook_reason": "国产对标GPT，同题实测结果悬念感强，关注AI前沿。",
+   "url": "https://search.bilibili.com/all?keyword=DeepSeek和GPT新模型同题实测",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseek和gpt新模型同题实测"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
