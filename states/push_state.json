@@ -23176,19 +23176,6 @@
    "batch_window": 4
   },
   {
-   "key": "skydive",
-   "title": "Skydive",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "解读Skydive核心能力，预判对开发者生态与竞品格局的冲击。",
-   "hook_reason": "OpenAI新模型Skydive发布，AI圈顶级动态。",
-   "url": "https://openai.com/index/meet-skydive/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:skydive",
-   "batch_window": 5
-  },
-  {
    "key": "anthropic自2025年10月以来claudeenterprise在",
    "title": "Anthropic：自2025年10月以来，Claude Enterprise在",
    "rating": "A",
@@ -23213,6 +23200,45 @@
    "breaking": true,
    "event_id": "e:ai数学能力发展是否超预期",
    "batch_window": 8
+  },
+  {
+   "key": "苹果国行ai正式上线",
+   "title": "苹果国行AI正式上线",
+   "rating": "A",
+   "score": 86.25,
+   "angle": "对比中美AI差异，剖析苹果在合规与技术平衡下的真实竞争力及国内生态机遇",
+   "hook_reason": "国行苹果AI终于落地，用户最关心的功能限制与隐私边界揭秘",
+   "url": "https://search.bilibili.com/all?keyword=苹果国行AI正式上线",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:苹果国行ai正式上线",
+   "batch_window": 9
+  },
+  {
+   "key": "如何看待中芯国际高管称中国不需要千百家ai芯片公司华为寒武纪足矣",
+   "title": "如何看待中芯国际高管称：中国不需要千百家AI芯片公司，华为寒武纪足矣?",
+   "rating": "A",
+   "score": 78.28,
+   "angle": "聚焦中芯国际高管言论，解析国产芯片‘去伪存真’下的生存法则与竞争格局。",
+   "hook_reason": "头部大厂高管炮轰行业乱象，华为寒武纪能否独撑大局引发激烈争议。",
+   "url": "https://www.zhihu.com/question/2115462933190816091",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何看待中芯国际高管称中国不需要千百家ai芯片公司华为寒武纪足矣",
+   "batch_window": 9
+  },
+  {
+   "key": "deepseek新模型发布价格不变",
+   "title": "DeepSeek新模型发布价格不变",
+   "rating": "A",
+   "score": 86.05,
+   "angle": "深度解析DeepSeek新模型技术突破，分析其对国内AI大模型价格体系的冲击。",
+   "hook_reason": "AI巨头价格战，免费/低价红利持续，开发者与从业者直接相关。",
+   "url": "https://s.weibo.com/weibo?q=DeepSeek新模型发布价格不变",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseek新模型发布价格不变",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -25729,7 +25755,8 @@
   "didairediscoveracryptographicatt0f60baad",
   "tencentsolves65unsolvedmathprobl1912fa43",
   "hashicorphasbeenbreached",
-  "whoopsweallreliedonmicrosoftandgotburnedagain"
+  "whoopsweallreliedonmicrosoftandgotburnedagain",
+  "skydive"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28182,7 +28209,8 @@
   "e:didairediscoveracryptographicattacknsaha": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
   "e:tencentsolves65unsolvedmathproblemswitho": "Tencent solves 65 unsolved math problems with open-weight models and traces",
   "e:hashicorphasbeenbreached": "HashiCorp Has Been Breached",
-  "e:whoopsweallreliedonmicrosoftandgotburned": "Whoops We All Relied on Microsoft and Got Burned Again"
+  "e:whoopsweallreliedonmicrosoftandgotburned": "Whoops We All Relied on Microsoft and Got Burned Again",
+  "e:skydive": "Skydive"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28304,8 +28332,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:ai数学能力发展是否超预期"
+  },
+  "苹果国行ai正式上线": {
+   "key": "苹果国行ai正式上线",
+   "title": "苹果国行AI正式上线",
+   "rating": "A",
+   "score": 86.25,
+   "angle": "对比中美AI差异，剖析苹果在合规与技术平衡下的真实竞争力及国内生态机遇",
+   "hook_reason": "国行苹果AI终于落地，用户最关心的功能限制与隐私边界揭秘",
+   "url": "https://search.bilibili.com/all?keyword=苹果国行AI正式上线",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:苹果国行ai正式上线"
+  },
+  "如何看待中芯国际高管称中国不需要千百家ai芯片公司华为寒武纪足矣": {
+   "key": "如何看待中芯国际高管称中国不需要千百家ai芯片公司华为寒武纪足矣",
+   "title": "如何看待中芯国际高管称：中国不需要千百家AI芯片公司，华为寒武纪足矣?",
+   "rating": "A",
+   "score": 78.28,
+   "angle": "聚焦中芯国际高管言论，解析国产芯片‘去伪存真’下的生存法则与竞争格局。",
+   "hook_reason": "头部大厂高管炮轰行业乱象，华为寒武纪能否独撑大局引发激烈争议。",
+   "url": "https://www.zhihu.com/question/2115462933190816091",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何看待中芯国际高管称中国不需要千百家ai芯片公司华为寒武纪足矣"
+  },
+  "deepseek新模型发布价格不变": {
+   "key": "deepseek新模型发布价格不变",
+   "title": "DeepSeek新模型发布价格不变",
+   "rating": "A",
+   "score": 86.05,
+   "angle": "深度解析DeepSeek新模型技术突破，分析其对国内AI大模型价格体系的冲击。",
+   "hook_reason": "AI巨头价格战，免费/低价红利持续，开发者与从业者直接相关。",
+   "url": "https://s.weibo.com/weibo?q=DeepSeek新模型发布价格不变",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseek新模型发布价格不变"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
