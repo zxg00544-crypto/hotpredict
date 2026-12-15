@@ -3052,19 +3052,6 @@
    "batch_window": 19
   },
   {
-   "key": "suddendropincloudflarebottrafficfb4f37ba",
-   "title": "Sudden drop in Cloudflare bot traffic after strike on Yandex datacenter",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "Cloudflare流量骤降折射俄白数据中心成混合战争新目标，科技基建安全隐忧浮出水面",
-   "hook_reason": "Cloudflare数据中心遇袭成地缘冲突新战场，科技基础设施安全引关注",
-   "url": "https://radar.cloudflare.com/bots/as13238?dateRange=7d",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:suddendropincloudflarebottrafficafterstr",
-   "batch_window": 21
-  },
-  {
    "key": "英国海上贸易行动办公室一艘船只在事件中受损",
    "title": "英国海上贸易行动办公室：一艘船只在事件中受损。",
    "rating": "A",
@@ -23278,6 +23265,32 @@
    "breaking": true,
    "event_id": "e:ai或让癌症3年内迎来突破",
    "batch_window": 21
+  },
+  {
+   "key": "researcherreleasesioszerodayafteb3d2e269",
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "解读研究员为何绕过官方直接发布iOS零日漏洞及其对用户隐私的潜在影响",
+   "hook_reason": "苹果零日漏洞曝光，手机不安全？",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:researcherreleasesioszerodayafternorespo",
+   "batch_window": 2
+  },
+  {
+   "key": "水均益后悔把孩子送去加拿大读书",
+   "title": "水均益后悔把孩子送去加拿大读书",
+   "rating": "A",
+   "score": 49.45,
+   "angle": "借水均益反思，拆解中产子女教育“出国vs留下”的隐形成本与身份认同危机",
+   "hook_reason": "名嘴公开后悔移民教育，引发中产家庭对留学与留守的极致焦虑",
+   "url": "https://s.weibo.com/weibo?q=水均益后悔把孩子送去加拿大读书",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:水均益后悔把孩子送去加拿大读书",
+   "batch_window": 2
   }
  ],
  "pushed": [
@@ -25821,7 +25834,8 @@
   "戴姆勒卡车从ballyveseyholdings手中收购midlandst",
   "our445mseriesd",
   "孟美岐这五年的代价是什么",
-  "talorysaselfhostedpersonalaiagen9f1c1f85"
+  "talorysaselfhostedpersonalaiagen9f1c1f85",
+  "suddendropincloudflarebottrafficfb4f37ba"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28301,7 +28315,8 @@
   "e:戴姆勒卡车从ballyveseyholdings手中收购midlandst": "戴姆勒卡车：从Ballyvesey Holdings手中收购Midlands T",
   "e:our445mseriesd": "Our $445M Series D",
   "e:孟美岐这五年的代价是什么": "孟美岐这五年的代价是什么",
-  "e:talorysaselfhostedpersonalaiagentoncloud": "Talorys – A self-hosted personal AI agent on Cloudflare's free tier"
+  "e:talorysaselfhostedpersonalaiagentoncloud": "Talorys – A self-hosted personal AI agent on Cloudflare's free tier",
+  "e:suddendropincloudflarebottrafficafterstr": "Sudden drop in Cloudflare bot traffic after strike on Yandex datacenter"
  },
  "a_seen": {
   "明年稳楼市方向明确": {
@@ -28327,8 +28342,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:现金为王时代又回来了吗"
+  },
+  "researcherreleasesioszerodayafteb3d2e269": {
+   "key": "researcherreleasesioszerodayafteb3d2e269",
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "解读研究员为何绕过官方直接发布iOS零日漏洞及其对用户隐私的潜在影响",
+   "hook_reason": "苹果零日漏洞曝光，手机不安全？",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:researcherreleasesioszerodayafternorespo"
+  },
+  "水均益后悔把孩子送去加拿大读书": {
+   "key": "水均益后悔把孩子送去加拿大读书",
+   "title": "水均益后悔把孩子送去加拿大读书",
+   "rating": "A",
+   "score": 49.45,
+   "angle": "借水均益反思，拆解中产子女教育“出国vs留下”的隐形成本与身份认同危机",
+   "hook_reason": "名嘴公开后悔移民教育，引发中产家庭对留学与留守的极致焦虑",
+   "url": "https://s.weibo.com/weibo?q=水均益后悔把孩子送去加拿大读书",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:水均益后悔把孩子送去加拿大读书"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
