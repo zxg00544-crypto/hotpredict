@@ -23215,19 +23215,6 @@
    "batch_window": 9
   },
   {
-   "key": "gpt63astraisabeastatvideocreationand3dmodeling",
-   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "rating": "A",
-   "score": 86.0,
-   "angle": "解读GPT-6.3 Astra如何重构3D工作流，分析对AIGC行业的降维打击",
-   "hook_reason": "OpenAI新模型GPT-6.3在3D建模领域炸场，颠覆认知",
-   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:gpt63astraisabeastatvideocreationand3dmo",
-   "batch_window": 10
-  },
-  {
    "key": "巴菲特遗嘱曝光",
    "title": "巴菲特遗嘱曝光",
    "rating": "A",
@@ -23291,6 +23278,19 @@
    "breaking": true,
    "event_id": "e:deepseek和gpt新模型同题实测",
    "batch_window": 11
+  },
+  {
+   "key": "中美元首海湖庄园再相聚",
+   "title": "中美元首海湖庄园再相聚",
+   "rating": "A",
+   "score": 86.45,
+   "angle": "海湖庄园会晤信号解读：中美关系重回务实合作，对经贸与科技影响",
+   "hook_reason": "元首外交高光时刻，中美关系风向标，全网关注度高",
+   "url": "https://search.bilibili.com/all?keyword=中美元首海湖庄园再相聚",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:中美元首海湖庄园再相聚",
+   "batch_window": 12
   }
  ],
  "pushed": [
@@ -25810,7 +25810,8 @@
   "whoopsweallreliedonmicrosoftandgotburnedagain",
   "skydive",
   "苹果国行ai正式上线",
-  "deepseek新模型发布价格不变"
+  "deepseek新模型发布价格不变",
+  "gpt63astraisabeastatvideocreationand3dmodeling"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28266,7 +28267,8 @@
   "e:whoopsweallreliedonmicrosoftandgotburned": "Whoops We All Relied on Microsoft and Got Burned Again",
   "e:skydive": "Skydive",
   "e:苹果国行ai正式上线": "苹果国行AI正式上线",
-  "e:deepseek新模型发布价格不变": "DeepSeek新模型发布价格不变"
+  "e:deepseek新模型发布价格不变": "DeepSeek新模型发布价格不变",
+  "e:gpt63astraisabeastatvideocreationand3dmo": "GPT-6.3 Astra is a beast at video creation and 3D modeling"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28475,11 +28477,11 @@
   },
   "央媒五问师生互扇耳光事件": {
    "key": "央媒五问师生互扇耳光事件",
-   "title": "央媒五问师生互扇耳光事件",
+   "title": "央媒五问“师生互扇耳光”事件",
    "rating": "A",
-   "score": 43.65,
-   "angle": "解读央媒五问背后的教育底线：当权威开始愤怒，师生关系的边界在哪里？",
-   "hook_reason": "央媒罕见连发五问，权威媒体直接下场批评体罚，引发全网师德大审判。",
+   "score": 97.0,
+   "angle": "深度解析央媒五问背后的教育困境，探讨师生边界与家校责任",
+   "hook_reason": "央媒罕见连发五问，教育矛盾引爆全网共鸣",
    "url": "https://s.weibo.com/weibo?q=央媒五问师生互扇耳光事件",
    "track": "社会热点",
    "breaking": true,
@@ -28496,8 +28498,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:deepseek和gpt新模型同题实测"
+  },
+  "中美元首海湖庄园再相聚": {
+   "key": "中美元首海湖庄园再相聚",
+   "title": "中美元首海湖庄园再相聚",
+   "rating": "A",
+   "score": 86.45,
+   "angle": "海湖庄园会晤信号解读：中美关系重回务实合作，对经贸与科技影响",
+   "hook_reason": "元首外交高光时刻，中美关系风向标，全网关注度高",
+   "url": "https://search.bilibili.com/all?keyword=中美元首海湖庄园再相聚",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:中美元首海湖庄园再相聚"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
