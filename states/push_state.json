@@ -179,19 +179,6 @@
    "batch_window": 22
   },
   {
-   "key": "carisasmartphoneonwheelshereswhoslistening",
-   "title": "Car is a smartphone on wheels. Here's who's listening",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "从智能手机数据隐私延伸到智能汽车，揭示谁在收集车内数据及你的行车轨迹被卖给了谁",
-   "hook_reason": "汽车像手机一样被监听，隐私恐惧+科技感双重击中",
-   "url": "https://automatictransmission.khoury.northeastern.edu/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:carisasmartphoneonwheelshereswhoslisteni",
-   "batch_window": 1
-  },
-  {
    "key": "白宫国家经济委员会主任哈塞特鲍威尔应该离开美联储理事会",
    "title": "白宫国家经济委员会主任哈塞特：鲍威尔应该离开美联储理事会",
    "rating": "A",
@@ -23265,6 +23252,19 @@
    "breaking": true,
    "event_id": "e:一线城市房价同比由降转涨",
    "batch_window": 14
+  },
+  {
+   "key": "中方回应特朗普称将延长贸易休战",
+   "title": "中方回应特朗普称将延长贸易休战",
+   "rating": "A",
+   "score": 95.0,
+   "angle": "解析休战延期对供应链重构及出口型企业的短期利好与长期不确定性影响。",
+   "hook_reason": "中美贸易风向标，直接影响全球资本避险情绪与A股核心资产走势。",
+   "url": "https://www.toutiao.com/trending/7719093048299913279/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:中方回应特朗普称将延长贸易休战",
+   "batch_window": 18
   }
  ],
  "pushed": [
@@ -25790,7 +25790,8 @@
   "如何看待中芯国际高管称中国不需要千百家ai芯片公司华为寒武纪足矣",
   "明天山东又要刷火箭了",
   "母亲卖身养家博士女儿称没想过挣钱",
-  "特朗普俄乌同意圣诞节短暂停火"
+  "特朗普俄乌同意圣诞节短暂停火",
+  "carisasmartphoneonwheelshereswhoslistening"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28252,7 +28253,8 @@
   "e:如何看待中芯国际高管称中国不需要千百家ai芯片公司华为寒武纪足矣": "如何看待中芯国际高管称：中国不需要千百家AI芯片公司，华为寒武纪足矣?",
   "e:明天山东又要刷火箭了": "明天山东又要“刷”火箭了",
   "e:母亲卖身养家博士女儿称没想过挣钱": "母亲卖身养家博士女儿称没想过挣钱",
-  "e:特朗普俄乌同意圣诞节短暂停火": "特朗普：俄乌同意圣诞节短暂停火"
+  "e:特朗普俄乌同意圣诞节短暂停火": "特朗普：俄乌同意圣诞节短暂停火",
+  "e:carisasmartphoneonwheelshereswhoslisteni": "Car is a smartphone on wheels. Here's who's listening"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28530,8 +28532,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:母亲卖身养家博士女儿称没想过挣钱"
+  },
+  "中方回应特朗普称将延长贸易休战": {
+   "key": "中方回应特朗普称将延长贸易休战",
+   "title": "中方回应特朗普称将延长贸易休战",
+   "rating": "A",
+   "score": 95.0,
+   "angle": "解析休战延期对供应链重构及出口型企业的短期利好与长期不确定性影响。",
+   "hook_reason": "中美贸易风向标，直接影响全球资本避险情绪与A股核心资产走势。",
+   "url": "https://www.toutiao.com/trending/7719093048299913279/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:中方回应特朗普称将延长贸易休战"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 17
+ "a_pushed_window": 18
 }
