@@ -5054,19 +5054,6 @@
    "batch_window": 17
   },
   {
-   "key": "wantedtodownloadanisoendedupwrit8a465a6c",
-   "title": "Wanted to download an ISO, ended up writing a kernel exploit",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "从普通用户行为到重大漏洞发现的戏剧性故事线，适合科普+技术干货风格",
-   "hook_reason": "本想下镜像却挖出内核漏洞，意外发现反转感强",
-   "url": "https://blog.dfb.sh/blog/eap770-root-for-two-zeros/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:wantedtodownloadanisoendedupwritingakern",
-   "batch_window": 17
-  },
-  {
    "key": "中国科学家首次用中国大模型攻克世界级数学难题如何理解这一成果的意义",
    "title": "中国科学家首次用中国大模型攻克世界级数学难题，如何理解这一成果的意义？",
    "rating": "A",
@@ -23291,6 +23278,45 @@
    "breaking": true,
    "event_id": "e:习近平将会见巴西总统卢拉",
    "batch_window": 4
+  },
+  {
+   "key": "openpilot10",
+   "title": "OpenPilot 1.0",
+   "rating": "A",
+   "score": 75.9,
+   "angle": "Comma AI发布OpenPilot 1.0，开源自动驾驶进入成熟期，对特斯拉FD及行业格局的冲击与机遇",
+   "hook_reason": "特斯拉FSD最强竞品正式1.0版，开源自动驾驶里程碑",
+   "url": "https://blog.comma.ai/openpilot1.0/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openpilot10",
+   "batch_window": 5
+  },
+  {
+   "key": "甲骨文股价收涨99创11月23日以来最佳单日表现anthropic股价收",
+   "title": "甲骨文股价收涨9.9%，创11月23日以来最佳单日表现。Anthropic股价收",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "解析甲骨文与Anthropic暴涨背后的算力逻辑，判断是否确立AI新牛市周期",
+   "hook_reason": "AI双雄暴涨，美股科技风向标突变，散户必问跟不跟",
+   "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehiux1874642.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:甲骨文股价收涨99创11月23日以来最佳单日表现anthropic股价收",
+   "batch_window": 5
+  },
+  {
+   "key": "啥是g20",
+   "title": "啥是G20",
+   "rating": "A",
+   "score": 49.4,
+   "angle": "解读G20最新动向：中美关系、全球经济复苏信号及投资布局机会",
+   "hook_reason": "G20重启？大佬齐聚，下一个风口藏在这份名单里",
+   "url": "https://s.weibo.com/weibo?q=啥是G20",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:啥是g20",
+   "batch_window": 5
   }
  ],
  "pushed": [
@@ -25837,7 +25863,8 @@
   "talorysaselfhostedpersonalaiagen9f1c1f85",
   "suddendropincloudflarebottrafficfb4f37ba",
   "researcherreleasesioszerodayafteb3d2e269",
-  "amodernwebappinc"
+  "amodernwebappinc",
+  "wantedtodownloadanisoendedupwrit8a465a6c"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28320,7 +28347,8 @@
   "e:talorysaselfhostedpersonalaiagentoncloud": "Talorys – A self-hosted personal AI agent on Cloudflare's free tier",
   "e:suddendropincloudflarebottrafficafterstr": "Sudden drop in Cloudflare bot traffic after strike on Yandex datacenter",
   "e:researcherreleasesioszerodayafternorespo": "Researcher releases iOS zero-day after no response from Apple",
-  "e:amodernwebappinc": "A Modern Web App in C"
+  "e:amodernwebappinc": "A Modern Web App in C",
+  "e:wantedtodownloadanisoendedupwritingakern": "Wanted to download an ISO, ended up writing a kernel exploit"
  },
  "a_seen": {
   "明年稳楼市方向明确": {
@@ -28394,8 +28422,44 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:习近平将会见巴西总统卢拉"
+  },
+  "openpilot10": {
+   "key": "openpilot10",
+   "title": "OpenPilot 1.0",
+   "rating": "A",
+   "score": 75.9,
+   "angle": "Comma AI发布OpenPilot 1.0，开源自动驾驶进入成熟期，对特斯拉FD及行业格局的冲击与机遇",
+   "hook_reason": "特斯拉FSD最强竞品正式1.0版，开源自动驾驶里程碑",
+   "url": "https://blog.comma.ai/openpilot1.0/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openpilot10"
+  },
+  "甲骨文股价收涨99创11月23日以来最佳单日表现anthropic股价收": {
+   "key": "甲骨文股价收涨99创11月23日以来最佳单日表现anthropic股价收",
+   "title": "甲骨文股价收涨9.9%，创11月23日以来最佳单日表现。Anthropic股价收",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "解析甲骨文与Anthropic暴涨背后的算力逻辑，判断是否确立AI新牛市周期",
+   "hook_reason": "AI双雄暴涨，美股科技风向标突变，散户必问跟不跟",
+   "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehiux1874642.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:甲骨文股价收涨99创11月23日以来最佳单日表现anthropic股价收"
+  },
+  "啥是g20": {
+   "key": "啥是g20",
+   "title": "啥是G20",
+   "rating": "A",
+   "score": 49.4,
+   "angle": "解读G20最新动向：中美关系、全球经济复苏信号及投资布局机会",
+   "hook_reason": "G20重启？大佬齐聚，下一个风口藏在这份名单里",
+   "url": "https://s.weibo.com/weibo?q=啥是G20",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:啥是g20"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
