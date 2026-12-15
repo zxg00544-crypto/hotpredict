@@ -2584,19 +2584,6 @@
    "batch_window": 21
   },
   {
-   "key": "talorysaselfhostedpersonalaiagen9f1c1f85",
-   "title": "Talorys – A self-hosted personal AI agent on Cloudflare's free tier",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "AI Agent自托管新选择——Cloudflare免费层上的个人助理方案，开发者/独立开发者关注",
-   "hook_reason": "AI从业者必看的自托管方案：免费跑个人Agent",
-   "url": "https://github.com/rociiu/talorys",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:talorysaselfhostedpersonalaiagentoncloud",
-   "batch_window": 21
-  },
-  {
    "key": "日本外相茂木敏充与美国国务卿鲁比奥通电话就近期发生在冲绳的美军士兵抢劫杀人事件",
    "title": "日本外相茂木敏充与美国国务卿鲁比奥通电话，就近期发生在冲绳的美军士兵抢劫杀人事件",
    "rating": "A",
@@ -25833,7 +25820,8 @@
   "美国德尔蒙公司宣布立即彻底停止在哥斯达黎加11个香蕉种植园的运营3000名工",
   "戴姆勒卡车从ballyveseyholdings手中收购midlandst",
   "our445mseriesd",
-  "孟美岐这五年的代价是什么"
+  "孟美岐这五年的代价是什么",
+  "talorysaselfhostedpersonalaiagen9f1c1f85"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28312,7 +28300,8 @@
   "e:美国德尔蒙公司宣布立即彻底停止在哥斯达黎加11个香蕉种植园的运营3000名工": "美国德尔蒙公司宣布立即、彻底停止在哥斯达黎加11个香蕉种植园的运营，3000名工",
   "e:戴姆勒卡车从ballyveseyholdings手中收购midlandst": "戴姆勒卡车：从Ballyvesey Holdings手中收购Midlands T",
   "e:our445mseriesd": "Our $445M Series D",
-  "e:孟美岐这五年的代价是什么": "孟美岐这五年的代价是什么"
+  "e:孟美岐这五年的代价是什么": "孟美岐这五年的代价是什么",
+  "e:talorysaselfhostedpersonalaiagentoncloud": "Talorys – A self-hosted personal AI agent on Cloudflare's free tier"
  },
  "a_seen": {
   "明年稳楼市方向明确": {
@@ -28341,5 +28330,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
