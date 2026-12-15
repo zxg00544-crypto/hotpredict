@@ -23278,19 +23278,6 @@
    "breaking": true,
    "event_id": "e:deepseek和gpt新模型同题实测",
    "batch_window": 11
-  },
-  {
-   "key": "中美元首海湖庄园再相聚",
-   "title": "中美元首海湖庄园再相聚",
-   "rating": "A",
-   "score": 86.45,
-   "angle": "海湖庄园会晤信号解读：中美关系重回务实合作，对经贸与科技影响",
-   "hook_reason": "元首外交高光时刻，中美关系风向标，全网关注度高",
-   "url": "https://search.bilibili.com/all?keyword=中美元首海湖庄园再相聚",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:中美元首海湖庄园再相聚",
-   "batch_window": 12
   }
  ],
  "pushed": [
@@ -25811,7 +25798,8 @@
   "skydive",
   "苹果国行ai正式上线",
   "deepseek新模型发布价格不变",
-  "gpt63astraisabeastatvideocreationand3dmodeling"
+  "gpt63astraisabeastatvideocreationand3dmodeling",
+  "中美元首海湖庄园再相聚"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28268,7 +28256,8 @@
   "e:skydive": "Skydive",
   "e:苹果国行ai正式上线": "苹果国行AI正式上线",
   "e:deepseek新模型发布价格不变": "DeepSeek新模型发布价格不变",
-  "e:gpt63astraisabeastatvideocreationand3dmo": "GPT-6.3 Astra is a beast at video creation and 3D modeling"
+  "e:gpt63astraisabeastatvideocreationand3dmo": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "e:中美元首海湖庄园再相聚": "中美元首海湖庄园再相聚"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28513,5 +28502,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
