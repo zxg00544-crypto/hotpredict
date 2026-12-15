@@ -23254,17 +23254,56 @@
    "batch_window": 14
   },
   {
-   "key": "中方回应特朗普称将延长贸易休战",
-   "title": "中方回应特朗普称将延长贸易休战",
+   "key": "如何看待gpt63astra仅凭一段敲键盘的录音就能推测出用户打了什么字",
+   "title": "如何看待 GPT-6.3 Astra 仅凭一段敲键盘的录音，就能推测出用户打了什么字？",
    "rating": "A",
-   "score": 95.0,
-   "angle": "解析休战延期对供应链重构及出口型企业的短期利好与长期不确定性影响。",
-   "hook_reason": "中美贸易风向标，直接影响全球资本避险情绪与A股核心资产走势。",
-   "url": "https://www.toutiao.com/trending/7719093048299913279/",
+   "score": 79.5,
+   "angle": "揭秘键盘声纹技术原理，探讨个人隐私在AI时代的脆弱性",
+   "hook_reason": "隐私泄露恐慌+AI神技，读者好奇技术边界",
+   "url": "https://www.zhihu.com/question/2115855807636160853",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何看待gpt63astra仅凭一段敲键盘的录音就能推测出用户打了什么字",
+   "batch_window": 19
+  },
+  {
+   "key": "国防部日本公然撕下和平假面",
+   "title": "国防部：日本公然撕下和平假面",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "剖析国防部措辞背后的战略信号，解读当前东亚地缘政治的新临界点",
+   "hook_reason": "中日局势突变，国防部强硬表态引发全网民族情绪共鸣",
+   "url": "https://www.toutiao.com/trending/7719431527922532902/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:国防部日本公然撕下和平假面",
+   "batch_window": 19
+  },
+  {
+   "key": "六大行集体发声",
+   "title": "六大行集体发声",
+   "rating": "A",
+   "score": 55.51,
+   "angle": "解读六大行集体发声背后的宏观意图，预判利率或信贷政策对普通人房贷及理财的具体影响。",
+   "hook_reason": "六大行罕见集体发声，释放强烈政策信号，影响资产走向",
+   "url": "https://www.baidu.com/s?wd=%E5%85%AD%E5%A4%A7%E8%A1%8C%E9%9B%86%E4%BD%93%E5%8F%91%E5%A3%B0&sa=fyb_news&rsv_dl=fyb_news",
    "track": "财经",
    "breaking": true,
-   "event_id": "e:中方回应特朗普称将延长贸易休战",
-   "batch_window": 18
+   "event_id": "e:六大行集体发声",
+   "batch_window": 19
+  },
+  {
+   "key": "gpt63astra许愿式做视频",
+   "title": "GPT 6.3 Astra许愿式做视频",
+   "rating": "A",
+   "score": 40.8,
+   "angle": "深度解析 GPT 6.3 Astra 的‘自然语言驱动视频’能力，探讨 AIGC 交互范式从‘提示词工程’向‘意图对齐’的跃迁。",
+   "hook_reason": "GPT 6.3 首次亮相，‘许愿式’视频功能颠覆传统创作流程，极具新鲜感。",
+   "url": "https://search.bilibili.com/all?keyword=GPT 6.3 Astra许愿式做视频",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:gpt63astra许愿式做视频",
+   "batch_window": 19
   }
  ],
  "pushed": [
@@ -25791,7 +25830,8 @@
   "明天山东又要刷火箭了",
   "母亲卖身养家博士女儿称没想过挣钱",
   "特朗普俄乌同意圣诞节短暂停火",
-  "carisasmartphoneonwheelshereswhoslistening"
+  "carisasmartphoneonwheelshereswhoslistening",
+  "中方回应特朗普称将延长贸易休战"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28254,7 +28294,8 @@
   "e:明天山东又要刷火箭了": "明天山东又要“刷”火箭了",
   "e:母亲卖身养家博士女儿称没想过挣钱": "母亲卖身养家博士女儿称没想过挣钱",
   "e:特朗普俄乌同意圣诞节短暂停火": "特朗普：俄乌同意圣诞节短暂停火",
-  "e:carisasmartphoneonwheelshereswhoslisteni": "Car is a smartphone on wheels. Here's who's listening"
+  "e:carisasmartphoneonwheelshereswhoslisteni": "Car is a smartphone on wheels. Here's who's listening",
+  "e:中方回应特朗普称将延长贸易休战": "中方回应特朗普称将延长贸易休战"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28544,8 +28585,68 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:中方回应特朗普称将延长贸易休战"
+  },
+  "如何看待gpt63astra仅凭一段敲键盘的录音就能推测出用户打了什么字": {
+   "key": "如何看待gpt63astra仅凭一段敲键盘的录音就能推测出用户打了什么字",
+   "title": "如何看待 GPT-6.3 Astra 仅凭一段敲键盘的录音，就能推测出用户打了什么字？",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "揭秘键盘声纹技术原理，探讨个人隐私在AI时代的脆弱性",
+   "hook_reason": "隐私泄露恐慌+AI神技，读者好奇技术边界",
+   "url": "https://www.zhihu.com/question/2115855807636160853",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何看待gpt63astra仅凭一段敲键盘的录音就能推测出用户打了什么字"
+  },
+  "国防部日本公然撕下和平假面": {
+   "key": "国防部日本公然撕下和平假面",
+   "title": "国防部：日本公然撕下和平假面",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "剖析国防部措辞背后的战略信号，解读当前东亚地缘政治的新临界点",
+   "hook_reason": "中日局势突变，国防部强硬表态引发全网民族情绪共鸣",
+   "url": "https://www.toutiao.com/trending/7719431527922532902/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:国防部日本公然撕下和平假面"
+  },
+  "苹果国行ai更新占2287gb": {
+   "key": "苹果国行ai更新占2287gb",
+   "title": "苹果国行AI更新占22.87GB",
+   "rating": "A",
+   "score": 45.2,
+   "angle": "深度拆解22.87GB构成：AI模型本地化部署的代价，苹果如何平衡隐私与性能",
+   "hook_reason": "22GB占用量引发手机存储焦虑，吐槽苹果臃肿",
+   "url": "https://s.weibo.com/weibo?q=苹果国行AI更新占22.87GB",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:苹果国行ai正式上线"
+  },
+  "六大行集体发声": {
+   "key": "六大行集体发声",
+   "title": "六大行集体发声",
+   "rating": "A",
+   "score": 55.51,
+   "angle": "解读六大行集体发声背后的宏观意图，预判利率或信贷政策对普通人房贷及理财的具体影响。",
+   "hook_reason": "六大行罕见集体发声，释放强烈政策信号，影响资产走向",
+   "url": "https://www.baidu.com/s?wd=%E5%85%AD%E5%A4%A7%E8%A1%8C%E9%9B%86%E4%BD%93%E5%8F%91%E5%A3%B0&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:六大行集体发声"
+  },
+  "gpt63astra许愿式做视频": {
+   "key": "gpt63astra许愿式做视频",
+   "title": "GPT 6.3 Astra许愿式做视频",
+   "rating": "A",
+   "score": 40.8,
+   "angle": "深度解析 GPT 6.3 Astra 的‘自然语言驱动视频’能力，探讨 AIGC 交互范式从‘提示词工程’向‘意图对齐’的跃迁。",
+   "hook_reason": "GPT 6.3 首次亮相，‘许愿式’视频功能颠覆传统创作流程，极具新鲜感。",
+   "url": "https://search.bilibili.com/all?keyword=GPT 6.3 Astra许愿式做视频",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:gpt63astra许愿式做视频"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 18
+ "a_pushed_window": 19
 }
