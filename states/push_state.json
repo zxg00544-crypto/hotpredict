@@ -6692,19 +6692,6 @@
    "batch_window": 9
   },
   {
-   "key": "williamgibsonandthetrademarkingofcyberspace",
-   "title": "William Gibson and the trademarking of cyberspace",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "科技鼻祖与商业化的讽刺碰撞——cyberspace被商业化收编，赛博朋克精神的终结？",
-   "hook_reason": "科幻教父为cyberspace申请商标，跨界撞墙",
-   "url": "https://colo.to/cyberspace.html",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:williamgibsonandthetrademarkingofcybersp",
-   "batch_window": 10
-  },
-  {
    "key": "superliteafasteralternatietosuperpowers",
    "title": "Superlite: A Faster Alternatie to Superpowers",
    "rating": "A",
@@ -23343,6 +23330,45 @@
    "breaking": true,
    "event_id": "e:问界新m7售价2898万起",
    "batch_window": 6
+  },
+  {
+   "key": "特朗普英伟达给经济造成了损害",
+   "title": "特朗普：英伟达给经济造成了损害",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "深度解析特朗普言论背后的政治博弈与英伟达基本面真相",
+   "hook_reason": "顶流政客炮轰AI龙头，股价地震，颠覆认知",
+   "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehqaw7019394.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特朗普英伟达给经济造成了损害",
+   "batch_window": 7
+  },
+  {
+   "key": "openai推出skydive新交互界面",
+   "title": "OpenAI推出Skydive新交互界面",
+   "rating": "A",
+   "score": 42.95,
+   "angle": "Skydive交互界面如何重新定义用户与AI的关系？",
+   "hook_reason": "AI换脸新玩法，科技极客必看",
+   "url": "https://s.weibo.com/weibo?q=OpenAI推出Skydive新交互界面",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openai推出skydive新交互界面",
+   "batch_window": 7
+  },
+  {
+   "key": "习近平将同特朗普举行会晤",
+   "title": "习近平将同特朗普举行会晤",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "会晤释放的信号：对A股、汇率及中美科技脱钩的最新影响解读",
+   "hook_reason": "顶格外交博弈，牵动国运与全球财经市场神经",
+   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E5%90%8C%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E4%BC%9A%E6%99%A4&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:习近平将同特朗普举行会晤",
+   "batch_window": 7
   }
  ],
  "pushed": [
@@ -25891,7 +25917,8 @@
   "researcherreleasesioszerodayafteb3d2e269",
   "amodernwebappinc",
   "wantedtodownloadanisoendedupwrit8a465a6c",
-  "clauderevealsecdsacurveorigins"
+  "clauderevealsecdsacurveorigins",
+  "williamgibsonandthetrademarkingofcyberspace"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28376,7 +28403,8 @@
   "e:researcherreleasesioszerodayafternorespo": "Researcher releases iOS zero-day after no response from Apple",
   "e:amodernwebappinc": "A Modern Web App in C",
   "e:wantedtodownloadanisoendedupwritingakern": "Wanted to download an ISO, ended up writing a kernel exploit",
-  "e:clauderevealsecdsacurveorigins": "Claude reveals ECDSA curve origins"
+  "e:clauderevealsecdsacurveorigins": "Claude reveals ECDSA curve origins",
+  "e:williamgibsonandthetrademarkingofcybersp": "William Gibson and the trademarking of cyberspace"
  },
  "a_seen": {
   "明年稳楼市方向明确": {
@@ -28522,8 +28550,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:问界新m7售价2898万起"
+  },
+  "特朗普英伟达给经济造成了损害": {
+   "key": "特朗普英伟达给经济造成了损害",
+   "title": "特朗普：英伟达给经济造成了损害",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "深度解析特朗普言论背后的政治博弈与英伟达基本面真相",
+   "hook_reason": "顶流政客炮轰AI龙头，股价地震，颠覆认知",
+   "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehqaw7019394.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特朗普英伟达给经济造成了损害"
+  },
+  "openai推出skydive新交互界面": {
+   "key": "openai推出skydive新交互界面",
+   "title": "OpenAI推出Skydive新交互界面",
+   "rating": "A",
+   "score": 42.95,
+   "angle": "Skydive交互界面如何重新定义用户与AI的关系？",
+   "hook_reason": "AI换脸新玩法，科技极客必看",
+   "url": "https://s.weibo.com/weibo?q=OpenAI推出Skydive新交互界面",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openai推出skydive新交互界面"
+  },
+  "习近平将同特朗普举行会晤": {
+   "key": "习近平将同特朗普举行会晤",
+   "title": "习近平将同特朗普举行会晤",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "会晤释放的信号：对A股、汇率及中美科技脱钩的最新影响解读",
+   "hook_reason": "顶格外交博弈，牵动国运与全球财经市场神经",
+   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E5%90%8C%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E4%BC%9A%E6%99%A4&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:习近平将同特朗普举行会晤"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
