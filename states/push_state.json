@@ -23267,19 +23267,6 @@
    "batch_window": 19
   },
   {
-   "key": "国防部日本公然撕下和平假面",
-   "title": "国防部：日本公然撕下和平假面",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "剖析国防部措辞背后的战略信号，解读当前东亚地缘政治的新临界点",
-   "hook_reason": "中日局势突变，国防部强硬表态引发全网民族情绪共鸣",
-   "url": "https://www.toutiao.com/trending/7719431527922532902/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:国防部日本公然撕下和平假面",
-   "batch_window": 19
-  },
-  {
    "key": "六大行集体发声",
    "title": "六大行集体发声",
    "rating": "A",
@@ -25831,7 +25818,8 @@
   "母亲卖身养家博士女儿称没想过挣钱",
   "特朗普俄乌同意圣诞节短暂停火",
   "carisasmartphoneonwheelshereswhoslistening",
-  "中方回应特朗普称将延长贸易休战"
+  "中方回应特朗普称将延长贸易休战",
+  "国防部日本公然撕下和平假面"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28295,7 +28283,8 @@
   "e:母亲卖身养家博士女儿称没想过挣钱": "母亲卖身养家博士女儿称没想过挣钱",
   "e:特朗普俄乌同意圣诞节短暂停火": "特朗普：俄乌同意圣诞节短暂停火",
   "e:carisasmartphoneonwheelshereswhoslisteni": "Car is a smartphone on wheels. Here's who's listening",
-  "e:中方回应特朗普称将延长贸易休战": "中方回应特朗普称将延长贸易休战"
+  "e:中方回应特朗普称将延长贸易休战": "中方回应特朗普称将延长贸易休战",
+  "e:国防部日本公然撕下和平假面": "国防部：日本公然撕下和平假面"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28648,5 +28637,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
