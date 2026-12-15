@@ -23202,19 +23202,6 @@
    "batch_window": 8
   },
   {
-   "key": "如何看待中芯国际高管称中国不需要千百家ai芯片公司华为寒武纪足矣",
-   "title": "如何看待中芯国际高管称：中国不需要千百家AI芯片公司，华为寒武纪足矣?",
-   "rating": "A",
-   "score": 78.28,
-   "angle": "聚焦中芯国际高管言论，解析国产芯片‘去伪存真’下的生存法则与竞争格局。",
-   "hook_reason": "头部大厂高管炮轰行业乱象，华为寒武纪能否独撑大局引发激烈争议。",
-   "url": "https://www.zhihu.com/question/2115462933190816091",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:如何看待中芯国际高管称中国不需要千百家ai芯片公司华为寒武纪足矣",
-   "batch_window": 9
-  },
-  {
    "key": "巴菲特遗嘱曝光",
    "title": "巴菲特遗嘱曝光",
    "rating": "A",
@@ -23278,6 +23265,32 @@
    "breaking": true,
    "event_id": "e:deepseek和gpt新模型同题实测",
    "batch_window": 11
+  },
+  {
+   "key": "明天山东又要刷火箭了",
+   "title": "明天山东又要“刷”火箭了",
+   "rating": "A",
+   "score": 90.0,
+   "angle": "解读山东为何成商业航天高地，分析可回收技术对行业成本的重塑。",
+   "hook_reason": "山东商业航天密集发射，见证中国民营火箭崛起。",
+   "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%A4%A9%E5%B1%B1%E4%B8%9C%E5%8F%88%E8%A6%81%E2%80%9C%E5%88%B7%E2%80%9D%E7%81%AB%E7%AE%AD%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:明天山东又要刷火箭了",
+   "batch_window": 14
+  },
+  {
+   "key": "一线城市房价同比由降转涨",
+   "title": "一线城市房价同比由降转涨",
+   "rating": "A",
+   "score": 43.0,
+   "angle": "深挖一线城市房价转涨的微观数据与政策信号，分析是结构性分化还是全面反弹，对普通家庭的置业启示",
+   "hook_reason": "一线城市房价由降转涨，打破持续下跌预期，关乎购房者资产与信心",
+   "url": "https://s.weibo.com/weibo?q=一线城市房价同比由降转涨",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:一线城市房价同比由降转涨",
+   "batch_window": 14
   }
  ],
  "pushed": [
@@ -25799,7 +25812,8 @@
   "苹果国行ai正式上线",
   "deepseek新模型发布价格不变",
   "gpt63astraisabeastatvideocreationand3dmodeling",
-  "中美元首海湖庄园再相聚"
+  "中美元首海湖庄园再相聚",
+  "如何看待中芯国际高管称中国不需要千百家ai芯片公司华为寒武纪足矣"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28257,7 +28271,8 @@
   "e:苹果国行ai正式上线": "苹果国行AI正式上线",
   "e:deepseek新模型发布价格不变": "DeepSeek新模型发布价格不变",
   "e:gpt63astraisabeastatvideocreationand3dmo": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-  "e:中美元首海湖庄园再相聚": "中美元首海湖庄园再相聚"
+  "e:中美元首海湖庄园再相聚": "中美元首海湖庄园再相聚",
+  "e:如何看待中芯国际高管称中国不需要千百家ai芯片公司华为寒武纪足矣": "如何看待中芯国际高管称：中国不需要千百家AI芯片公司，华为寒武纪足矣?"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28499,8 +28514,32 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:中美元首海湖庄园再相聚"
+  },
+  "明天山东又要刷火箭了": {
+   "key": "明天山东又要刷火箭了",
+   "title": "明天山东又要“刷”火箭了",
+   "rating": "A",
+   "score": 90.0,
+   "angle": "解读山东为何成商业航天高地，分析可回收技术对行业成本的重塑。",
+   "hook_reason": "山东商业航天密集发射，见证中国民营火箭崛起。",
+   "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%A4%A9%E5%B1%B1%E4%B8%9C%E5%8F%88%E8%A6%81%E2%80%9C%E5%88%B7%E2%80%9D%E7%81%AB%E7%AE%AD%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:明天山东又要刷火箭了"
+  },
+  "一线城市房价同比由降转涨": {
+   "key": "一线城市房价同比由降转涨",
+   "title": "一线城市房价同比由降转涨",
+   "rating": "A",
+   "score": 43.0,
+   "angle": "深挖一线城市房价转涨的微观数据与政策信号，分析是结构性分化还是全面反弹，对普通家庭的置业启示",
+   "hook_reason": "一线城市房价由降转涨，打破持续下跌预期，关乎购房者资产与信心",
+   "url": "https://s.weibo.com/weibo?q=一线城市房价同比由降转涨",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:一线城市房价同比由降转涨"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 13
+ "a_pushed_window": 14
 }
