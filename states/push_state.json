@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-15",
  "a_pending": [
   {
@@ -23254,19 +23254,6 @@
    "batch_window": 14
   },
   {
-   "key": "如何看待gpt63astra仅凭一段敲键盘的录音就能推测出用户打了什么字",
-   "title": "如何看待 GPT-6.3 Astra 仅凭一段敲键盘的录音，就能推测出用户打了什么字？",
-   "rating": "A",
-   "score": 79.5,
-   "angle": "揭秘键盘声纹技术原理，探讨个人隐私在AI时代的脆弱性",
-   "hook_reason": "隐私泄露恐慌+AI神技，读者好奇技术边界",
-   "url": "https://www.zhihu.com/question/2115855807636160853",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:如何看待gpt63astra仅凭一段敲键盘的录音就能推测出用户打了什么字",
-   "batch_window": 19
-  },
-  {
    "key": "六大行集体发声",
    "title": "六大行集体发声",
    "rating": "A",
@@ -23291,6 +23278,58 @@
    "breaking": true,
    "event_id": "e:gpt63astra许愿式做视频",
    "batch_window": 19
+  },
+  {
+   "key": "赛力斯a股涨停",
+   "title": "赛力斯A股涨停",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "解析赛力斯涨停背后的华为智选车逻辑及产业链映射效应",
+   "hook_reason": "新能源龙头突发涨停，涉及核心供应链与资本博弈",
+   "url": "https://www.toutiao.com/trending/7719394912983056947/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:赛力斯a股涨停",
+   "batch_window": 21
+  },
+  {
+   "key": "马斯克纠正对中国一错误认知",
+   "title": "马斯克纠正对中国一错误认知",
+   "rating": "A",
+   "score": 73.91,
+   "angle": "解读马斯克言论背后的逻辑，分析其对中美科技及商业合作风向的预示",
+   "hook_reason": "马斯克首次纠正对华认知，打破刻板印象",
+   "url": "https://s.weibo.com/weibo?q=马斯克纠正对中国一错误认知",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:马斯克纠正对中国一错误认知",
+   "batch_window": 21
+  },
+  {
+   "key": "纳斯达克2026年新上市企业融资额创纪录达2640亿美元",
+   "title": "纳斯达克2026年新上市企业融资额创纪录 达2640亿美元",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解读2640亿美元融资潮背后的科技估值回归与资本信心重塑信号",
+   "hook_reason": "2640亿美元创纪录，揭示2026科技牛市新周期",
+   "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrf4436843.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:纳斯达克2026年新上市企业融资额创纪录达2640亿美元",
+   "batch_window": 21
+  },
+  {
+   "key": "ai或让癌症3年内迎来突破",
+   "title": "AI或让癌症3年内迎来突破",
+   "rating": "A",
+   "score": 45.25,
+   "angle": "解析AI在蛋白质结构预测中的突破，如何缩短新药研发周期，以及背后千亿市场的重新洗牌。",
+   "hook_reason": "AI攻克癌症，3年治愈希望，关乎每个家庭的生死焦虑",
+   "url": "https://s.weibo.com/weibo?q=AI或让癌症3年内迎来突破",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:ai或让癌症3年内迎来突破",
+   "batch_window": 21
   }
  ],
  "pushed": [
@@ -25819,7 +25858,8 @@
   "特朗普俄乌同意圣诞节短暂停火",
   "carisasmartphoneonwheelshereswhoslistening",
   "中方回应特朗普称将延长贸易休战",
-  "国防部日本公然撕下和平假面"
+  "国防部日本公然撕下和平假面",
+  "如何看待gpt63astra仅凭一段敲键盘的录音就能推测出用户打了什么字"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28284,7 +28324,8 @@
   "e:特朗普俄乌同意圣诞节短暂停火": "特朗普：俄乌同意圣诞节短暂停火",
   "e:carisasmartphoneonwheelshereswhoslisteni": "Car is a smartphone on wheels. Here's who's listening",
   "e:中方回应特朗普称将延长贸易休战": "中方回应特朗普称将延长贸易休战",
-  "e:国防部日本公然撕下和平假面": "国防部：日本公然撕下和平假面"
+  "e:国防部日本公然撕下和平假面": "国防部：日本公然撕下和平假面",
+  "e:如何看待gpt63astra仅凭一段敲键盘的录音就能推测出用户打了什么字": "如何看待 GPT-6.3 Astra 仅凭一段敲键盘的录音，就能推测出用户打了什么字？"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28634,8 +28675,56 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:gpt63astra许愿式做视频"
+  },
+  "赛力斯a股涨停": {
+   "key": "赛力斯a股涨停",
+   "title": "赛力斯A股涨停",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "解析赛力斯涨停背后的华为智选车逻辑及产业链映射效应",
+   "hook_reason": "新能源龙头突发涨停，涉及核心供应链与资本博弈",
+   "url": "https://www.toutiao.com/trending/7719394912983056947/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:赛力斯a股涨停"
+  },
+  "马斯克纠正对中国一错误认知": {
+   "key": "马斯克纠正对中国一错误认知",
+   "title": "马斯克纠正对中国一错误认知",
+   "rating": "A",
+   "score": 73.91,
+   "angle": "解读马斯克言论背后的逻辑，分析其对中美科技及商业合作风向的预示",
+   "hook_reason": "马斯克首次纠正对华认知，打破刻板印象",
+   "url": "https://s.weibo.com/weibo?q=马斯克纠正对中国一错误认知",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:马斯克纠正对中国一错误认知"
+  },
+  "纳斯达克2026年新上市企业融资额创纪录达2640亿美元": {
+   "key": "纳斯达克2026年新上市企业融资额创纪录达2640亿美元",
+   "title": "纳斯达克2026年新上市企业融资额创纪录 达2640亿美元",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解读2640亿美元融资潮背后的科技估值回归与资本信心重塑信号",
+   "hook_reason": "2640亿美元创纪录，揭示2026科技牛市新周期",
+   "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefnrf4436843.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:纳斯达克2026年新上市企业融资额创纪录达2640亿美元"
+  },
+  "ai或让癌症3年内迎来突破": {
+   "key": "ai或让癌症3年内迎来突破",
+   "title": "AI或让癌症3年内迎来突破",
+   "rating": "A",
+   "score": 45.25,
+   "angle": "解析AI在蛋白质结构预测中的突破，如何缩短新药研发周期，以及背后千亿市场的重新洗牌。",
+   "hook_reason": "AI攻克癌症，3年治愈希望，关乎每个家庭的生死焦虑",
+   "url": "https://s.weibo.com/weibo?q=AI或让癌症3年内迎来突破",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:ai或让癌症3年内迎来突破"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
