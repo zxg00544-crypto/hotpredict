@@ -23280,19 +23280,6 @@
    "batch_window": 19
   },
   {
-   "key": "赛力斯a股涨停",
-   "title": "赛力斯A股涨停",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "解析赛力斯涨停背后的华为智选车逻辑及产业链映射效应",
-   "hook_reason": "新能源龙头突发涨停，涉及核心供应链与资本博弈",
-   "url": "https://www.toutiao.com/trending/7719394912983056947/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:赛力斯a股涨停",
-   "batch_window": 21
-  },
-  {
    "key": "马斯克纠正对中国一错误认知",
    "title": "马斯克纠正对中国一错误认知",
    "rating": "A",
@@ -25859,7 +25846,8 @@
   "carisasmartphoneonwheelshereswhoslistening",
   "中方回应特朗普称将延长贸易休战",
   "国防部日本公然撕下和平假面",
-  "如何看待gpt63astra仅凭一段敲键盘的录音就能推测出用户打了什么字"
+  "如何看待gpt63astra仅凭一段敲键盘的录音就能推测出用户打了什么字",
+  "赛力斯a股涨停"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28325,7 +28313,8 @@
   "e:carisasmartphoneonwheelshereswhoslisteni": "Car is a smartphone on wheels. Here's who's listening",
   "e:中方回应特朗普称将延长贸易休战": "中方回应特朗普称将延长贸易休战",
   "e:国防部日本公然撕下和平假面": "国防部：日本公然撕下和平假面",
-  "e:如何看待gpt63astra仅凭一段敲键盘的录音就能推测出用户打了什么字": "如何看待 GPT-6.3 Astra 仅凭一段敲键盘的录音，就能推测出用户打了什么字？"
+  "e:如何看待gpt63astra仅凭一段敲键盘的录音就能推测出用户打了什么字": "如何看待 GPT-6.3 Astra 仅凭一段敲键盘的录音，就能推测出用户打了什么字？",
+  "e:赛力斯a股涨停": "赛力斯A股涨停"
  },
  "a_seen": {
   "问gpt63如何毁掉年轻人": {
@@ -28716,9 +28705,9 @@
    "key": "ai或让癌症3年内迎来突破",
    "title": "AI或让癌症3年内迎来突破",
    "rating": "A",
-   "score": 45.25,
-   "angle": "解析AI在蛋白质结构预测中的突破，如何缩短新药研发周期，以及背后千亿市场的重新洗牌。",
-   "hook_reason": "AI攻克癌症，3年治愈希望，关乎每个家庭的生死焦虑",
+   "score": 70.35,
+   "angle": "解析AI药物研发具体路径，理性看待'3年突破'的乐观与风险",
+   "hook_reason": "3年治愈癌症的颠覆性预测，直击人类健康终极焦虑",
    "url": "https://s.weibo.com/weibo?q=AI或让癌症3年内迎来突破",
    "track": "科技",
    "breaking": true,
@@ -28726,5 +28715,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 21
+ "a_pushed_window": 22
 }
