@@ -23267,19 +23267,6 @@
    "batch_window": 21
   },
   {
-   "key": "researcherreleasesioszerodayafteb3d2e269",
-   "title": "Researcher releases iOS zero-day after no response from Apple",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "解读研究员为何绕过官方直接发布iOS零日漏洞及其对用户隐私的潜在影响",
-   "hook_reason": "苹果零日漏洞曝光，手机不安全？",
-   "url": "https://github.com/lostfnm/hotd0g",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:researcherreleasesioszerodayafternorespo",
-   "batch_window": 2
-  },
-  {
    "key": "水均益后悔把孩子送去加拿大读书",
    "title": "水均益后悔把孩子送去加拿大读书",
    "rating": "A",
@@ -23291,6 +23278,19 @@
    "breaking": true,
    "event_id": "e:水均益后悔把孩子送去加拿大读书",
    "batch_window": 2
+  },
+  {
+   "key": "gocontributionsinthellmera",
+   "title": "Go Contributions in the LLM Era",
+   "rating": "A",
+   "score": 75.75,
+   "angle": "解读Go官方博客：LLM如何改变编程语言生态与开发者角色",
+   "hook_reason": "Go官方发文探讨LLM时代贡献，技术圈震动",
+   "url": "https://go.dev/blog/llm-era",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:gocontributionsinthellmera",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -25835,7 +25835,8 @@
   "our445mseriesd",
   "孟美岐这五年的代价是什么",
   "talorysaselfhostedpersonalaiagen9f1c1f85",
-  "suddendropincloudflarebottrafficfb4f37ba"
+  "suddendropincloudflarebottrafficfb4f37ba",
+  "researcherreleasesioszerodayafteb3d2e269"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28316,7 +28317,8 @@
   "e:our445mseriesd": "Our $445M Series D",
   "e:孟美岐这五年的代价是什么": "孟美岐这五年的代价是什么",
   "e:talorysaselfhostedpersonalaiagentoncloud": "Talorys – A self-hosted personal AI agent on Cloudflare's free tier",
-  "e:suddendropincloudflarebottrafficafterstr": "Sudden drop in Cloudflare bot traffic after strike on Yandex datacenter"
+  "e:suddendropincloudflarebottrafficafterstr": "Sudden drop in Cloudflare bot traffic after strike on Yandex datacenter",
+  "e:researcherreleasesioszerodayafternorespo": "Researcher releases iOS zero-day after no response from Apple"
  },
  "a_seen": {
   "明年稳楼市方向明确": {
@@ -28366,8 +28368,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:水均益后悔把孩子送去加拿大读书"
+  },
+  "gocontributionsinthellmera": {
+   "key": "gocontributionsinthellmera",
+   "title": "Go Contributions in the LLM Era",
+   "rating": "A",
+   "score": 75.75,
+   "angle": "解读Go官方博客：LLM如何改变编程语言生态与开发者角色",
+   "hook_reason": "Go官方发文探讨LLM时代贡献，技术圈震动",
+   "url": "https://go.dev/blog/llm-era",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:gocontributionsinthellmera"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
