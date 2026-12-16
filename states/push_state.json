@@ -23358,19 +23358,6 @@
    "batch_window": 7
   },
   {
-   "key": "普京呼吁g20效仿深圳发声",
-   "title": "普京呼吁G20效仿深圳发声",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "解析普京为何此时提及深圳，揭示中国城市在全球治理中的角色转变",
-   "hook_reason": "普京点名中国城市，大国博弈与地方崛起形成强反差",
-   "url": "https://s.weibo.com/weibo?q=普京呼吁G20效仿深圳发声",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:普京呼吁g20效仿深圳发声",
-   "batch_window": 8
-  },
-  {
    "key": "geminidecision2",
    "title": "Gemini Decision 2",
    "rating": "A",
@@ -23408,6 +23395,45 @@
    "breaking": true,
    "event_id": "e:家委会计划从班费支出4716元给老师买礼物已被校方叫停家委会有权动用这么大一笔钱",
    "batch_window": 9
+  },
+  {
+   "key": "英伟达总市值蒸发29万亿美元",
+   "title": "英伟达总市值蒸发2.9万亿美元",
+   "rating": "A",
+   "score": 70.23,
+   "angle": "拆解蒸发原因：是AI泡沫破裂还是宏观利空？对比历史崩盘，预判对A股算力板块及美股科技七巨头的连锁反应。",
+   "hook_reason": "英伟达单日蒸发近3万亿，全球AI芯片霸主变天，牵动所有科技投资者神经。",
+   "url": "https://s.weibo.com/weibo?q=英伟达总市值蒸发2.9万亿美元",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英伟达总市值蒸发29万亿美元",
+   "batch_window": 10
+  },
+  {
+   "key": "英伟达股价较历史高点腰斩",
+   "title": "英伟达股价较历史高点腰斩",
+   "rating": "A",
+   "score": 60.9,
+   "angle": "英伟达腰斩并非单纯财报利空，而是全球流动性收紧与AI泡沫破裂的双重共振，警示A股硬科技抱团瓦解",
+   "hook_reason": "华尔街风向标暴跌，A股算力链恐遭重创",
+   "url": "https://www.toutiao.com/trending/7719663223896542783/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英伟达股价较历史高点腰斩",
+   "batch_window": 10
+  },
+  {
+   "key": "中国人把毛乌素沙漠种没了",
+   "title": "中国人把毛乌素沙漠种没了",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "从“不可能”到“奇迹”：解析中国生态治理背后的人类意志与科技突破，升华民族精神。",
+   "hook_reason": "“种没了沙漠”极致反差，激发民族自豪感与环保共鸣，传播力极强。",
+   "url": "https://s.weibo.com/weibo?q=中国人把毛乌素沙漠种没了",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:中国人把毛乌素沙漠种没了",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -25959,7 +25985,8 @@
   "clauderevealsecdsacurveorigins",
   "williamgibsonandthetrademarkingofcyberspace",
   "the15cgoaloftheparisagreementisnolongerviable",
-  "红果免广告费变回原价谁还能用得起"
+  "红果免广告费变回原价谁还能用得起",
+  "普京呼吁g20效仿深圳发声"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28447,7 +28474,8 @@
   "e:clauderevealsecdsacurveorigins": "Claude reveals ECDSA curve origins",
   "e:williamgibsonandthetrademarkingofcybersp": "William Gibson and the trademarking of cyberspace",
   "e:the15cgoaloftheparisagreementisnolongerv": "The 1.5°C goal of the Paris Agreement is no longer viable",
-  "e:红果免广告费变回原价谁还能用得起": "红果免广告费变回原价谁还能用得起"
+  "e:红果免广告费变回原价谁还能用得起": "红果免广告费变回原价谁还能用得起",
+  "e:普京呼吁g20效仿深圳发声": "普京呼吁G20效仿深圳发声"
  },
  "a_seen": {
   "明年稳楼市方向明确": {
@@ -28689,8 +28717,44 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:家委会计划从班费支出4716元给老师买礼物已被校方叫停家委会有权动用这么大一笔钱"
+  },
+  "英伟达总市值蒸发29万亿美元": {
+   "key": "英伟达总市值蒸发29万亿美元",
+   "title": "英伟达总市值蒸发2.9万亿美元",
+   "rating": "A",
+   "score": 70.23,
+   "angle": "拆解蒸发原因：是AI泡沫破裂还是宏观利空？对比历史崩盘，预判对A股算力板块及美股科技七巨头的连锁反应。",
+   "hook_reason": "英伟达单日蒸发近3万亿，全球AI芯片霸主变天，牵动所有科技投资者神经。",
+   "url": "https://s.weibo.com/weibo?q=英伟达总市值蒸发2.9万亿美元",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英伟达总市值蒸发29万亿美元"
+  },
+  "英伟达股价较历史高点腰斩": {
+   "key": "英伟达股价较历史高点腰斩",
+   "title": "英伟达股价较历史高点腰斩",
+   "rating": "A",
+   "score": 60.9,
+   "angle": "英伟达腰斩并非单纯财报利空，而是全球流动性收紧与AI泡沫破裂的双重共振，警示A股硬科技抱团瓦解",
+   "hook_reason": "华尔街风向标暴跌，A股算力链恐遭重创",
+   "url": "https://www.toutiao.com/trending/7719663223896542783/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英伟达股价较历史高点腰斩"
+  },
+  "中国人把毛乌素沙漠种没了": {
+   "key": "中国人把毛乌素沙漠种没了",
+   "title": "中国人把毛乌素沙漠种没了",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "从“不可能”到“奇迹”：解析中国生态治理背后的人类意志与科技突破，升华民族精神。",
+   "hook_reason": "“种没了沙漠”极致反差，激发民族自豪感与环保共鸣，传播力极强。",
+   "url": "https://s.weibo.com/weibo?q=中国人把毛乌素沙漠种没了",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:中国人把毛乌素沙漠种没了"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
