@@ -23358,19 +23358,6 @@
    "batch_window": 7
   },
   {
-   "key": "红果免广告费变回原价谁还能用得起",
-   "title": "红果免广告费变回原价谁还能用得起",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "从“免费变收费”切入，探讨普通用户面对互联网产品涨价的无奈，以及消费降级背景下的数字生活成本焦虑。",
-   "hook_reason": "生活成本骤增，引发普通用户对数字产品涨价的强烈共鸣与吐槽",
-   "url": "https://s.weibo.com/weibo?q=红果免广告费变回原价谁还能用得起",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:红果免广告费变回原价谁还能用得起",
-   "batch_window": 8
-  },
-  {
    "key": "普京呼吁g20效仿深圳发声",
    "title": "普京呼吁G20效仿深圳发声",
    "rating": "A",
@@ -23395,6 +23382,32 @@
    "breaking": true,
    "event_id": "e:geminidecision2",
    "batch_window": 8
+  },
+  {
+   "key": "媒体四问濒死病猪宰销事件为何能获得合格证早就有人曝光为什么没有彻查暴露出了背后哪些问题",
+   "title": "媒体四问「濒死病猪宰销」事件，为何能获得合格证，早就有人曝光为什么没有彻查，暴露出了背后哪些问题？",
+   "rating": "A",
+   "score": 80.5,
+   "angle": "深挖合格证发放流程漏洞，揭示利益链条与监管失职",
+   "hook_reason": "食品安全触底红线，合格证造假引发全民愤怒",
+   "url": "https://www.zhihu.com/question/2116212930073191320",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:媒体四问濒死病猪宰销事件为何能获得合格证早就有人曝光为什么没有彻查暴露出了背后哪",
+   "batch_window": 9
+  },
+  {
+   "key": "家委会计划从班费支出4716元给老师买礼物已被校方叫停家委会有权动用这么大一笔钱给老师送礼吗",
+   "title": "家委会计划从班费支出 4716 元给老师买礼物，已被校方叫停，家委会有权动用这么大一笔钱给老师送礼吗？",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "家委会越权送礼触碰师德红线，4716元班费去哪了？",
+   "hook_reason": "家委会花4716给老师送礼被叫停，家长炸了",
+   "url": "https://www.zhihu.com/question/2116136901677692748",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:家委会计划从班费支出4716元给老师买礼物已被校方叫停家委会有权动用这么大一笔钱",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -25945,7 +25958,8 @@
   "wantedtodownloadanisoendedupwrit8a465a6c",
   "clauderevealsecdsacurveorigins",
   "williamgibsonandthetrademarkingofcyberspace",
-  "the15cgoaloftheparisagreementisnolongerviable"
+  "the15cgoaloftheparisagreementisnolongerviable",
+  "红果免广告费变回原价谁还能用得起"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28432,7 +28446,8 @@
   "e:wantedtodownloadanisoendedupwritingakern": "Wanted to download an ISO, ended up writing a kernel exploit",
   "e:clauderevealsecdsacurveorigins": "Claude reveals ECDSA curve origins",
   "e:williamgibsonandthetrademarkingofcybersp": "William Gibson and the trademarking of cyberspace",
-  "e:the15cgoaloftheparisagreementisnolongerv": "The 1.5°C goal of the Paris Agreement is no longer viable"
+  "e:the15cgoaloftheparisagreementisnolongerv": "The 1.5°C goal of the Paris Agreement is no longer viable",
+  "e:红果免广告费变回原价谁还能用得起": "红果免广告费变回原价谁还能用得起"
  },
  "a_seen": {
   "明年稳楼市方向明确": {
@@ -28650,8 +28665,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:geminidecision2"
+  },
+  "媒体四问濒死病猪宰销事件为何能获得合格证早就有人曝光为什么没有彻查暴露出了背后哪些问题": {
+   "key": "媒体四问濒死病猪宰销事件为何能获得合格证早就有人曝光为什么没有彻查暴露出了背后哪些问题",
+   "title": "媒体四问「濒死病猪宰销」事件，为何能获得合格证，早就有人曝光为什么没有彻查，暴露出了背后哪些问题？",
+   "rating": "A",
+   "score": 80.5,
+   "angle": "深挖合格证发放流程漏洞，揭示利益链条与监管失职",
+   "hook_reason": "食品安全触底红线，合格证造假引发全民愤怒",
+   "url": "https://www.zhihu.com/question/2116212930073191320",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:媒体四问濒死病猪宰销事件为何能获得合格证早就有人曝光为什么没有彻查暴露出了背后哪"
+  },
+  "家委会计划从班费支出4716元给老师买礼物已被校方叫停家委会有权动用这么大一笔钱给老师送礼吗": {
+   "key": "家委会计划从班费支出4716元给老师买礼物已被校方叫停家委会有权动用这么大一笔钱给老师送礼吗",
+   "title": "家委会计划从班费支出 4716 元给老师买礼物，已被校方叫停，家委会有权动用这么大一笔钱给老师送礼吗？",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "家委会越权送礼触碰师德红线，4716元班费去哪了？",
+   "hook_reason": "家委会花4716给老师送礼被叫停，家长炸了",
+   "url": "https://www.zhihu.com/question/2116136901677692748",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:家委会计划从班费支出4716元给老师买礼物已被校方叫停家委会有权动用这么大一笔钱"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
