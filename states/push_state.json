@@ -8681,19 +8681,6 @@
    "batch_window": 1
   },
   {
-   "key": "todaywehackedwhatwedsetouttohacktheiphone",
-   "title": "Today, we hacked what we'd set out to hack: the iPhone",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "从Apple iOS安全叙事切入，技术圈集体",
-   "hook_reason": "iPhone被攻破！黑客登顶技术圈，Apple安全神话破裂",
-   "url": "https://blog.calif.io/p/iphone",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:todaywehackedwhatwedsetouttohacktheiphon",
-   "batch_window": 2
-  },
-  {
    "key": "英国首相伯纳姆与美国总统特朗普会谈时强调乌克兰应当能够完整使用星链starl",
    "title": "英国首相伯纳姆与美国总统特朗普会谈时强调，乌克兰应当能够完整使用星链（Starl",
    "rating": "A",
@@ -23590,6 +23577,19 @@
    "breaking": true,
    "event_id": "e:乌克兰总统泽连斯基我认为曾有人试图暗杀我我不愿透露细节因为在一个有士兵牺牲",
    "batch_window": 3
+  },
+  {
+   "key": "theendofannasarchive",
+   "title": "The End of Anna's Archive",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "安娜的档案倒闭：AI 时代知识垄断与反叛的博弈，谁在定义数字时代的版权底线？",
+   "hook_reason": "全球最大盗版资源库被关停，数字版权边界与知识获取权的终极冲突爆发。",
+   "url": "https://annas-archive.gl/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:theendofannasarchive",
+   "batch_window": 5
   }
  ],
  "pushed": [
@@ -26170,7 +26170,8 @@
   "中美元首在迈阿密举行会晤有哪些信息值得关注",
   "geminititanium",
   "博主晒百万捐款截图实际捐一毛",
-  "geminidecision2"
+  "geminidecision2",
+  "todaywehackedwhatwedsetouttohacktheiphone"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28687,7 +28688,8 @@
   "e:中美元首在迈阿密举行会晤有哪些信息值得关注": "中美元首在迈阿密举行会晤，有哪些信息值得关注？",
   "e:geminititanium": "Gemini Titanium",
   "e:博主晒百万捐款截图实际捐一毛": "博主晒百万捐款截图实际捐一毛",
-  "e:geminidecision2": "Gemini Decision 2"
+  "e:geminidecision2": "Gemini Decision 2",
+  "e:todaywehackedwhatwedsetouttohacktheiphon": "Today, we hacked what we'd set out to hack: the iPhone"
  },
  "a_seen": {
   "马斯克旗下grok被指生成儿童性虐待及深度伪造色情内容spacex被起诉股价跳水具体情况如何": {
@@ -28761,8 +28763,20 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:乌克兰总统泽连斯基我认为曾有人试图暗杀我我不愿透露细节因为在一个有士兵牺牲"
+  },
+  "theendofannasarchive": {
+   "key": "theendofannasarchive",
+   "title": "The End of Anna's Archive",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "安娜的档案倒闭：AI 时代知识垄断与反叛的博弈，谁在定义数字时代的版权底线？",
+   "hook_reason": "全球最大盗版资源库被关停，数字版权边界与知识获取权的终极冲突爆发。",
+   "url": "https://annas-archive.gl/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:theendofannasarchive"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
