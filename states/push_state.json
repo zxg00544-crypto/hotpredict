@@ -23553,19 +23553,6 @@
    "batch_window": 21
   },
   {
-   "key": "博主晒百万捐款截图实际捐一毛",
-   "title": "博主晒百万捐款截图实际捐一毛",
-   "rating": "A",
-   "score": 78.85,
-   "angle": "深挖‘表演式慈善’背后的流量焦虑与道德绑架，批判伪善人设",
-   "hook_reason": "百万 vs 一毛，极致反差打脸，揭露人设造假",
-   "url": "https://s.weibo.com/weibo?q=博主晒百万捐款截图实际捐一毛",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:博主晒百万捐款截图实际捐一毛",
-   "batch_window": 23
-  },
-  {
    "key": "micronandappleexpandpartnershipw6292d29f",
    "title": "Micron and Apple expand partnership with American-made memory",
    "rating": "A",
@@ -23590,6 +23577,32 @@
    "breaking": true,
    "event_id": "e:allstatehasbeenattackedalmostcontinuousl",
    "batch_window": 1
+  },
+  {
+   "key": "加拿大总理卡尼目前没有任何其他国家与华盛顿达成零关税贸易协议",
+   "title": "加拿大总理卡尼：目前没有任何其他国家与华盛顿达成零关税贸易协议。",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "解读卡尼言论背后的地缘政治信号：为何此时强调‘无协议’？对美欧、中美贸易及全球供应链的连锁反应。",
+   "hook_reason": "加拿大总理放话，暗示美欧谈判僵局，全球贸易格局生变",
+   "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1026865.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:加拿大总理卡尼目前没有任何其他国家与华盛顿达成零关税贸易协议",
+   "batch_window": 3
+  },
+  {
+   "key": "乌克兰总统泽连斯基我认为曾有人试图暗杀我我不愿透露细节因为在一个有士兵牺牲",
+   "title": "乌克兰总统泽连斯基：我认为曾有人试图暗杀我。我不愿透露细节，因为在一个有士兵牺牲",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "剖析暗杀言论背后的政治博弈，解读俄乌谈判僵局与西方援助的潜在变数",
+   "hook_reason": "泽连斯基自曝遭暗杀，地缘局势突发反转，震惊全网",
+   "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1026630.d.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:乌克兰总统泽连斯基我认为曾有人试图暗杀我我不愿透露细节因为在一个有士兵牺牲",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -26168,7 +26181,8 @@
   "英伟达股价转跌此前盘中一度上涨39",
   "华谊兄弟股价首次跌破1元",
   "中美元首在迈阿密举行会晤有哪些信息值得关注",
-  "geminititanium"
+  "geminititanium",
+  "博主晒百万捐款截图实际捐一毛"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28683,7 +28697,8 @@
   "e:英伟达股价转跌此前盘中一度上涨39": "英伟达股价转跌，此前盘中一度上涨3.9%。",
   "e:华谊兄弟股价首次跌破1元": "华谊兄弟股价首次跌破1元",
   "e:中美元首在迈阿密举行会晤有哪些信息值得关注": "中美元首在迈阿密举行会晤，有哪些信息值得关注？",
-  "e:geminititanium": "Gemini Titanium"
+  "e:geminititanium": "Gemini Titanium",
+  "e:博主晒百万捐款截图实际捐一毛": "博主晒百万捐款截图实际捐一毛"
  },
  "a_seen": {
   "马斯克旗下grok被指生成儿童性虐待及深度伪造色情内容spacex被起诉股价跳水具体情况如何": {
@@ -28733,8 +28748,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:allstatehasbeenattackedalmostcontinuousl"
+  },
+  "加拿大总理卡尼目前没有任何其他国家与华盛顿达成零关税贸易协议": {
+   "key": "加拿大总理卡尼目前没有任何其他国家与华盛顿达成零关税贸易协议",
+   "title": "加拿大总理卡尼：目前没有任何其他国家与华盛顿达成零关税贸易协议。",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "解读卡尼言论背后的地缘政治信号：为何此时强调‘无协议’？对美欧、中美贸易及全球供应链的连锁反应。",
+   "hook_reason": "加拿大总理放话，暗示美欧谈判僵局，全球贸易格局生变",
+   "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1026865.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:加拿大总理卡尼目前没有任何其他国家与华盛顿达成零关税贸易协议"
+  },
+  "乌克兰总统泽连斯基我认为曾有人试图暗杀我我不愿透露细节因为在一个有士兵牺牲": {
+   "key": "乌克兰总统泽连斯基我认为曾有人试图暗杀我我不愿透露细节因为在一个有士兵牺牲",
+   "title": "乌克兰总统泽连斯基：我认为曾有人试图暗杀我。我不愿透露细节，因为在一个有士兵牺牲",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "剖析暗杀言论背后的政治博弈，解读俄乌谈判僵局与西方援助的潜在变数",
+   "hook_reason": "泽连斯基自曝遭暗杀，地缘局势突发反转，震惊全网",
+   "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1026630.d.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:乌克兰总统泽连斯基我认为曾有人试图暗杀我我不愿透露细节因为在一个有士兵牺牲"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
