@@ -23423,17 +23423,56 @@
    "batch_window": 10
   },
   {
-   "key": "中国人把毛乌素沙漠种没了",
-   "title": "中国人把毛乌素沙漠种没了",
+   "key": "特朗普念多国领导人名字念到力竭",
+   "title": "特朗普念多国领导人名字念到“力竭”",
    "rating": "A",
-   "score": 90.5,
-   "angle": "从“不可能”到“奇迹”：解析中国生态治理背后的人类意志与科技突破，升华民族精神。",
-   "hook_reason": "“种没了沙漠”极致反差，激发民族自豪感与环保共鸣，传播力极强。",
-   "url": "https://s.weibo.com/weibo?q=中国人把毛乌素沙漠种没了",
+   "score": 88.87,
+   "angle": "特朗普式“口述”失效：从念稿失误看政治表演与公众认知的错位",
+   "hook_reason": "全球顶流CEO意外“罢工”，反差感拉满，吃瓜群众必看",
+   "url": "https://www.toutiao.com/trending/7719354925771276331/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:特朗普念多国领导人名字念到力竭",
+   "batch_window": 11
+  },
+  {
+   "key": "于东来称胖东来保洁月薪达到八九千元最低员工工资可能在六千元为啥胖东来能给保洁开这么高的工资",
+   "title": "于东来称胖东来保洁月薪达到八、九千元，最低员工工资可能在六千元，为啥胖东来能给保洁开这么高的工资？",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "拆解胖东来高工资背后的商业逻辑：利润让渡与员工忠诚度，对比传统零售业的内卷现状",
+   "hook_reason": "保洁月薪9千引发阶层焦虑与打工人心向往之的强烈共鸣",
+   "url": "https://www.zhihu.com/question/2116220169064390694",
    "track": "社会热点",
    "breaking": true,
-   "event_id": "e:中国人把毛乌素沙漠种没了",
-   "batch_window": 10
+   "event_id": "e:于东来称胖东来保洁月薪达到八九千元最低员工工资可能在六千元为啥胖东来能给保洁开这",
+   "batch_window": 11
+  },
+  {
+   "key": "特朗普称英伟达损害了经济",
+   "title": "特朗普称英伟达损害了经济",
+   "rating": "A",
+   "score": 44.45,
+   "angle": "分析特朗普此举对AI芯片供应链及美股科技板块的连锁反应",
+   "hook_reason": "顶级政商冲突，颠覆科技霸权叙事",
+   "url": "https://s.weibo.com/weibo?q=特朗普称英伟达损害了经济",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:特朗普称英伟达损害了经济",
+   "batch_window": 11
+  },
+  {
+   "key": "马斯克24小时内两次为中国发声",
+   "title": "马斯克24小时内两次为中国发声",
+   "rating": "A",
+   "score": 42.95,
+   "angle": "聚焦马斯克为何短时间内两次发声，分析其背后的商业逻辑与地缘政治考量，解读顶级大佬的战略风向",
+   "hook_reason": "马斯克罕见连续表态支持中国，引发全网热议与身份认同讨论",
+   "url": "https://s.weibo.com/weibo?q=马斯克24小时内两次为中国发声",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:马斯克24小时内两次为中国发声",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -25986,7 +26025,8 @@
   "williamgibsonandthetrademarkingofcyberspace",
   "the15cgoaloftheparisagreementisnolongerviable",
   "红果免广告费变回原价谁还能用得起",
-  "普京呼吁g20效仿深圳发声"
+  "普京呼吁g20效仿深圳发声",
+  "中国人把毛乌素沙漠种没了"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28475,7 +28515,8 @@
   "e:williamgibsonandthetrademarkingofcybersp": "William Gibson and the trademarking of cyberspace",
   "e:the15cgoaloftheparisagreementisnolongerv": "The 1.5°C goal of the Paris Agreement is no longer viable",
   "e:红果免广告费变回原价谁还能用得起": "红果免广告费变回原价谁还能用得起",
-  "e:普京呼吁g20效仿深圳发声": "普京呼吁G20效仿深圳发声"
+  "e:普京呼吁g20效仿深圳发声": "普京呼吁G20效仿深圳发声",
+  "e:中国人把毛乌素沙漠种没了": "中国人把毛乌素沙漠种没了"
  },
  "a_seen": {
   "明年稳楼市方向明确": {
@@ -28753,8 +28794,56 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:中国人把毛乌素沙漠种没了"
+  },
+  "特朗普念多国领导人名字念到力竭": {
+   "key": "特朗普念多国领导人名字念到力竭",
+   "title": "特朗普念多国领导人名字念到“力竭”",
+   "rating": "A",
+   "score": 88.87,
+   "angle": "特朗普式“口述”失效：从念稿失误看政治表演与公众认知的错位",
+   "hook_reason": "全球顶流CEO意外“罢工”，反差感拉满，吃瓜群众必看",
+   "url": "https://www.toutiao.com/trending/7719354925771276331/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:特朗普念多国领导人名字念到力竭"
+  },
+  "于东来称胖东来保洁月薪达到八九千元最低员工工资可能在六千元为啥胖东来能给保洁开这么高的工资": {
+   "key": "于东来称胖东来保洁月薪达到八九千元最低员工工资可能在六千元为啥胖东来能给保洁开这么高的工资",
+   "title": "于东来称胖东来保洁月薪达到八、九千元，最低员工工资可能在六千元，为啥胖东来能给保洁开这么高的工资？",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "拆解胖东来高工资背后的商业逻辑：利润让渡与员工忠诚度，对比传统零售业的内卷现状",
+   "hook_reason": "保洁月薪9千引发阶层焦虑与打工人心向往之的强烈共鸣",
+   "url": "https://www.zhihu.com/question/2116220169064390694",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:于东来称胖东来保洁月薪达到八九千元最低员工工资可能在六千元为啥胖东来能给保洁开这"
+  },
+  "特朗普称英伟达损害了经济": {
+   "key": "特朗普称英伟达损害了经济",
+   "title": "特朗普称英伟达损害了经济",
+   "rating": "A",
+   "score": 44.45,
+   "angle": "分析特朗普此举对AI芯片供应链及美股科技板块的连锁反应",
+   "hook_reason": "顶级政商冲突，颠覆科技霸权叙事",
+   "url": "https://s.weibo.com/weibo?q=特朗普称英伟达损害了经济",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:特朗普称英伟达损害了经济"
+  },
+  "马斯克24小时内两次为中国发声": {
+   "key": "马斯克24小时内两次为中国发声",
+   "title": "马斯克24小时内两次为中国发声",
+   "rating": "A",
+   "score": 42.95,
+   "angle": "聚焦马斯克为何短时间内两次发声，分析其背后的商业逻辑与地缘政治考量，解读顶级大佬的战略风向",
+   "hook_reason": "马斯克罕见连续表态支持中国，引发全网热议与身份认同讨论",
+   "url": "https://s.weibo.com/weibo?q=马斯克24小时内两次为中国发声",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:马斯克24小时内两次为中国发声"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
