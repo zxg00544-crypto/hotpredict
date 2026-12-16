@@ -23488,19 +23488,6 @@
    "batch_window": 16
   },
   {
-   "key": "中美元首在迈阿密举行会晤有哪些信息值得关注",
-   "title": "中美元首在迈阿密举行会晤，有哪些信息值得关注？",
-   "rating": "A",
-   "score": 78.95,
-   "angle": "拆解会晤释放的经贸与科技关键信号",
-   "hook_reason": "突发元首会晤，关乎国运，情绪拉满",
-   "url": "https://www.zhihu.com/question/2116436456860395057",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:中美元首在迈阿密举行会晤有哪些信息值得关注",
-   "batch_window": 17
-  },
-  {
    "key": "a股凭什么走出7连阳",
    "title": "A股凭什么走出7连阳",
    "rating": "A",
@@ -23577,6 +23564,45 @@
    "breaking": true,
    "event_id": "e:博主晒百万捐款截图实际捐一毛",
    "batch_window": 23
+  },
+  {
+   "key": "geminititanium",
+   "title": "Gemini Titanium",
+   "rating": "A",
+   "score": 79.0,
+   "angle": "解读Gemini Titanium在网络安全领域的突破及行业影响",
+   "hook_reason": "谷歌发布最强AI，专攻网络防御，引发安全革命",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:geminititanium",
+   "batch_window": 1
+  },
+  {
+   "key": "micronandappleexpandpartnershipw6292d29f",
+   "title": "Micron and Apple expand partnership with American-made memory",
+   "rating": "A",
+   "score": 75.9,
+   "angle": "苹果转向美制存储，科技脱钩新信号",
+   "hook_reason": "美芯联手苹果，供应链本土化加速",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:micronandappleexpandpartnershipwithameri",
+   "batch_window": 1
+  },
+  {
+   "key": "allstatehasbeenattackedalmostcon2cc89890",
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "rating": "A",
+   "score": 40.85,
+   "angle": "解析Allstate遭AI攻击细节，探讨AI时代企业防御新挑战",
+   "hook_reason": "AI攻击保险巨头Allstate，网络安全与AI滥用冲突强烈",
+   "url": "https://www.allstate.com/serviceupdate",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:allstatehasbeenattackedalmostcontinuousl",
+   "batch_window": 1
   }
  ],
  "pushed": [
@@ -26153,7 +26179,8 @@
   "武汉暴雪后又有暴雪",
   "市场消息美国启动一项旨在监测人工智能如何影响经济的举措",
   "英伟达股价转跌此前盘中一度上涨39",
-  "华谊兄弟股价首次跌破1元"
+  "华谊兄弟股价首次跌破1元",
+  "中美元首在迈阿密举行会晤有哪些信息值得关注"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28666,7 +28693,8 @@
   "e:武汉暴雪后又有暴雪": "武汉暴雪后又有暴雪",
   "e:市场消息美国启动一项旨在监测人工智能如何影响经济的举措": "市场消息：美国启动一项旨在监测人工智能如何影响经济的举措。",
   "e:英伟达股价转跌此前盘中一度上涨39": "英伟达股价转跌，此前盘中一度上涨3.9%。",
-  "e:华谊兄弟股价首次跌破1元": "华谊兄弟股价首次跌破1元"
+  "e:华谊兄弟股价首次跌破1元": "华谊兄弟股价首次跌破1元",
+  "e:中美元首在迈阿密举行会晤有哪些信息值得关注": "中美元首在迈阿密举行会晤，有哪些信息值得关注？"
  },
  "a_seen": {
   "马斯克旗下grok被指生成儿童性虐待及深度伪造色情内容spacex被起诉股价跳水具体情况如何": {
@@ -28680,8 +28708,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:马斯克旗下grok被指生成儿童性虐待及深度伪造色情内容spacex被起诉股价跳水"
+  },
+  "geminititanium": {
+   "key": "geminititanium",
+   "title": "Gemini Titanium",
+   "rating": "A",
+   "score": 79.0,
+   "angle": "解读Gemini Titanium在网络安全领域的突破及行业影响",
+   "hook_reason": "谷歌发布最强AI，专攻网络防御，引发安全革命",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:geminititanium"
+  },
+  "micronandappleexpandpartnershipw6292d29f": {
+   "key": "micronandappleexpandpartnershipw6292d29f",
+   "title": "Micron and Apple expand partnership with American-made memory",
+   "rating": "A",
+   "score": 75.9,
+   "angle": "苹果转向美制存储，科技脱钩新信号",
+   "hook_reason": "美芯联手苹果，供应链本土化加速",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:micronandappleexpandpartnershipwithameri"
+  },
+  "allstatehasbeenattackedalmostcon2cc89890": {
+   "key": "allstatehasbeenattackedalmostcon2cc89890",
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "rating": "A",
+   "score": 40.85,
+   "angle": "解析Allstate遭AI攻击细节，探讨AI时代企业防御新挑战",
+   "hook_reason": "AI攻击保险巨头Allstate，网络安全与AI滥用冲突强烈",
+   "url": "https://www.allstate.com/serviceupdate",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:allstatehasbeenattackedalmostcontinuousl"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
