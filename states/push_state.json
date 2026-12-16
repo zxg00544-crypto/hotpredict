@@ -7472,19 +7472,6 @@
    "batch_window": 18
   },
   {
-   "key": "the15cgoaloftheparisagreementisnolongerviable",
-   "title": "The 1.5°C goal of the Paris Agreement is no longer viable",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "从UNEP报告切入，解读1.5℃目标",
-   "hook_reason": "1.5℃目标告破，人类气候底线首次失守",
-   "url": "https://unric.org/en/unep-emissions-gap-report-2026-1-5-degree-overshoot/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:the15cgoaloftheparisagreementisnolongerv",
-   "batch_window": 19
-  },
-  {
    "key": "摩根大通将spacex目标价翻倍至500美元维持增持评级",
    "title": "摩根大通将SpaceX目标价翻倍至500美元，维持增持评级",
    "rating": "A",
@@ -23369,6 +23356,45 @@
    "breaking": true,
    "event_id": "e:习近平将同特朗普举行会晤",
    "batch_window": 7
+  },
+  {
+   "key": "红果免广告费变回原价谁还能用得起",
+   "title": "红果免广告费变回原价谁还能用得起",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "从“免费变收费”切入，探讨普通用户面对互联网产品涨价的无奈，以及消费降级背景下的数字生活成本焦虑。",
+   "hook_reason": "生活成本骤增，引发普通用户对数字产品涨价的强烈共鸣与吐槽",
+   "url": "https://s.weibo.com/weibo?q=红果免广告费变回原价谁还能用得起",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:红果免广告费变回原价谁还能用得起",
+   "batch_window": 8
+  },
+  {
+   "key": "普京呼吁g20效仿深圳发声",
+   "title": "普京呼吁G20效仿深圳发声",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "解析普京为何此时提及深圳，揭示中国城市在全球治理中的角色转变",
+   "hook_reason": "普京点名中国城市，大国博弈与地方崛起形成强反差",
+   "url": "https://s.weibo.com/weibo?q=普京呼吁G20效仿深圳发声",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:普京呼吁g20效仿深圳发声",
+   "batch_window": 8
+  },
+  {
+   "key": "geminidecision2",
+   "title": "Gemini Decision 2",
+   "rating": "A",
+   "score": 78.0,
+   "angle": "解析Gemini Decision 2核心参数，预测其对Agent应用及商业落地的具体影响",
+   "hook_reason": "谷歌Gemini新模型发布，AI决策能力大升级",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:geminidecision2",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -25918,7 +25944,8 @@
   "amodernwebappinc",
   "wantedtodownloadanisoendedupwrit8a465a6c",
   "clauderevealsecdsacurveorigins",
-  "williamgibsonandthetrademarkingofcyberspace"
+  "williamgibsonandthetrademarkingofcyberspace",
+  "the15cgoaloftheparisagreementisnolongerviable"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28404,7 +28431,8 @@
   "e:amodernwebappinc": "A Modern Web App in C",
   "e:wantedtodownloadanisoendedupwritingakern": "Wanted to download an ISO, ended up writing a kernel exploit",
   "e:clauderevealsecdsacurveorigins": "Claude reveals ECDSA curve origins",
-  "e:williamgibsonandthetrademarkingofcybersp": "William Gibson and the trademarking of cyberspace"
+  "e:williamgibsonandthetrademarkingofcybersp": "William Gibson and the trademarking of cyberspace",
+  "e:the15cgoaloftheparisagreementisnolongerv": "The 1.5°C goal of the Paris Agreement is no longer viable"
  },
  "a_seen": {
   "明年稳楼市方向明确": {
@@ -28586,8 +28614,44 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:习近平将同特朗普举行会晤"
+  },
+  "红果免广告费变回原价谁还能用得起": {
+   "key": "红果免广告费变回原价谁还能用得起",
+   "title": "红果免广告费变回原价谁还能用得起",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "从“免费变收费”切入，探讨普通用户面对互联网产品涨价的无奈，以及消费降级背景下的数字生活成本焦虑。",
+   "hook_reason": "生活成本骤增，引发普通用户对数字产品涨价的强烈共鸣与吐槽",
+   "url": "https://s.weibo.com/weibo?q=红果免广告费变回原价谁还能用得起",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:红果免广告费变回原价谁还能用得起"
+  },
+  "普京呼吁g20效仿深圳发声": {
+   "key": "普京呼吁g20效仿深圳发声",
+   "title": "普京呼吁G20效仿深圳发声",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "解析普京为何此时提及深圳，揭示中国城市在全球治理中的角色转变",
+   "hook_reason": "普京点名中国城市，大国博弈与地方崛起形成强反差",
+   "url": "https://s.weibo.com/weibo?q=普京呼吁G20效仿深圳发声",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:普京呼吁g20效仿深圳发声"
+  },
+  "geminidecision2": {
+   "key": "geminidecision2",
+   "title": "Gemini Decision 2",
+   "rating": "A",
+   "score": 78.0,
+   "angle": "解析Gemini Decision 2核心参数，预测其对Agent应用及商业落地的具体影响",
+   "hook_reason": "谷歌Gemini新模型发布，AI决策能力大升级",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:geminidecision2"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
