@@ -23525,6 +23525,19 @@
    "breaking": true,
    "event_id": "e:特朗普g20晚宴语出惊人",
    "batch_window": 16
+  },
+  {
+   "key": "中美元首晚宴现场",
+   "title": "中美元首晚宴现场",
+   "rating": "A",
+   "score": 86.5,
+   "angle": "解读晚宴暗语：中美元首会晤背后的经济利益与地缘政治再平衡",
+   "hook_reason": "顶级政治博弈释放信号，直接影响全球资本与供应链",
+   "url": "https://s.weibo.com/weibo?q=中美元首晚宴现场",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:中美元首晚宴现场",
+   "batch_window": 16
   }
  ],
  "pushed": [
@@ -29017,13 +29030,25 @@
    "key": "特朗普g20晚宴语出惊人",
    "title": "特朗普G20晚宴语出惊人",
    "rating": "A",
-   "score": 75.14,
-   "angle": "特朗普G20晚宴突发言论背后的外交信号与个人性格博弈",
-   "hook_reason": "顶流政治人物晚宴失态，戏剧性强，读者好奇具体说了啥",
+   "score": 70.89,
+   "angle": "深度解析特朗普晚宴言论背后的外交信号，预判其对全球市场及盟友关系的冲击",
+   "hook_reason": "特朗普G20晚宴爆出惊人言论，政治博弈+意外言论双重吸睛",
    "url": "https://s.weibo.com/weibo?q=特朗普G20晚宴语出惊人",
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:特朗普g20晚宴语出惊人"
+  },
+  "中美元首晚宴现场": {
+   "key": "中美元首晚宴现场",
+   "title": "中美元首晚宴现场",
+   "rating": "A",
+   "score": 86.5,
+   "angle": "解读晚宴暗语：中美元首会晤背后的经济利益与地缘政治再平衡",
+   "hook_reason": "顶级政治博弈释放信号，直接影响全球资本与供应链",
+   "url": "https://s.weibo.com/weibo?q=中美元首晚宴现场",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:中美元首晚宴现场"
   }
  },
  "breaking_count": 10,
