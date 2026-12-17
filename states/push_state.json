@@ -23618,19 +23618,6 @@
    "batch_window": 13
   },
   {
-   "key": "寒武纪回应国产芯片多次测试预训练全失败大客户取消订单等小作文称经营研发工作有序推进具体情况如何",
-   "title": "寒武纪回应国产芯片多次测试预训练全失败、大客户取消订单等小作文，称经营研发工作有序推进，具体情况如何？",
-   "rating": "A",
-   "score": 81.5,
-   "angle": "深度拆解寒武纪辟谣背后的供应链焦虑：国产AI芯片是真突破还是被谣言反噬？",
-   "hook_reason": "国产芯片巨头深陷“全失败”谣言，官方紧急辟谣，硬核科技圈大地震。",
-   "url": "https://www.zhihu.com/question/2116620606494078825",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:寒武纪回应国产芯片多次测试预训练全失败大客户取消订单等小作文称经营研发工作有序推",
-   "batch_window": 15
-  },
-  {
    "key": "日食记ai陷阱",
    "title": "日食记 AI陷阱",
    "rating": "A",
@@ -23681,6 +23668,19 @@
    "breaking": true,
    "event_id": "e:对濒死猪肉事件必须一查到底",
    "batch_window": 22
+  },
+  {
+   "key": "opencodeditcheselectronfornative333dfffe",
+   "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+   "rating": "A",
+   "score": 75.9,
+   "angle": "深度解析OpenCode为何弃用Electron：原生Rust如何颠覆AI终端体验，引发前端架构大论战。",
+   "hook_reason": "Rust替代Electron，性能提升100倍，AI开发工具重大架构转向。",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:opencodeditcheselectronfornativerustupto",
+   "batch_window": 1
   }
  ],
  "pushed": [
@@ -26291,7 +26291,8 @@
   "2000多张女童照片被标注性暗示出售",
   "宇树科技35亿买理财研发不足3亿",
   "霍启刚回应接任父亲岗位压力大吗",
-  "opus55safeguardstriggerwhenaskindb18c97b"
+  "opus55safeguardstriggerwhenaskindb18c97b",
+  "寒武纪回应国产芯片多次测试预训练全失败大客户取消订单等小作文称经营研发工作有序推进具体情况如何"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28838,7 +28839,8 @@
   "e:2000多张女童照片被标注性暗示出售": "2000多张女童照片被标注性暗示出售",
   "e:宇树科技35亿买理财研发不足3亿": "宇树科技35亿买理财研发不足3亿",
   "e:霍启刚回应接任父亲岗位压力大吗": "霍启刚回应接任父亲岗位压力大吗",
-  "e:opus55safeguardstriggerwhenaskingabouthu": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models"
+  "e:opus55safeguardstriggerwhenaskingabouthu": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+  "e:寒武纪回应国产芯片多次测试预训练全失败大客户取消订单等小作文称经营研发工作有序推": "寒武纪回应国产芯片多次测试预训练全失败、大客户取消订单等小作文，称经营研发工作有序推进，具体情况如何？"
  },
  "a_seen": {
   "发明这个攒钱法的人是天才": {
@@ -28857,15 +28859,27 @@
    "key": "宇树科技35亿买理财研发不足3亿",
    "title": "宇树科技35亿买理财研发不足3亿",
    "rating": "A",
-   "score": 45.4,
-   "angle": "讽刺宇树科技‘买理财’式研发，科技巨头为何重金融轻创新",
-   "hook_reason": "研发不足3亿却狂买35亿理财，反差极大",
+   "score": 44.95,
+   "angle": "拆解宇树科技现金流与研发比例失衡的商业逻辑，探讨机器人赛道是否陷入“烧钱换规模”的财务陷阱",
+   "hook_reason": "35亿买理财vs研发不足3亿，反差巨大，直击投资者对科技股“圈钱”的痛点",
    "url": "https://s.weibo.com/weibo?q=宇树科技35亿买理财研发不足3亿",
-   "track": "科技",
+   "track": "财经",
    "breaking": true,
    "event_id": "e:宇树科技35亿买理财研发不足3亿"
+  },
+  "opencodeditcheselectronfornative333dfffe": {
+   "key": "opencodeditcheselectronfornative333dfffe",
+   "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+   "rating": "A",
+   "score": 75.9,
+   "angle": "深度解析OpenCode为何弃用Electron：原生Rust如何颠覆AI终端体验，引发前端架构大论战。",
+   "hook_reason": "Rust替代Electron，性能提升100倍，AI开发工具重大架构转向。",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:opencodeditcheselectronfornativerustupto"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
