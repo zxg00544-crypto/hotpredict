@@ -23683,19 +23683,6 @@
    "batch_window": 3
   },
   {
-   "key": "mistral5nanoandflash",
-   "title": "Mistral 5 Nano and Flash",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "深度拆解 Mistral 5 性能突破，分析其对国产大模型及行业开源生态的冲击",
-   "hook_reason": "Mistral 5 突袭发布，对标巨头，AI 格局再生变",
-   "url": "https://mistral.ai/news/mistral-5/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:mistral5nanoandflash",
-   "batch_window": 3
-  },
-  {
    "key": "英伟达美股盘前大涨",
    "title": "英伟达美股盘前大涨",
    "rating": "A",
@@ -23720,6 +23707,19 @@
    "breaking": true,
    "event_id": "e:智驾免费将成历史",
    "batch_window": 3
+  },
+  {
+   "key": "美光科技第一季度营业现金流4825亿美元预估4099亿美元",
+   "title": "美光科技第一季度营业现金流482.5亿美元，预估409.9亿美元。",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "拆解美光营收暴增背后的HBM需求，对国产算力产业链的传导影响",
+   "hook_reason": "美光超预期18%，AI芯片霸主业绩引爆市场",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenvzs3241261.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美光科技预计第二季度经调整毛利率大约87预估859预计第二季度调整后",
+   "batch_window": 5
   }
  ],
  "pushed": [
@@ -26334,7 +26334,8 @@
   "寒武纪回应国产芯片多次测试预训练全失败大客户取消订单等小作文称经营研发工作有序推进具体情况如何",
   "gitlabsecurityincidentattemptede9fc1be52",
   "backdoorsinofficialclaudecodeextensions",
-  "claudeconjectures"
+  "claudeconjectures",
+  "mistral5nanoandflash"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28885,7 +28886,8 @@
   "e:寒武纪回应国产芯片多次测试预训练全失败大客户取消订单等小作文称经营研发工作有序推": "寒武纪回应国产芯片多次测试预训练全失败、大客户取消订单等小作文，称经营研发工作有序推进，具体情况如何？",
   "e:gitlabsecurityincidentattemptedexploitat": "GitLab Security Incident: Attempted Exploitation of CVE-2026-97229",
   "e:backdoorsinofficialclaudecodeextensions": "Backdoors in official Claude Code extensions",
-  "e:claudeconjectures": "Claude Conjectures"
+  "e:claudeconjectures": "Claude Conjectures",
+  "e:mistral5nanoandflash": "Mistral 5 Nano and Flash"
  },
  "a_seen": {
   "发明这个攒钱法的人是天才": {
@@ -28995,8 +28997,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:智驾免费将成历史"
+  },
+  "美光科技第一季度营业现金流4825亿美元预估4099亿美元": {
+   "key": "美光科技第一季度营业现金流4825亿美元预估4099亿美元",
+   "title": "美光科技第一季度营业现金流482.5亿美元，预估409.9亿美元。",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "拆解美光营收暴增背后的HBM需求，对国产算力产业链的传导影响",
+   "hook_reason": "美光超预期18%，AI芯片霸主业绩引爆市场",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenvzs3241261.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美光科技预计第二季度经调整毛利率大约87预估859预计第二季度调整后"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
