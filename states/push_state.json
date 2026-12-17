@@ -23657,19 +23657,6 @@
    "batch_window": 17
   },
   {
-   "key": "22人销售病死猪32头被判刑",
-   "title": "22人销售病死猪32头被判刑",
-   "rating": "A",
-   "score": 87.45,
-   "angle": "解析病死猪流向黑产链条，剖析22人获刑背后的法律红线与食品安全治理漏洞",
-   "hook_reason": "22人因32头病猪获刑，食品安全红线下的群体性法律警示",
-   "url": "https://s.weibo.com/weibo?q=22人销售病死猪32头被判刑",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:22人销售病死猪32头被判刑",
-   "batch_window": 18
-  },
-  {
    "key": "新入职老师发布极端思想博文被开除",
    "title": "新入职老师发布极端思想博文被开除",
    "rating": "A",
@@ -23681,6 +23668,45 @@
    "breaking": true,
    "event_id": "e:新入职老师发布极端思想博文被开除",
    "batch_window": 18
+  },
+  {
+   "key": "腾势z量产电车纽北圈速第一",
+   "title": "腾势Z量产电车纽北圈速第一",
+   "rating": "A",
+   "score": 87.9,
+   "angle": "深度解析腾势Z电机与底盘技术，为何能打破纽北电车圈速纪录，对中国汽车工业意味着什么",
+   "hook_reason": "国产新能源打破纽北纪录，技术突破引发民族自豪感与行业对比",
+   "url": "https://s.weibo.com/weibo?q=腾势Z量产电车纽北圈速第一",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:腾势z量产电车纽北圈速第一",
+   "batch_window": 19
+  },
+  {
+   "key": "荣梓杉被刑拘",
+   "title": "荣梓杉被刑拘",
+   "rating": "A",
+   "score": 86.2,
+   "angle": "从“原生家庭”与“娱乐圈失德”双视角，拆解流量偶像崩塌背后的社会警示。",
+   "hook_reason": "顶流少年犯刑拘，打破乖孩子人设，引发全民道德审判与娱乐圈震荡。",
+   "url": "https://search.bilibili.com/all?keyword=荣梓杉被刑拘",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:荣梓杉被刑拘",
+   "batch_window": 19
+  },
+  {
+   "key": "opus55safeguardstriggerwhenaskindb18c97b",
+   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+   "rating": "A",
+   "score": 83.5,
+   "angle": "深度解析Anthropic为何对华为设防，探讨AI地缘政治新边界",
+   "hook_reason": "AI安全护栏突然拦截华为话题，引发隐私与审查担忧",
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:opus55safeguardstriggerwhenaskingabouthu",
+   "batch_window": 19
   }
  ],
  "pushed": [
@@ -26275,7 +26301,8 @@
   "新国标充电宝成本最高涨25",
   "美参院通过法案禁售中国车至2042年",
   "印度女演员感叹凌晨1点中国这么安全",
-  "卫健局回应男子称孩子被错抱4年"
+  "卫健局回应男子称孩子被错抱4年",
+  "22人销售病死猪32头被判刑"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28806,7 +28833,8 @@
   "e:新国标充电宝成本最高涨25": "新国标充电宝成本最高涨25%",
   "e:美参院通过法案禁售中国车至2042年": "美参院通过法案：禁售中国车至2042年",
   "e:印度女演员感叹凌晨1点中国这么安全": "印度女演员感叹凌晨1点中国这么安全",
-  "e:卫健局回应男子称孩子被错抱4年": "卫健局回应男子称孩子被错抱4年"
+  "e:卫健局回应男子称孩子被错抱4年": "卫健局回应男子称孩子被错抱4年",
+  "e:22人销售病死猪32头被判刑": "22人销售病死猪32头被判刑"
  },
  "a_seen": {
   "马斯克旗下grok被指生成儿童性虐待及深度伪造色情内容spacex被起诉股价跳水具体情况如何": {
@@ -29156,8 +29184,44 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:新入职老师发布极端思想博文被开除"
+  },
+  "腾势z量产电车纽北圈速第一": {
+   "key": "腾势z量产电车纽北圈速第一",
+   "title": "腾势Z量产电车纽北圈速第一",
+   "rating": "A",
+   "score": 87.9,
+   "angle": "深度解析腾势Z电机与底盘技术，为何能打破纽北电车圈速纪录，对中国汽车工业意味着什么",
+   "hook_reason": "国产新能源打破纽北纪录，技术突破引发民族自豪感与行业对比",
+   "url": "https://s.weibo.com/weibo?q=腾势Z量产电车纽北圈速第一",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:腾势z量产电车纽北圈速第一"
+  },
+  "荣梓杉被刑拘": {
+   "key": "荣梓杉被刑拘",
+   "title": "荣梓杉被刑拘",
+   "rating": "A",
+   "score": 86.2,
+   "angle": "从“原生家庭”与“娱乐圈失德”双视角，拆解流量偶像崩塌背后的社会警示。",
+   "hook_reason": "顶流少年犯刑拘，打破乖孩子人设，引发全民道德审判与娱乐圈震荡。",
+   "url": "https://search.bilibili.com/all?keyword=荣梓杉被刑拘",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:荣梓杉被刑拘"
+  },
+  "opus55safeguardstriggerwhenaskindb18c97b": {
+   "key": "opus55safeguardstriggerwhenaskindb18c97b",
+   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+   "rating": "A",
+   "score": 83.5,
+   "angle": "深度解析Anthropic为何对华为设防，探讨AI地缘政治新边界",
+   "hook_reason": "AI安全护栏突然拦截华为话题，引发隐私与审查担忧",
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:opus55safeguardstriggerwhenaskingabouthu"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 18
+ "a_pushed_window": 19
 }
