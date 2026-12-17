@@ -12022,19 +12022,6 @@
    "batch_window": 4
   },
   {
-   "key": "tcpuseafterfreecve202698432cvss98",
-   "title": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "解读CVE-2026-98432漏洞原理、影响范围及应急修复建议",
-   "hook_reason": "高危漏洞曝光，影响网络设备，如何防护？",
-   "url": "https://atlasum.net/blog/cve-2026-98432-linux-ipv4-tcp-uaf",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:tcpuseafterfreecve202698432cvss98",
-   "batch_window": 5
-  },
-  {
    "key": "华尔街日报胜诉特朗普100亿美元诽谤诉讼被驳回",
    "title": "《华尔街日报》胜诉，特朗普100亿美元诽谤诉讼被驳回",
    "rating": "A",
@@ -23720,6 +23707,19 @@
    "breaking": true,
    "event_id": "e:美光科技预计第二季度经调整毛利率大约87预估859预计第二季度调整后",
    "batch_window": 5
+  },
+  {
+   "key": "美联储明年1月加息25个基点的概率为873",
+   "title": "美联储明年1月加息25个基点的概率为87.3%",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "解读87%加息概率对A股科技及美股估值的双重挤压，分析流动性拐点下的避险配置策略。",
+   "hook_reason": "美联储转鹰，降息预期落空，资产估值逻辑生变，散户需警惕风险。",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenvyw6196969.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美联储明年1月加息25个基点的概率为873",
+   "batch_window": 6
   }
  ],
  "pushed": [
@@ -26335,7 +26335,8 @@
   "gitlabsecurityincidentattemptede9fc1be52",
   "backdoorsinofficialclaudecodeextensions",
   "claudeconjectures",
-  "mistral5nanoandflash"
+  "mistral5nanoandflash",
+  "tcpuseafterfreecve202698432cvss98"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28887,7 +28888,8 @@
   "e:gitlabsecurityincidentattemptedexploitat": "GitLab Security Incident: Attempted Exploitation of CVE-2026-97229",
   "e:backdoorsinofficialclaudecodeextensions": "Backdoors in official Claude Code extensions",
   "e:claudeconjectures": "Claude Conjectures",
-  "e:mistral5nanoandflash": "Mistral 5 Nano and Flash"
+  "e:mistral5nanoandflash": "Mistral 5 Nano and Flash",
+  "e:tcpuseafterfreecve202698432cvss98": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8"
  },
  "a_seen": {
   "发明这个攒钱法的人是天才": {
@@ -29009,8 +29011,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:美光科技预计第二季度经调整毛利率大约87预估859预计第二季度调整后"
+  },
+  "美联储明年1月加息25个基点的概率为873": {
+   "key": "美联储明年1月加息25个基点的概率为873",
+   "title": "美联储明年1月加息25个基点的概率为87.3%",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "解读87%加息概率对A股科技及美股估值的双重挤压，分析流动性拐点下的避险配置策略。",
+   "hook_reason": "美联储转鹰，降息预期落空，资产估值逻辑生变，散户需警惕风险。",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenvyw6196969.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美联储明年1月加息25个基点的概率为873"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
