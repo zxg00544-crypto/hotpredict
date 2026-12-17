@@ -10449,19 +10449,6 @@
    "batch_window": 17
   },
   {
-   "key": "robloxdownloaded145gbmodelsfromu0d9e9650",
-   "title": "Roblox downloaded 145GB models from us (including adult content) without asking",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "从AI数据版权切入，探讨平台爬取边界的法律与伦理争议",
-   "hook_reason": "大厂偷下145GB含成人内容模型，AI版权战争爆点",
-   "url": "https://open3dlab.com/news/roblox-downloaded-145-gb-of-models-from-our-sites/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:robloxdownloaded145gbmodelsfromusincludi",
-   "batch_window": 20
-  },
-  {
    "key": "银行将存2500元错输成25000元储户拒退称离柜概不负责被法院判属退还你怎么看",
    "title": "银行将存 2500 元错输成 25000 元，储户拒退称「离柜概不负责」，被法院判属退还，你怎么看？",
    "rating": "A",
@@ -23577,6 +23564,32 @@
    "breaking": true,
    "event_id": "e:纽约期金突破3680美元盎司日内涨113",
    "batch_window": 7
+  },
+  {
+   "key": "明年ai带来的冲击感将是今年十倍",
+   "title": "明年AI带来的冲击感将是今年十倍",
+   "rating": "A",
+   "score": 45.4,
+   "angle": "深度解析AI从工具到环境的质变，列举明年可能颠覆你职业的5个具体场景。",
+   "hook_reason": "十倍冲击感引发焦虑与好奇，预判未来生存法则。",
+   "url": "https://s.weibo.com/weibo?q=明年AI带来的冲击感将是今年十倍",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:明年ai带来的冲击感将是今年十倍",
+   "batch_window": 8
+  },
+  {
+   "key": "特朗普表示美国愿向中国出口更多芯片双方同意在芯片领域开展合作释放了哪些信号",
+   "title": "特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？",
+   "rating": "A",
+   "score": 43.9,
+   "angle": "解读特朗普表态背后的地缘政治与供应链重构信号，评估对国产芯片替代的影响",
+   "hook_reason": "芯片管制松动，美拟对华出口更多芯片，行业格局或生变",
+   "url": "https://www.zhihu.com/question/2116561077471286361",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特朗普表示美国愿向中国出口更多芯片双方同意在芯片领域开展合作释放了哪些信号",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -26160,7 +26173,8 @@
   "geminidecision2",
   "todaywehackedwhatwedsetouttohacktheiphone",
   "theendofannasarchive",
-  "irefusetoacceptacensoredinternetjoinmeatfosdem27"
+  "irefusetoacceptacensoredinternetjoinmeatfosdem27",
+  "robloxdownloaded145gbmodelsfromu0d9e9650"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28680,7 +28694,8 @@
   "e:geminidecision2": "Gemini Decision 2",
   "e:todaywehackedwhatwedsetouttohacktheiphon": "Today, we hacked what we'd set out to hack: the iPhone",
   "e:theendofannasarchive": "The End of Anna's Archive",
-  "e:irefusetoacceptacensoredinternetjoinmeat": "I refuse to accept a censored Internet. Join Me at FOSDEM 27"
+  "e:irefusetoacceptacensoredinternetjoinmeat": "I refuse to accept a censored Internet. Join Me at FOSDEM 27",
+  "e:robloxdownloaded145gbmodelsfromusincludi": "Roblox downloaded 145GB models from us (including adult content) without asking"
  },
  "a_seen": {
   "马斯克旗下grok被指生成儿童性虐待及深度伪造色情内容spacex被起诉股价跳水具体情况如何": {
@@ -28778,8 +28793,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:纽约期金突破3680美元盎司日内涨113"
+  },
+  "明年ai带来的冲击感将是今年十倍": {
+   "key": "明年ai带来的冲击感将是今年十倍",
+   "title": "明年AI带来的冲击感将是今年十倍",
+   "rating": "A",
+   "score": 45.4,
+   "angle": "深度解析AI从工具到环境的质变，列举明年可能颠覆你职业的5个具体场景。",
+   "hook_reason": "十倍冲击感引发焦虑与好奇，预判未来生存法则。",
+   "url": "https://s.weibo.com/weibo?q=明年AI带来的冲击感将是今年十倍",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:明年ai带来的冲击感将是今年十倍"
+  },
+  "特朗普表示美国愿向中国出口更多芯片双方同意在芯片领域开展合作释放了哪些信号": {
+   "key": "特朗普表示美国愿向中国出口更多芯片双方同意在芯片领域开展合作释放了哪些信号",
+   "title": "特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？",
+   "rating": "A",
+   "score": 43.9,
+   "angle": "解读特朗普表态背后的地缘政治与供应链重构信号，评估对国产芯片替代的影响",
+   "hook_reason": "芯片管制松动，美拟对华出口更多芯片，行业格局或生变",
+   "url": "https://www.zhihu.com/question/2116561077471286361",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特朗普表示美国愿向中国出口更多芯片双方同意在芯片领域开展合作释放了哪些信号"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
