@@ -23655,6 +23655,19 @@
    "breaking": true,
    "event_id": "e:印度女演员感叹凌晨1点中国这么安全",
    "batch_window": 15
+  },
+  {
+   "key": "日食记ai陷阱",
+   "title": "日食记 AI陷阱",
+   "rating": "A",
+   "score": 46.77,
+   "angle": "拆解日食记AI陷阱事件，探讨流量反噬与商业诚信底线",
+   "hook_reason": "头部美食IP翻车，揭露AI造假陷阱，情绪争议大",
+   "url": "https://s.weibo.com/weibo?q=日食记 AI陷阱",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:日食记ai陷阱",
+   "batch_window": 15
   }
  ],
  "pushed": [
@@ -29045,9 +29058,9 @@
    "key": "美参院通过法案禁售中国车至2042年",
    "title": "美参院通过法案：禁售中国车至2042年",
    "rating": "A",
-   "score": 83.67,
-   "angle": "深度解析法案具体条款，推演对中国头部车企全球化战略及供应链的实质冲击。",
-   "hook_reason": "美参院立法围堵中国车企，2042禁售令背后暗藏巨大利益博弈。",
+   "score": 85.05,
+   "angle": "解读法案细节，分析对比亚迪、上汽等出海车企的估值冲击及供应链重构逻辑",
+   "hook_reason": "美国立法封杀中国车至2042，新能源出海生死局",
    "url": "https://www.toutiao.com/trending/7720100733881683494/",
    "track": "财经",
    "breaking": true,
@@ -29064,6 +29077,18 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:印度女演员感叹凌晨1点中国这么安全"
+  },
+  "日食记ai陷阱": {
+   "key": "日食记ai陷阱",
+   "title": "日食记 AI陷阱",
+   "rating": "A",
+   "score": 46.77,
+   "angle": "拆解日食记AI陷阱事件，探讨流量反噬与商业诚信底线",
+   "hook_reason": "头部美食IP翻车，揭露AI造假陷阱，情绪争议大",
+   "url": "https://s.weibo.com/weibo?q=日食记 AI陷阱",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:日食记ai陷阱"
   }
  },
  "breaking_count": 10,
