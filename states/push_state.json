@@ -23694,6 +23694,45 @@
    "breaking": true,
    "event_id": "e:死亡数月留学生曾向校方发性内容邮件",
    "batch_window": 3
+  },
+  {
+   "key": "mistral5nanoandflash",
+   "title": "Mistral 5 Nano and Flash",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "深度拆解 Mistral 5 性能突破，分析其对国产大模型及行业开源生态的冲击",
+   "hook_reason": "Mistral 5 突袭发布，对标巨头，AI 格局再生变",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:mistral5nanoandflash",
+   "batch_window": 3
+  },
+  {
+   "key": "英伟达美股盘前大涨",
+   "title": "英伟达美股盘前大涨",
+   "rating": "A",
+   "score": 47.85,
+   "angle": "拆解英伟达暴涨背后的AI算力需求逻辑及对A股映射",
+   "hook_reason": "芯片巨头异动牵动万亿市值，科技股风向标",
+   "url": "https://s.weibo.com/weibo?q=英伟达美股盘前大涨",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英伟达美股盘前大涨",
+   "batch_window": 3
+  },
+  {
+   "key": "智驾免费将成历史",
+   "title": "智驾免费将成历史",
+   "rating": "A",
+   "score": 48.0,
+   "angle": "从‘免费时代终结’切入，分析车企盈利模式转型与用户付费意愿",
+   "hook_reason": "智驾不再免费，车主需掏钱，直击车主痛点与行业变局",
+   "url": "https://s.weibo.com/weibo?q=智驾免费将成历史",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:智驾免费将成历史",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -28912,9 +28951,9 @@
    "key": "claudeconjectures",
    "title": "Claude Conjectures",
    "rating": "A",
-   "score": 77.5,
-   "angle": "解读Claude新特性，预判AI Agent商业化拐点",
-   "hook_reason": "Anthropic最新模型Claude发新能力，AI圈顶流话题",
+   "score": 75.8,
+   "angle": "解析Anthropic新猜想对AI推理能力的意义",
+   "hook_reason": "AI巨头突发技术猜想，揭秘前沿模型逻辑",
    "url": "https://www.anthropic.com/conjectures",
    "track": "科技",
    "breaking": true,
@@ -28931,6 +28970,42 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:死亡数月留学生曾向校方发性内容邮件"
+  },
+  "mistral5nanoandflash": {
+   "key": "mistral5nanoandflash",
+   "title": "Mistral 5 Nano and Flash",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "深度拆解 Mistral 5 性能突破，分析其对国产大模型及行业开源生态的冲击",
+   "hook_reason": "Mistral 5 突袭发布，对标巨头，AI 格局再生变",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:mistral5nanoandflash"
+  },
+  "英伟达美股盘前大涨": {
+   "key": "英伟达美股盘前大涨",
+   "title": "英伟达美股盘前大涨",
+   "rating": "A",
+   "score": 47.85,
+   "angle": "拆解英伟达暴涨背后的AI算力需求逻辑及对A股映射",
+   "hook_reason": "芯片巨头异动牵动万亿市值，科技股风向标",
+   "url": "https://s.weibo.com/weibo?q=英伟达美股盘前大涨",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英伟达美股盘前大涨"
+  },
+  "智驾免费将成历史": {
+   "key": "智驾免费将成历史",
+   "title": "智驾免费将成历史",
+   "rating": "A",
+   "score": 48.0,
+   "angle": "从‘免费时代终结’切入，分析车企盈利模式转型与用户付费意愿",
+   "hook_reason": "智驾不再免费，车主需掏钱，直击车主痛点与行业变局",
+   "url": "https://s.weibo.com/weibo?q=智驾免费将成历史",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:智驾免费将成历史"
   }
  },
  "breaking_count": 10,
