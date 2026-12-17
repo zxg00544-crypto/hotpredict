@@ -23670,19 +23670,6 @@
    "batch_window": 2
   },
   {
-   "key": "claudeconjectures",
-   "title": "Claude Conjectures",
-   "rating": "A",
-   "score": 77.5,
-   "angle": "解读Claude新特性，预判AI Agent商业化拐点",
-   "hook_reason": "Anthropic最新模型Claude发新能力，AI圈顶流话题",
-   "url": "https://www.anthropic.com/conjectures",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:claudeconjectures",
-   "batch_window": 3
-  },
-  {
    "key": "死亡数月留学生曾向校方发性内容邮件",
    "title": "死亡数月留学生曾向校方发性内容邮件",
    "rating": "A",
@@ -26346,7 +26333,8 @@
   "opus55safeguardstriggerwhenaskindb18c97b",
   "寒武纪回应国产芯片多次测试预训练全失败大客户取消订单等小作文称经营研发工作有序推进具体情况如何",
   "gitlabsecurityincidentattemptede9fc1be52",
-  "backdoorsinofficialclaudecodeextensions"
+  "backdoorsinofficialclaudecodeextensions",
+  "claudeconjectures"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28896,7 +28884,8 @@
   "e:opus55safeguardstriggerwhenaskingabouthu": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
   "e:寒武纪回应国产芯片多次测试预训练全失败大客户取消订单等小作文称经营研发工作有序推": "寒武纪回应国产芯片多次测试预训练全失败、大客户取消订单等小作文，称经营研发工作有序推进，具体情况如何？",
   "e:gitlabsecurityincidentattemptedexploitat": "GitLab Security Incident: Attempted Exploitation of CVE-2026-97229",
-  "e:backdoorsinofficialclaudecodeextensions": "Backdoors in official Claude Code extensions"
+  "e:backdoorsinofficialclaudecodeextensions": "Backdoors in official Claude Code extensions",
+  "e:claudeconjectures": "Claude Conjectures"
  },
  "a_seen": {
   "发明这个攒钱法的人是天才": {
@@ -29009,5 +28998,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
