@@ -23707,6 +23707,19 @@
    "breaking": true,
    "event_id": "e:美联储明年1月加息25个基点的概率为873",
    "batch_window": 6
+  },
+  {
+   "key": "英伟达暴涨近12美股科技股狂飙",
+   "title": "英伟达暴涨近12% 美股科技股狂飙",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "解析英伟达暴涨背后的AI算力需求激增逻辑及A股算力产业链映射。",
+   "hook_reason": "英伟达暴涨12%，牵动全球科技与财富神经，散户必点。",
+   "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9A%B4%E6%B6%A8%E8%BF%9112%25+%E7%BE%8E%E8%82%A1%E7%A7%91%E6%8A%80%E8%82%A1%E7%8B%82%E9%A3%99&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英伟达暴涨近12美股科技股狂飙",
+   "batch_window": 7
   }
  ],
  "pushed": [
@@ -29012,6 +29025,30 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:美联储明年1月加息25个基点的概率为873"
+  },
+  "英伟达暴涨近12美股科技股狂飙": {
+   "key": "英伟达暴涨近12美股科技股狂飙",
+   "title": "英伟达暴涨近12% 美股科技股狂飙",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "解析英伟达暴涨背后的AI算力需求激增逻辑及A股算力产业链映射。",
+   "hook_reason": "英伟达暴涨12%，牵动全球科技与财富神经，散户必点。",
+   "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9A%B4%E6%B6%A8%E8%BF%9112%25+%E7%BE%8E%E8%82%A1%E7%A7%91%E6%8A%80%E8%82%A1%E7%8B%82%E9%A3%99&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英伟达暴涨近12美股科技股狂飙"
+  },
+  "英伟达市值暴涨24万亿元": {
+   "key": "英伟达市值暴涨24万亿元",
+   "title": "英伟达市值暴涨2.4万亿元",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "英伟达市值暴涨2.4万亿，解析AI算力产业链重构与全球科技权力转移",
+   "hook_reason": "英伟达暴涨2.4万亿，市值超中国GDP，AI算力霸权再升级",
+   "url": "https://www.toutiao.com/trending/7720408222871326227/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达暴涨近12美股科技股狂飙"
   }
  },
  "breaking_count": 10,
