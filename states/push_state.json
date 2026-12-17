@@ -23605,17 +23605,30 @@
    "batch_window": 8
   },
   {
-   "key": "胖东来发布卡蓓诺洗发水阶段调查报告回应假洋牌争论将暂下架该商品后续核验工作该如何推进",
-   "title": "胖东来发布「卡蓓诺洗发水阶段调查报告」回应「假洋牌」争论，将暂下架该商品，后续核验工作该如何推进？",
+   "key": "女子冒用副教授身份3年领薪20万",
+   "title": "女子冒用副教授身份3年领薪20万",
    "rating": "A",
-   "score": 80.0,
-   "angle": "胖东来用硬核调查回怼舆论，揭秘‘假洋牌’产业链，探讨品牌信任危机下的消费者维权新范式。",
-   "hook_reason": "胖东来下场打假，假洋牌翻车，后续问责悬念拉满",
-   "url": "https://www.zhihu.com/question/2116707029028958220",
+   "score": 90.5,
+   "angle": "透视高校人事审核漏洞，揭示身份冒用背后的制度成本与信任危机",
+   "hook_reason": "身份造假3年，触碰体制底线与公平焦虑",
+   "url": "https://s.weibo.com/weibo?q=女子冒用副教授身份3年领薪20万",
    "track": "社会热点",
    "breaking": true,
-   "event_id": "e:胖东来发布卡蓓诺洗发水阶段调查报告回应假洋牌争论将暂下架该商品后续核验工作该如何",
-   "batch_window": 9
+   "event_id": "e:女子冒用副教授身份3年领薪20万",
+   "batch_window": 11
+  },
+  {
+   "key": "特朗普若美不卖中国很快能造好芯片",
+   "title": "特朗普：若美不卖 中国很快能造好芯片",
+   "rating": "A",
+   "score": 52.9,
+   "angle": "解析特朗普言论背后的技术自信与战略误判，探讨中国芯片自主突破的真实进度",
+   "hook_reason": "元首金句引爆芯片脱钩焦虑，揭示中美科技竞争新变局",
+   "url": "https://www.toutiao.com/trending/7720094208261901887/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特朗普若美不卖中国很快能造好芯片",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -26202,7 +26215,8 @@
   "irefusetoacceptacensoredinternetjoinmeatfosdem27",
   "robloxdownloaded145gbmodelsfromu0d9e9650",
   "5岁孩子疑因流感引发心肌炎去世",
-  "明年ai带来的冲击感将是今年的十倍"
+  "明年ai带来的冲击感将是今年的十倍",
+  "胖东来发布卡蓓诺洗发水阶段调查报告回应假洋牌争论将暂下架该商品后续核验工作该如何推进"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28725,7 +28739,8 @@
   "e:irefusetoacceptacensoredinternetjoinmeat": "I refuse to accept a censored Internet. Join Me at FOSDEM 27",
   "e:robloxdownloaded145gbmodelsfromusincludi": "Roblox downloaded 145GB models from us (including adult content) without asking",
   "e:5岁孩子疑因流感引发心肌炎去世": "5岁孩子疑因流感引发心肌炎去世",
-  "e:明年ai带来的冲击感将是今年的十倍": "明年AI带来的冲击感将是今年的十倍"
+  "e:明年ai带来的冲击感将是今年的十倍": "明年AI带来的冲击感将是今年的十倍",
+  "e:胖东来发布卡蓓诺洗发水阶段调查报告回应假洋牌争论将暂下架该商品后续核验工作该如何": "胖东来发布「卡蓓诺洗发水阶段调查报告」回应「假洋牌」争论，将暂下架该商品，后续核验工作该如何推进？"
  },
  "a_seen": {
   "马斯克旗下grok被指生成儿童性虐待及深度伪造色情内容spacex被起诉股价跳水具体情况如何": {
@@ -28895,8 +28910,44 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:胖东来发布卡蓓诺洗发水阶段调查报告回应假洋牌争论将暂下架该商品后续核验工作该如何"
+  },
+  "英伟达一度跌破每股120美元股价较历史高点腰斩市值蒸发29万亿美元哪些信息值得关注": {
+   "key": "英伟达一度跌破每股120美元股价较历史高点腰斩市值蒸发29万亿美元哪些信息值得关注",
+   "title": "英伟达一度跌破每股 120 美元， 股价较历史高点腰斩，市值蒸发 2.9 万亿美元，哪些信息值得关注？",
+   "rating": "A",
+   "score": 70.64,
+   "angle": "拆解下跌真因：是业绩不及预期还是宏观利空？AI泡沫是否破裂",
+   "hook_reason": "AI龙头腰斩，2.9万亿蒸发，散户恐慌与抄底博弈",
+   "url": "https://www.zhihu.com/question/2116464003002152082",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英伟达市值9天蒸发约4万亿元全球ai股集体遭抛售ai泡沫是不是要破了"
+  },
+  "女子冒用副教授身份3年领薪20万": {
+   "key": "女子冒用副教授身份3年领薪20万",
+   "title": "女子冒用副教授身份3年领薪20万",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "透视高校人事审核漏洞，揭示身份冒用背后的制度成本与信任危机",
+   "hook_reason": "身份造假3年，触碰体制底线与公平焦虑",
+   "url": "https://s.weibo.com/weibo?q=女子冒用副教授身份3年领薪20万",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:女子冒用副教授身份3年领薪20万"
+  },
+  "特朗普若美不卖中国很快能造好芯片": {
+   "key": "特朗普若美不卖中国很快能造好芯片",
+   "title": "特朗普：若美不卖 中国很快能造好芯片",
+   "rating": "A",
+   "score": 52.9,
+   "angle": "解析特朗普言论背后的技术自信与战略误判，探讨中国芯片自主突破的真实进度",
+   "hook_reason": "元首金句引爆芯片脱钩焦虑，揭示中美科技竞争新变局",
+   "url": "https://www.toutiao.com/trending/7720094208261901887/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特朗普若美不卖中国很快能造好芯片"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
