@@ -10930,19 +10930,6 @@
    "batch_window": 8
   },
   {
-   "key": "gitlabsecurityincidentattemptede9fc1be52",
-   "title": "GitLab Security Incident: Attempted Exploitation of CVE-2026-97229",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "从开发者视角解读CVE-2026-97229漏洞影响，结合GitLab官方应对，提供企业安全启示",
-   "hook_reason": "头部开源平台GitLab遭遇安全漏洞尝试，开发者社区关注焦点",
-   "url": "https://alpinelinux.org/posts/GitLab-security-incident-CVE-2026-97229.html",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:gitlabsecurityincidentattemptedexploitat",
-   "batch_window": 9
-  },
-  {
    "key": "三星电子与2026年相比2027年ai驱动的需求增长将远远超过行业供应",
    "title": "三星电子：与2026年相比，2027年AI驱动的需求增长将远远超过行业供应。",
    "rating": "A",
@@ -23681,6 +23668,19 @@
    "breaking": true,
    "event_id": "e:opencodeditcheselectronfornativerustupto",
    "batch_window": 1
+  },
+  {
+   "key": "mistral5flashandnano",
+   "title": "Mistral 5 Flash and Nano",
+   "rating": "A",
+   "score": 75.85,
+   "angle": "1M上下文+免费nano，AI平民化新拐点，开发者成本骤降",
+   "hook_reason": "1M上下文+免费nano，AI平民化新拐点",
+   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:mistral5flashandnano",
+   "batch_window": 2
   }
  ],
  "pushed": [
@@ -26292,7 +26292,8 @@
   "宇树科技35亿买理财研发不足3亿",
   "霍启刚回应接任父亲岗位压力大吗",
   "opus55safeguardstriggerwhenaskindb18c97b",
-  "寒武纪回应国产芯片多次测试预训练全失败大客户取消订单等小作文称经营研发工作有序推进具体情况如何"
+  "寒武纪回应国产芯片多次测试预训练全失败大客户取消订单等小作文称经营研发工作有序推进具体情况如何",
+  "gitlabsecurityincidentattemptede9fc1be52"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28840,7 +28841,8 @@
   "e:宇树科技35亿买理财研发不足3亿": "宇树科技35亿买理财研发不足3亿",
   "e:霍启刚回应接任父亲岗位压力大吗": "霍启刚回应接任父亲岗位压力大吗",
   "e:opus55safeguardstriggerwhenaskingabouthu": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-  "e:寒武纪回应国产芯片多次测试预训练全失败大客户取消订单等小作文称经营研发工作有序推": "寒武纪回应国产芯片多次测试预训练全失败、大客户取消订单等小作文，称经营研发工作有序推进，具体情况如何？"
+  "e:寒武纪回应国产芯片多次测试预训练全失败大客户取消订单等小作文称经营研发工作有序推": "寒武纪回应国产芯片多次测试预训练全失败、大客户取消订单等小作文，称经营研发工作有序推进，具体情况如何？",
+  "e:gitlabsecurityincidentattemptedexploitat": "GitLab Security Incident: Attempted Exploitation of CVE-2026-97229"
  },
  "a_seen": {
   "发明这个攒钱法的人是天才": {
@@ -28878,8 +28880,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:opencodeditcheselectronfornativerustupto"
+  },
+  "mistral5flashandnano": {
+   "key": "mistral5flashandnano",
+   "title": "Mistral 5 Flash and Nano",
+   "rating": "A",
+   "score": 75.85,
+   "angle": "1M上下文+免费nano，AI平民化新拐点，开发者成本骤降",
+   "hook_reason": "1M上下文+免费nano，AI平民化新拐点",
+   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:mistral5flashandnano"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
