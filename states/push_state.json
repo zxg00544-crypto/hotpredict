@@ -23592,19 +23592,6 @@
    "batch_window": 8
   },
   {
-   "key": "5岁孩子疑因流感引发心肌炎去世",
-   "title": "5岁孩子疑因流感引发心肌炎去世",
-   "rating": "A",
-   "score": 81.0,
-   "angle": "深度解析流感高危并发症，给家长一份‘防心肌炎’紧急自查清单",
-   "hook_reason": "5岁幼童离世，流感心肌炎警示家长，情绪冲击极强",
-   "url": "https://s.weibo.com/weibo?q=5岁孩子疑因流感引发心肌炎去世",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:5岁孩子疑因流感引发心肌炎去世",
-   "batch_window": 8
-  },
-  {
    "key": "男子买冰柜多付10800元被拉黑",
    "title": "男子买冰柜多付10800元被拉黑",
    "rating": "A",
@@ -23616,6 +23603,32 @@
    "breaking": true,
    "event_id": "e:男子买冰柜多付10800元被拉黑",
    "batch_window": 8
+  },
+  {
+   "key": "明年ai带来的冲击感将是今年的十倍",
+   "title": "明年AI带来的冲击感将是今年的十倍",
+   "rating": "A",
+   "score": 85.61,
+   "angle": "解析明年AI将颠覆的三大行业及普通人的生存指南",
+   "hook_reason": "十年十倍冲击，谁将被淘汰？",
+   "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4AI%E5%B8%A6%E6%9D%A5%E7%9A%84%E5%86%B2%E5%87%BB%E6%84%9F%E5%B0%86%E6%98%AF%E4%BB%8A%E5%B9%B4%E7%9A%84%E5%8D%81%E5%80%8D&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:明年ai带来的冲击感将是今年的十倍",
+   "batch_window": 9
+  },
+  {
+   "key": "胖东来发布卡蓓诺洗发水阶段调查报告回应假洋牌争论将暂下架该商品后续核验工作该如何推进",
+   "title": "胖东来发布「卡蓓诺洗发水阶段调查报告」回应「假洋牌」争论，将暂下架该商品，后续核验工作该如何推进？",
+   "rating": "A",
+   "score": 80.0,
+   "angle": "胖东来用硬核调查回怼舆论，揭秘‘假洋牌’产业链，探讨品牌信任危机下的消费者维权新范式。",
+   "hook_reason": "胖东来下场打假，假洋牌翻车，后续问责悬念拉满",
+   "url": "https://www.zhihu.com/question/2116707029028958220",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:胖东来发布卡蓓诺洗发水阶段调查报告回应假洋牌争论将暂下架该商品后续核验工作该如何",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -26200,7 +26213,8 @@
   "todaywehackedwhatwedsetouttohacktheiphone",
   "theendofannasarchive",
   "irefusetoacceptacensoredinternetjoinmeatfosdem27",
-  "robloxdownloaded145gbmodelsfromu0d9e9650"
+  "robloxdownloaded145gbmodelsfromu0d9e9650",
+  "5岁孩子疑因流感引发心肌炎去世"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28721,7 +28735,8 @@
   "e:todaywehackedwhatwedsetouttohacktheiphon": "Today, we hacked what we'd set out to hack: the iPhone",
   "e:theendofannasarchive": "The End of Anna's Archive",
   "e:irefusetoacceptacensoredinternetjoinmeat": "I refuse to accept a censored Internet. Join Me at FOSDEM 27",
-  "e:robloxdownloaded145gbmodelsfromusincludi": "Roblox downloaded 145GB models from us (including adult content) without asking"
+  "e:robloxdownloaded145gbmodelsfromusincludi": "Roblox downloaded 145GB models from us (including adult content) without asking",
+  "e:5岁孩子疑因流感引发心肌炎去世": "5岁孩子疑因流感引发心肌炎去世"
  },
  "a_seen": {
   "马斯克旗下grok被指生成儿童性虐待及深度伪造色情内容spacex被起诉股价跳水具体情况如何": {
@@ -28836,11 +28851,11 @@
    "key": "特朗普表示美国愿向中国出口更多芯片双方同意在芯片领域开展合作释放了哪些信号",
    "title": "特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？",
    "rating": "A",
-   "score": 79.5,
-   "angle": "复盘地缘政治对半导体供应链的重塑，解读出口限制松动背后的经济博弈与资本流向。",
-   "hook_reason": "中美芯片破冰信号，影响千亿供应链格局",
+   "score": 78.95,
+   "angle": "聚焦政策信号对半导体产业链的影响，分析中美科技博弈新动向及A股相关板块反应",
+   "hook_reason": "美对华芯片出口松绑？解读特朗普言论背后的战略变局与产业机会",
    "url": "https://www.zhihu.com/question/2116561077471286361",
-   "track": "财经",
+   "track": "科技",
    "breaking": true,
    "event_id": "e:特朗普表示美国愿向中国出口更多芯片双方同意在芯片领域开展合作释放了哪些信号"
   },
@@ -28867,8 +28882,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:男子买冰柜多付10800元被拉黑"
+  },
+  "明年ai带来的冲击感将是今年的十倍": {
+   "key": "明年ai带来的冲击感将是今年的十倍",
+   "title": "明年AI带来的冲击感将是今年的十倍",
+   "rating": "A",
+   "score": 85.61,
+   "angle": "解析明年AI将颠覆的三大行业及普通人的生存指南",
+   "hook_reason": "十年十倍冲击，谁将被淘汰？",
+   "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4AI%E5%B8%A6%E6%9D%A5%E7%9A%84%E5%86%B2%E5%87%BB%E6%84%9F%E5%B0%86%E6%98%AF%E4%BB%8A%E5%B9%B4%E7%9A%84%E5%8D%81%E5%80%8D&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:明年ai带来的冲击感将是今年的十倍"
+  },
+  "胖东来发布卡蓓诺洗发水阶段调查报告回应假洋牌争论将暂下架该商品后续核验工作该如何推进": {
+   "key": "胖东来发布卡蓓诺洗发水阶段调查报告回应假洋牌争论将暂下架该商品后续核验工作该如何推进",
+   "title": "胖东来发布「卡蓓诺洗发水阶段调查报告」回应「假洋牌」争论，将暂下架该商品，后续核验工作该如何推进？",
+   "rating": "A",
+   "score": 80.0,
+   "angle": "胖东来用硬核调查回怼舆论，揭秘‘假洋牌’产业链，探讨品牌信任危机下的消费者维权新范式。",
+   "hook_reason": "胖东来下场打假，假洋牌翻车，后续问责悬念拉满",
+   "url": "https://www.zhihu.com/question/2116707029028958220",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:胖东来发布卡蓓诺洗发水阶段调查报告回应假洋牌争论将暂下架该商品后续核验工作该如何"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
