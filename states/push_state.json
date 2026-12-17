@@ -11515,19 +11515,6 @@
    "batch_window": 20
   },
   {
-   "key": "backdoorsinofficialclaudecodeextensions",
-   "title": "Backdoors in official Claude Code extensions",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "AI安全问题追踪：Claude官方扩展后门事件始末，对开发者生态的冲击与反思",
-   "hook_reason": "AI巨头Claude被曝官方扩展藏后门，开发者信任崩塌",
-   "url": "https://cyberplace.social/@GossiTheDog/117528831681803563",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:backdoorsinofficialclaudecodeextensions",
-   "batch_window": 21
-  },
-  {
    "key": "如何评价前小米高管王腾的公司发布首款智能戒指ishoring定价17992199元",
    "title": "如何评价前小米高管王腾的公司发布首款智能戒指 ISHO Ring，定价 1799-2199 元？",
    "rating": "A",
@@ -23681,6 +23668,32 @@
    "breaking": true,
    "event_id": "e:mistral5flashandnano",
    "batch_window": 2
+  },
+  {
+   "key": "claudeconjectures",
+   "title": "Claude Conjectures",
+   "rating": "A",
+   "score": 77.5,
+   "angle": "解读Claude新特性，预判AI Agent商业化拐点",
+   "hook_reason": "Anthropic最新模型Claude发新能力，AI圈顶流话题",
+   "url": "https://www.anthropic.com/conjectures",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:claudeconjectures",
+   "batch_window": 3
+  },
+  {
+   "key": "死亡数月留学生曾向校方发性内容邮件",
+   "title": "死亡数月留学生曾向校方发性内容邮件",
+   "rating": "A",
+   "score": 55.5,
+   "angle": "从数字遗产伦理角度，探讨逝者隐私权与生者知情权的边界",
+   "hook_reason": "死亡留学生生前发隐私邮件，伦理冲突与猎奇感拉满",
+   "url": "https://s.weibo.com/weibo?q=死亡数月留学生曾向校方发性内容邮件",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:死亡数月留学生曾向校方发性内容邮件",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -26293,7 +26306,8 @@
   "霍启刚回应接任父亲岗位压力大吗",
   "opus55safeguardstriggerwhenaskindb18c97b",
   "寒武纪回应国产芯片多次测试预训练全失败大客户取消订单等小作文称经营研发工作有序推进具体情况如何",
-  "gitlabsecurityincidentattemptede9fc1be52"
+  "gitlabsecurityincidentattemptede9fc1be52",
+  "backdoorsinofficialclaudecodeextensions"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28842,7 +28856,8 @@
   "e:霍启刚回应接任父亲岗位压力大吗": "霍启刚回应接任父亲岗位压力大吗",
   "e:opus55safeguardstriggerwhenaskingabouthu": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
   "e:寒武纪回应国产芯片多次测试预训练全失败大客户取消订单等小作文称经营研发工作有序推": "寒武纪回应国产芯片多次测试预训练全失败、大客户取消订单等小作文，称经营研发工作有序推进，具体情况如何？",
-  "e:gitlabsecurityincidentattemptedexploitat": "GitLab Security Incident: Attempted Exploitation of CVE-2026-97229"
+  "e:gitlabsecurityincidentattemptedexploitat": "GitLab Security Incident: Attempted Exploitation of CVE-2026-97229",
+  "e:backdoorsinofficialclaudecodeextensions": "Backdoors in official Claude Code extensions"
  },
  "a_seen": {
   "发明这个攒钱法的人是天才": {
@@ -28892,8 +28907,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:mistral5flashandnano"
+  },
+  "claudeconjectures": {
+   "key": "claudeconjectures",
+   "title": "Claude Conjectures",
+   "rating": "A",
+   "score": 77.5,
+   "angle": "解读Claude新特性，预判AI Agent商业化拐点",
+   "hook_reason": "Anthropic最新模型Claude发新能力，AI圈顶流话题",
+   "url": "https://www.anthropic.com/conjectures",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:claudeconjectures"
+  },
+  "死亡数月留学生曾向校方发性内容邮件": {
+   "key": "死亡数月留学生曾向校方发性内容邮件",
+   "title": "死亡数月留学生曾向校方发性内容邮件",
+   "rating": "A",
+   "score": 55.5,
+   "angle": "从数字遗产伦理角度，探讨逝者隐私权与生者知情权的边界",
+   "hook_reason": "死亡留学生生前发隐私邮件，伦理冲突与猎奇感拉满",
+   "url": "https://s.weibo.com/weibo?q=死亡数月留学生曾向校方发性内容邮件",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:死亡数月留学生曾向校方发性内容邮件"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
