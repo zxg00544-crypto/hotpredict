@@ -23670,19 +23670,6 @@
    "batch_window": 18
   },
   {
-   "key": "荣梓杉被刑拘",
-   "title": "荣梓杉被刑拘",
-   "rating": "A",
-   "score": 86.2,
-   "angle": "从“原生家庭”与“娱乐圈失德”双视角，拆解流量偶像崩塌背后的社会警示。",
-   "hook_reason": "顶流少年犯刑拘，打破乖孩子人设，引发全民道德审判与娱乐圈震荡。",
-   "url": "https://search.bilibili.com/all?keyword=荣梓杉被刑拘",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:荣梓杉被刑拘",
-   "batch_window": 19
-  },
-  {
    "key": "opus55safeguardstriggerwhenaskindb18c97b",
    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
    "rating": "A",
@@ -23694,6 +23681,19 @@
    "breaking": true,
    "event_id": "e:opus55safeguardstriggerwhenaskingabouthu",
    "batch_window": 19
+  },
+  {
+   "key": "欧洲央行行长拉加德将重返最低准备金率mrr议题",
+   "title": "欧洲央行行长拉加德：将重返最低准备金率（MRR）议题。",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "深度解读拉加德发言：重返最低准备金率如何重塑全球债市与汇市预期",
+   "hook_reason": "央行行长定调重返最低准备金率，全球流动性转折信号",
+   "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkenfcc1501814.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:欧洲央行行长拉加德表示完全没有讨论最低准备金要求",
+   "batch_window": 22
   }
  ],
  "pushed": [
@@ -26291,7 +26291,8 @@
   "卫健局回应男子称孩子被错抱4年",
   "22人销售病死猪32头被判刑",
   "腾势z量产电车纽北圈速第一",
-  "截瘫女孩术后被爸妈关电暖气"
+  "截瘫女孩术后被爸妈关电暖气",
+  "荣梓杉被刑拘"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28825,7 +28826,8 @@
   "e:卫健局回应男子称孩子被错抱4年": "卫健局回应男子称孩子被错抱4年",
   "e:22人销售病死猪32头被判刑": "22人销售病死猪32头被判刑",
   "e:腾势z量产电车纽北圈速第一": "腾势Z量产电车纽北圈速第一",
-  "e:截瘫女孩术后被爸妈关电暖气": "截瘫女孩术后被爸妈关电暖气"
+  "e:截瘫女孩术后被爸妈关电暖气": "截瘫女孩术后被爸妈关电暖气",
+  "e:荣梓杉被刑拘": "荣梓杉被刑拘"
  },
  "a_seen": {
   "马斯克旗下grok被指生成儿童性虐待及深度伪造色情内容spacex被起诉股价跳水具体情况如何": {
@@ -29235,8 +29237,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:媒体四问濒死病猪宰销事件为何能获得合格证早就有人曝光为什么没有彻查暴露出了背后哪"
+  },
+  "欧洲央行行长拉加德将重返最低准备金率mrr议题": {
+   "key": "欧洲央行行长拉加德将重返最低准备金率mrr议题",
+   "title": "欧洲央行行长拉加德：将重返最低准备金率（MRR）议题。",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "深度解读拉加德发言：重返最低准备金率如何重塑全球债市与汇市预期",
+   "hook_reason": "央行行长定调重返最低准备金率，全球流动性转折信号",
+   "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkenfcc1501814.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:欧洲央行行长拉加德表示完全没有讨论最低准备金要求"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 21
+ "a_pushed_window": 22
 }
