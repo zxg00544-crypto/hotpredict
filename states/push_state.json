@@ -23605,19 +23605,6 @@
    "batch_window": 8
   },
   {
-   "key": "明年ai带来的冲击感将是今年的十倍",
-   "title": "明年AI带来的冲击感将是今年的十倍",
-   "rating": "A",
-   "score": 85.61,
-   "angle": "解析明年AI将颠覆的三大行业及普通人的生存指南",
-   "hook_reason": "十年十倍冲击，谁将被淘汰？",
-   "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4AI%E5%B8%A6%E6%9D%A5%E7%9A%84%E5%86%B2%E5%87%BB%E6%84%9F%E5%B0%86%E6%98%AF%E4%BB%8A%E5%B9%B4%E7%9A%84%E5%8D%81%E5%80%8D&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:明年ai带来的冲击感将是今年的十倍",
-   "batch_window": 9
-  },
-  {
    "key": "胖东来发布卡蓓诺洗发水阶段调查报告回应假洋牌争论将暂下架该商品后续核验工作该如何推进",
    "title": "胖东来发布「卡蓓诺洗发水阶段调查报告」回应「假洋牌」争论，将暂下架该商品，后续核验工作该如何推进？",
    "rating": "A",
@@ -26214,7 +26201,8 @@
   "theendofannasarchive",
   "irefusetoacceptacensoredinternetjoinmeatfosdem27",
   "robloxdownloaded145gbmodelsfromu0d9e9650",
-  "5岁孩子疑因流感引发心肌炎去世"
+  "5岁孩子疑因流感引发心肌炎去世",
+  "明年ai带来的冲击感将是今年的十倍"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28736,7 +28724,8 @@
   "e:theendofannasarchive": "The End of Anna's Archive",
   "e:irefusetoacceptacensoredinternetjoinmeat": "I refuse to accept a censored Internet. Join Me at FOSDEM 27",
   "e:robloxdownloaded145gbmodelsfromusincludi": "Roblox downloaded 145GB models from us (including adult content) without asking",
-  "e:5岁孩子疑因流感引发心肌炎去世": "5岁孩子疑因流感引发心肌炎去世"
+  "e:5岁孩子疑因流感引发心肌炎去世": "5岁孩子疑因流感引发心肌炎去世",
+  "e:明年ai带来的冲击感将是今年的十倍": "明年AI带来的冲击感将是今年的十倍"
  },
  "a_seen": {
   "马斯克旗下grok被指生成儿童性虐待及深度伪造色情内容spacex被起诉股价跳水具体情况如何": {
@@ -28909,5 +28898,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
