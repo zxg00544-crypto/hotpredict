@@ -11697,19 +11697,6 @@
    "batch_window": 5
   },
   {
-   "key": "bunnycdnsecurityincident",
-   "title": "Bunny CDN Security Incident",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "从'基础设施层的安全黑天鹅'切入——你以为稳的CDN突然塌了，谁在裸奔？",
-   "hook_reason": "CDN巨头突发安全事件，百万网站受影响，创作者/开发者直接中招",
-   "url": "https://status.bunny.net/incidents/p6gf1by9kr7m",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:bunnycdnsecurityincident",
-   "batch_window": 6
-  },
-  {
    "key": "苹果市值反超英伟达重回全球第一相对稳健投资凸显韧性",
    "title": "苹果市值反超英伟达重回全球第一 相对稳健投资凸显韧性",
    "rating": "A",
@@ -26336,7 +26323,8 @@
   "backdoorsinofficialclaudecodeextensions",
   "claudeconjectures",
   "mistral5nanoandflash",
-  "tcpuseafterfreecve202698432cvss98"
+  "tcpuseafterfreecve202698432cvss98",
+  "bunnycdnsecurityincident"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28889,7 +28877,8 @@
   "e:backdoorsinofficialclaudecodeextensions": "Backdoors in official Claude Code extensions",
   "e:claudeconjectures": "Claude Conjectures",
   "e:mistral5nanoandflash": "Mistral 5 Nano and Flash",
-  "e:tcpuseafterfreecve202698432cvss98": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8"
+  "e:tcpuseafterfreecve202698432cvss98": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8",
+  "e:bunnycdnsecurityincident": "Bunny CDN Security Incident"
  },
  "a_seen": {
   "发明这个攒钱法的人是天才": {
@@ -29026,5 +29015,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
