@@ -16897,19 +16897,6 @@
    "batch_window": 20
   },
   {
-   "key": "canpeerreviewsurviveaigeneratedtextpdf",
-   "title": "Can Peer Review Survive AI-Generated Text? [pdf]",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "深度解析论文观点：AI如何颠覆同行评审公信力，及学界应对策略",
-   "hook_reason": "AI写论文冲击学术根基，引发对传统评价体系的激烈质疑",
-   "url": "https://www.sas.upenn.edu/~jesusfv/Peer_Review.pdf",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:canpeerreviewsurviveaigeneratedtextpdf",
-   "batch_window": 23
-  },
-  {
    "key": "coreweave淡化黄仁勋离任影响称英伟达仍是关键合作伙伴",
    "title": "CoreWeave淡化黄仁勋离任影响，称英伟达仍是关键合作伙伴",
    "rating": "A",
@@ -26446,7 +26433,8 @@
   "timpetershasdied",
   "geminihelium",
   "spacexcatchesthestarshiptoendflight15",
-  "qwen4max"
+  "qwen4max",
+  "canpeerreviewsurviveaigeneratedtextpdf"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29031,7 +29019,8 @@
   "e:timpetershasdied": "Tim Peters has died",
   "e:geminihelium": "Gemini Helium",
   "e:spacexcatchesthestarshiptoendflight15": "SpaceX Catches the Starship to end Flight 15",
-  "e:qwen4max": "Qwen4-Max"
+  "e:qwen4max": "Qwen4-Max",
+  "e:canpeerreviewsurviveaigeneratedtextpdf": "Can Peer Review Survive AI-Generated Text? [pdf]"
  },
  "a_seen": {
   "gptlive12withfullduplexvideo": {
@@ -29087,8 +29076,8 @@
    "title": "如何评价Google DeepMind于12月18日发布的新通用模型Gemini Helium？",
    "rating": "A",
    "score": 54.71,
-   "angle": "深度解读Gemini Helium命名背后的技术野心与市场信号，剖析其通用性。",
-   "hook_reason": "谷歌新模型命名争议，技术圈身份认同感强，点击欲高。",
+   "angle": "解读Gemini Helium核心参数，预判对国内大模型格局的冲击",
+   "hook_reason": "谷歌发布新模型Gemini Helium，重新定义AI能力边界",
    "url": "https://www.zhihu.com/question/2117404159565620833",
    "track": "科技",
    "breaking": true,
@@ -29096,5 +29085,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
