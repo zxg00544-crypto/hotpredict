@@ -23785,6 +23785,19 @@
    "breaking": true,
    "event_id": "e:如何评价googledeepmind于12月18日发布的新通用模型geminih",
    "batch_window": 4
+  },
+  {
+   "key": "查颈椎被医生建议顺便查脑子",
+   "title": "查颈椎被医生建议顺便查脑子",
+   "rating": "A",
+   "score": 74.63,
+   "angle": "从'过度医疗'到'跨科误诊'，拆解医生随口建议背后的权责边界与患者如何理性应对",
+   "hook_reason": "颈椎查脑子，反差感强，戳中大众对体检焦虑与医疗信任的痛点。",
+   "url": "https://s.weibo.com/weibo?q=查颈椎被医生建议顺便查脑子",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:查颈椎被医生建议顺便查脑子",
+   "batch_window": 5
   }
  ],
  "pushed": [
@@ -29082,6 +29095,18 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:如何评价googledeepmind于12月18日发布的新通用模型geminih"
+  },
+  "查颈椎被医生建议顺便查脑子": {
+   "key": "查颈椎被医生建议顺便查脑子",
+   "title": "查颈椎被医生建议顺便查脑子",
+   "rating": "A",
+   "score": 74.63,
+   "angle": "从'过度医疗'到'跨科误诊'，拆解医生随口建议背后的权责边界与患者如何理性应对",
+   "hook_reason": "颈椎查脑子，反差感强，戳中大众对体检焦虑与医疗信任的痛点。",
+   "url": "https://s.weibo.com/weibo?q=查颈椎被医生建议顺便查脑子",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:查颈椎被医生建议顺便查脑子"
   }
  },
  "breaking_count": 10,
