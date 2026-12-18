@@ -17430,19 +17430,6 @@
    "batch_window": 22
   },
   {
-   "key": "anthropicemployeeclaimsgeneralpr46c1ea7a",
-   "title": "Anthropic employee claims general proof of the Riemann Hypothesis [pdf]",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "深度解析Anthropic员工Riemann猜想证明，审视AI在尖端数学研究中的真实能力边界与可信度争议。",
-   "hook_reason": "AI员工证伪黎曼猜想，数学与AI的跨界碰撞极具颠覆性。",
-   "url": "https://alpo.ge/remark.pdf",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:anthropicemployeeclaimsgeneralproofofthe",
-   "batch_window": 1
-  },
-  {
    "key": "余承东称现在l2开车不能睡觉",
    "title": "余承东称现在L2开车不能睡觉",
    "rating": "A",
@@ -23798,6 +23785,19 @@
    "breaking": true,
    "event_id": "e:showhn1079toksononertx3090withmistral5na",
    "batch_window": 6
+  },
+  {
+   "key": "anthropic砸1亿美元求科学家验ai猜想",
+   "title": "Anthropic砸1亿美元求科学家验AI猜想",
+   "rating": "A",
+   "score": 44.45,
+   "angle": "解析Anthropic为何重金押注基础科学验证，探讨AI从应用层向底层理论突破的战略转型",
+   "hook_reason": "1亿美元悬赏验证AI猜想，巨头豪赌引发行业震动",
+   "url": "https://s.weibo.com/weibo?q=Anthropic砸1亿美元求科学家验AI猜想",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic砸1亿美元求科学家验ai猜想",
+   "batch_window": 7
   }
  ],
  "pushed": [
@@ -26448,7 +26448,8 @@
   "spacexcatchesthestarshiptoendflight15",
   "qwen4max",
   "canpeerreviewsurviveaigeneratedtextpdf",
-  "claudesolvestwoopenproblemsinthe07f72286"
+  "claudesolvestwoopenproblemsinthe07f72286",
+  "anthropicemployeeclaimsgeneralpr46c1ea7a"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29035,7 +29036,8 @@
   "e:spacexcatchesthestarshiptoendflight15": "SpaceX Catches the Starship to end Flight 15",
   "e:qwen4max": "Qwen4-Max",
   "e:canpeerreviewsurviveaigeneratedtextpdf": "Can Peer Review Survive AI-Generated Text? [pdf]",
-  "e:claudesolvestwoopenproblemsinthephysicso": "Claude solves two open problems in the physics of black holes"
+  "e:claudesolvestwoopenproblemsinthephysicso": "Claude solves two open problems in the physics of black holes",
+  "e:anthropicemployeeclaimsgeneralproofofthe": "Anthropic employee claims general proof of the Riemann Hypothesis [pdf]"
  },
  "a_seen": {
   "gptlive12withfullduplexvideo": {
@@ -29121,8 +29123,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:showhn1079toksononertx3090withmistral5na"
+  },
+  "anthropic砸1亿美元求科学家验ai猜想": {
+   "key": "anthropic砸1亿美元求科学家验ai猜想",
+   "title": "Anthropic砸1亿美元求科学家验AI猜想",
+   "rating": "A",
+   "score": 44.45,
+   "angle": "解析Anthropic为何重金押注基础科学验证，探讨AI从应用层向底层理论突破的战略转型",
+   "hook_reason": "1亿美元悬赏验证AI猜想，巨头豪赌引发行业震动",
+   "url": "https://s.weibo.com/weibo?q=Anthropic砸1亿美元求科学家验AI猜想",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic砸1亿美元求科学家验ai猜想"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
