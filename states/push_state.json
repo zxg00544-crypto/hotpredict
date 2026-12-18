@@ -23709,17 +23709,17 @@
    "batch_window": 6
   },
   {
-   "key": "英伟达暴涨近12美股科技股狂飙",
-   "title": "英伟达暴涨近12% 美股科技股狂飙",
+   "key": "英伟达市值暴涨24万亿元",
+   "title": "英伟达市值暴涨2.4万亿元",
    "rating": "A",
-   "score": 92.0,
-   "angle": "解析英伟达暴涨背后的AI算力需求激增逻辑及A股算力产业链映射。",
-   "hook_reason": "英伟达暴涨12%，牵动全球科技与财富神经，散户必点。",
-   "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9A%B4%E6%B6%A8%E8%BF%9112%25+%E7%BE%8E%E8%82%A1%E7%A7%91%E6%8A%80%E8%82%A1%E7%8B%82%E9%A3%99&sa=fyb_news&rsv_dl=fyb_news",
+   "score": 46.95,
+   "angle": "深度解析英伟达暴涨背后AI算力需求逻辑及A股产业链映射",
+   "hook_reason": "万亿暴涨数字冲击，直击AI算力核心，财经与科技双热点",
+   "url": "https://www.toutiao.com/trending/7720408222871326227/",
    "track": "财经",
    "breaking": true,
-   "event_id": "e:英伟达暴涨近12美股科技股狂飙",
-   "batch_window": 7
+   "event_id": "e:英伟达市值暴涨24万亿元",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -26337,7 +26337,8 @@
   "claudeconjectures",
   "mistral5nanoandflash",
   "tcpuseafterfreecve202698432cvss98",
-  "bunnycdnsecurityincident"
+  "bunnycdnsecurityincident",
+  "英伟达暴涨近12美股科技股狂飙"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28891,7 +28892,8 @@
   "e:claudeconjectures": "Claude Conjectures",
   "e:mistral5nanoandflash": "Mistral 5 Nano and Flash",
   "e:tcpuseafterfreecve202698432cvss98": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8",
-  "e:bunnycdnsecurityincident": "Bunny CDN Security Incident"
+  "e:bunnycdnsecurityincident": "Bunny CDN Security Incident",
+  "e:英伟达暴涨近12美股科技股狂飙": "英伟达暴涨近12% 美股科技股狂飙"
  },
  "a_seen": {
   "发明这个攒钱法的人是天才": {
@@ -29043,14 +29045,26 @@
    "title": "英伟达市值暴涨2.4万亿元",
    "rating": "A",
    "score": 46.95,
-   "angle": "英伟达市值暴涨2.4万亿，解析AI算力产业链重构与全球科技权力转移",
-   "hook_reason": "英伟达暴涨2.4万亿，市值超中国GDP，AI算力霸权再升级",
+   "angle": "深度解析英伟达暴涨背后AI算力需求逻辑及A股产业链映射",
+   "hook_reason": "万亿暴涨数字冲击，直击AI算力核心，财经与科技双热点",
    "url": "https://www.toutiao.com/trending/7720408222871326227/",
-   "track": "科技",
+   "track": "财经",
    "breaking": true,
-   "event_id": "e:英伟达暴涨近12美股科技股狂飙"
+   "event_id": "e:英伟达市值暴涨24万亿元"
+  },
+  "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办有哪些疑点值得关注调查可能有哪些难点": {
+   "key": "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办有哪些疑点值得关注调查可能有哪些难点",
+   "title": "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办，有哪些疑点值得关注？调查可能有哪些难点？",
+   "rating": "A",
+   "score": 80.0,
+   "angle": "从行政督办反推监管漏洞，解析地方执法难点",
+   "hook_reason": "官方挂牌督办，揭秘濒死猪肉产业链黑幕",
+   "url": "https://www.zhihu.com/question/2116992876605468845",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:濒死病猪事件冲击哈尔滨红肠产业"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
