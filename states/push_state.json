@@ -26441,7 +26441,8 @@
   "武汉交警提示非必要不出门",
   "大美拉黑高迪",
   "杨洋羊年春晚",
-  "央企高管给准女婿透内幕双双获刑"
+  "央企高管给准女婿透内幕双双获刑",
+  "gptlive12withfullduplexvideo"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29021,9 +29022,23 @@
   "e:武汉交警提示非必要不出门": "武汉交警提示：非必要不出门",
   "e:大美拉黑高迪": "大美拉黑高迪",
   "e:杨洋羊年春晚": "杨洋羊年春晚",
-  "e:央企高管给准女婿透内幕双双获刑": "央企高管给准女婿透内幕双双获刑"
+  "e:央企高管给准女婿透内幕双双获刑": "央企高管给准女婿透内幕双双获刑",
+  "e:gptlive12withfullduplexvideo": "GPT‑Live‑1.2 with full-duplex video"
  },
- "a_seen": {},
- "breaking_count": 9,
+ "a_seen": {
+  "gptlive12withfullduplexvideo": {
+   "key": "gptlive12withfullduplexvideo",
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "rating": "A",
+   "score": 82.0,
+   "angle": "解析全双工视频如何重构人机交互边界",
+   "hook_reason": "全双工视频交互颠覆现有认知",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:gptlive12withfullduplexvideo"
+  }
+ },
+ "breaking_count": 10,
  "a_pushed_window": 0
 }
