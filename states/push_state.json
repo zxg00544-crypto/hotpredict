@@ -23787,19 +23787,6 @@
    "batch_window": 17
   },
   {
-   "key": "anthropic公布数百个ai猜想",
-   "title": "Anthropic公布数百个AI猜想",
-   "rating": "A",
-   "score": 87.5,
-   "angle": "解读Anthropic数百个AI猜想中的核心洞察，预判未来3-5年Agent与大模型的能力边界及落地场景",
-   "hook_reason": "顶流AI巨头发布数百个猜想，预示未来技术走向，极具前沿性与好奇心驱动",
-   "url": "https://search.bilibili.com/all?keyword=Anthropic公布数百个AI猜想",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:anthropic公布数百个ai猜想",
-   "batch_window": 18
-  },
-  {
    "key": "日本通过新版安保三文件",
    "title": "日本通过新版“安保三文件”",
    "rating": "A",
@@ -23837,6 +23824,32 @@
    "breaking": true,
    "event_id": "e:a股突变尾盘爆量了",
    "batch_window": 18
+  },
+  {
+   "key": "liesdamnedliesandaibenchmarks",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "rating": "A",
+   "score": 76.5,
+   "angle": "大厂刷分背后的AI评估幻觉：基准测试是否正在误导整个行业的模型选择",
+   "hook_reason": "Hamel 揭AI基准测试造假，质疑行业核心评价标准，冲突感强",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:liesdamnedliesandaibenchmarks",
+   "batch_window": 19
+  },
+  {
+   "key": "大暴雪特大暴雪来了预报图都紫了",
+   "title": "大暴雪特大暴雪来了 预报图都紫了",
+   "rating": "A",
+   "score": 76.33,
+   "angle": "紫色暴雪预警下的极端出行风险与生活自救指南",
+   "hook_reason": "紫色预警图视觉冲击强，出行焦虑引发高共鸣",
+   "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E6%9A%B4%E9%9B%AA%E7%89%B9%E5%A4%A7%E6%9A%B4%E9%9B%AA%E6%9D%A5%E4%BA%86+%E9%A2%84%E6%8A%A5%E5%9B%BE%E9%83%BD%E7%B4%AB%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:大暴雪特大暴雪来了预报图都紫了",
+   "batch_window": 19
   }
  ],
  "pushed": [
@@ -26465,7 +26478,8 @@
   "tiktok成瘾设计被罚",
   "男子踹死出轨妻子法院认定妻子有过错",
   "anthropic公布ai生物学猜想",
-  "央企高管泄密准女婿双双获刑"
+  "央企高管泄密准女婿双双获刑",
+  "anthropic公布数百个ai猜想"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29030,7 +29044,8 @@
   "e:tiktok成瘾设计被罚": "TikTok成瘾设计被罚",
   "e:男子踹死出轨妻子法院认定妻子有过错": "男子踹死出轨妻子法院认定妻子有过错",
   "e:anthropic公布ai生物学猜想": "Anthropic公布AI生物学猜想",
-  "e:央企高管泄密准女婿双双获刑": "央企高管泄密准女婿双双获刑"
+  "e:央企高管泄密准女婿双双获刑": "央企高管泄密准女婿双双获刑",
+  "e:anthropic公布数百个ai猜想": "Anthropic公布数百个AI猜想"
  },
  "a_seen": {
   "发明这个攒钱法的人是天才": {
@@ -29428,8 +29443,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:a股突变尾盘爆量了"
+  },
+  "liesdamnedliesandaibenchmarks": {
+   "key": "liesdamnedliesandaibenchmarks",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "rating": "A",
+   "score": 76.5,
+   "angle": "大厂刷分背后的AI评估幻觉：基准测试是否正在误导整个行业的模型选择",
+   "hook_reason": "Hamel 揭AI基准测试造假，质疑行业核心评价标准，冲突感强",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:liesdamnedliesandaibenchmarks"
+  },
+  "大暴雪特大暴雪来了预报图都紫了": {
+   "key": "大暴雪特大暴雪来了预报图都紫了",
+   "title": "大暴雪特大暴雪来了 预报图都紫了",
+   "rating": "A",
+   "score": 76.33,
+   "angle": "紫色暴雪预警下的极端出行风险与生活自救指南",
+   "hook_reason": "紫色预警图视觉冲击强，出行焦虑引发高共鸣",
+   "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E6%9A%B4%E9%9B%AA%E7%89%B9%E5%A4%A7%E6%9A%B4%E9%9B%AA%E6%9D%A5%E4%BA%86+%E9%A2%84%E6%8A%A5%E5%9B%BE%E9%83%BD%E7%B4%AB%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:大暴雪特大暴雪来了预报图都紫了"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 18
+ "a_pushed_window": 19
 }
