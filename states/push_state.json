@@ -23787,19 +23787,6 @@
    "batch_window": 17
   },
   {
-   "key": "日本通过新版安保三文件",
-   "title": "日本通过新版“安保三文件”",
-   "rating": "A",
-   "score": 86.85,
-   "angle": "聚焦安保三文件核心条款，解读对中日关系及东亚地缘政治的即时影响与潜在风险。",
-   "hook_reason": "日本安保政策转向，关乎地区安全与民生，国民关注度高。",
-   "url": "https://www.toutiao.com/trending/7720143191164485695/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:日本通过新版安保三文件",
-   "batch_window": 18
-  },
-  {
    "key": "中央气象台发布今冬首个暴雪橙色预警湖北湖南江西浙江将有暴雪目前情况如何你那里雪大吗",
    "title": "中央气象台发布今冬首个暴雪橙色预警，湖北、湖南、江西、浙江将有暴雪，目前情况如何？你那里雪大吗？",
    "rating": "A",
@@ -23850,6 +23837,19 @@
    "breaking": true,
    "event_id": "e:中方回应日本通过新版安保三文件",
    "batch_window": 19
+  },
+  {
+   "key": "比利时央行警告政府垮台可能危及市场信任",
+   "title": "比利时央行警告，政府垮台可能危及市场信任。",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "剖析比利时政治动荡对欧元区稳定及全球资产避险情绪的影响",
+   "hook_reason": "央行罕见警告政府倒台，市场信任面临重大危机",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkak0580102.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:比利时央行警告政府垮台可能危及市场信任",
+   "batch_window": 20
   }
  ],
  "pushed": [
@@ -26479,7 +26479,8 @@
   "男子踹死出轨妻子法院认定妻子有过错",
   "anthropic公布ai生物学猜想",
   "央企高管泄密准女婿双双获刑",
-  "anthropic公布数百个ai猜想"
+  "anthropic公布数百个ai猜想",
+  "日本通过新版安保三文件"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29045,7 +29046,8 @@
   "e:男子踹死出轨妻子法院认定妻子有过错": "男子踹死出轨妻子法院认定妻子有过错",
   "e:anthropic公布ai生物学猜想": "Anthropic公布AI生物学猜想",
   "e:央企高管泄密准女婿双双获刑": "央企高管泄密准女婿双双获刑",
-  "e:anthropic公布数百个ai猜想": "Anthropic公布数百个AI猜想"
+  "e:anthropic公布数百个ai猜想": "Anthropic公布数百个AI猜想",
+  "e:日本通过新版安保三文件": "日本通过新版“安保三文件”"
  },
  "a_seen": {
   "发明这个攒钱法的人是天才": {
@@ -29467,8 +29469,20 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:中方回应日本通过新版安保三文件"
+  },
+  "比利时央行警告政府垮台可能危及市场信任": {
+   "key": "比利时央行警告政府垮台可能危及市场信任",
+   "title": "比利时央行警告，政府垮台可能危及市场信任。",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "剖析比利时政治动荡对欧元区稳定及全球资产避险情绪的影响",
+   "hook_reason": "央行罕见警告政府倒台，市场信任面临重大危机",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkak0580102.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:比利时央行警告政府垮台可能危及市场信任"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
