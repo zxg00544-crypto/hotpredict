@@ -23759,6 +23759,32 @@
    "breaking": true,
    "event_id": "e:美商务部长出席参院听证会力挺英伟达",
    "batch_window": 13
+  },
+  {
+   "key": "tiktok成瘾设计被罚",
+   "title": "TikTok成瘾设计被罚",
+   "rating": "A",
+   "score": 83.47,
+   "angle": "拆解TikTok的'成瘾机制'如何被监管定性，以及这是否意味着全球平台'行为透明度'合规时代的开端。",
+   "hook_reason": "巨头被罚，用户成瘾被官方定性，关乎数字健康。",
+   "url": "https://s.weibo.com/weibo?q=TikTok成瘾设计被罚",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:tiktok成瘾设计被罚",
+   "batch_window": 13
+  },
+  {
+   "key": "男子踹死出轨妻子法院认定妻子有过错",
+   "title": "男子踹死出轨妻子法院认定妻子有过错",
+   "rating": "A",
+   "score": 81.0,
+   "angle": "从法理与常理博弈切入，探讨'出轨'在暴力犯罪量刑中的权重边界及社会心理。",
+   "hook_reason": "生死案件叠加伦理争议，'过错认定'触及大众道德底线与法律公平感。",
+   "url": "https://s.weibo.com/weibo?q=男子踹死出轨妻子法院认定妻子有过错",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:男子踹死出轨妻子法院认定妻子有过错",
+   "batch_window": 13
   }
  ],
  "pushed": [
@@ -29165,9 +29191,9 @@
    "key": "马斯克称grok48下周发布",
    "title": "马斯克称Grok4.8下周发布",
    "rating": "A",
-   "score": 62.97,
-   "angle": "Grok4.8发布在即，分析其对OpenAI的冲击及马斯克'嘴炮'信用破产风险",
-   "hook_reason": "马斯克嘴炮Grok4.8下周发，AI圈坐等打脸或见证神迹",
+   "score": 61.42,
+   "angle": "聚焦Grok4.8性能跃升，对比国产模型，预判AI算力与商业化格局重构",
+   "hook_reason": "马斯克放话Grok4.8下周炸场，AI圈又变天？",
    "url": "https://s.weibo.com/weibo?q=马斯克称Grok4.8下周发布",
    "track": "科技",
    "breaking": true,
@@ -29208,6 +29234,30 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:美商务部长出席参院听证会力挺英伟达"
+  },
+  "tiktok成瘾设计被罚": {
+   "key": "tiktok成瘾设计被罚",
+   "title": "TikTok成瘾设计被罚",
+   "rating": "A",
+   "score": 83.47,
+   "angle": "拆解TikTok的'成瘾机制'如何被监管定性，以及这是否意味着全球平台'行为透明度'合规时代的开端。",
+   "hook_reason": "巨头被罚，用户成瘾被官方定性，关乎数字健康。",
+   "url": "https://s.weibo.com/weibo?q=TikTok成瘾设计被罚",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:tiktok成瘾设计被罚"
+  },
+  "男子踹死出轨妻子法院认定妻子有过错": {
+   "key": "男子踹死出轨妻子法院认定妻子有过错",
+   "title": "男子踹死出轨妻子法院认定妻子有过错",
+   "rating": "A",
+   "score": 81.0,
+   "angle": "从法理与常理博弈切入，探讨'出轨'在暴力犯罪量刑中的权重边界及社会心理。",
+   "hook_reason": "生死案件叠加伦理争议，'过错认定'触及大众道德底线与法律公平感。",
+   "url": "https://s.weibo.com/weibo?q=男子踹死出轨妻子法院认定妻子有过错",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:男子踹死出轨妻子法院认定妻子有过错"
   }
  },
  "breaking_count": 10,
