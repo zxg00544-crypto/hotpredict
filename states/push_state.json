@@ -15350,19 +15350,6 @@
    "batch_window": 2
   },
   {
-   "key": "timpetershasdied",
-   "title": "Tim Peters has died",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "从Timsort算法到语言哲学：纪念一位塑造现代Python灵魂的架构师。",
-   "hook_reason": "Python核心缔造者离世，百万码农哀悼，技术圈集体刷屏。",
-   "url": "https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:timpetershasdied",
-   "batch_window": 3
-  },
-  {
    "key": "奔驰ceo称在中国车要大得惊人",
    "title": "奔驰CEO称在中国车要大得惊人",
    "rating": "A",
@@ -23798,6 +23785,19 @@
    "breaking": true,
    "event_id": "e:比利时央行警告政府垮台可能危及市场信任",
    "batch_window": 20
+  },
+  {
+   "key": "geminihelium",
+   "title": "Gemini Helium",
+   "rating": "A",
+   "score": 76.5,
+   "angle": "深度解析Gemini Helium架构创新，探讨其对开发者的实际影响",
+   "hook_reason": "谷歌新模型发布，AI竞争格局生变",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:geminihelium",
+   "batch_window": 1
   }
  ],
  "pushed": [
@@ -26442,7 +26442,8 @@
   "大美拉黑高迪",
   "杨洋羊年春晚",
   "央企高管给准女婿透内幕双双获刑",
-  "gptlive12withfullduplexvideo"
+  "gptlive12withfullduplexvideo",
+  "timpetershasdied"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29023,22 +29024,35 @@
   "e:大美拉黑高迪": "大美拉黑高迪",
   "e:杨洋羊年春晚": "杨洋羊年春晚",
   "e:央企高管给准女婿透内幕双双获刑": "央企高管给准女婿透内幕双双获刑",
-  "e:gptlive12withfullduplexvideo": "GPT‑Live‑1.2 with full-duplex video"
+  "e:gptlive12withfullduplexvideo": "GPT‑Live‑1.2 with full-duplex video",
+  "e:timpetershasdied": "Tim Peters has died"
  },
  "a_seen": {
   "gptlive12withfullduplexvideo": {
    "key": "gptlive12withfullduplexvideo",
    "title": "GPT‑Live‑1.2 with full-duplex video",
    "rating": "A",
-   "score": 82.0,
-   "angle": "解析全双工视频如何重构人机交互边界",
-   "hook_reason": "全双工视频交互颠覆现有认知",
+   "score": 75.85,
+   "angle": "解析GPT-Live如何实现全双工视频，探讨人机交互新范式",
+   "hook_reason": "全双工视频通话，GPT实时互动颠覆认知",
    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
    "track": "科技",
    "breaking": true,
    "event_id": "e:gptlive12withfullduplexvideo"
+  },
+  "geminihelium": {
+   "key": "geminihelium",
+   "title": "Gemini Helium",
+   "rating": "A",
+   "score": 76.5,
+   "angle": "深度解析Gemini Helium架构创新，探讨其对开发者的实际影响",
+   "hook_reason": "谷歌新模型发布，AI竞争格局生变",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:geminihelium"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
