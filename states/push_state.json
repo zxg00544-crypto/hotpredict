@@ -17144,19 +17144,6 @@
    "batch_window": 1
   },
   {
-   "key": "claudesolvestwoopenproblemsinthe07f72286",
-   "title": "Claude solves two open problems in the physics of black holes",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "Anthropic官方发论文：Claude解黑洞两难题，AI科研新纪元",
-   "hook_reason": "AI解开黑洞物理难题，颠覆认知",
-   "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:claudesolvestwoopenproblemsinthephysicso",
-   "batch_window": 4
-  },
-  {
    "key": "青岛失联女生最后监控走向海边",
    "title": "青岛失联女生最后监控走向海边",
    "rating": "A",
@@ -23798,6 +23785,19 @@
    "breaking": true,
    "event_id": "e:查颈椎被医生建议顺便查脑子",
    "batch_window": 5
+  },
+  {
+   "key": "showhn1079toksononertx3090withmi59ac82e1",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+   "rating": "A",
+   "score": 75.85,
+   "angle": "解析chonk.cpp架构突破，实测验证95B模型在消费级硬件上的推理效率边界",
+   "hook_reason": "单卡RTX3090跑出107.9tok/s，挑战大模型本地化性能极限",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:showhn1079toksononertx3090withmistral5na",
+   "batch_window": 6
   }
  ],
  "pushed": [
@@ -26447,7 +26447,8 @@
   "geminihelium",
   "spacexcatchesthestarshiptoendflight15",
   "qwen4max",
-  "canpeerreviewsurviveaigeneratedtextpdf"
+  "canpeerreviewsurviveaigeneratedtextpdf",
+  "claudesolvestwoopenproblemsinthe07f72286"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29033,7 +29034,8 @@
   "e:geminihelium": "Gemini Helium",
   "e:spacexcatchesthestarshiptoendflight15": "SpaceX Catches the Starship to end Flight 15",
   "e:qwen4max": "Qwen4-Max",
-  "e:canpeerreviewsurviveaigeneratedtextpdf": "Can Peer Review Survive AI-Generated Text? [pdf]"
+  "e:canpeerreviewsurviveaigeneratedtextpdf": "Can Peer Review Survive AI-Generated Text? [pdf]",
+  "e:claudesolvestwoopenproblemsinthephysicso": "Claude solves two open problems in the physics of black holes"
  },
  "a_seen": {
   "gptlive12withfullduplexvideo": {
@@ -29107,8 +29109,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:查颈椎被医生建议顺便查脑子"
+  },
+  "showhn1079toksononertx3090withmi59ac82e1": {
+   "key": "showhn1079toksononertx3090withmi59ac82e1",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+   "rating": "A",
+   "score": 75.85,
+   "angle": "解析chonk.cpp架构突破，实测验证95B模型在消费级硬件上的推理效率边界",
+   "hook_reason": "单卡RTX3090跑出107.9tok/s，挑战大模型本地化性能极限",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:showhn1079toksononertx3090withmistral5na"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
