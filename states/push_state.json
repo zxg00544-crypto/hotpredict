@@ -23748,19 +23748,6 @@
    "batch_window": 13
   },
   {
-   "key": "男子踹死出轨妻子法院认定妻子有过错",
-   "title": "男子踹死出轨妻子法院认定妻子有过错",
-   "rating": "A",
-   "score": 81.0,
-   "angle": "从法理与常理博弈切入，探讨'出轨'在暴力犯罪量刑中的权重边界及社会心理。",
-   "hook_reason": "生死案件叠加伦理争议，'过错认定'触及大众道德底线与法律公平感。",
-   "url": "https://s.weibo.com/weibo?q=男子踹死出轨妻子法院认定妻子有过错",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:男子踹死出轨妻子法院认定妻子有过错",
-   "batch_window": 13
-  },
-  {
    "key": "微信回应安卓版本可被攻破",
    "title": "微信回应“安卓版本可被攻破”",
    "rating": "A",
@@ -23772,6 +23759,45 @@
    "breaking": true,
    "event_id": "e:微信回应安卓版本可被攻破",
    "batch_window": 14
+  },
+  {
+   "key": "anthropic公布ai生物学猜想",
+   "title": "Anthropic公布AI生物学猜想",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "解读Anthropic为何涉足生物：AI不仅是工具，更是进化新物种？",
+   "hook_reason": "AI巨头跨界生物学，颠覆认知，技术狂潮下人人自危",
+   "url": "https://search.bilibili.com/all?keyword=Anthropic公布AI生物学猜想",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic公布ai生物学猜想",
+   "batch_window": 16
+  },
+  {
+   "key": "央企高管泄密准女婿双双获刑",
+   "title": "央企高管泄密准女婿双双获刑",
+   "rating": "A",
+   "score": 87.5,
+   "angle": "职场合规红线与‘近水楼台’陷阱：为何央企核心数据竟因婚嫁关系泄露？",
+   "hook_reason": "央企高管泄密连累准女婿，职场与婚恋双重反转",
+   "url": "https://s.weibo.com/weibo?q=央企高管泄密准女婿双双获刑",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:央企高管泄密准女婿双双获刑",
+   "batch_window": 16
+  },
+  {
+   "key": "向太说香港老钱的守财之道就是信托",
+   "title": "向太说香港老钱的守财之道就是信托",
+   "rating": "A",
+   "score": 85.0,
+   "angle": "借向太言论拆解信托底层逻辑，警示高净值人群税务与资产隔离误区",
+   "hook_reason": "揭秘顶豪圈层财富防御术，满足窥私与避坑心理",
+   "url": "https://s.weibo.com/weibo?q=向太说香港老钱的守财之道就是信托",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:向太说香港老钱的守财之道就是信托",
+   "batch_window": 16
   }
  ],
  "pushed": [
@@ -26397,7 +26423,8 @@
   "美国会压倒性推翻特朗普否决",
   "癌症疫苗再传捷报",
   "美商务部长出席参院听证会力挺英伟达",
-  "tiktok成瘾设计被罚"
+  "tiktok成瘾设计被罚",
+  "男子踹死出轨妻子法院认定妻子有过错"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28959,7 +28986,8 @@
   "e:美国会压倒性推翻特朗普否决": "美国会压倒性推翻特朗普否决",
   "e:癌症疫苗再传捷报": "癌症疫苗再传捷报",
   "e:美商务部长出席参院听证会力挺英伟达": "美商务部长出席参院听证会力挺英伟达",
-  "e:tiktok成瘾设计被罚": "TikTok成瘾设计被罚"
+  "e:tiktok成瘾设计被罚": "TikTok成瘾设计被罚",
+  "e:男子踹死出轨妻子法院认定妻子有过错": "男子踹死出轨妻子法院认定妻子有过错"
  },
  "a_seen": {
   "发明这个攒钱法的人是天才": {
@@ -29261,8 +29289,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:微信回应安卓版本可被攻破"
+  },
+  "anthropic公布ai生物学猜想": {
+   "key": "anthropic公布ai生物学猜想",
+   "title": "Anthropic公布AI生物学猜想",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "解读Anthropic为何涉足生物：AI不仅是工具，更是进化新物种？",
+   "hook_reason": "AI巨头跨界生物学，颠覆认知，技术狂潮下人人自危",
+   "url": "https://search.bilibili.com/all?keyword=Anthropic公布AI生物学猜想",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic公布ai生物学猜想"
+  },
+  "央企高管泄密准女婿双双获刑": {
+   "key": "央企高管泄密准女婿双双获刑",
+   "title": "央企高管泄密准女婿双双获刑",
+   "rating": "A",
+   "score": 87.5,
+   "angle": "职场合规红线与‘近水楼台’陷阱：为何央企核心数据竟因婚嫁关系泄露？",
+   "hook_reason": "央企高管泄密连累准女婿，职场与婚恋双重反转",
+   "url": "https://s.weibo.com/weibo?q=央企高管泄密准女婿双双获刑",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:央企高管泄密准女婿双双获刑"
+  },
+  "向太说香港老钱的守财之道就是信托": {
+   "key": "向太说香港老钱的守财之道就是信托",
+   "title": "向太说香港老钱的守财之道就是信托",
+   "rating": "A",
+   "score": 85.0,
+   "angle": "借向太言论拆解信托底层逻辑，警示高净值人群税务与资产隔离误区",
+   "hook_reason": "揭秘顶豪圈层财富防御术，满足窥私与避坑心理",
+   "url": "https://s.weibo.com/weibo?q=向太说香港老钱的守财之道就是信托",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:向太说香港老钱的守财之道就是信托"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 15
+ "a_pushed_window": 16
 }
