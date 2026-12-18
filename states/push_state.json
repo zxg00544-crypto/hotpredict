@@ -14453,19 +14453,6 @@
    "batch_window": 3
   },
   {
-   "key": "firecrackervmescapepwnescapepart2",
-   "title": "Firecracker VM Escape: PwnEscape Part 2",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "深度解析PwnEscape Part 2原理，评估对AWS Lambda及云原生AI基础设施的潜在影响与修复方案",
-   "hook_reason": "Firecracker越狱漏洞曝光，云安全大模型训练环境恐受波及",
-   "url": "https://pwn.ai/blog/firecracker-escape",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:firecrackervmescapepwnescapepart2",
-   "batch_window": 5
-  },
-  {
    "key": "ajevthatcanaskopusforhelpgivesop1e80b7a6",
    "title": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
    "rating": "A",
@@ -23707,6 +23694,19 @@
    "breaking": true,
    "event_id": "e:英伟达市值暴涨24万亿元",
    "batch_window": 8
+  },
+  {
+   "key": "美国会压倒性推翻特朗普否决",
+   "title": "美国会压倒性推翻特朗普否决",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "深度解读美会推翻否决背后的政治博弈及对全球资本流向的潜在冲击",
+   "hook_reason": "美政坛罕见对抗，影响全球市场与地缘格局。",
+   "url": "https://s.weibo.com/weibo?q=美国会压倒性推翻特朗普否决",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:美国会压倒性推翻特朗普否决",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -26327,7 +26327,8 @@
   "bunnycdnsecurityincident",
   "英伟达暴涨近12美股科技股狂飙",
   "progressonprovableinferenceforlaf37778f2",
-  "00后交大本质哥扬言收购智谱让周受资当cfo如何看待其创业构想为何引发创投圈热议"
+  "00后交大本质哥扬言收购智谱让周受资当cfo如何看待其创业构想为何引发创投圈热议",
+  "firecrackervmescapepwnescapepart2"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28884,7 +28885,8 @@
   "e:bunnycdnsecurityincident": "Bunny CDN Security Incident",
   "e:英伟达暴涨近12美股科技股狂飙": "英伟达暴涨近12% 美股科技股狂飙",
   "e:progressonprovableinferenceforlargelangu": "Progress on provable inference for large language models",
-  "e:00后交大本质哥扬言收购智谱让周受资当cfo如何看待其创业构想为何引发创投圈热议": "00 后交大「本质哥」扬言收购智谱、让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？"
+  "e:00后交大本质哥扬言收购智谱让周受资当cfo如何看待其创业构想为何引发创投圈热议": "00 后交大「本质哥」扬言收购智谱、让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？",
+  "e:firecrackervmescapepwnescapepart2": "Firecracker VM Escape: PwnEscape Part 2"
  },
  "a_seen": {
   "发明这个攒钱法的人是天才": {
@@ -29066,8 +29068,20 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:00后交大本质哥扬言收购智谱让周受资当cfo如何看待其创业构想为何引发创投圈热议"
+  },
+  "美国会压倒性推翻特朗普否决": {
+   "key": "美国会压倒性推翻特朗普否决",
+   "title": "美国会压倒性推翻特朗普否决",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "深度解读美会推翻否决背后的政治博弈及对全球资本流向的潜在冲击",
+   "hook_reason": "美政坛罕见对抗，影响全球市场与地缘格局。",
+   "url": "https://s.weibo.com/weibo?q=美国会压倒性推翻特朗普否决",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:美国会压倒性推翻特朗普否决"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
