@@ -23787,17 +23787,30 @@
    "batch_window": 20
   },
   {
-   "key": "geminihelium",
-   "title": "Gemini Helium",
+   "key": "anthropicsrattlelanguage",
+   "title": "Anthropic's Rattle Language",
    "rating": "A",
-   "score": 76.5,
-   "angle": "深度解析Gemini Helium架构创新，探讨其对开发者的实际影响",
-   "hook_reason": "谷歌新模型发布，AI竞争格局生变",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "score": 75.7,
+   "angle": "解析 Rattle 语言背后的 Agent 编程新范式",
+   "hook_reason": "Anthropic 再出编程新物种，开发者圈炸了",
+   "url": "https://github.com/anthropics/rattle",
    "track": "科技",
    "breaking": true,
-   "event_id": "e:geminihelium",
-   "batch_window": 1
+   "event_id": "e:anthropicsrattlelanguage",
+   "batch_window": 2
+  },
+  {
+   "key": "普京与泽连斯基做出罕见政治表态",
+   "title": "普京与泽连斯基做出罕见政治表态",
+   "rating": "A",
+   "score": 53.5,
+   "angle": "深度解析普京与泽连斯基表态背后的政治筹码交换，预测对全球能源及地缘格局的短期冲击。",
+   "hook_reason": "两国元首罕见同框表态，打破僵局预期强烈，悬念感拉满。",
+   "url": "https://www.toutiao.com/trending/7720134483324043786/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:普京与泽连斯基做出罕见政治表态",
+   "batch_window": 2
   }
  ],
  "pushed": [
@@ -26443,7 +26456,8 @@
   "杨洋羊年春晚",
   "央企高管给准女婿透内幕双双获刑",
   "gptlive12withfullduplexvideo",
-  "timpetershasdied"
+  "timpetershasdied",
+  "geminihelium"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29025,7 +29039,8 @@
   "e:杨洋羊年春晚": "杨洋羊年春晚",
   "e:央企高管给准女婿透内幕双双获刑": "央企高管给准女婿透内幕双双获刑",
   "e:gptlive12withfullduplexvideo": "GPT‑Live‑1.2 with full-duplex video",
-  "e:timpetershasdied": "Tim Peters has died"
+  "e:timpetershasdied": "Tim Peters has died",
+  "e:geminihelium": "Gemini Helium"
  },
  "a_seen": {
   "gptlive12withfullduplexvideo": {
@@ -29044,15 +29059,39 @@
    "key": "geminihelium",
    "title": "Gemini Helium",
    "rating": "A",
-   "score": 76.5,
-   "angle": "深度解析Gemini Helium架构创新，探讨其对开发者的实际影响",
-   "hook_reason": "谷歌新模型发布，AI竞争格局生变",
+   "score": 75.85,
+   "angle": "Gemini Helium性能突破与对国内AI竞争格局的潜在冲击",
+   "hook_reason": "Google最新模型，性能碾压同行，引发AI圈震动",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "track": "科技",
    "breaking": true,
    "event_id": "e:geminihelium"
+  },
+  "anthropicsrattlelanguage": {
+   "key": "anthropicsrattlelanguage",
+   "title": "Anthropic's Rattle Language",
+   "rating": "A",
+   "score": 75.7,
+   "angle": "解析 Rattle 语言背后的 Agent 编程新范式",
+   "hook_reason": "Anthropic 再出编程新物种，开发者圈炸了",
+   "url": "https://github.com/anthropics/rattle",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropicsrattlelanguage"
+  },
+  "普京与泽连斯基做出罕见政治表态": {
+   "key": "普京与泽连斯基做出罕见政治表态",
+   "title": "普京与泽连斯基做出罕见政治表态",
+   "rating": "A",
+   "score": 53.5,
+   "angle": "深度解析普京与泽连斯基表态背后的政治筹码交换，预测对全球能源及地缘格局的短期冲击。",
+   "hook_reason": "两国元首罕见同框表态，打破僵局预期强烈，悬念感拉满。",
+   "url": "https://www.toutiao.com/trending/7720134483324043786/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:普京与泽连斯基做出罕见政治表态"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
