@@ -13751,19 +13751,6 @@
    "batch_window": 2
   },
   {
-   "key": "progressonprovableinferenceforlaf37778f2",
-   "title": "Progress on provable inference for large language models",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "从可验证推理技术突破解读AI安全与可靠性新里程碑，剖析对大模型产业格局的影响",
-   "hook_reason": "Anthropic重磅突破：大模型推理首次实现可验证保证，引爆AI圈",
-   "url": "https://www.anthropic.com/research/provable-inference",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:progressonprovableinferenceforlargelangu",
-   "batch_window": 3
-  },
-  {
    "key": "肖战大战ai短剧的时代",
    "title": "肖战大战AI短剧的时代",
    "rating": "A",
@@ -23720,6 +23707,19 @@
    "breaking": true,
    "event_id": "e:英伟达市值暴涨24万亿元",
    "batch_window": 8
+  },
+  {
+   "key": "00后交大本质哥扬言收购智谱让周受资当cfo如何看待其创业构想为何引发创投圈热议",
+   "title": "00 后交大「本质哥」扬言收购智谱、让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "剖析'本质哥'言论背后的青年创业认知偏差及创投圈舆论反应",
+   "hook_reason": "00后狂言收购巨头，名校生荒诞言论引发创投圈震动",
+   "url": "https://www.zhihu.com/question/2116658830516016963",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:00后交大本质哥扬言收购智谱让周受资当cfo如何看待其创业构想为何引发创投圈热议",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -26338,7 +26338,8 @@
   "mistral5nanoandflash",
   "tcpuseafterfreecve202698432cvss98",
   "bunnycdnsecurityincident",
-  "英伟达暴涨近12美股科技股狂飙"
+  "英伟达暴涨近12美股科技股狂飙",
+  "progressonprovableinferenceforlaf37778f2"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28893,7 +28894,8 @@
   "e:mistral5nanoandflash": "Mistral 5 Nano and Flash",
   "e:tcpuseafterfreecve202698432cvss98": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8",
   "e:bunnycdnsecurityincident": "Bunny CDN Security Incident",
-  "e:英伟达暴涨近12美股科技股狂飙": "英伟达暴涨近12% 美股科技股狂飙"
+  "e:英伟达暴涨近12美股科技股狂飙": "英伟达暴涨近12% 美股科技股狂飙",
+  "e:progressonprovableinferenceforlargelangu": "Progress on provable inference for large language models"
  },
  "a_seen": {
   "发明这个攒钱法的人是天才": {
@@ -29063,8 +29065,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:濒死病猪事件冲击哈尔滨红肠产业"
+  },
+  "00后交大本质哥扬言收购智谱让周受资当cfo如何看待其创业构想为何引发创投圈热议": {
+   "key": "00后交大本质哥扬言收购智谱让周受资当cfo如何看待其创业构想为何引发创投圈热议",
+   "title": "00 后交大「本质哥」扬言收购智谱、让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "剖析'本质哥'言论背后的青年创业认知偏差及创投圈舆论反应",
+   "hook_reason": "00后狂言收购巨头，名校生荒诞言论引发创投圈震动",
+   "url": "https://www.zhihu.com/question/2116658830516016963",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:00后交大本质哥扬言收购智谱让周受资当cfo如何看待其创业构想为何引发创投圈热议"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
