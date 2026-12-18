@@ -23748,19 +23748,6 @@
    "batch_window": 13
   },
   {
-   "key": "美商务部长出席参院听证会力挺英伟达",
-   "title": "美商务部长出席参院听证会力挺英伟达",
-   "rating": "A",
-   "score": 85.95,
-   "angle": "剖析美政府对华科技限制的‘双刃剑’效应及资本市场反应",
-   "hook_reason": "美高官背书，英伟达或迎重大利好",
-   "url": "https://www.toutiao.com/trending/7720115912191509043/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:美商务部长出席参院听证会力挺英伟达",
-   "batch_window": 13
-  },
-  {
    "key": "tiktok成瘾设计被罚",
    "title": "TikTok成瘾设计被罚",
    "rating": "A",
@@ -23785,6 +23772,19 @@
    "breaking": true,
    "event_id": "e:男子踹死出轨妻子法院认定妻子有过错",
    "batch_window": 13
+  },
+  {
+   "key": "微信回应安卓版本可被攻破",
+   "title": "微信回应“安卓版本可被攻破”",
+   "rating": "A",
+   "score": 52.1,
+   "angle": "微信官方回应背后的技术漏洞真相，安卓用户需立即自查的安全指南",
+   "hook_reason": "国民级应用安全预警，安卓用户直接相关，引发恐慌与讨论",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9463361.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:微信回应安卓版本可被攻破",
+   "batch_window": 14
   }
  ],
  "pushed": [
@@ -26408,7 +26408,8 @@
   "00后交大本质哥扬言收购智谱让周受资当cfo如何看待其创业构想为何引发创投圈热议",
   "firecrackervmescapepwnescapepart2",
   "美国会压倒性推翻特朗普否决",
-  "癌症疫苗再传捷报"
+  "癌症疫苗再传捷报",
+  "美商务部长出席参院听证会力挺英伟达"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28968,7 +28969,8 @@
   "e:00后交大本质哥扬言收购智谱让周受资当cfo如何看待其创业构想为何引发创投圈热议": "00 后交大「本质哥」扬言收购智谱、让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？",
   "e:firecrackervmescapepwnescapepart2": "Firecracker VM Escape: PwnEscape Part 2",
   "e:美国会压倒性推翻特朗普否决": "美国会压倒性推翻特朗普否决",
-  "e:癌症疫苗再传捷报": "癌症疫苗再传捷报"
+  "e:癌症疫苗再传捷报": "癌症疫苗再传捷报",
+  "e:美商务部长出席参院听证会力挺英伟达": "美商务部长出席参院听证会力挺英伟达"
  },
  "a_seen": {
   "发明这个攒钱法的人是天才": {
@@ -29239,9 +29241,9 @@
    "key": "tiktok成瘾设计被罚",
    "title": "TikTok成瘾设计被罚",
    "rating": "A",
-   "score": 83.47,
-   "angle": "拆解TikTok的'成瘾机制'如何被监管定性，以及这是否意味着全球平台'行为透明度'合规时代的开端。",
-   "hook_reason": "巨头被罚，用户成瘾被官方定性，关乎数字健康。",
+   "score": 75.32,
+   "angle": "从合规黑天鹅切入，解析平台如何重构产品逻辑与用户隐私边界。",
+   "hook_reason": "TikTok巨额罚单落地，成瘾设计成全球监管新靶点。",
    "url": "https://s.weibo.com/weibo?q=TikTok成瘾设计被罚",
    "track": "科技",
    "breaking": true,
@@ -29258,8 +29260,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:男子踹死出轨妻子法院认定妻子有过错"
+  },
+  "微信回应安卓版本可被攻破": {
+   "key": "微信回应安卓版本可被攻破",
+   "title": "微信回应“安卓版本可被攻破”",
+   "rating": "A",
+   "score": 52.1,
+   "angle": "微信官方回应背后的技术漏洞真相，安卓用户需立即自查的安全指南",
+   "hook_reason": "国民级应用安全预警，安卓用户直接相关，引发恐慌与讨论",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9463361.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:微信回应安卓版本可被攻破"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 13
+ "a_pushed_window": 14
 }
