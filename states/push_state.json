@@ -23696,17 +23696,56 @@
    "batch_window": 8
   },
   {
-   "key": "美国会压倒性推翻特朗普否决",
-   "title": "美国会压倒性推翻特朗普否决",
+   "key": "癌症疫苗再传捷报",
+   "title": "癌症疫苗再传捷报",
    "rating": "A",
-   "score": 90.5,
-   "angle": "深度解读美会推翻否决背后的政治博弈及对全球资本流向的潜在冲击",
-   "hook_reason": "美政坛罕见对抗，影响全球市场与地缘格局。",
-   "url": "https://s.weibo.com/weibo?q=美国会压倒性推翻特朗普否决",
-   "track": "社会热点",
+   "score": 92.0,
+   "angle": "深度解析癌症疫苗技术原理与商业化前景，探讨其对医疗行业的颠覆性影响",
+   "hook_reason": "癌症疫苗新突破，关乎生死与财富，引发好奇与期待",
+   "url": "https://www.baidu.com/s?wd=%E7%99%8C%E7%97%87%E7%96%AB%E8%8B%97%E5%86%8D%E4%BC%A0%E6%8D%B7%E6%8A%A5&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
    "breaking": true,
-   "event_id": "e:美国会压倒性推翻特朗普否决",
-   "batch_window": 11
+   "event_id": "e:癌症疫苗再传捷报",
+   "batch_window": 12
+  },
+  {
+   "key": "雷军发文称小米汽车全系低温高速续航达成率超60这一表现属于什么行业水平",
+   "title": "雷军发文称小米汽车全系低温高速续航达成率超 60%，这一表现属于什么行业水平？",
+   "rating": "A",
+   "score": 60.58,
+   "angle": "拆解小米低温续航技术，对比竞品表现，判断是否真能达到宣称水平。",
+   "hook_reason": "雷军亲自下场，实测数据硬刚行业痛点，关注小米车主必看。",
+   "url": "https://www.zhihu.com/question/2116186213304615856",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:雷军发文称小米汽车全系低温高速续航达成率超60这一表现属于什么行业水平",
+   "batch_window": 12
+  },
+  {
+   "key": "马斯克称grok48下周发布",
+   "title": "马斯克称Grok4.8下周发布",
+   "rating": "A",
+   "score": 44.4,
+   "angle": "马斯克突袭发布Grok4.8，对比GPT-5，AI双雄格局将如何改写？",
+   "hook_reason": "马斯克亲自预告Grok4.8，顶级大佬+前沿AI，流量密码",
+   "url": "https://s.weibo.com/weibo?q=马斯克称Grok4.8下周发布",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克称grok48下周发布",
+   "batch_window": 12
+  },
+  {
+   "key": "从卖芯片转向出租算力英伟达被曝拟与云服务商分成算力收入保留芯片所有权",
+   "title": "从卖芯片转向出租算力？英伟达被曝拟与云服务商分成算力收入，保留芯片所有权",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "解析'算力即服务'模式对GPU硬件销售逻辑的颠覆，以及云厂商与芯片巨头的博弈新平衡。",
+   "hook_reason": "英伟达商业模式大反转，卖转租，保留所有权，冲击芯片格局。",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwu0700764.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:从卖芯片转向出租算力英伟达被曝拟与云服务商分成算力收入保留芯片所有权",
+   "batch_window": 12
   }
  ],
  "pushed": [
@@ -26328,7 +26367,8 @@
   "英伟达暴涨近12美股科技股狂飙",
   "progressonprovableinferenceforlaf37778f2",
   "00后交大本质哥扬言收购智谱让周受资当cfo如何看待其创业构想为何引发创投圈热议",
-  "firecrackervmescapepwnescapepart2"
+  "firecrackervmescapepwnescapepart2",
+  "美国会压倒性推翻特朗普否决"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -28886,7 +28926,8 @@
   "e:英伟达暴涨近12美股科技股狂飙": "英伟达暴涨近12% 美股科技股狂飙",
   "e:progressonprovableinferenceforlargelangu": "Progress on provable inference for large language models",
   "e:00后交大本质哥扬言收购智谱让周受资当cfo如何看待其创业构想为何引发创投圈热议": "00 后交大「本质哥」扬言收购智谱、让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？",
-  "e:firecrackervmescapepwnescapepart2": "Firecracker VM Escape: PwnEscape Part 2"
+  "e:firecrackervmescapepwnescapepart2": "Firecracker VM Escape: PwnEscape Part 2",
+  "e:美国会压倒性推翻特朗普否决": "美国会压倒性推翻特朗普否决"
  },
  "a_seen": {
   "发明这个攒钱法的人是天才": {
@@ -29080,8 +29121,56 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:美国会压倒性推翻特朗普否决"
+  },
+  "癌症疫苗再传捷报": {
+   "key": "癌症疫苗再传捷报",
+   "title": "癌症疫苗再传捷报",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "深度解析癌症疫苗技术原理与商业化前景，探讨其对医疗行业的颠覆性影响",
+   "hook_reason": "癌症疫苗新突破，关乎生死与财富，引发好奇与期待",
+   "url": "https://www.baidu.com/s?wd=%E7%99%8C%E7%97%87%E7%96%AB%E8%8B%97%E5%86%8D%E4%BC%A0%E6%8D%B7%E6%8A%A5&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:癌症疫苗再传捷报"
+  },
+  "雷军发文称小米汽车全系低温高速续航达成率超60这一表现属于什么行业水平": {
+   "key": "雷军发文称小米汽车全系低温高速续航达成率超60这一表现属于什么行业水平",
+   "title": "雷军发文称小米汽车全系低温高速续航达成率超 60%，这一表现属于什么行业水平？",
+   "rating": "A",
+   "score": 60.58,
+   "angle": "拆解小米低温续航技术，对比竞品表现，判断是否真能达到宣称水平。",
+   "hook_reason": "雷军亲自下场，实测数据硬刚行业痛点，关注小米车主必看。",
+   "url": "https://www.zhihu.com/question/2116186213304615856",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:雷军发文称小米汽车全系低温高速续航达成率超60这一表现属于什么行业水平"
+  },
+  "马斯克称grok48下周发布": {
+   "key": "马斯克称grok48下周发布",
+   "title": "马斯克称Grok4.8下周发布",
+   "rating": "A",
+   "score": 44.4,
+   "angle": "马斯克突袭发布Grok4.8，对比GPT-5，AI双雄格局将如何改写？",
+   "hook_reason": "马斯克亲自预告Grok4.8，顶级大佬+前沿AI，流量密码",
+   "url": "https://s.weibo.com/weibo?q=马斯克称Grok4.8下周发布",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克称grok48下周发布"
+  },
+  "从卖芯片转向出租算力英伟达被曝拟与云服务商分成算力收入保留芯片所有权": {
+   "key": "从卖芯片转向出租算力英伟达被曝拟与云服务商分成算力收入保留芯片所有权",
+   "title": "从卖芯片转向出租算力？英伟达被曝拟与云服务商分成算力收入，保留芯片所有权",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "解析'算力即服务'模式对GPU硬件销售逻辑的颠覆，以及云厂商与芯片巨头的博弈新平衡。",
+   "hook_reason": "英伟达商业模式大反转，卖转租，保留所有权，冲击芯片格局。",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwu0700764.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:从卖芯片转向出租算力英伟达被曝拟与云服务商分成算力收入保留芯片所有权"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
