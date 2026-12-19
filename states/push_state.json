@@ -23904,19 +23904,6 @@
    "batch_window": 13
   },
   {
-   "key": "女大学生泼咖啡高校通报为何难服众",
-   "title": "女大学生泼咖啡 高校通报为何难服众",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "剖析高校通报为何‘难服众’：程序正义缺失与刻板印象如何激化舆论对立",
-   "hook_reason": "女大学生泼咖啡引发高校通报争议，揭秘为何公信力受损",
-   "url": "https://www.toutiao.com/trending/7720602363777519158/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:女大学生泼咖啡高校通报为何难服众",
-   "batch_window": 14
-  },
-  {
    "key": "特朗普说芯片产自中国台湾",
    "title": "特朗普说芯片产自中国台湾",
    "rating": "A",
@@ -23928,6 +23915,19 @@
    "breaking": true,
    "event_id": "e:特朗普说芯片产自中国台湾",
    "batch_window": 14
+  },
+  {
+   "key": "3元的差评拖垮60万的小店",
+   "title": "3元的差评拖垮60万的小店",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "聚焦平台规则黑箱，解析小商户在算法时代的生存困境与反击路径。",
+   "hook_reason": "3元差评致60万损失，小商户维权与平台规则冲突，情绪共鸣极强。",
+   "url": "https://s.weibo.com/weibo?q=3元的差评拖垮60万的小店",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:3元的差评拖垮60万的小店",
+   "batch_window": 15
   }
  ],
  "pushed": [
@@ -26586,7 +26586,8 @@
   "尊界v800调查结果公布",
   "人民日报评尊界事件",
   "江淮汽车道歉",
-  "特朗普中美关系处于历史最佳水平"
+  "特朗普中美关系处于历史最佳水平",
+  "女大学生泼咖啡高校通报为何难服众"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29181,7 +29182,8 @@
   "e:尊界v800调查结果公布": "尊界V800调查结果公布",
   "e:人民日报评尊界事件": "人民日报评尊界事件",
   "e:江淮汽车道歉": "江淮汽车道歉",
-  "e:特朗普中美关系处于历史最佳水平": "特朗普：中美关系处于历史最佳水平"
+  "e:特朗普中美关系处于历史最佳水平": "特朗普：中美关系处于历史最佳水平",
+  "e:女大学生泼咖啡高校通报为何难服众": "女大学生泼咖啡 高校通报为何难服众"
  },
  "a_seen": {
   "gptlive12withfullduplexvideo": {
@@ -29477,8 +29479,8 @@
    "title": "Expanding our safeguards on AI research",
    "rating": "A",
    "score": 75.95,
-   "angle": "Anthropic扩大AI研究安全措施，行业监管趋严，对从业者影响几何",
-   "hook_reason": "AI安全规则加码，事关科技巨头未来走向",
+   "angle": "Anthropic加码AI科研安全，大模型应用开发成本与合规门槛将迎结构性变化",
+   "hook_reason": "AI巨头突发收紧科研安全，行业风向标定",
    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "track": "科技",
    "breaking": true,
@@ -29507,8 +29509,20 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:特朗普说芯片产自中国台湾"
+  },
+  "3元的差评拖垮60万的小店": {
+   "key": "3元的差评拖垮60万的小店",
+   "title": "3元的差评拖垮60万的小店",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "聚焦平台规则黑箱，解析小商户在算法时代的生存困境与反击路径。",
+   "hook_reason": "3元差评致60万损失，小商户维权与平台规则冲突，情绪共鸣极强。",
+   "url": "https://s.weibo.com/weibo?q=3元的差评拖垮60万的小店",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:3元的差评拖垮60万的小店"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 14
+ "a_pushed_window": 15
 }
