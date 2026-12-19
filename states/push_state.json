@@ -23941,6 +23941,32 @@
    "breaking": true,
    "event_id": "e:如何看待特朗普称芯片产自中国准确地说是中国台湾有什么理由不卖芯片给出产芯片的国家",
    "batch_window": 7
+  },
+  {
+   "key": "dontpayclaudeapirates",
+   "title": "Don't Pay Claude API Rates",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "Claude 团队承认 API 定价逻辑缺陷，AI 应用成本危机与开发者红利",
+   "hook_reason": "Claude 自曝定价漏洞，开发者狂喜",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:dontpayclaudeapirates",
+   "batch_window": 7
+  },
+  {
+   "key": "领英联合创始人里德霍夫曼跟风抵制ai是一个巨大的错误",
+   "title": "领英联合创始人里德·霍夫曼：跟风抵制AI是一个巨大的错误",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "拆解Hoffman言论逻辑：为何精英阶层开始为AI辩护，普通人的焦虑被误读",
+   "hook_reason": "领英创始人硬刚AI抵制潮，观点反直觉",
+   "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketqqe9238090.d.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:领英联合创始人里德霍夫曼跟风抵制ai是一个巨大的错误",
+   "batch_window": 7
   }
  ],
  "pushed": [
@@ -29346,6 +29372,30 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:如何看待特朗普称芯片产自中国准确地说是中国台湾有什么理由不卖芯片给出产芯片的国家"
+  },
+  "dontpayclaudeapirates": {
+   "key": "dontpayclaudeapirates",
+   "title": "Don't Pay Claude API Rates",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "Claude 团队承认 API 定价逻辑缺陷，AI 应用成本危机与开发者红利",
+   "hook_reason": "Claude 自曝定价漏洞，开发者狂喜",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:dontpayclaudeapirates"
+  },
+  "领英联合创始人里德霍夫曼跟风抵制ai是一个巨大的错误": {
+   "key": "领英联合创始人里德霍夫曼跟风抵制ai是一个巨大的错误",
+   "title": "领英联合创始人里德·霍夫曼：跟风抵制AI是一个巨大的错误",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "拆解Hoffman言论逻辑：为何精英阶层开始为AI辩护，普通人的焦虑被误读",
+   "hook_reason": "领英创始人硬刚AI抵制潮，观点反直觉",
+   "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketqqe9238090.d.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:领英联合创始人里德霍夫曼跟风抵制ai是一个巨大的错误"
   }
  },
  "breaking_count": 10,
