@@ -18067,19 +18067,6 @@
    "batch_window": 14
   },
   {
-   "key": "xnulinuxfullosxguiuserspaceonlinux",
-   "title": "XNU Linux: Full OS X GUI Userspace on Linux",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "技术极客狂欢：如何在Linux复现macOS桌面，打破苹果生态封闭性",
-   "hook_reason": "苹果系统跑在Linux上，极客圈炸裂的开源奇作",
-   "url": "https://github.com/AFK-surf/xnulinux",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:xnulinuxfullosxguiuserspaceonlinux",
-   "batch_window": 14
-  },
-  {
    "key": "a股大反攻",
    "title": "A股大反攻",
    "rating": "A",
@@ -23967,6 +23954,19 @@
    "breaking": true,
    "event_id": "e:马斯克旗下星链将于2027年开始向家庭和企业提供接近1000mbps的互联网速",
    "batch_window": 1
+  },
+  {
+   "key": "tellhnopus55refusestoworkonanybia25c24ce",
+   "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+   "rating": "A",
+   "score": 75.9,
+   "angle": "解析Opus 5.5拒绝生物代码背后的AI伦理争议与安全护栏设计逻辑",
+   "hook_reason": "AI大模型拒绝生物相关任务，触碰安全红线",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:tellhnopus55refusestoworkonanybiologyadj",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -26648,7 +26648,8 @@
   "玛莎拉蒂跌破35万元",
   "三部门联合调查组发布尊界v800事件调查结果因结构强度设计问题断裂哪些信息值得关注",
   "好声音学员伍佳丽离世",
-  "leanverificationoftheriemannhypocbfbb934"
+  "leanverificationoftheriemannhypocbfbb934",
+  "xnulinuxfullosxguiuserspaceonlinux"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29266,7 +29267,8 @@
   "e:玛莎拉蒂跌破35万元": "玛莎拉蒂跌破35万元",
   "e:三部门联合调查组发布尊界v800事件调查结果因结构强度设计问题断裂哪些信息值得关": "三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？",
   "e:好声音学员伍佳丽离世": "好声音学员伍佳丽离世",
-  "e:leanverificationoftheriemannhypothesisjo": "Lean Verification of the Riemann Hypothesis - Joint statement by..."
+  "e:leanverificationoftheriemannhypothesisjo": "Lean Verification of the Riemann Hypothesis - Joint statement by...",
+  "e:xnulinuxfullosxguiuserspaceonlinux": "XNU Linux: Full OS X GUI Userspace on Linux"
  },
  "a_seen": {
   "监控ai思考只剩3到12个月": {
@@ -29340,8 +29342,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:马斯克旗下星链将于2027年开始向家庭和企业提供接近1000mbps的互联网速"
+  },
+  "tellhnopus55refusestoworkonanybia25c24ce": {
+   "key": "tellhnopus55refusestoworkonanybia25c24ce",
+   "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+   "rating": "A",
+   "score": 75.9,
+   "angle": "解析Opus 5.5拒绝生物代码背后的AI伦理争议与安全护栏设计逻辑",
+   "hook_reason": "AI大模型拒绝生物相关任务，触碰安全红线",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:tellhnopus55refusestoworkonanybiologyadj"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
