@@ -23878,19 +23878,6 @@
    "batch_window": 11
   },
   {
-   "key": "特朗普中美关系处于历史最佳水平",
-   "title": "特朗普：中美关系处于历史最佳水平",
-   "rating": "A",
-   "score": 94.0,
-   "angle": "拆解特朗普'历史最佳'背后的交易逻辑：是施压前奏还是缓和信号？对中概股及汇率的即时映射",
-   "hook_reason": "顶格言论反常，中美博弈风向标，关乎国运与钱包",
-   "url": "https://www.toutiao.com/trending/7720832777762901547/",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:特朗普中美关系处于历史最佳水平",
-   "batch_window": 13
-  },
-  {
    "key": "一天三顿热饭把德国女友逼疯",
    "title": "一天三顿热饭把德国女友逼疯",
    "rating": "A",
@@ -23915,6 +23902,19 @@
    "breaking": true,
    "event_id": "e:expandingoursafeguardsonairesearch",
    "batch_window": 13
+  },
+  {
+   "key": "女大学生泼咖啡高校通报为何难服众",
+   "title": "女大学生泼咖啡 高校通报为何难服众",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "剖析高校通报为何‘难服众’：程序正义缺失与刻板印象如何激化舆论对立",
+   "hook_reason": "女大学生泼咖啡引发高校通报争议，揭秘为何公信力受损",
+   "url": "https://www.toutiao.com/trending/7720602363777519158/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:女大学生泼咖啡高校通报为何难服众",
+   "batch_window": 14
   }
  ],
  "pushed": [
@@ -26572,7 +26572,8 @@
   "museglimmer15",
   "尊界v800调查结果公布",
   "人民日报评尊界事件",
-  "江淮汽车道歉"
+  "江淮汽车道歉",
+  "特朗普中美关系处于历史最佳水平"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29166,7 +29167,8 @@
   "e:museglimmer15": "Muse Glimmer 1.5",
   "e:尊界v800调查结果公布": "尊界V800调查结果公布",
   "e:人民日报评尊界事件": "人民日报评尊界事件",
-  "e:江淮汽车道歉": "江淮汽车道歉"
+  "e:江淮汽车道歉": "江淮汽车道歉",
+  "e:特朗普中美关系处于历史最佳水平": "特朗普：中美关系处于历史最佳水平"
  },
  "a_seen": {
   "gptlive12withfullduplexvideo": {
@@ -29461,15 +29463,27 @@
    "key": "expandingoursafeguardsonairesearch",
    "title": "Expanding our safeguards on AI research",
    "rating": "A",
-   "score": 40.95,
-   "angle": "解析Anthropic最新安全协议，探讨AI巨头如何平衡创新与风险，预测对行业竞争格局的影响",
-   "hook_reason": "Anthropic发布AI安全新规则，行业巨头的自我监管动向引发科技圈热议",
+   "score": 75.95,
+   "angle": "Anthropic扩大AI研究安全措施，行业监管趋严，对从业者影响几何",
+   "hook_reason": "AI安全规则加码，事关科技巨头未来走向",
    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "track": "科技",
    "breaking": true,
    "event_id": "e:expandingoursafeguardsonairesearch"
+  },
+  "女大学生泼咖啡高校通报为何难服众": {
+   "key": "女大学生泼咖啡高校通报为何难服众",
+   "title": "女大学生泼咖啡 高校通报为何难服众",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "剖析高校通报为何‘难服众’：程序正义缺失与刻板印象如何激化舆论对立",
+   "hook_reason": "女大学生泼咖啡引发高校通报争议，揭秘为何公信力受损",
+   "url": "https://www.toutiao.com/trending/7720602363777519158/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:女大学生泼咖啡高校通报为何难服众"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 13
+ "a_pushed_window": 14
 }
