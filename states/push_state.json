@@ -23954,6 +23954,19 @@
    "breaking": true,
    "event_id": "e:特朗普说不卖给中国芯片相当荒唐",
    "batch_window": 23
+  },
+  {
+   "key": "马斯克starlink将进行带宽升级",
+   "title": "马斯克：Starlink将进行带宽升级。",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "Starlink带宽升级对全球卫星互联网格局及商业航天产业链的冲击",
+   "hook_reason": "马斯克亲口透露Starlink重大技术升级",
+   "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkesxre0078764.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克starlink将进行带宽升级",
+   "batch_window": 0
   }
  ],
  "pushed": [
@@ -29261,6 +29274,30 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:监控ai思考只剩3到12个月"
+  },
+  "anthropicisbecomingoneofthegreatd9abbff1": {
+   "key": "anthropicisbecomingoneofthegreatd9abbff1",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "rating": "A",
+   "score": 75.85,
+   "angle": "剖析Anthropic新政策如何限制学术引用，揭示科技巨头对基础科研的潜在垄断",
+   "hook_reason": "Anthropic威胁科学自由，硅谷巨头与学界激烈冲突",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropicisbecomingoneofthegreatestthrea"
+  },
+  "马斯克starlink将进行带宽升级": {
+   "key": "马斯克starlink将进行带宽升级",
+   "title": "马斯克：Starlink将进行带宽升级。",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "Starlink带宽升级对全球卫星互联网格局及商业航天产业链的冲击",
+   "hook_reason": "马斯克亲口透露Starlink重大技术升级",
+   "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkesxre0078764.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克starlink将进行带宽升级"
   }
  },
  "breaking_count": 10,
