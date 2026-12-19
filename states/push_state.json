@@ -23839,19 +23839,6 @@
    "batch_window": 10
   },
   {
-   "key": "人民日报评尊界事件",
-   "title": "人民日报评尊界事件",
-   "rating": "A",
-   "score": 87.85,
-   "angle": "解析人民日报定调背后的民意反弹，以及舆论场对阶层叙事的重构",
-   "hook_reason": "官媒定调豪车风波，折射阶层与舆论博弈",
-   "url": "https://www.toutiao.com/trending/7720160975017525284/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:人民日报评尊界事件",
-   "batch_window": 11
-  },
-  {
    "key": "三部门联合调查组发布尊界v800事件调查结果因结构强度设计问题断裂哪些信息值得关注",
    "title": "三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？",
    "rating": "A",
@@ -26557,7 +26544,8 @@
   "inkling2mini",
   "劲牌ai转型不裁员还涨薪",
   "museglimmer15",
-  "尊界v800调查结果公布"
+  "尊界v800调查结果公布",
+  "人民日报评尊界事件"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29149,7 +29137,8 @@
   "e:inkling2mini": "Inkling 2 Mini",
   "e:劲牌ai转型不裁员还涨薪": "劲牌AI转型不裁员还涨薪",
   "e:museglimmer15": "Muse Glimmer 1.5",
-  "e:尊界v800调查结果公布": "尊界V800调查结果公布"
+  "e:尊界v800调查结果公布": "尊界V800调查结果公布",
+  "e:人民日报评尊界事件": "人民日报评尊界事件"
  },
  "a_seen": {
   "gptlive12withfullduplexvideo": {
@@ -29396,15 +29385,27 @@
    "key": "anthropic总市值突破2万亿美元",
    "title": "Anthropic总市值突破2万亿美元",
    "rating": "A",
-   "score": 42.95,
-   "angle": "解析Anthropic估值爆发逻辑，探讨大模型商业闭环与资本市场狂热",
-   "hook_reason": "2万亿美元市值，AI巨头估值新高，颠覆行业认知",
+   "score": 90.5,
+   "angle": "解读2万亿市值背后的泡沫争议与AI商业化路径，预测对传统科技股估值体系的冲击",
+   "hook_reason": "2万亿天价估值震惊市场，AI资本狂潮具象化",
    "url": "https://s.weibo.com/weibo?q=Anthropic总市值突破2万亿美元",
    "track": "科技",
    "breaking": true,
    "event_id": "e:anthropic总市值突破2万亿美元"
+  },
+  "尊界汽车发布召回补偿方案": {
+   "key": "尊界汽车发布召回补偿方案",
+   "title": "尊界汽车发布召回补偿方案",
+   "rating": "A",
+   "score": 87.45,
+   "angle": "深挖召回背后的巨额成本谁买单，分析对华为智选车生态及股价的潜在冲击",
+   "hook_reason": "华为系首款车出事了，巨额召回补偿直接牵动车主钱包与股价神经。",
+   "url": "https://www.toutiao.com/trending/7720828857401757193/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:江淮汽车被砸跌停"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
