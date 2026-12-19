@@ -23941,6 +23941,19 @@
    "breaking": true,
    "event_id": "e:多地鼓励一周休25天",
    "batch_window": 19
+  },
+  {
+   "key": "409员工自费买ai工具",
+   "title": "40.9%员工自费买AI工具",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "“打工人的赛博军备竞赛”：分析自费买AI工具是自我提升还是被企业剥削的无奈之举",
+   "hook_reason": "打工人掏腰包买AI工具，职场生存现状与科技焦虑的激烈冲突",
+   "url": "https://s.weibo.com/weibo?q=40.9%员工自费买AI工具",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:409员工自费买ai工具",
+   "batch_window": 19
   }
  ],
  "pushed": [
@@ -29602,6 +29615,18 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:多地鼓励一周休25天"
+  },
+  "409员工自费买ai工具": {
+   "key": "409员工自费买ai工具",
+   "title": "40.9%员工自费买AI工具",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "“打工人的赛博军备竞赛”：分析自费买AI工具是自我提升还是被企业剥削的无奈之举",
+   "hook_reason": "打工人掏腰包买AI工具，职场生存现状与科技焦虑的激烈冲突",
+   "url": "https://s.weibo.com/weibo?q=40.9%员工自费买AI工具",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:409员工自费买ai工具"
   }
  },
  "breaking_count": 10,
