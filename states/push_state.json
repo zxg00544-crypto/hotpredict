@@ -20316,19 +20316,6 @@
    "batch_window": 3
   },
   {
-   "key": "theendoffreelancewebdevelopment",
-   "title": "The end of freelance web development",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "AI重构劳动力市场：从“接私活”到“卖判断”，技术从业者的新生存法则",
-   "hook_reason": "AI宣告自由职业死亡，程序员生存焦虑爆发",
-   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:theendoffreelancewebdevelopment",
-   "batch_window": 4
-  },
-  {
    "key": "巴菲特a股",
    "title": "巴菲特 A股",
    "rating": "A",
@@ -26637,7 +26624,8 @@
   "好声音学员伍佳丽离世",
   "leanverificationoftheriemannhypocbfbb934",
   "xnulinuxfullosxguiuserspaceonlinux",
-  "jensenhuangreinstatedasnvidiaceo"
+  "jensenhuangreinstatedasnvidiaceo",
+  "theendoffreelancewebdevelopment"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29257,7 +29245,8 @@
   "e:好声音学员伍佳丽离世": "好声音学员伍佳丽离世",
   "e:leanverificationoftheriemannhypothesisjo": "Lean Verification of the Riemann Hypothesis - Joint statement by...",
   "e:xnulinuxfullosxguiuserspaceonlinux": "XNU Linux: Full OS X GUI Userspace on Linux",
-  "e:jensenhuangreinstatedasnvidiaceo": "Jensen Huang Reinstated as Nvidia CEO"
+  "e:jensenhuangreinstatedasnvidiaceo": "Jensen Huang Reinstated as Nvidia CEO",
+  "e:theendoffreelancewebdevelopment": "The end of freelance web development"
  },
  "a_seen": {
   "监控ai思考只剩3到12个月": {
@@ -29346,5 +29335,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
