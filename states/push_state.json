@@ -23787,19 +23787,6 @@
    "batch_window": 7
   },
   {
-   "key": "劲牌ai转型不裁员还涨薪",
-   "title": "劲牌AI转型不裁员还涨薪",
-   "rating": "A",
-   "score": 87.7,
-   "angle": "剖析劲牌“AI+传统”转型逻辑，揭秘企业如何通过技术赋能实现降本增效与人才增值双赢",
-   "hook_reason": "AI时代企业不裁员反涨薪，打破常规认知，引发职场焦虑与共鸣",
-   "url": "https://s.weibo.com/weibo?q=劲牌AI转型不裁员还涨薪",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:劲牌ai转型不裁员还涨薪",
-   "batch_window": 8
-  },
-  {
    "key": "museglimmer15",
    "title": "Muse Glimmer 1.5",
    "rating": "A",
@@ -23811,6 +23798,45 @@
    "breaking": true,
    "event_id": "e:museglimmer15",
    "batch_window": 8
+  },
+  {
+   "key": "泡泡玛特星星人",
+   "title": "泡泡玛特 星星人",
+   "rating": "A",
+   "score": 81.0,
+   "angle": "揭秘星星人走红逻辑，潮玩IP如何打破圈层壁垒",
+   "hook_reason": "潮玩顶流IP新角色，盲盒圈层大破壁",
+   "url": "https://s.weibo.com/weibo?q=泡泡玛特 星星人",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:泡泡玛特星星人",
+   "batch_window": 9
+  },
+  {
+   "key": "汤家凤怒斥少儿读物丑化岳飞",
+   "title": "汤家凤怒斥少儿读物丑化岳飞",
+   "rating": "A",
+   "score": 73.4,
+   "angle": "岳飞形象争议背后的文化尊重与少儿教育边界",
+   "hook_reason": "名师怒斥教材丑化英雄，爱国情绪激烈",
+   "url": "https://s.weibo.com/weibo?q=汤家凤怒斥少儿读物丑化岳飞",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:汤家凤怒斥少儿读物丑化岳飞",
+   "batch_window": 9
+  },
+  {
+   "key": "尊界v800事件调查结果发布",
+   "title": "“尊界V800事件”调查结果发布",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "深度解析尊界V800事件背后的高端新能源产业链信任危机与品牌重塑路径",
+   "hook_reason": "顶流车企重大舆情反转，调查结论引发圈层强烈好奇",
+   "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%B0%8A%E7%95%8CV800%E4%BA%8B%E4%BB%B6%E2%80%9D%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%8F%91%E5%B8%83&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:尊界v800事件调查结果发布",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -26463,7 +26489,8 @@
   "canpeerreviewsurviveaigeneratedtextpdf",
   "claudesolvestwoopenproblemsinthe07f72286",
   "anthropicemployeeclaimsgeneralpr46c1ea7a",
-  "inkling2mini"
+  "inkling2mini",
+  "劲牌ai转型不裁员还涨薪"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29052,7 +29079,8 @@
   "e:canpeerreviewsurviveaigeneratedtextpdf": "Can Peer Review Survive AI-Generated Text? [pdf]",
   "e:claudesolvestwoopenproblemsinthephysicso": "Claude solves two open problems in the physics of black holes",
   "e:anthropicemployeeclaimsgeneralproofofthe": "Anthropic employee claims general proof of the Riemann Hypothesis [pdf]",
-  "e:inkling2mini": "Inkling 2 Mini"
+  "e:inkling2mini": "Inkling 2 Mini",
+  "e:劲牌ai转型不裁员还涨薪": "劲牌AI转型不裁员还涨薪"
  },
  "a_seen": {
   "gptlive12withfullduplexvideo": {
@@ -29174,8 +29202,56 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:museglimmer15"
+  },
+  "泡泡玛特星星人": {
+   "key": "泡泡玛特星星人",
+   "title": "泡泡玛特 星星人",
+   "rating": "A",
+   "score": 81.0,
+   "angle": "揭秘星星人走红逻辑，潮玩IP如何打破圈层壁垒",
+   "hook_reason": "潮玩顶流IP新角色，盲盒圈层大破壁",
+   "url": "https://s.weibo.com/weibo?q=泡泡玛特 星星人",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:泡泡玛特星星人"
+  },
+  "汤家凤怒斥少儿读物丑化岳飞": {
+   "key": "汤家凤怒斥少儿读物丑化岳飞",
+   "title": "汤家凤怒斥少儿读物丑化岳飞",
+   "rating": "A",
+   "score": 73.4,
+   "angle": "岳飞形象争议背后的文化尊重与少儿教育边界",
+   "hook_reason": "名师怒斥教材丑化英雄，爱国情绪激烈",
+   "url": "https://s.weibo.com/weibo?q=汤家凤怒斥少儿读物丑化岳飞",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:汤家凤怒斥少儿读物丑化岳飞"
+  },
+  "尊界v800事件调查结果发布": {
+   "key": "尊界v800事件调查结果发布",
+   "title": "“尊界V800事件”调查结果发布",
+   "rating": "A",
+   "score": 46.9,
+   "angle": "深度解析尊界V800事件背后的高端新能源产业链信任危机与品牌重塑路径",
+   "hook_reason": "顶流车企重大舆情反转，调查结论引发圈层强烈好奇",
+   "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%B0%8A%E7%95%8CV800%E4%BA%8B%E4%BB%B6%E2%80%9D%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%8F%91%E5%B8%83&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:尊界v800事件调查结果发布"
+  },
+  "三部门联合调查组发布尊界v800事件调查结果": {
+   "key": "三部门联合调查组发布尊界v800事件调查结果",
+   "title": "三部门联合调查组发布“尊界V800事件”调查结果",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "深挖“尊界”背后华为与江淮的利益捆绑，分析官方通报对车企合规红线的影响",
+   "hook_reason": "官方定调突发，涉及车企巨头与权威机构博弈，悬念反转强",
+   "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkermpr0948820.d.html",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:尊界v800事件调查结果发布"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
