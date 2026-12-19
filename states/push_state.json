@@ -23917,19 +23917,6 @@
    "batch_window": 17
   },
   {
-   "key": "相亲谎称欠80万被男方上了一课",
-   "title": "相亲谎称欠80万被男方上了一课",
-   "rating": "A",
-   "score": 79.95,
-   "angle": "拆解相亲中的财富滤镜：为何80万负债成测试石？",
-   "hook_reason": "金钱博弈与反转剧情，直击婚恋痛点",
-   "url": "https://s.weibo.com/weibo?q=相亲谎称欠80万被男方上了一课",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:相亲谎称欠80万被男方上了一课",
-   "batch_window": 18
-  },
-  {
    "key": "马斯克称对中国怀有极大敬意",
    "title": "马斯克称对中国怀有极大敬意",
    "rating": "A",
@@ -23941,6 +23928,58 @@
    "breaking": true,
    "event_id": "e:马斯克称对中国怀有极大敬意",
    "batch_window": 21
+  },
+  {
+   "key": "玛莎拉蒂跌破35万元",
+   "title": "玛莎拉蒂跌破35万元",
+   "rating": "A",
+   "score": 80.64,
+   "angle": "玛莎拉蒂跌至35万，折射豪车行业价格战与消费降级",
+   "hook_reason": "豪车价格崩塌，戳中中产资产焦虑",
+   "url": "https://s.weibo.com/weibo?q=玛莎拉蒂跌破35万元",
+   "track": "行业趋势",
+   "breaking": true,
+   "event_id": "e:玛莎拉蒂跌破35万元",
+   "batch_window": 23
+  },
+  {
+   "key": "注意手机出现这行字马上拔卡",
+   "title": "注意！手机出现这行字马上拔卡",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "解析手机异常状态背后的高危信号，科普识别与应急处置流程",
+   "hook_reason": "涉及个人隐私安全与紧急避险，触发用户焦虑与自查心理",
+   "url": "https://www.baidu.com/s?wd=%E6%B3%A8%E6%84%8F%EF%BC%81%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:注意手机出现这行字马上拔卡",
+   "batch_window": 23
+  },
+  {
+   "key": "特朗普说不卖给中国芯片相当荒唐",
+   "title": "特朗普说不卖给中国芯片相当荒唐",
+   "rating": "A",
+   "score": 44.8,
+   "angle": "解读特朗普言论对半导体供应链及中美科技博弈的影响",
+   "hook_reason": "美国政要公开否定对华禁售，立场反转引发热议",
+   "url": "https://s.weibo.com/weibo?q=特朗普说不卖给中国芯片相当荒唐",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特朗普说不卖给中国芯片相当荒唐",
+   "batch_window": 23
+  },
+  {
+   "key": "监控ai思考只剩3到12个月",
+   "title": "监控AI思考只剩3到12个月",
+   "rating": "A",
+   "score": 44.5,
+   "angle": "解读监控AI思维的技术逻辑，预判行业合规成本暴涨与隐私红线冲突",
+   "hook_reason": "AI黑盒即将透明，从业者面临伦理与监管生死线",
+   "url": "https://s.weibo.com/weibo?q=监控AI思考只剩3到12个月",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:监控ai思考只剩3到12个月",
+   "batch_window": 23
   }
  ],
  "pushed": [
@@ -26607,7 +26646,8 @@
   "泡泡玛特星星人",
   "409员工自费买ai工具",
   "上海女生说有房月生活费3000够",
-  "多地鼓励一周休25天"
+  "多地鼓励一周休25天",
+  "相亲谎称欠80万被男方上了一课"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29210,7 +29250,8 @@
   "e:泡泡玛特星星人": "泡泡玛特 星星人",
   "e:409员工自费买ai工具": "40.9%员工自费买AI工具",
   "e:上海女生说有房月生活费3000够": "上海女生说有房月生活费3000够",
-  "e:多地鼓励一周休25天": "多地鼓励一周休2.5天"
+  "e:多地鼓励一周休25天": "多地鼓励一周休2.5天",
+  "e:相亲谎称欠80万被男方上了一课": "相亲谎称欠80万被男方上了一课"
  },
  "a_seen": {
   "gptlive12withfullduplexvideo": {
@@ -29644,8 +29685,56 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:马斯克称对中国怀有极大敬意"
+  },
+  "玛莎拉蒂跌破35万元": {
+   "key": "玛莎拉蒂跌破35万元",
+   "title": "玛莎拉蒂跌破35万元",
+   "rating": "A",
+   "score": 80.64,
+   "angle": "玛莎拉蒂跌至35万，折射豪车行业价格战与消费降级",
+   "hook_reason": "豪车价格崩塌，戳中中产资产焦虑",
+   "url": "https://s.weibo.com/weibo?q=玛莎拉蒂跌破35万元",
+   "track": "行业趋势",
+   "breaking": true,
+   "event_id": "e:玛莎拉蒂跌破35万元"
+  },
+  "注意手机出现这行字马上拔卡": {
+   "key": "注意手机出现这行字马上拔卡",
+   "title": "注意！手机出现这行字马上拔卡",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "解析手机异常状态背后的高危信号，科普识别与应急处置流程",
+   "hook_reason": "涉及个人隐私安全与紧急避险，触发用户焦虑与自查心理",
+   "url": "https://www.baidu.com/s?wd=%E6%B3%A8%E6%84%8F%EF%BC%81%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:注意手机出现这行字马上拔卡"
+  },
+  "特朗普说不卖给中国芯片相当荒唐": {
+   "key": "特朗普说不卖给中国芯片相当荒唐",
+   "title": "特朗普说不卖给中国芯片相当荒唐",
+   "rating": "A",
+   "score": 44.8,
+   "angle": "解读特朗普言论对半导体供应链及中美科技博弈的影响",
+   "hook_reason": "美国政要公开否定对华禁售，立场反转引发热议",
+   "url": "https://s.weibo.com/weibo?q=特朗普说不卖给中国芯片相当荒唐",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特朗普说不卖给中国芯片相当荒唐"
+  },
+  "监控ai思考只剩3到12个月": {
+   "key": "监控ai思考只剩3到12个月",
+   "title": "监控AI思考只剩3到12个月",
+   "rating": "A",
+   "score": 44.5,
+   "angle": "解读监控AI思维的技术逻辑，预判行业合规成本暴涨与隐私红线冲突",
+   "hook_reason": "AI黑盒即将透明，从业者面临伦理与监管生死线",
+   "url": "https://s.weibo.com/weibo?q=监控AI思考只剩3到12个月",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:监控ai思考只剩3到12个月"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
