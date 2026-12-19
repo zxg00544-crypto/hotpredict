@@ -23852,19 +23852,6 @@
    "batch_window": 11
   },
   {
-   "key": "江淮汽车道歉",
-   "title": "江淮汽车道歉",
-   "rating": "A",
-   "score": 87.75,
-   "angle": "剖析江淮道歉背后的品牌危机管理漏洞与用户信任重建路径",
-   "hook_reason": "车企罕见公开道歉，引发对产品质量与公关危机的集体反思",
-   "url": "https://s.weibo.com/weibo?q=江淮汽车道歉",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:江淮汽车道歉",
-   "batch_window": 11
-  },
-  {
    "key": "musevideo2",
    "title": "Muse Video 2",
    "rating": "A",
@@ -23889,6 +23876,45 @@
    "breaking": true,
    "event_id": "e:anthropic总市值突破2万亿美元",
    "batch_window": 11
+  },
+  {
+   "key": "特朗普中美关系处于历史最佳水平",
+   "title": "特朗普：中美关系处于历史最佳水平",
+   "rating": "A",
+   "score": 94.0,
+   "angle": "拆解特朗普'历史最佳'背后的交易逻辑：是施压前奏还是缓和信号？对中概股及汇率的即时映射",
+   "hook_reason": "顶格言论反常，中美博弈风向标，关乎国运与钱包",
+   "url": "https://www.toutiao.com/trending/7720832777762901547/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:特朗普中美关系处于历史最佳水平",
+   "batch_window": 13
+  },
+  {
+   "key": "一天三顿热饭把德国女友逼疯",
+   "title": "一天三顿热饭把德国女友逼疯",
+   "rating": "A",
+   "score": 86.0,
+   "angle": "拆解中式家庭式投喂与西方个人空间边界，探讨异国婚恋中的文化休克与相处边界",
+   "hook_reason": "跨文化饮食冲突具象化，戳中“恋爱脑”与异国婚恋痛点",
+   "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:一天三顿热饭把德国女友逼疯",
+   "batch_window": 13
+  },
+  {
+   "key": "expandingoursafeguardsonairesearch",
+   "title": "Expanding our safeguards on AI research",
+   "rating": "A",
+   "score": 40.95,
+   "angle": "解析Anthropic最新安全协议，探讨AI巨头如何平衡创新与风险，预测对行业竞争格局的影响",
+   "hook_reason": "Anthropic发布AI安全新规则，行业巨头的自我监管动向引发科技圈热议",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:expandingoursafeguardsonairesearch",
+   "batch_window": 13
   }
  ],
  "pushed": [
@@ -26545,7 +26571,8 @@
   "劲牌ai转型不裁员还涨薪",
   "museglimmer15",
   "尊界v800调查结果公布",
-  "人民日报评尊界事件"
+  "人民日报评尊界事件",
+  "江淮汽车道歉"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29138,7 +29165,8 @@
   "e:劲牌ai转型不裁员还涨薪": "劲牌AI转型不裁员还涨薪",
   "e:museglimmer15": "Muse Glimmer 1.5",
   "e:尊界v800调查结果公布": "尊界V800调查结果公布",
-  "e:人民日报评尊界事件": "人民日报评尊界事件"
+  "e:人民日报评尊界事件": "人民日报评尊界事件",
+  "e:江淮汽车道歉": "江淮汽车道歉"
  },
  "a_seen": {
   "gptlive12withfullduplexvideo": {
@@ -29404,8 +29432,44 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:江淮汽车被砸跌停"
+  },
+  "特朗普中美关系处于历史最佳水平": {
+   "key": "特朗普中美关系处于历史最佳水平",
+   "title": "特朗普：中美关系处于历史最佳水平",
+   "rating": "A",
+   "score": 94.0,
+   "angle": "拆解特朗普'历史最佳'背后的交易逻辑：是施压前奏还是缓和信号？对中概股及汇率的即时映射",
+   "hook_reason": "顶格言论反常，中美博弈风向标，关乎国运与钱包",
+   "url": "https://www.toutiao.com/trending/7720832777762901547/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:特朗普中美关系处于历史最佳水平"
+  },
+  "一天三顿热饭把德国女友逼疯": {
+   "key": "一天三顿热饭把德国女友逼疯",
+   "title": "一天三顿热饭把德国女友逼疯",
+   "rating": "A",
+   "score": 86.0,
+   "angle": "拆解中式家庭式投喂与西方个人空间边界，探讨异国婚恋中的文化休克与相处边界",
+   "hook_reason": "跨文化饮食冲突具象化，戳中“恋爱脑”与异国婚恋痛点",
+   "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:一天三顿热饭把德国女友逼疯"
+  },
+  "expandingoursafeguardsonairesearch": {
+   "key": "expandingoursafeguardsonairesearch",
+   "title": "Expanding our safeguards on AI research",
+   "rating": "A",
+   "score": 40.95,
+   "angle": "解析Anthropic最新安全协议，探讨AI巨头如何平衡创新与风险，预测对行业竞争格局的影响",
+   "hook_reason": "Anthropic发布AI安全新规则，行业巨头的自我监管动向引发科技圈热议",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:expandingoursafeguardsonairesearch"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
