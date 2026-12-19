@@ -18821,19 +18821,6 @@
    "batch_window": 3
   },
   {
-   "key": "holyshitholyshitholyshitholyshit18d2e6da",
-   "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "解析 Scott Aaronson 为何惊呼，揭示 AI 技术栈发生的隐秘质变",
-   "hook_reason": "Scott Aaronson 情绪失控发文，暗示 AI 出现奇点级转折",
-   "url": "https://scottaaronson.blog/?p=10379",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:holyshitholyshitholyshitholyshitthemagni",
-   "batch_window": 6
-  },
-  {
    "key": "体检正常为什么还是肝癌晚期",
    "title": "体检正常为什么还是肝癌晚期",
    "rating": "A",
@@ -23941,6 +23928,19 @@
    "breaking": true,
    "event_id": "e:tellhnopus55refusestoworkonanybiologyadj",
    "batch_window": 4
+  },
+  {
+   "key": "如何看待特朗普称芯片产自中国准确地说是中国台湾有什么理由不卖芯片给出产芯片的国家",
+   "title": "如何看待特朗普称「芯片产自中国，准确地说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？",
+   "rating": "A",
+   "score": 43.95,
+   "angle": "解析特朗普言论背后的战略意图，解读地缘政治对芯片产业的深远影响",
+   "hook_reason": "元首金句直接挑战台独认知，情绪拉满且冲突极强",
+   "url": "https://www.zhihu.com/question/2117742550350160135",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:如何看待特朗普称芯片产自中国准确地说是中国台湾有什么理由不卖芯片给出产芯片的国家",
+   "batch_window": 7
   }
  ],
  "pushed": [
@@ -26625,7 +26625,8 @@
   "leanverificationoftheriemannhypocbfbb934",
   "xnulinuxfullosxguiuserspaceonlinux",
   "jensenhuangreinstatedasnvidiaceo",
-  "theendoffreelancewebdevelopment"
+  "theendoffreelancewebdevelopment",
+  "holyshitholyshitholyshitholyshit18d2e6da"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29246,7 +29247,8 @@
   "e:leanverificationoftheriemannhypothesisjo": "Lean Verification of the Riemann Hypothesis - Joint statement by...",
   "e:xnulinuxfullosxguiuserspaceonlinux": "XNU Linux: Full OS X GUI Userspace on Linux",
   "e:jensenhuangreinstatedasnvidiaceo": "Jensen Huang Reinstated as Nvidia CEO",
-  "e:theendoffreelancewebdevelopment": "The end of freelance web development"
+  "e:theendoffreelancewebdevelopment": "The end of freelance web development",
+  "e:holyshitholyshitholyshitholyshitthemagni": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening"
  },
  "a_seen": {
   "监控ai思考只剩3到12个月": {
@@ -29332,8 +29334,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:tellhnopus55refusestoworkonanybiologyadj"
+  },
+  "如何看待特朗普称芯片产自中国准确地说是中国台湾有什么理由不卖芯片给出产芯片的国家": {
+   "key": "如何看待特朗普称芯片产自中国准确地说是中国台湾有什么理由不卖芯片给出产芯片的国家",
+   "title": "如何看待特朗普称「芯片产自中国，准确地说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？",
+   "rating": "A",
+   "score": 43.95,
+   "angle": "解析特朗普言论背后的战略意图，解读地缘政治对芯片产业的深远影响",
+   "hook_reason": "元首金句直接挑战台独认知，情绪拉满且冲突极强",
+   "url": "https://www.zhihu.com/question/2117742550350160135",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:如何看待特朗普称芯片产自中国准确地说是中国台湾有什么理由不卖芯片给出产芯片的国家"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
