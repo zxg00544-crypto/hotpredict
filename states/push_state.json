@@ -17508,19 +17508,6 @@
    "batch_window": 5
   },
   {
-   "key": "inkling2mini",
-   "title": "Inkling 2 Mini",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "Thinking Machines 推出 Inkling 2 Mini，分析其架构创新与对行业的影响",
-   "hook_reason": "AI初创公司发布新品，技术迭代快，工程师关注",
-   "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:inkling2mini",
-   "batch_window": 6
-  },
-  {
    "key": "机构美国政府债务上限x日若在8月到来将问题重重",
    "title": "机构：美国政府债务上限“X日”若在8月到来将“问题重重”",
    "rating": "A",
@@ -23798,6 +23785,32 @@
    "breaking": true,
    "event_id": "e:anthropic砸1亿美元求科学家验ai猜想",
    "batch_window": 7
+  },
+  {
+   "key": "劲牌ai转型不裁员还涨薪",
+   "title": "劲牌AI转型不裁员还涨薪",
+   "rating": "A",
+   "score": 87.7,
+   "angle": "剖析劲牌“AI+传统”转型逻辑，揭秘企业如何通过技术赋能实现降本增效与人才增值双赢",
+   "hook_reason": "AI时代企业不裁员反涨薪，打破常规认知，引发职场焦虑与共鸣",
+   "url": "https://s.weibo.com/weibo?q=劲牌AI转型不裁员还涨薪",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:劲牌ai转型不裁员还涨薪",
+   "batch_window": 8
+  },
+  {
+   "key": "museglimmer15",
+   "title": "Muse Glimmer 1.5",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "解析Muse Glimmer 1.5技术突破与对AI行业格局的潜在冲击",
+   "hook_reason": "Meta新模型发布，AI巨头动态引关注",
+   "url": "https://dev.meta.ai/models/muse-glimmer",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:museglimmer15",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -26449,7 +26462,8 @@
   "qwen4max",
   "canpeerreviewsurviveaigeneratedtextpdf",
   "claudesolvestwoopenproblemsinthe07f72286",
-  "anthropicemployeeclaimsgeneralpr46c1ea7a"
+  "anthropicemployeeclaimsgeneralpr46c1ea7a",
+  "inkling2mini"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29037,7 +29051,8 @@
   "e:qwen4max": "Qwen4-Max",
   "e:canpeerreviewsurviveaigeneratedtextpdf": "Can Peer Review Survive AI-Generated Text? [pdf]",
   "e:claudesolvestwoopenproblemsinthephysicso": "Claude solves two open problems in the physics of black holes",
-  "e:anthropicemployeeclaimsgeneralproofofthe": "Anthropic employee claims general proof of the Riemann Hypothesis [pdf]"
+  "e:anthropicemployeeclaimsgeneralproofofthe": "Anthropic employee claims general proof of the Riemann Hypothesis [pdf]",
+  "e:inkling2mini": "Inkling 2 Mini"
  },
  "a_seen": {
   "gptlive12withfullduplexvideo": {
@@ -29128,15 +29143,39 @@
    "key": "anthropic砸1亿美元求科学家验ai猜想",
    "title": "Anthropic砸1亿美元求科学家验AI猜想",
    "rating": "A",
-   "score": 44.45,
-   "angle": "解析Anthropic为何重金押注基础科学验证，探讨AI从应用层向底层理论突破的战略转型",
-   "hook_reason": "1亿美元悬赏验证AI猜想，巨头豪赌引发行业震动",
+   "score": 78.95,
+   "angle": "解析1亿美元‘找茬’计划，探讨AI从‘预测’到‘理解’的临界点",
+   "hook_reason": "天价投入验证AI猜想，颠覆对AI可靠性的认知",
    "url": "https://s.weibo.com/weibo?q=Anthropic砸1亿美元求科学家验AI猜想",
    "track": "科技",
    "breaking": true,
    "event_id": "e:anthropic砸1亿美元求科学家验ai猜想"
+  },
+  "劲牌ai转型不裁员还涨薪": {
+   "key": "劲牌ai转型不裁员还涨薪",
+   "title": "劲牌AI转型不裁员还涨薪",
+   "rating": "A",
+   "score": 87.7,
+   "angle": "剖析劲牌“AI+传统”转型逻辑，揭秘企业如何通过技术赋能实现降本增效与人才增值双赢",
+   "hook_reason": "AI时代企业不裁员反涨薪，打破常规认知，引发职场焦虑与共鸣",
+   "url": "https://s.weibo.com/weibo?q=劲牌AI转型不裁员还涨薪",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:劲牌ai转型不裁员还涨薪"
+  },
+  "museglimmer15": {
+   "key": "museglimmer15",
+   "title": "Muse Glimmer 1.5",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "解析Muse Glimmer 1.5技术突破与对AI行业格局的潜在冲击",
+   "hook_reason": "Meta新模型发布，AI巨头动态引关注",
+   "url": "https://dev.meta.ai/models/muse-glimmer",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:museglimmer15"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
