@@ -23915,6 +23915,19 @@
    "breaking": true,
    "event_id": "e:女大学生泼咖啡高校通报为何难服众",
    "batch_window": 14
+  },
+  {
+   "key": "特朗普说芯片产自中国台湾",
+   "title": "特朗普说芯片产自中国台湾",
+   "rating": "A",
+   "score": 46.44,
+   "angle": "深度解析特朗普言论背后的地缘政治隐喻及其对半导体供应链的冲击。",
+   "hook_reason": "元首级人物口误/言论引发国际关系联想，情绪强烈。",
+   "url": "https://s.weibo.com/weibo?q=特朗普说芯片产自中国台湾",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:特朗普说芯片产自中国台湾",
+   "batch_window": 14
   }
  ],
  "pushed": [
@@ -29482,6 +29495,18 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:女大学生泼咖啡高校通报为何难服众"
+  },
+  "特朗普说芯片产自中国台湾": {
+   "key": "特朗普说芯片产自中国台湾",
+   "title": "特朗普说芯片产自中国台湾",
+   "rating": "A",
+   "score": 46.44,
+   "angle": "深度解析特朗普言论背后的地缘政治隐喻及其对半导体供应链的冲击。",
+   "hook_reason": "元首级人物口误/言论引发国际关系联想，情绪强烈。",
+   "url": "https://s.weibo.com/weibo?q=特朗普说芯片产自中国台湾",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:特朗普说芯片产自中国台湾"
   }
  },
  "breaking_count": 10,
