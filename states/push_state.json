@@ -17703,19 +17703,6 @@
    "batch_window": 23
   },
   {
-   "key": "leanverificationoftheriemannhypocbfbb934",
-   "title": "Lean Verification of the Riemann Hypothesis - Joint statement by...",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "Lean证明Riemann猜想背后：AI如何重构基础数学研究范式",
-   "hook_reason": "千年数学难题被AI形式化证明，颠覆认知",
-   "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:leanverificationoftheriemannhypothesisjo",
-   "batch_window": 1
-  },
-  {
    "key": "加州总检察长对英伟达的调查涵盖潜在刑法问题",
    "title": "加州总检察长：对英伟达的调查涵盖潜在刑法问题。",
    "rating": "A",
@@ -26660,7 +26647,8 @@
   "石宇奇首局4比21机器人",
   "玛莎拉蒂跌破35万元",
   "三部门联合调查组发布尊界v800事件调查结果因结构强度设计问题断裂哪些信息值得关注",
-  "好声音学员伍佳丽离世"
+  "好声音学员伍佳丽离世",
+  "leanverificationoftheriemannhypocbfbb934"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29277,7 +29265,8 @@
   "e:石宇奇首局4比21机器人": "石宇奇首局4比21机器人",
   "e:玛莎拉蒂跌破35万元": "玛莎拉蒂跌破35万元",
   "e:三部门联合调查组发布尊界v800事件调查结果因结构强度设计问题断裂哪些信息值得关": "三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？",
-  "e:好声音学员伍佳丽离世": "好声音学员伍佳丽离世"
+  "e:好声音学员伍佳丽离世": "好声音学员伍佳丽离世",
+  "e:leanverificationoftheriemannhypothesisjo": "Lean Verification of the Riemann Hypothesis - Joint statement by..."
  },
  "a_seen": {
   "监控ai思考只剩3到12个月": {
@@ -29354,5 +29343,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
