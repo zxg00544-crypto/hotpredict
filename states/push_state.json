@@ -23878,19 +23878,6 @@
    "batch_window": 11
   },
   {
-   "key": "一天三顿热饭把德国女友逼疯",
-   "title": "一天三顿热饭把德国女友逼疯",
-   "rating": "A",
-   "score": 86.0,
-   "angle": "拆解中式家庭式投喂与西方个人空间边界，探讨异国婚恋中的文化休克与相处边界",
-   "hook_reason": "跨文化饮食冲突具象化，戳中“恋爱脑”与异国婚恋痛点",
-   "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:一天三顿热饭把德国女友逼疯",
-   "batch_window": 13
-  },
-  {
    "key": "expandingoursafeguardsonairesearch",
    "title": "Expanding our safeguards on AI research",
    "rating": "A",
@@ -23928,6 +23915,32 @@
    "breaking": true,
    "event_id": "e:养老金上调到底谁涨钱",
    "batch_window": 16
+  },
+  {
+   "key": "特朗普不把芯片卖给生产它的地方很荒唐",
+   "title": "特朗普：不把芯片卖给生产它的地方很荒唐",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解析言论背后政策松动信号，预判对半导体股及供应链影响",
+   "hook_reason": "特朗普言论颠覆常识，芯片博弈风向突变",
+   "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshth5388885.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特朗普不把芯片卖给生产它的地方很荒唐",
+   "batch_window": 17
+  },
+  {
+   "key": "懂车帝测试负责人回应尊界调查结果",
+   "title": "懂车帝测试负责人回应尊界调查结果",
+   "rating": "A",
+   "score": 44.4,
+   "angle": "懂车帝作为第三方检测机构，其回应是否具备说服力？拆解调查过程与数据，看百万豪车实测是否存在“黑箱”",
+   "hook_reason": "汽车圈顶流平台回应争议，涉及百万豪车，车主与车迷都关心公正性",
+   "url": "https://s.weibo.com/weibo?q=懂车帝测试负责人回应尊界调查结果",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:懂车帝测试负责人回应尊界调查结果",
+   "batch_window": 17
   }
  ],
  "pushed": [
@@ -26588,7 +26601,8 @@
   "江淮汽车道歉",
   "特朗普中美关系处于历史最佳水平",
   "女大学生泼咖啡高校通报为何难服众",
-  "3元的差评拖垮60万的小店"
+  "3元的差评拖垮60万的小店",
+  "一天三顿热饭把德国女友逼疯"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29185,7 +29199,8 @@
   "e:江淮汽车道歉": "江淮汽车道歉",
   "e:特朗普中美关系处于历史最佳水平": "特朗普：中美关系处于历史最佳水平",
   "e:女大学生泼咖啡高校通报为何难服众": "女大学生泼咖啡 高校通报为何难服众",
-  "e:3元的差评拖垮60万的小店": "3元的差评拖垮60万的小店"
+  "e:3元的差评拖垮60万的小店": "3元的差评拖垮60万的小店",
+  "e:一天三顿热饭把德国女友逼疯": "一天三顿热饭把德国女友逼疯"
  },
  "a_seen": {
   "gptlive12withfullduplexvideo": {
@@ -29535,8 +29550,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:养老金上调到底谁涨钱"
+  },
+  "特朗普不把芯片卖给生产它的地方很荒唐": {
+   "key": "特朗普不把芯片卖给生产它的地方很荒唐",
+   "title": "特朗普：不把芯片卖给生产它的地方很荒唐",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解析言论背后政策松动信号，预判对半导体股及供应链影响",
+   "hook_reason": "特朗普言论颠覆常识，芯片博弈风向突变",
+   "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshth5388885.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特朗普不把芯片卖给生产它的地方很荒唐"
+  },
+  "懂车帝测试负责人回应尊界调查结果": {
+   "key": "懂车帝测试负责人回应尊界调查结果",
+   "title": "懂车帝测试负责人回应尊界调查结果",
+   "rating": "A",
+   "score": 44.4,
+   "angle": "懂车帝作为第三方检测机构，其回应是否具备说服力？拆解调查过程与数据，看百万豪车实测是否存在“黑箱”",
+   "hook_reason": "汽车圈顶流平台回应争议，涉及百万豪车，车主与车迷都关心公正性",
+   "url": "https://s.weibo.com/weibo?q=懂车帝测试负责人回应尊界调查结果",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:懂车帝测试负责人回应尊界调查结果"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 16
+ "a_pushed_window": 17
 }
