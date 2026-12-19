@@ -23826,19 +23826,6 @@
    "batch_window": 9
   },
   {
-   "key": "尊界v800调查结果公布",
-   "title": "尊界V800调查结果公布",
-   "rating": "A",
-   "score": 89.0,
-   "angle": "官方通报定调，尊界V800危机公关走向，高端品牌信任重塑",
-   "hook_reason": "官方定调调查结果，消除悬念，关注品牌生死",
-   "url": "https://s.weibo.com/weibo?q=尊界V800调查结果公布",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:尊界v800调查结果公布",
-   "batch_window": 10
-  },
-  {
    "key": "主播直播放10段淫秽视频获刑",
    "title": "主播直播放10段淫秽视频获刑",
    "rating": "A",
@@ -23850,6 +23837,71 @@
    "breaking": true,
    "event_id": "e:主播直播放10段淫秽视频获刑",
    "batch_window": 10
+  },
+  {
+   "key": "人民日报评尊界事件",
+   "title": "人民日报评尊界事件",
+   "rating": "A",
+   "score": 87.85,
+   "angle": "解析人民日报定调背后的民意反弹，以及舆论场对阶层叙事的重构",
+   "hook_reason": "官媒定调豪车风波，折射阶层与舆论博弈",
+   "url": "https://www.toutiao.com/trending/7720160975017525284/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:人民日报评尊界事件",
+   "batch_window": 11
+  },
+  {
+   "key": "三部门联合调查组发布尊界v800事件调查结果因结构强度设计问题断裂哪些信息值得关注",
+   "title": "三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？",
+   "rating": "A",
+   "score": 78.95,
+   "angle": "深挖‘尊界’背书的华为系汽车为何失守安全底线，解析三部门调查的深层意味",
+   "hook_reason": "顶级豪车断轴，官方定调结构缺陷，颠覆豪华车安全认知",
+   "url": "https://www.zhihu.com/question/2117545128818765993",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:三部门联合调查组发布尊界v800事件调查结果因结构强度设计问题断裂哪些信息值得关",
+   "batch_window": 11
+  },
+  {
+   "key": "江淮汽车道歉",
+   "title": "江淮汽车道歉",
+   "rating": "A",
+   "score": 87.75,
+   "angle": "剖析江淮道歉背后的品牌危机管理漏洞与用户信任重建路径",
+   "hook_reason": "车企罕见公开道歉，引发对产品质量与公关危机的集体反思",
+   "url": "https://s.weibo.com/weibo?q=江淮汽车道歉",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:江淮汽车道歉",
+   "batch_window": 11
+  },
+  {
+   "key": "musevideo2",
+   "title": "Muse Video 2",
+   "rating": "A",
+   "score": 75.75,
+   "angle": "解读Meta Muse Video 2技术突破及对AI视频赛道的冲击",
+   "hook_reason": "Meta突发发布Muse视频模型，AI竞争白热化",
+   "url": "https://dev.meta.ai/models/muse-video",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:musevideo2",
+   "batch_window": 11
+  },
+  {
+   "key": "anthropic总市值突破2万亿美元",
+   "title": "Anthropic总市值突破2万亿美元",
+   "rating": "A",
+   "score": 42.95,
+   "angle": "解析Anthropic估值爆发逻辑，探讨大模型商业闭环与资本市场狂热",
+   "hook_reason": "2万亿美元市值，AI巨头估值新高，颠覆行业认知",
+   "url": "https://s.weibo.com/weibo?q=Anthropic总市值突破2万亿美元",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic总市值突破2万亿美元",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -26504,7 +26556,8 @@
   "anthropicemployeeclaimsgeneralpr46c1ea7a",
   "inkling2mini",
   "劲牌ai转型不裁员还涨薪",
-  "museglimmer15"
+  "museglimmer15",
+  "尊界v800调查结果公布"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29095,7 +29148,8 @@
   "e:anthropicemployeeclaimsgeneralproofofthe": "Anthropic employee claims general proof of the Riemann Hypothesis [pdf]",
   "e:inkling2mini": "Inkling 2 Mini",
   "e:劲牌ai转型不裁员还涨薪": "劲牌AI转型不裁员还涨薪",
-  "e:museglimmer15": "Muse Glimmer 1.5"
+  "e:museglimmer15": "Muse Glimmer 1.5",
+  "e:尊界v800调查结果公布": "尊界V800调查结果公布"
  },
  "a_seen": {
   "gptlive12withfullduplexvideo": {
@@ -29289,8 +29343,68 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:主播直播放10段淫秽视频获刑"
+  },
+  "人民日报评尊界事件": {
+   "key": "人民日报评尊界事件",
+   "title": "人民日报评尊界事件",
+   "rating": "A",
+   "score": 87.85,
+   "angle": "解析人民日报定调背后的民意反弹，以及舆论场对阶层叙事的重构",
+   "hook_reason": "官媒定调豪车风波，折射阶层与舆论博弈",
+   "url": "https://www.toutiao.com/trending/7720160975017525284/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:人民日报评尊界事件"
+  },
+  "三部门联合调查组发布尊界v800事件调查结果因结构强度设计问题断裂哪些信息值得关注": {
+   "key": "三部门联合调查组发布尊界v800事件调查结果因结构强度设计问题断裂哪些信息值得关注",
+   "title": "三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？",
+   "rating": "A",
+   "score": 78.95,
+   "angle": "深挖‘尊界’背书的华为系汽车为何失守安全底线，解析三部门调查的深层意味",
+   "hook_reason": "顶级豪车断轴，官方定调结构缺陷，颠覆豪华车安全认知",
+   "url": "https://www.zhihu.com/question/2117545128818765993",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:三部门联合调查组发布尊界v800事件调查结果因结构强度设计问题断裂哪些信息值得关"
+  },
+  "江淮汽车道歉": {
+   "key": "江淮汽车道歉",
+   "title": "江淮汽车道歉",
+   "rating": "A",
+   "score": 87.75,
+   "angle": "剖析江淮道歉背后的品牌危机管理漏洞与用户信任重建路径",
+   "hook_reason": "车企罕见公开道歉，引发对产品质量与公关危机的集体反思",
+   "url": "https://s.weibo.com/weibo?q=江淮汽车道歉",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:江淮汽车道歉"
+  },
+  "musevideo2": {
+   "key": "musevideo2",
+   "title": "Muse Video 2",
+   "rating": "A",
+   "score": 75.75,
+   "angle": "解读Meta Muse Video 2技术突破及对AI视频赛道的冲击",
+   "hook_reason": "Meta突发发布Muse视频模型，AI竞争白热化",
+   "url": "https://dev.meta.ai/models/muse-video",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:musevideo2"
+  },
+  "anthropic总市值突破2万亿美元": {
+   "key": "anthropic总市值突破2万亿美元",
+   "title": "Anthropic总市值突破2万亿美元",
+   "rating": "A",
+   "score": 42.95,
+   "angle": "解析Anthropic估值爆发逻辑，探讨大模型商业闭环与资本市场狂热",
+   "hook_reason": "2万亿美元市值，AI巨头估值新高，颠覆行业认知",
+   "url": "https://s.weibo.com/weibo?q=Anthropic总市值突破2万亿美元",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic总市值突破2万亿美元"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
