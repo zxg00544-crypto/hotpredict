@@ -23787,19 +23787,6 @@
    "batch_window": 7
   },
   {
-   "key": "museglimmer15",
-   "title": "Muse Glimmer 1.5",
-   "rating": "A",
-   "score": 82.5,
-   "angle": "解析Muse Glimmer 1.5技术突破与对AI行业格局的潜在冲击",
-   "hook_reason": "Meta新模型发布，AI巨头动态引关注",
-   "url": "https://dev.meta.ai/models/muse-glimmer",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:museglimmer15",
-   "batch_window": 8
-  },
-  {
    "key": "泡泡玛特星星人",
    "title": "泡泡玛特 星星人",
    "rating": "A",
@@ -23837,6 +23824,32 @@
    "breaking": true,
    "event_id": "e:尊界v800事件调查结果发布",
    "batch_window": 9
+  },
+  {
+   "key": "尊界v800调查结果公布",
+   "title": "尊界V800调查结果公布",
+   "rating": "A",
+   "score": 89.0,
+   "angle": "官方通报定调，尊界V800危机公关走向，高端品牌信任重塑",
+   "hook_reason": "官方定调调查结果，消除悬念，关注品牌生死",
+   "url": "https://s.weibo.com/weibo?q=尊界V800调查结果公布",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:尊界v800调查结果公布",
+   "batch_window": 10
+  },
+  {
+   "key": "主播直播放10段淫秽视频获刑",
+   "title": "主播直播放10段淫秽视频获刑",
+   "rating": "A",
+   "score": 81.75,
+   "angle": "主播为流量放10段淫秽视频，法律底线不容试探",
+   "hook_reason": "主播直播放10段淫秽视频获刑",
+   "url": "https://s.weibo.com/weibo?q=主播直播放10段淫秽视频获刑",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:主播直播放10段淫秽视频获刑",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -26490,7 +26503,8 @@
   "claudesolvestwoopenproblemsinthe07f72286",
   "anthropicemployeeclaimsgeneralpr46c1ea7a",
   "inkling2mini",
-  "劲牌ai转型不裁员还涨薪"
+  "劲牌ai转型不裁员还涨薪",
+  "museglimmer15"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29080,7 +29094,8 @@
   "e:claudesolvestwoopenproblemsinthephysicso": "Claude solves two open problems in the physics of black holes",
   "e:anthropicemployeeclaimsgeneralproofofthe": "Anthropic employee claims general proof of the Riemann Hypothesis [pdf]",
   "e:inkling2mini": "Inkling 2 Mini",
-  "e:劲牌ai转型不裁员还涨薪": "劲牌AI转型不裁员还涨薪"
+  "e:劲牌ai转型不裁员还涨薪": "劲牌AI转型不裁员还涨薪",
+  "e:museglimmer15": "Muse Glimmer 1.5"
  },
  "a_seen": {
   "gptlive12withfullduplexvideo": {
@@ -29250,8 +29265,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:尊界v800事件调查结果发布"
+  },
+  "尊界v800调查结果公布": {
+   "key": "尊界v800调查结果公布",
+   "title": "尊界V800调查结果公布",
+   "rating": "A",
+   "score": 89.0,
+   "angle": "官方通报定调，尊界V800危机公关走向，高端品牌信任重塑",
+   "hook_reason": "官方定调调查结果，消除悬念，关注品牌生死",
+   "url": "https://s.weibo.com/weibo?q=尊界V800调查结果公布",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:尊界v800调查结果公布"
+  },
+  "主播直播放10段淫秽视频获刑": {
+   "key": "主播直播放10段淫秽视频获刑",
+   "title": "主播直播放10段淫秽视频获刑",
+   "rating": "A",
+   "score": 81.75,
+   "angle": "主播为流量放10段淫秽视频，法律底线不容试探",
+   "hook_reason": "主播直播放10段淫秽视频获刑",
+   "url": "https://s.weibo.com/weibo?q=主播直播放10段淫秽视频获刑",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:主播直播放10段淫秽视频获刑"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
