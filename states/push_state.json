@@ -18197,19 +18197,6 @@
    "batch_window": 22
   },
   {
-   "key": "jensenhuangreinstatedasnvidiaceo",
-   "title": "Jensen Huang Reinstated as Nvidia CEO",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "复盘其短暂缺位期间的市场波动与AI算力战略坚守",
-   "hook_reason": "黄仁勋官复原职，芯片巨头权力回归定海神针",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:jensenhuangreinstatedasnvidiaceo",
-   "batch_window": 23
-  },
-  {
    "key": "黄仁勋重新出任英伟达ceo",
    "title": "黄仁勋重新出任英伟达CEO",
    "rating": "A",
@@ -26649,7 +26636,8 @@
   "三部门联合调查组发布尊界v800事件调查结果因结构强度设计问题断裂哪些信息值得关注",
   "好声音学员伍佳丽离世",
   "leanverificationoftheriemannhypocbfbb934",
-  "xnulinuxfullosxguiuserspaceonlinux"
+  "xnulinuxfullosxguiuserspaceonlinux",
+  "jensenhuangreinstatedasnvidiaceo"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29268,7 +29256,8 @@
   "e:三部门联合调查组发布尊界v800事件调查结果因结构强度设计问题断裂哪些信息值得关": "三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？",
   "e:好声音学员伍佳丽离世": "好声音学员伍佳丽离世",
   "e:leanverificationoftheriemannhypothesisjo": "Lean Verification of the Riemann Hypothesis - Joint statement by...",
-  "e:xnulinuxfullosxguiuserspaceonlinux": "XNU Linux: Full OS X GUI Userspace on Linux"
+  "e:xnulinuxfullosxguiuserspaceonlinux": "XNU Linux: Full OS X GUI Userspace on Linux",
+  "e:jensenhuangreinstatedasnvidiaceo": "Jensen Huang Reinstated as Nvidia CEO"
  },
  "a_seen": {
   "监控ai思考只剩3到12个月": {
@@ -29357,5 +29346,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
