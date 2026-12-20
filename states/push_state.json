@@ -21889,19 +21889,6 @@
    "batch_window": 23
   },
   {
-   "key": "geminitranscribe1",
-   "title": "Gemini Transcribe 1",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "对比Gemini Transcribe 1与国产模型在复杂场景下的识别率，探讨AI听记工具的职场降本增效逻辑。",
-   "hook_reason": "谷歌新模型实测转录精度超豆包，AI办公效率卷出新高度",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:geminitranscribe1",
-   "batch_window": 3
-  },
-  {
    "key": "英伟达拟保留芯片所有权并监控芯片流向",
    "title": "英伟达拟保留芯片所有权并监控芯片流向",
    "rating": "A",
@@ -26661,7 +26648,8 @@
   "特朗普直接表态台湾属于中国",
   "如何评价openai宣称攻克千禧年大奖难题bsd猜想并给出lean形式化证明",
   "养老金明年将适当提高",
-  "claudestillfallsforoldjailbreakexploits"
+  "claudestillfallsforoldjailbreakexploits",
+  "geminitranscribe1"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29292,7 +29280,8 @@
   "e:特朗普直接表态台湾属于中国": "特朗普直接表态台湾属于中国",
   "e:如何评价openai宣称攻克千禧年大奖难题bsd猜想并给出lean形式化证明": "如何评价 OpenAI 宣称攻克千禧年大奖难题「BSD 猜想」，并给出 Lean 形式化证明？",
   "e:养老金明年将适当提高": "养老金明年将适当提高",
-  "e:claudestillfallsforoldjailbreakexploits": "Claude still falls for old jailbreak exploits"
+  "e:claudestillfallsforoldjailbreakexploits": "Claude still falls for old jailbreak exploits",
+  "e:geminitranscribe1": "Gemini Transcribe 1"
  },
  "a_seen": {
   "监控ai思考只剩3到12个月": {
@@ -29525,5 +29514,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 16
+ "a_pushed_window": 17
 }
