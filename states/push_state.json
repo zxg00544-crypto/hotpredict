@@ -23941,19 +23941,6 @@
    "breaking": true,
    "event_id": "e:美国家庭为ai付费占比年内翻倍chatgpt覆盖率超三分之二",
    "batch_window": 10
-  },
-  {
-   "key": "ai已经进化到这种水平了",
-   "title": "AI已经进化到这种水平了",
-   "rating": "A",
-   "score": 78.0,
-   "angle": "拆解最新AI技术细节，分析对普通人的实际影响",
-   "hook_reason": "AI能力颠覆认知，激发用户探索欲与焦虑感",
-   "url": "https://s.weibo.com/weibo?q=AI已经进化到这种水平了",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:ai已经进化到这种水平了",
-   "batch_window": 18
   }
  ],
  "pushed": [
@@ -26651,7 +26638,8 @@
   "claudestillfallsforoldjailbreakexploits",
   "geminitranscribe1",
   "openpilot10",
-  "哈尔滨病猪事件60人被采取刑事强制措施后续将如何调查涉事者面临哪些责任"
+  "哈尔滨病猪事件60人被采取刑事强制措施后续将如何调查涉事者面临哪些责任",
+  "ai已经进化到这种水平了"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29285,7 +29273,8 @@
   "e:claudestillfallsforoldjailbreakexploits": "Claude still falls for old jailbreak exploits",
   "e:geminitranscribe1": "Gemini Transcribe 1",
   "e:openpilot10": "OpenPilot 1.0",
-  "e:哈尔滨病猪事件60人被采取刑事强制措施后续将如何调查涉事者面临哪些责任": "哈尔滨病猪事件 60 人被采取刑事强制措施，后续将如何调查？涉事者面临哪些责任？"
+  "e:哈尔滨病猪事件60人被采取刑事强制措施后续将如何调查涉事者面临哪些责任": "哈尔滨病猪事件 60 人被采取刑事强制措施，后续将如何调查？涉事者面临哪些责任？",
+  "e:ai已经进化到这种水平了": "AI已经进化到这种水平了"
  },
  "a_seen": {
   "监控ai思考只剩3到12个月": {
@@ -29542,5 +29531,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
