@@ -1440,19 +1440,6 @@
    "batch_window": 19
   },
   {
-   "key": "nobelprizeinchemistry2026tohenri9f12c1c2",
-   "title": "Nobel Prize in Chemistry 2026 to Henri B. Kagan and Kenso Soai",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "科技向：诺贝尔化学奖2026揭晓，两位化学家获殊荣，突破性研究指向未来",
-   "hook_reason": "Nobel化学奖首次登顶，2小时内突发，科学圈顶级权威事件",
-   "url": "https://www.nobelprize.org/prizes/chemistry/2026/press-release/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:nobelprizeinchemistry2026tohenribkaganan",
-   "batch_window": 20
-  },
-  {
    "key": "谷歌与unity将联合推出ai游戏平台unityspark",
    "title": "谷歌与Unity将联合推出AI游戏平台Unity Spark",
    "rating": "A",
@@ -26601,7 +26588,8 @@
   "ai汽车aivame7预订开启",
   "自闭症儿子偷玩手机看做饭修驴蹄",
   "张凌赫走秀尖叫声快把场馆掀了",
-  "anyps5portps5binariestopcwithout86e84dee"
+  "anyps5portps5binariestopcwithout86e84dee",
+  "nobelprizeinchemistry2026tohenri9f12c1c2"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29250,9 +29238,10 @@
   "e:ai汽车aivame7预订开启": "AI汽车AIVA ME7预订开启",
   "e:自闭症儿子偷玩手机看做饭修驴蹄": "自闭症儿子偷玩手机看做饭修驴蹄",
   "e:张凌赫走秀尖叫声快把场馆掀了": "张凌赫走秀 尖叫声快把场馆掀了",
-  "e:anyps5portps5binariestopcwithoutemulatio": "AnyPS5: Port PS5 binaries to PC without emulation (87% system libraries mapped)"
+  "e:anyps5portps5binariestopcwithoutemulatio": "AnyPS5: Port PS5 binaries to PC without emulation (87% system libraries mapped)",
+  "e:nobelprizeinchemistry2026tohenribkaganan": "Nobel Prize in Chemistry 2026 to Henri B. Kagan and Kenso Soai"
  },
  "a_seen": {},
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
