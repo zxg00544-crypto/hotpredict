@@ -5522,19 +5522,6 @@
    "batch_window": 16
   },
   {
-   "key": "newyorkcitysiconichorsedrawncarr11798e4f",
-   "title": "New York City's iconic horse-drawn carriages expected to take their last trot",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "纽约城市变迁象征，从浪漫地标到动物福利争议，反映时代价值观更迭",
-   "hook_reason": "纽约百年马车时代终结，情感共鸣强",
-   "url": "https://www.cnn.com/2026/10/13/us/nyc-horse-carriage-ban",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:newyorkcitysiconichorsedrawncarriagesexp",
-   "batch_window": 17
-  },
-  {
    "key": "在巴黎见到了达索系统联合创始人bernardcharlès他是全球工业软件领域的领军人物特",
    "title": "在巴黎见到了达索系统联合创始人Bernard Charlès，他是全球工业软件领域的领军人物，特",
    "rating": "A",
@@ -26565,7 +26552,8 @@
   "anyps5portps5binariestopcwithout86e84dee",
   "nobelprizeinchemistry2026tohenri9f12c1c2",
   "lobbyingiscorruption",
-  "cartographersofnorthkorea"
+  "cartographersofnorthkorea",
+  "newyorkcitysiconichorsedrawncarr11798e4f"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29217,9 +29205,10 @@
   "e:anyps5portps5binariestopcwithoutemulatio": "AnyPS5: Port PS5 binaries to PC without emulation (87% system libraries mapped)",
   "e:nobelprizeinchemistry2026tohenribkaganan": "Nobel Prize in Chemistry 2026 to Henri B. Kagan and Kenso Soai",
   "e:lobbyingiscorruption": "Lobbying Is Corruption",
-  "e:cartographersofnorthkorea": "Cartographers of North Korea"
+  "e:cartographersofnorthkorea": "Cartographers of North Korea",
+  "e:newyorkcitysiconichorsedrawncarriagesexp": "New York City's iconic horse-drawn carriages expected to take their last trot"
  },
  "a_seen": {},
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
