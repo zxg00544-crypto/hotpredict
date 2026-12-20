@@ -23956,17 +23956,17 @@
    "batch_window": 7
   },
   {
-   "key": "睡大觉正在成为一种新型成功学",
-   "title": "睡大觉正在成为一种新型成功学",
+   "key": "金价震荡下跌",
+   "title": "金价震荡下跌",
    "rating": "A",
-   "score": 81.0,
-   "angle": "解构‘睡大觉’背后的心理代偿机制，探讨当代青年的新生存哲学",
-   "hook_reason": "反常识定义成功，精准戳中年轻人躺平焦虑与共鸣",
-   "url": "https://s.weibo.com/weibo?q=睡大觉正在成为一种新型成功学",
-   "track": "社会热点",
+   "score": 83.5,
+   "angle": "揭秘：金价大跌是“黄金坑”还是“流动性陷阱”？散户该割肉还是加仓？",
+   "hook_reason": "钱袋子波动，关乎每个人钱包，引发囤金焦虑与抄底冲动。",
+   "url": "https://s.weibo.com/weibo?q=金价震荡下跌",
+   "track": "财经",
    "breaking": true,
-   "event_id": "e:睡大觉正在成为一种新型成功学",
-   "batch_window": 8
+   "event_id": "e:金价震荡下跌",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -26653,7 +26653,8 @@
   "jensenhuangreinstatedasnvidiaceo",
   "theendoffreelancewebdevelopment",
   "holyshitholyshitholyshitholyshit18d2e6da",
-  "dontpayclaudeapirates"
+  "dontpayclaudeapirates",
+  "睡大觉正在成为一种新型成功学"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29276,7 +29277,8 @@
   "e:jensenhuangreinstatedasnvidiaceo": "Jensen Huang Reinstated as Nvidia CEO",
   "e:theendoffreelancewebdevelopment": "The end of freelance web development",
   "e:holyshitholyshitholyshitholyshitthemagni": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
-  "e:dontpayclaudeapirates": "Don't Pay Claude API Rates"
+  "e:dontpayclaudeapirates": "Don't Pay Claude API Rates",
+  "e:睡大觉正在成为一种新型成功学": "睡大觉正在成为一种新型成功学"
  },
  "a_seen": {
   "监控ai思考只剩3到12个月": {
@@ -29410,8 +29412,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:睡大觉正在成为一种新型成功学"
+  },
+  "金价震荡下跌": {
+   "key": "金价震荡下跌",
+   "title": "金价震荡下跌",
+   "rating": "A",
+   "score": 83.5,
+   "angle": "揭秘：金价大跌是“黄金坑”还是“流动性陷阱”？散户该割肉还是加仓？",
+   "hook_reason": "钱袋子波动，关乎每个人钱包，引发囤金焦虑与抄底冲动。",
+   "url": "https://s.weibo.com/weibo?q=金价震荡下跌",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:金价震荡下跌"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
