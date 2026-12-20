@@ -22942,19 +22942,6 @@
    "batch_window": 4
   },
   {
-   "key": "openpilot10",
-   "title": "OpenPilot 1.0",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "Comma AI发布OpenPilot 1.0，开源自动驾驶进入成熟期，对特斯拉FD及行业格局的冲击与机遇",
-   "hook_reason": "特斯拉FSD最强竞品正式1.0版，开源自动驾驶里程碑",
-   "url": "https://blog.comma.ai/openpilot1.0/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:openpilot10",
-   "batch_window": 5
-  },
-  {
    "key": "甲骨文股价收涨99创11月23日以来最佳单日表现anthropic股价收",
    "title": "甲骨文股价收涨9.9%，创11月23日以来最佳单日表现。Anthropic股价收",
    "rating": "A",
@@ -23954,6 +23941,19 @@
    "breaking": true,
    "event_id": "e:美国家庭为ai付费占比年内翻倍chatgpt覆盖率超三分之二",
    "batch_window": 10
+  },
+  {
+   "key": "ai已经进化到这种水平了",
+   "title": "AI已经进化到这种水平了",
+   "rating": "A",
+   "score": 78.0,
+   "angle": "拆解最新AI技术细节，分析对普通人的实际影响",
+   "hook_reason": "AI能力颠覆认知，激发用户探索欲与焦虑感",
+   "url": "https://s.weibo.com/weibo?q=AI已经进化到这种水平了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:ai已经进化到这种水平了",
+   "batch_window": 18
   }
  ],
  "pushed": [
@@ -26649,7 +26649,8 @@
   "如何评价openai宣称攻克千禧年大奖难题bsd猜想并给出lean形式化证明",
   "养老金明年将适当提高",
   "claudestillfallsforoldjailbreakexploits",
-  "geminitranscribe1"
+  "geminitranscribe1",
+  "openpilot10"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29281,7 +29282,8 @@
   "e:如何评价openai宣称攻克千禧年大奖难题bsd猜想并给出lean形式化证明": "如何评价 OpenAI 宣称攻克千禧年大奖难题「BSD 猜想」，并给出 Lean 形式化证明？",
   "e:养老金明年将适当提高": "养老金明年将适当提高",
   "e:claudestillfallsforoldjailbreakexploits": "Claude still falls for old jailbreak exploits",
-  "e:geminitranscribe1": "Gemini Transcribe 1"
+  "e:geminitranscribe1": "Gemini Transcribe 1",
+  "e:openpilot10": "OpenPilot 1.0"
  },
  "a_seen": {
   "监控ai思考只剩3到12个月": {
@@ -29511,8 +29513,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:养老金明年将适当提高"
+  },
+  "ai已经进化到这种水平了": {
+   "key": "ai已经进化到这种水平了",
+   "title": "AI已经进化到这种水平了",
+   "rating": "A",
+   "score": 78.0,
+   "angle": "拆解最新AI技术细节，分析对普通人的实际影响",
+   "hook_reason": "AI能力颠覆认知，激发用户探索欲与焦虑感",
+   "url": "https://s.weibo.com/weibo?q=AI已经进化到这种水平了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:ai已经进化到这种水平了"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 17
+ "a_pushed_window": 18
 }
