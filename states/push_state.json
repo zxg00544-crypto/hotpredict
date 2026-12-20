@@ -12165,19 +12165,6 @@
    "batch_window": 16
   },
   {
-   "key": "theaicostofjavascriptframeworks",
-   "title": "The AI cost of JavaScript frameworks",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "从开发者视角拆解AI时代JS框架隐性成本，关联大厂算力竞争格局",
-   "hook_reason": "AI成本暴雷？JS开发者集体破防，大厂框架被扒吃算力",
-   "url": "https://nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:theaicostofjavascriptframeworks",
-   "batch_window": 17
-  },
-  {
    "key": "四川华蓥大摆荡致1名16岁游客死亡调查报告公布2名责任人已移送司法机关处理哪些信息值得关注",
    "title": "四川华蓥大摆荡致1名16岁游客死亡调查报告公布，2名责任人已移送司法机关处理，哪些信息值得关注？",
    "rating": "A",
@@ -26541,7 +26528,8 @@
   "lobbyingiscorruption",
   "cartographersofnorthkorea",
   "newyorkcitysiconichorsedrawncarr11798e4f",
-  "puttinglinuxonmyrtxsparklaptopbeb541a0b7"
+  "puttinglinuxonmyrtxsparklaptopbeb541a0b7",
+  "theaicostofjavascriptframeworks"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29195,9 +29183,10 @@
   "e:lobbyingiscorruption": "Lobbying Is Corruption",
   "e:cartographersofnorthkorea": "Cartographers of North Korea",
   "e:newyorkcitysiconichorsedrawncarriagesexp": "New York City's iconic horse-drawn carriages expected to take their last trot",
-  "e:puttinglinuxonmyrtxsparklaptopbecauseido": "Putting Linux on my RTX Spark laptop because I don't have a Microsoft account"
+  "e:puttinglinuxonmyrtxsparklaptopbecauseido": "Putting Linux on my RTX Spark laptop because I don't have a Microsoft account",
+  "e:theaicostofjavascriptframeworks": "The AI cost of JavaScript frameworks"
  },
  "a_seen": {},
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
