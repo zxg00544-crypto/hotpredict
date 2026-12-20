@@ -6874,19 +6874,6 @@
    "batch_window": 5
   },
   {
-   "key": "puttinglinuxonmyrtxsparklaptopbeb541a0b7",
-   "title": "Putting Linux on my RTX Spark laptop because I don't have a Microsoft account",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "从'不想绑微软账号'切入，写Linux在消费级GPU设备上的折腾实践，引发技术圈情绪共鸣",
-   "hook_reason": "普通人用开源对抗微软生态，打脸大厂绑定，技术极客共鸣强",
-   "url": "https://josie.lol/blog/linux-rtx-spark",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:puttinglinuxonmyrtxsparklaptopbecauseido",
-   "batch_window": 7
-  },
-  {
    "key": "早小米18pro系列",
    "title": "早！ #小米18Pro系列#",
    "rating": "A",
@@ -26553,7 +26540,8 @@
   "nobelprizeinchemistry2026tohenri9f12c1c2",
   "lobbyingiscorruption",
   "cartographersofnorthkorea",
-  "newyorkcitysiconichorsedrawncarr11798e4f"
+  "newyorkcitysiconichorsedrawncarr11798e4f",
+  "puttinglinuxonmyrtxsparklaptopbeb541a0b7"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29206,9 +29194,10 @@
   "e:nobelprizeinchemistry2026tohenribkaganan": "Nobel Prize in Chemistry 2026 to Henri B. Kagan and Kenso Soai",
   "e:lobbyingiscorruption": "Lobbying Is Corruption",
   "e:cartographersofnorthkorea": "Cartographers of North Korea",
-  "e:newyorkcitysiconichorsedrawncarriagesexp": "New York City's iconic horse-drawn carriages expected to take their last trot"
+  "e:newyorkcitysiconichorsedrawncarriagesexp": "New York City's iconic horse-drawn carriages expected to take their last trot",
+  "e:puttinglinuxonmyrtxsparklaptopbecauseido": "Putting Linux on my RTX Spark laptop because I don't have a Microsoft account"
  },
  "a_seen": {},
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
