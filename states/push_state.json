@@ -23943,19 +23943,6 @@
    "batch_window": 7
   },
   {
-   "key": "dontpayclaudeapirates",
-   "title": "Don't Pay Claude API Rates",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "Claude 团队承认 API 定价逻辑缺陷，AI 应用成本危机与开发者红利",
-   "hook_reason": "Claude 自曝定价漏洞，开发者狂喜",
-   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:dontpayclaudeapirates",
-   "batch_window": 7
-  },
-  {
    "key": "领英联合创始人里德霍夫曼跟风抵制ai是一个巨大的错误",
    "title": "领英联合创始人里德·霍夫曼：跟风抵制AI是一个巨大的错误",
    "rating": "A",
@@ -23967,6 +23954,19 @@
    "breaking": true,
    "event_id": "e:领英联合创始人里德霍夫曼跟风抵制ai是一个巨大的错误",
    "batch_window": 7
+  },
+  {
+   "key": "睡大觉正在成为一种新型成功学",
+   "title": "睡大觉正在成为一种新型成功学",
+   "rating": "A",
+   "score": 81.0,
+   "angle": "解构‘睡大觉’背后的心理代偿机制，探讨当代青年的新生存哲学",
+   "hook_reason": "反常识定义成功，精准戳中年轻人躺平焦虑与共鸣",
+   "url": "https://s.weibo.com/weibo?q=睡大觉正在成为一种新型成功学",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:睡大觉正在成为一种新型成功学",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -26652,7 +26652,8 @@
   "xnulinuxfullosxguiuserspaceonlinux",
   "jensenhuangreinstatedasnvidiaceo",
   "theendoffreelancewebdevelopment",
-  "holyshitholyshitholyshitholyshit18d2e6da"
+  "holyshitholyshitholyshitholyshit18d2e6da",
+  "dontpayclaudeapirates"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29274,7 +29275,8 @@
   "e:xnulinuxfullosxguiuserspaceonlinux": "XNU Linux: Full OS X GUI Userspace on Linux",
   "e:jensenhuangreinstatedasnvidiaceo": "Jensen Huang Reinstated as Nvidia CEO",
   "e:theendoffreelancewebdevelopment": "The end of freelance web development",
-  "e:holyshitholyshitholyshitholyshitthemagni": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening"
+  "e:holyshitholyshitholyshitholyshitthemagni": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
+  "e:dontpayclaudeapirates": "Don't Pay Claude API Rates"
  },
  "a_seen": {
   "监控ai思考只剩3到12个月": {
@@ -29378,8 +29380,8 @@
    "title": "Don't Pay Claude API Rates",
    "rating": "A",
    "score": 75.95,
-   "angle": "Claude 团队承认 API 定价逻辑缺陷，AI 应用成本危机与开发者红利",
-   "hook_reason": "Claude 自曝定价漏洞，开发者狂喜",
+   "angle": "Claude API定价争议，开源模型替代方案对比",
+   "hook_reason": "拒绝为顶级模型API付费，开发者成本焦虑",
    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
    "track": "科技",
    "breaking": true,
@@ -29396,8 +29398,20 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:领英联合创始人里德霍夫曼跟风抵制ai是一个巨大的错误"
+  },
+  "睡大觉正在成为一种新型成功学": {
+   "key": "睡大觉正在成为一种新型成功学",
+   "title": "睡大觉正在成为一种新型成功学",
+   "rating": "A",
+   "score": 81.0,
+   "angle": "解构‘睡大觉’背后的心理代偿机制，探讨当代青年的新生存哲学",
+   "hook_reason": "反常识定义成功，精准戳中年轻人躺平焦虑与共鸣",
+   "url": "https://s.weibo.com/weibo?q=睡大觉正在成为一种新型成功学",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:睡大觉正在成为一种新型成功学"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
