@@ -8642,19 +8642,6 @@
    "batch_window": 4
   },
   {
-   "key": "dessathemostauthenticfullduplexsddc4f7c1",
-   "title": "Dessa: the most authentic full-duplex speech model ever built",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "从full-duplex技术突破切入，分析AI语音交互如何颠覆实时通讯场景",
-   "hook_reason": "Jack Dorsey新公司发布突破性AI语音模型，HN榜首热议",
-   "url": "https://block.xyz/dessa",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:dessathemostauthenticfullduplexspeechmod",
-   "batch_window": 6
-  },
-  {
    "key": "巴克莱对伊朗冲突迅速结束的希望逐渐消退这使得本已紧张的实物石油市场更加紧迫",
    "title": "巴克莱：对伊朗冲突迅速结束的希望逐渐消退，这使得本已紧张的实物石油市场更加紧迫。",
    "rating": "A",
@@ -26529,7 +26516,8 @@
   "cartographersofnorthkorea",
   "newyorkcitysiconichorsedrawncarr11798e4f",
   "puttinglinuxonmyrtxsparklaptopbeb541a0b7",
-  "theaicostofjavascriptframeworks"
+  "theaicostofjavascriptframeworks",
+  "dessathemostauthenticfullduplexsddc4f7c1"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29184,9 +29172,10 @@
   "e:cartographersofnorthkorea": "Cartographers of North Korea",
   "e:newyorkcitysiconichorsedrawncarriagesexp": "New York City's iconic horse-drawn carriages expected to take their last trot",
   "e:puttinglinuxonmyrtxsparklaptopbecauseido": "Putting Linux on my RTX Spark laptop because I don't have a Microsoft account",
-  "e:theaicostofjavascriptframeworks": "The AI cost of JavaScript frameworks"
+  "e:theaicostofjavascriptframeworks": "The AI cost of JavaScript frameworks",
+  "e:dessathemostauthenticfullduplexspeechmod": "Dessa: the most authentic full-duplex speech model ever built"
  },
  "a_seen": {},
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
