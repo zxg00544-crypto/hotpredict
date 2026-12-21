@@ -20888,19 +20888,6 @@
    "batch_window": 23
   },
   {
-   "key": "mistralvibethecodingagentforchonkycodebases",
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "Mistral新武器：为何AI编程代理终于开始啃硬骨头",
-   "hook_reason": "大厂Mistral推AI编程代理，专攻复杂大项目",
-   "url": "https://mistral.ai/products/vibe/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:mistralvibethecodingagentforchonkycodeba",
-   "batch_window": 2
-  },
-  {
    "key": "12月多地出现31反常高温这一气候信号背后有哪些值得警惕的风险",
    "title": "12 月多地出现 31℃反常高温，这一气候信号背后有哪些值得警惕的风险？",
    "rating": "A",
@@ -26524,7 +26511,8 @@
   "creditcardskimmingscriptsusingweb0f28135",
   "河南一女童误饮饮料瓶装工业液体身亡厂家先告知是硫酸后改口是稀释氢氟酸延误救治各方责任该如何认定",
   "claudesabotagedlateststrata0235release",
-  "opus56andsonnet56"
+  "opus56andsonnet56",
+  "mistralvibethecodingagentforchonkycodebases"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29213,7 +29201,8 @@
   "e:creditcardskimmingscriptsusingwebrtcfoun": "Credit card skimming scripts using WebRTC found on popular shopping sites",
   "e:河南一女童误饮饮料瓶装工业液体身亡厂家先告知是硫酸后改口是稀释氢氟酸延误救治各方": "河南一女童误饮饮料瓶装工业液体身亡，厂家先告知是硫酸后改口是稀释氢氟酸延误救治，各方责任该如何认定？",
   "e:claudesabotagedlateststrata0235release": "Claude sabotaged latest Strata 0.2.35 release",
-  "e:opus56andsonnet56": "Opus 5.6 and Sonnet 5.6"
+  "e:opus56andsonnet56": "Opus 5.6 and Sonnet 5.6",
+  "e:mistralvibethecodingagentforchonkycodeba": "Mistral Vibe: The coding agent for chonky codebases"
  },
  "a_seen": {
   "东京楼市崩了": {
@@ -29266,5 +29255,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
