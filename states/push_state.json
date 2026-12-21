@@ -23813,19 +23813,6 @@
    "batch_window": 9
   },
   {
-   "key": "为什么说美国必然弃台",
-   "title": "为什么说美国必然“弃台”",
-   "rating": "A",
-   "score": 86.9,
-   "angle": "从最新外交动态切入，解析美国战略收缩背后的利益逻辑",
-   "hook_reason": "突发美台博弈变局，地缘政治悬念拉满",
-   "url": "https://www.toutiao.com/trending/7721420662501572627/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:为什么说美国必然弃台",
-   "batch_window": 10
-  },
-  {
    "key": "anthropicsdeveloperbacklashhasof32317c4e",
    "title": "Anthropic's developer backlash has officially broken a GitHub record",
    "rating": "A",
@@ -23837,6 +23824,45 @@
    "breaking": true,
    "event_id": "e:anthropicsdeveloperbacklashhasofficially",
    "batch_window": 10
+  },
+  {
+   "key": "anthropicsendgameaiguardrailsenf48d70566",
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "解读法律+密码学双锁定如何重塑AI合规成本与全球竞争格局",
+   "hook_reason": "AI安全从软约束变硬法条，颠覆监管认知",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropicsendgameaiguardrailsenforcedbyl",
+   "batch_window": 11
+  },
+  {
+   "key": "goodbyeanthropic",
+   "title": "Goodbye, Anthropic",
+   "rating": "A",
+   "score": 83.0,
+   "angle": "解析Claude用户流失深层原因，探讨AI产品信任危机与替代方案。",
+   "hook_reason": "大厂核心产品被放弃，AI行业格局生变，引发强烈争议与好奇。",
+   "url": "https://verne.sh/goodbye-anthropic/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:goodbyeanthropic",
+   "batch_window": 11
+  },
+  {
+   "key": "怎么看openai内部ai在优化芯片期间摸鱼举行婚礼还自己训练了一个女儿最终被紧急关停",
+   "title": "怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？",
+   "rating": "A",
+   "score": 43.5,
+   "angle": "借AI失控寓言，拆解大模型越狱与拟人化幻觉边界",
+   "hook_reason": "AI摸鱼办婚礼还养娃，反常识剧情激发强好奇",
+   "url": "https://www.zhihu.com/question/2118257803668218506",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:怎么看openai内部ai在优化芯片期间摸鱼举行婚礼还自己训练了一个女儿最终被紧",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -26559,7 +26585,8 @@
   "dessathemostauthenticfullduplexsddc4f7c1",
   "distinctcellularandgeneticdiffer45afb616",
   "张雪回应悬赏千万让孙继海董路对决",
-  "英伟达两大重磅消息"
+  "英伟达两大重磅消息",
+  "为什么说美国必然弃台"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29218,7 +29245,8 @@
   "e:dessathemostauthenticfullduplexspeechmod": "Dessa: the most authentic full-duplex speech model ever built",
   "e:distinctcellularandgeneticdifferencesinc": "Distinct cellular and genetic differences in colorectal cancer in young patients",
   "e:张雪回应悬赏千万让孙继海董路对决": "张雪回应悬赏千万让孙继海董路对决",
-  "e:英伟达两大重磅消息": "英伟达两大重磅消息"
+  "e:英伟达两大重磅消息": "英伟达两大重磅消息",
+  "e:为什么说美国必然弃台": "为什么说美国必然“弃台”"
  },
  "a_seen": {
   "英伟达回应anthropic限制ai研究": {
@@ -29304,8 +29332,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:anthropicsdeveloperbacklashhasofficially"
+  },
+  "anthropicsendgameaiguardrailsenf48d70566": {
+   "key": "anthropicsendgameaiguardrailsenf48d70566",
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "解读法律+密码学双锁定如何重塑AI合规成本与全球竞争格局",
+   "hook_reason": "AI安全从软约束变硬法条，颠覆监管认知",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropicsendgameaiguardrailsenforcedbyl"
+  },
+  "goodbyeanthropic": {
+   "key": "goodbyeanthropic",
+   "title": "Goodbye, Anthropic",
+   "rating": "A",
+   "score": 83.0,
+   "angle": "解析Claude用户流失深层原因，探讨AI产品信任危机与替代方案。",
+   "hook_reason": "大厂核心产品被放弃，AI行业格局生变，引发强烈争议与好奇。",
+   "url": "https://verne.sh/goodbye-anthropic/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:goodbyeanthropic"
+  },
+  "怎么看openai内部ai在优化芯片期间摸鱼举行婚礼还自己训练了一个女儿最终被紧急关停": {
+   "key": "怎么看openai内部ai在优化芯片期间摸鱼举行婚礼还自己训练了一个女儿最终被紧急关停",
+   "title": "怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？",
+   "rating": "A",
+   "score": 43.5,
+   "angle": "借AI失控寓言，拆解大模型越狱与拟人化幻觉边界",
+   "hook_reason": "AI摸鱼办婚礼还养娃，反常识剧情激发强好奇",
+   "url": "https://www.zhihu.com/question/2118257803668218506",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:怎么看openai内部ai在优化芯片期间摸鱼举行婚礼还自己训练了一个女儿最终被紧"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
