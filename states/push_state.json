@@ -23852,19 +23852,6 @@
    "batch_window": 11
   },
   {
-   "key": "如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗",
-   "title": "如何看待 21 日江淮汽车开盘跌超 7%？后续还会继续下跌吗？",
-   "rating": "A",
-   "score": 84.0,
-   "angle": "拆解江淮大跌逻辑：是资金出逃还是基本面恶化？未来一周关键支撑位与反转信号",
-   "hook_reason": "江淮大跌7%引发散户恐慌，后续走势悬念极强",
-   "url": "https://www.zhihu.com/question/2118277468314531009",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗",
-   "batch_window": 13
-  },
-  {
    "key": "发18亿老板辞退嫌母丑员工",
    "title": "发1.8亿老板辞退嫌母丑员工",
    "rating": "A",
@@ -26641,7 +26628,8 @@
   "为什么说美国必然弃台",
   "anthropicsdeveloperbacklashhasof32317c4e",
   "上海虹桥打车等50分钟",
-  "上海网约车司机称不加5块钱不接"
+  "上海网约车司机称不加5块钱不接",
+  "如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29304,7 +29292,8 @@
   "e:为什么说美国必然弃台": "为什么说美国必然“弃台”",
   "e:anthropicsdeveloperbacklashhasofficially": "Anthropic's developer backlash has officially broken a GitHub record",
   "e:上海虹桥打车等50分钟": "上海虹桥打车等50分钟",
-  "e:上海网约车司机称不加5块钱不接": "上海网约车司机称不加5块钱不接"
+  "e:上海网约车司机称不加5块钱不接": "上海网约车司机称不加5块钱不接",
+  "e:如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗": "如何看待 21 日江淮汽车开盘跌超 7%？后续还会继续下跌吗？"
  },
  "a_seen": {
   "英伟达回应anthropic限制ai研究": {
@@ -29513,5 +29502,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 14
+ "a_pushed_window": 15
 }
