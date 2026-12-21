@@ -23772,19 +23772,6 @@
    "breaking": true,
    "event_id": "e:deepseek包揽全球调用量前三",
    "batch_window": 14
-  },
-  {
-   "key": "opus56andsonnet56",
-   "title": "Opus 5.6 and Sonnet 5.6",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "Opus 5.6重磅更新,解析其对AI行业格局与开发者生态的冲击",
-   "hook_reason": "AI顶流迭代,从业者与科技粉必看",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:opus56andsonnet56",
-   "batch_window": 5
   }
  ],
  "pushed": [
@@ -26536,7 +26523,8 @@
   "cryptanalyticresultfromanthropicpapertitleleaked",
   "creditcardskimmingscriptsusingweb0f28135",
   "河南一女童误饮饮料瓶装工业液体身亡厂家先告知是硫酸后改口是稀释氢氟酸延误救治各方责任该如何认定",
-  "claudesabotagedlateststrata0235release"
+  "claudesabotagedlateststrata0235release",
+  "opus56andsonnet56"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29224,7 +29212,8 @@
   "e:cryptanalyticresultfromanthropicpapertit": "Cryptanalytic result from Anthropic: paper title leaked",
   "e:creditcardskimmingscriptsusingwebrtcfoun": "Credit card skimming scripts using WebRTC found on popular shopping sites",
   "e:河南一女童误饮饮料瓶装工业液体身亡厂家先告知是硫酸后改口是稀释氢氟酸延误救治各方": "河南一女童误饮饮料瓶装工业液体身亡，厂家先告知是硫酸后改口是稀释氢氟酸延误救治，各方责任该如何认定？",
-  "e:claudesabotagedlateststrata0235release": "Claude sabotaged latest Strata 0.2.35 release"
+  "e:claudesabotagedlateststrata0235release": "Claude sabotaged latest Strata 0.2.35 release",
+  "e:opus56andsonnet56": "Opus 5.6 and Sonnet 5.6"
  },
  "a_seen": {
   "东京楼市崩了": {
@@ -29277,5 +29266,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
