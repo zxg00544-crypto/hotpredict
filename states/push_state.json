@@ -23787,19 +23787,6 @@
    "batch_window": 10
   },
   {
-   "key": "张雪回应悬赏千万让孙继海董路对决",
-   "title": "张雪回应悬赏千万让孙继海董路对决",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "拆解千万悬赏背后的个人IP流量变现逻辑与舆论反噬",
-   "hook_reason": "千万悬赏足球对决，张雪孙继海董路冲突拉满",
-   "url": "https://www.toutiao.com/trending/7720855528464809994/",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:张雪回应悬赏千万让孙继海董路对决",
-   "batch_window": 8
-  },
-  {
    "key": "英伟达两大重磅消息",
    "title": "英伟达两大重磅消息",
    "rating": "A",
@@ -23811,6 +23798,32 @@
    "breaking": true,
    "event_id": "e:英伟达两大重磅消息",
    "batch_window": 8
+  },
+  {
+   "key": "80后死亡人数刷屏背后谁是推手",
+   "title": "“80后死亡人数”刷屏 背后谁是推手",
+   "rating": "A",
+   "score": 81.9,
+   "angle": "揭秘'80后猝死'标签化营销,还原真实医疗数据,警示健康焦虑",
+   "hook_reason": "生死焦虑+代际标签,极具情绪穿透力",
+   "url": "https://www.baidu.com/s?wd=%E2%80%9C80%E5%90%8E%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E2%80%9D%E5%88%B7%E5%B1%8F+%E8%83%8C%E5%90%8E%E8%B0%81%E6%98%AF%E6%8E%A8%E6%89%8B&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:80后死亡人数刷屏背后谁是推手",
+   "batch_window": 9
+  },
+  {
+   "key": "公务员等三类人员不得弹性延迟退休",
+   "title": "公务员等三类人员不得弹性延迟退休",
+   "rating": "A",
+   "score": 79.95,
+   "angle": "解读政策细节：哪三类人？弹性延迟退休怎么落地？对你影响多大",
+   "hook_reason": "打工人最关心的退休规则，涉及职业身份与切身利益",
+   "url": "https://s.weibo.com/weibo?q=公务员等三类人员不得弹性延迟退休",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:公务员等三类人员不得弹性延迟退休",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -26531,7 +26544,8 @@
   "puttinglinuxonmyrtxsparklaptopbeb541a0b7",
   "theaicostofjavascriptframeworks",
   "dessathemostauthenticfullduplexsddc4f7c1",
-  "distinctcellularandgeneticdiffer45afb616"
+  "distinctcellularandgeneticdiffer45afb616",
+  "张雪回应悬赏千万让孙继海董路对决"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29188,7 +29202,8 @@
   "e:puttinglinuxonmyrtxsparklaptopbecauseido": "Putting Linux on my RTX Spark laptop because I don't have a Microsoft account",
   "e:theaicostofjavascriptframeworks": "The AI cost of JavaScript frameworks",
   "e:dessathemostauthenticfullduplexspeechmod": "Dessa: the most authentic full-duplex speech model ever built",
-  "e:distinctcellularandgeneticdifferencesinc": "Distinct cellular and genetic differences in colorectal cancer in young patients"
+  "e:distinctcellularandgeneticdifferencesinc": "Distinct cellular and genetic differences in colorectal cancer in young patients",
+  "e:张雪回应悬赏千万让孙继海董路对决": "张雪回应悬赏千万让孙继海董路对决"
  },
  "a_seen": {
   "英伟达回应anthropic限制ai研究": {
@@ -29219,15 +29234,39 @@
    "key": "英伟达两大重磅消息",
    "title": "英伟达两大重磅消息",
    "rating": "A",
-   "score": 82.0,
-   "angle": "解读英伟达消息对算力成本与AI应用层的影响，预判科技股短期波动",
-   "hook_reason": "AI芯片巨头突发重磅消息，关联股市与未来科技走向",
+   "score": 84.5,
+   "angle": "拆解两大消息对国内算力供应链的实质冲击及短线交易机会",
+   "hook_reason": "芯片巨头突发双响，A股算力链瞬间变局",
    "url": "https://s.weibo.com/weibo?q=英伟达两大重磅消息",
    "track": "科技",
    "breaking": true,
    "event_id": "e:英伟达两大重磅消息"
+  },
+  "80后死亡人数刷屏背后谁是推手": {
+   "key": "80后死亡人数刷屏背后谁是推手",
+   "title": "“80后死亡人数”刷屏 背后谁是推手",
+   "rating": "A",
+   "score": 81.9,
+   "angle": "揭秘'80后猝死'标签化营销,还原真实医疗数据,警示健康焦虑",
+   "hook_reason": "生死焦虑+代际标签,极具情绪穿透力",
+   "url": "https://www.baidu.com/s?wd=%E2%80%9C80%E5%90%8E%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E2%80%9D%E5%88%B7%E5%B1%8F+%E8%83%8C%E5%90%8E%E8%B0%81%E6%98%AF%E6%8E%A8%E6%89%8B&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:80后死亡人数刷屏背后谁是推手"
+  },
+  "公务员等三类人员不得弹性延迟退休": {
+   "key": "公务员等三类人员不得弹性延迟退休",
+   "title": "公务员等三类人员不得弹性延迟退休",
+   "rating": "A",
+   "score": 79.95,
+   "angle": "解读政策细节：哪三类人？弹性延迟退休怎么落地？对你影响多大",
+   "hook_reason": "打工人最关心的退休规则，涉及职业身份与切身利益",
+   "url": "https://s.weibo.com/weibo?q=公务员等三类人员不得弹性延迟退休",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:公务员等三类人员不得弹性延迟退休"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
