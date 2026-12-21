@@ -23787,19 +23787,6 @@
    "batch_window": 10
   },
   {
-   "key": "英伟达两大重磅消息",
-   "title": "英伟达两大重磅消息",
-   "rating": "A",
-   "score": 82.0,
-   "angle": "解读英伟达消息对算力成本与AI应用层的影响，预判科技股短期波动",
-   "hook_reason": "AI芯片巨头突发重磅消息，关联股市与未来科技走向",
-   "url": "https://s.weibo.com/weibo?q=英伟达两大重磅消息",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:英伟达两大重磅消息",
-   "batch_window": 8
-  },
-  {
    "key": "80后死亡人数刷屏背后谁是推手",
    "title": "“80后死亡人数”刷屏 背后谁是推手",
    "rating": "A",
@@ -23824,6 +23811,32 @@
    "breaking": true,
    "event_id": "e:公务员等三类人员不得弹性延迟退休",
    "batch_window": 9
+  },
+  {
+   "key": "为什么说美国必然弃台",
+   "title": "为什么说美国必然“弃台”",
+   "rating": "A",
+   "score": 86.9,
+   "angle": "从最新外交动态切入，解析美国战略收缩背后的利益逻辑",
+   "hook_reason": "突发美台博弈变局，地缘政治悬念拉满",
+   "url": "https://www.toutiao.com/trending/7721420662501572627/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:为什么说美国必然弃台",
+   "batch_window": 10
+  },
+  {
+   "key": "anthropicsdeveloperbacklashhasof32317c4e",
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "rating": "A",
+   "score": 84.0,
+   "angle": "解析Anthropic开发者社区为何因新政策/产品引发GitHub史上最大规模抗议",
+   "hook_reason": "AI巨头GitHub纪录崩盘，开发者大规模反叛",
+   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropicsdeveloperbacklashhasofficially",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -26545,7 +26558,8 @@
   "theaicostofjavascriptframeworks",
   "dessathemostauthenticfullduplexsddc4f7c1",
   "distinctcellularandgeneticdiffer45afb616",
-  "张雪回应悬赏千万让孙继海董路对决"
+  "张雪回应悬赏千万让孙继海董路对决",
+  "英伟达两大重磅消息"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29203,7 +29217,8 @@
   "e:theaicostofjavascriptframeworks": "The AI cost of JavaScript frameworks",
   "e:dessathemostauthenticfullduplexspeechmod": "Dessa: the most authentic full-duplex speech model ever built",
   "e:distinctcellularandgeneticdifferencesinc": "Distinct cellular and genetic differences in colorectal cancer in young patients",
-  "e:张雪回应悬赏千万让孙继海董路对决": "张雪回应悬赏千万让孙继海董路对决"
+  "e:张雪回应悬赏千万让孙继海董路对决": "张雪回应悬赏千万让孙继海董路对决",
+  "e:英伟达两大重磅消息": "英伟达两大重磅消息"
  },
  "a_seen": {
   "英伟达回应anthropic限制ai研究": {
@@ -29265,8 +29280,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:公务员等三类人员不得弹性延迟退休"
+  },
+  "为什么说美国必然弃台": {
+   "key": "为什么说美国必然弃台",
+   "title": "为什么说美国必然“弃台”",
+   "rating": "A",
+   "score": 86.9,
+   "angle": "从最新外交动态切入，解析美国战略收缩背后的利益逻辑",
+   "hook_reason": "突发美台博弈变局，地缘政治悬念拉满",
+   "url": "https://www.toutiao.com/trending/7721420662501572627/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:为什么说美国必然弃台"
+  },
+  "anthropicsdeveloperbacklashhasof32317c4e": {
+   "key": "anthropicsdeveloperbacklashhasof32317c4e",
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "rating": "A",
+   "score": 84.0,
+   "angle": "解析Anthropic开发者社区为何因新政策/产品引发GitHub史上最大规模抗议",
+   "hook_reason": "AI巨头GitHub纪录崩盘，开发者大规模反叛",
+   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropicsdeveloperbacklashhasofficially"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
