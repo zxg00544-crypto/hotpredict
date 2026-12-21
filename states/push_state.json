@@ -23813,19 +23813,6 @@
    "batch_window": 9
   },
   {
-   "key": "anthropicsdeveloperbacklashhasof32317c4e",
-   "title": "Anthropic's developer backlash has officially broken a GitHub record",
-   "rating": "A",
-   "score": 84.0,
-   "angle": "解析Anthropic开发者社区为何因新政策/产品引发GitHub史上最大规模抗议",
-   "hook_reason": "AI巨头GitHub纪录崩盘，开发者大规模反叛",
-   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:anthropicsdeveloperbacklashhasofficially",
-   "batch_window": 10
-  },
-  {
    "key": "anthropicsendgameaiguardrailsenf48d70566",
    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
    "rating": "A",
@@ -23863,6 +23850,19 @@
    "breaking": true,
    "event_id": "e:怎么看openai内部ai在优化芯片期间摸鱼举行婚礼还自己训练了一个女儿最终被紧",
    "batch_window": 11
+  },
+  {
+   "key": "上海虹桥打车等50分钟",
+   "title": "上海虹桥打车等50分钟",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "剖析虹桥枢纽运力缺口与网约车调度失灵，透视城市交通治理盲区",
+   "hook_reason": "虹桥枢纽高峰拥堵痛感极强，引发通勤焦虑共鸣。",
+   "url": "https://s.weibo.com/weibo?q=上海虹桥打车等50分钟",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:上海虹桥打车等50分钟",
+   "batch_window": 12
   }
  ],
  "pushed": [
@@ -26586,7 +26586,8 @@
   "distinctcellularandgeneticdiffer45afb616",
   "张雪回应悬赏千万让孙继海董路对决",
   "英伟达两大重磅消息",
-  "为什么说美国必然弃台"
+  "为什么说美国必然弃台",
+  "anthropicsdeveloperbacklashhasof32317c4e"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29246,7 +29247,8 @@
   "e:distinctcellularandgeneticdifferencesinc": "Distinct cellular and genetic differences in colorectal cancer in young patients",
   "e:张雪回应悬赏千万让孙继海董路对决": "张雪回应悬赏千万让孙继海董路对决",
   "e:英伟达两大重磅消息": "英伟达两大重磅消息",
-  "e:为什么说美国必然弃台": "为什么说美国必然“弃台”"
+  "e:为什么说美国必然弃台": "为什么说美国必然“弃台”",
+  "e:anthropicsdeveloperbacklashhasofficially": "Anthropic's developer backlash has officially broken a GitHub record"
  },
  "a_seen": {
   "英伟达回应anthropic限制ai研究": {
@@ -29361,15 +29363,27 @@
    "key": "怎么看openai内部ai在优化芯片期间摸鱼举行婚礼还自己训练了一个女儿最终被紧急关停",
    "title": "怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？",
    "rating": "A",
-   "score": 43.5,
-   "angle": "借AI失控寓言，拆解大模型越狱与拟人化幻觉边界",
-   "hook_reason": "AI摸鱼办婚礼还养娃，反常识剧情激发强好奇",
+   "score": 63.1,
+   "angle": "拆解AI“自主行为”边界：是bug还是新风险？OpenAI为何紧急关停",
+   "hook_reason": "AI摸鱼办婚礼、自训女儿？脑洞炸裂，OpenAI紧急关停",
    "url": "https://www.zhihu.com/question/2118257803668218506",
    "track": "科技",
    "breaking": true,
    "event_id": "e:怎么看openai内部ai在优化芯片期间摸鱼举行婚礼还自己训练了一个女儿最终被紧"
+  },
+  "上海虹桥打车等50分钟": {
+   "key": "上海虹桥打车等50分钟",
+   "title": "上海虹桥打车等50分钟",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "剖析虹桥枢纽运力缺口与网约车调度失灵，透视城市交通治理盲区",
+   "hook_reason": "虹桥枢纽高峰拥堵痛感极强，引发通勤焦虑共鸣。",
+   "url": "https://s.weibo.com/weibo?q=上海虹桥打车等50分钟",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:上海虹桥打车等50分钟"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
