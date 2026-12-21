@@ -18392,19 +18392,6 @@
    "batch_window": 21
   },
   {
-   "key": "whoinwashingtonownsandtradesnvidiastock",
-   "title": "Who in Washington owns and trades Nvidia stock",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "拆解美国政商关系：谁在交易英伟达？政策与市场的双向奔赴与风险。",
-   "hook_reason": "华盛顿权力圈与芯片巨头的利益绑定，政治财经深度揭秘。",
-   "url": "https://www.kadoa.com/congress/insights/trump-nvidia",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:whoinwashingtonownsandtradesnvidiastock",
-   "batch_window": 22
-  },
-  {
    "key": "ai短剧丑狐爆火后引发大量讨论它能戳中观众的核心原因是什么",
    "title": "AI 短剧《丑狐》爆火后引发大量讨论，它能戳中观众的核心原因是什么？",
    "rating": "A",
@@ -26557,7 +26544,8 @@
   "ai短剧十亿播放",
   "执金钗田曦薇陈星旭",
   "以色列监管机构与meta就whatsapp人工智能代理达成协议instinct",
-  "anthropic全球大模型营收第一"
+  "anthropic全球大模型营收第一",
+  "whoinwashingtonownsandtradesnvidiastock"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29240,7 +29228,8 @@
   "e:ai短剧十亿播放": "AI短剧十亿播放",
   "e:执金钗田曦薇陈星旭": "执金钗 田曦薇陈星旭",
   "e:以色列监管机构与meta就whatsapp人工智能代理达成协议instinct": "以色列监管机构与Meta就WhatsApp人工智能代理达成协议，Instinct",
-  "e:anthropic全球大模型营收第一": "Anthropic全球大模型营收第一"
+  "e:anthropic全球大模型营收第一": "Anthropic全球大模型营收第一",
+  "e:whoinwashingtonownsandtradesnvidiastock": "Who in Washington owns and trades Nvidia stock"
  },
  "a_seen": {
   "东京楼市崩了": {
@@ -29257,5 +29246,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
