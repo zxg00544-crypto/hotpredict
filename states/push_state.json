@@ -23824,6 +23824,19 @@
    "breaking": true,
    "event_id": "e:女童误饮液体身亡厂家称硫酸后改口",
    "batch_window": 22
+  },
+  {
+   "key": "anthropic全球大模型营收第一",
+   "title": "Anthropic全球大模型营收第一",
+   "rating": "A",
+   "score": 84.76,
+   "angle": "Anthropic登顶营收意味着B端企业级AI市场爆发，C端叙事退潮",
+   "hook_reason": "大模型营收第一打破OpenAI垄断预期，AI商业格局生变",
+   "url": "https://s.weibo.com/weibo?q=Anthropic全球大模型营收第一",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic全球大模型营收第一",
+   "batch_window": 22
   }
  ],
  "pushed": [
@@ -29447,6 +29460,18 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:女童误饮液体身亡厂家称硫酸后改口"
+  },
+  "anthropic全球大模型营收第一": {
+   "key": "anthropic全球大模型营收第一",
+   "title": "Anthropic全球大模型营收第一",
+   "rating": "A",
+   "score": 84.76,
+   "angle": "Anthropic登顶营收意味着B端企业级AI市场爆发，C端叙事退潮",
+   "hook_reason": "大模型营收第一打破OpenAI垄断预期，AI商业格局生变",
+   "url": "https://s.weibo.com/weibo?q=Anthropic全球大模型营收第一",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic全球大模型营收第一"
   }
  },
  "breaking_count": 10,
