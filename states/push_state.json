@@ -23852,17 +23852,17 @@
    "batch_window": 11
   },
   {
-   "key": "上海虹桥打车等50分钟",
-   "title": "上海虹桥打车等50分钟",
+   "key": "如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗",
+   "title": "如何看待 21 日江淮汽车开盘跌超 7%？后续还会继续下跌吗？",
    "rating": "A",
-   "score": 90.5,
-   "angle": "剖析虹桥枢纽运力缺口与网约车调度失灵，透视城市交通治理盲区",
-   "hook_reason": "虹桥枢纽高峰拥堵痛感极强，引发通勤焦虑共鸣。",
-   "url": "https://s.weibo.com/weibo?q=上海虹桥打车等50分钟",
-   "track": "社会热点",
+   "score": 84.0,
+   "angle": "拆解江淮大跌逻辑：是资金出逃还是基本面恶化？未来一周关键支撑位与反转信号",
+   "hook_reason": "江淮大跌7%引发散户恐慌，后续走势悬念极强",
+   "url": "https://www.zhihu.com/question/2118277468314531009",
+   "track": "财经",
    "breaking": true,
-   "event_id": "e:上海虹桥打车等50分钟",
-   "batch_window": 12
+   "event_id": "e:如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗",
+   "batch_window": 13
   }
  ],
  "pushed": [
@@ -26587,7 +26587,8 @@
   "张雪回应悬赏千万让孙继海董路对决",
   "英伟达两大重磅消息",
   "为什么说美国必然弃台",
-  "anthropicsdeveloperbacklashhasof32317c4e"
+  "anthropicsdeveloperbacklashhasof32317c4e",
+  "上海虹桥打车等50分钟"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29248,7 +29249,8 @@
   "e:张雪回应悬赏千万让孙继海董路对决": "张雪回应悬赏千万让孙继海董路对决",
   "e:英伟达两大重磅消息": "英伟达两大重磅消息",
   "e:为什么说美国必然弃台": "为什么说美国必然“弃台”",
-  "e:anthropicsdeveloperbacklashhasofficially": "Anthropic's developer backlash has officially broken a GitHub record"
+  "e:anthropicsdeveloperbacklashhasofficially": "Anthropic's developer backlash has officially broken a GitHub record",
+  "e:上海虹桥打车等50分钟": "上海虹桥打车等50分钟"
  },
  "a_seen": {
   "英伟达回应anthropic限制ai研究": {
@@ -29382,8 +29384,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:上海虹桥打车等50分钟"
+  },
+  "如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗": {
+   "key": "如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗",
+   "title": "如何看待 21 日江淮汽车开盘跌超 7%？后续还会继续下跌吗？",
+   "rating": "A",
+   "score": 84.0,
+   "angle": "拆解江淮大跌逻辑：是资金出逃还是基本面恶化？未来一周关键支撑位与反转信号",
+   "hook_reason": "江淮大跌7%引发散户恐慌，后续走势悬念极强",
+   "url": "https://www.zhihu.com/question/2118277468314531009",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
