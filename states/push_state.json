@@ -23787,19 +23787,6 @@
    "batch_window": 10
   },
   {
-   "key": "公务员等三类人员不得弹性延迟退休",
-   "title": "公务员等三类人员不得弹性延迟退休",
-   "rating": "A",
-   "score": 79.95,
-   "angle": "解读政策细节：哪三类人？弹性延迟退休怎么落地？对你影响多大",
-   "hook_reason": "打工人最关心的退休规则，涉及职业身份与切身利益",
-   "url": "https://s.weibo.com/weibo?q=公务员等三类人员不得弹性延迟退休",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:公务员等三类人员不得弹性延迟退休",
-   "batch_window": 9
-  },
-  {
    "key": "anthropicsendgameaiguardrailsenf48d70566",
    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
    "rating": "A",
@@ -26605,7 +26592,8 @@
   "上海网约车司机称不加5块钱不接",
   "如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗",
   "goodbyeanthropic",
-  "80后死亡人数刷屏背后谁是推手"
+  "80后死亡人数刷屏背后谁是推手",
+  "公务员等三类人员不得弹性延迟退休"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29271,7 +29259,8 @@
   "e:上海网约车司机称不加5块钱不接": "上海网约车司机称不加5块钱不接",
   "e:如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗": "如何看待 21 日江淮汽车开盘跌超 7%？后续还会继续下跌吗？",
   "e:goodbyeanthropic": "Goodbye, Anthropic",
-  "e:80后死亡人数刷屏背后谁是推手": "“80后死亡人数”刷屏 背后谁是推手"
+  "e:80后死亡人数刷屏背后谁是推手": "“80后死亡人数”刷屏 背后谁是推手",
+  "e:公务员等三类人员不得弹性延迟退休": "公务员等三类人员不得弹性延迟退休"
  },
  "a_seen": {
   "英伟达回应anthropic限制ai研究": {
@@ -29480,5 +29469,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 17
+ "a_pushed_window": 18
 }
