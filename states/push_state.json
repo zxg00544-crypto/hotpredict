@@ -13387,19 +13387,6 @@
    "batch_window": 12
   },
   {
-   "key": "distinctcellularandgeneticdiffer45afb616",
-   "title": "Distinct cellular and genetic differences in colorectal cancer in young patients",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "从年轻人群癌症发病上升切入，探讨该研究对早筛策略和靶向治疗的潜在影响",
-   "hook_reason": "年轻患者结直肠癌发病机制被首次系统解析，颠覆传统老年病认知",
-   "url": "https://www.dana-farber.org/newsroom/news-releases/2026/study-reveals-distinct-cellular-and-genetic-differences-in-colorectal-cancer-in-younger-patients",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:distinctcellularandgeneticdifferencesinc",
-   "batch_window": 14
-  },
-  {
    "key": "厉娜的工作联系方式变了",
    "title": "厉娜的工作联系方式变了",
    "rating": "A",
@@ -23798,6 +23785,32 @@
    "breaking": true,
    "event_id": "e:美国家庭为ai付费占比年内翻倍chatgpt覆盖率超三分之二",
    "batch_window": 10
+  },
+  {
+   "key": "张雪回应悬赏千万让孙继海董路对决",
+   "title": "张雪回应悬赏千万让孙继海董路对决",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "拆解千万悬赏背后的个人IP流量变现逻辑与舆论反噬",
+   "hook_reason": "千万悬赏足球对决，张雪孙继海董路冲突拉满",
+   "url": "https://www.toutiao.com/trending/7720855528464809994/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:张雪回应悬赏千万让孙继海董路对决",
+   "batch_window": 8
+  },
+  {
+   "key": "英伟达两大重磅消息",
+   "title": "英伟达两大重磅消息",
+   "rating": "A",
+   "score": 82.0,
+   "angle": "解读英伟达消息对算力成本与AI应用层的影响，预判科技股短期波动",
+   "hook_reason": "AI芯片巨头突发重磅消息，关联股市与未来科技走向",
+   "url": "https://s.weibo.com/weibo?q=英伟达两大重磅消息",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达两大重磅消息",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -26517,7 +26530,8 @@
   "newyorkcitysiconichorsedrawncarr11798e4f",
   "puttinglinuxonmyrtxsparklaptopbeb541a0b7",
   "theaicostofjavascriptframeworks",
-  "dessathemostauthenticfullduplexsddc4f7c1"
+  "dessathemostauthenticfullduplexsddc4f7c1",
+  "distinctcellularandgeneticdiffer45afb616"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29173,9 +29187,47 @@
   "e:newyorkcitysiconichorsedrawncarriagesexp": "New York City's iconic horse-drawn carriages expected to take their last trot",
   "e:puttinglinuxonmyrtxsparklaptopbecauseido": "Putting Linux on my RTX Spark laptop because I don't have a Microsoft account",
   "e:theaicostofjavascriptframeworks": "The AI cost of JavaScript frameworks",
-  "e:dessathemostauthenticfullduplexspeechmod": "Dessa: the most authentic full-duplex speech model ever built"
+  "e:dessathemostauthenticfullduplexspeechmod": "Dessa: the most authentic full-duplex speech model ever built",
+  "e:distinctcellularandgeneticdifferencesinc": "Distinct cellular and genetic differences in colorectal cancer in young patients"
  },
- "a_seen": {},
+ "a_seen": {
+  "英伟达回应anthropic限制ai研究": {
+   "key": "英伟达回应anthropic限制ai研究",
+   "title": "英伟达回应Anthropic限制AI研究",
+   "rating": "A",
+   "score": 81.5,
+   "angle": "英伟达为何反水？算力垄断下的生态博弈",
+   "hook_reason": "AI巨头博弈，算力与研究的权力制衡",
+   "url": "https://s.weibo.com/weibo?q=英伟达回应Anthropic限制AI研究",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:泽连斯基回应特朗普称普京为朋友"
+  },
+  "张雪回应悬赏千万让孙继海董路对决": {
+   "key": "张雪回应悬赏千万让孙继海董路对决",
+   "title": "张雪回应悬赏千万让孙继海董路对决",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "拆解千万悬赏背后的个人IP流量变现逻辑与舆论反噬",
+   "hook_reason": "千万悬赏足球对决，张雪孙继海董路冲突拉满",
+   "url": "https://www.toutiao.com/trending/7720855528464809994/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:张雪回应悬赏千万让孙继海董路对决"
+  },
+  "英伟达两大重磅消息": {
+   "key": "英伟达两大重磅消息",
+   "title": "英伟达两大重磅消息",
+   "rating": "A",
+   "score": 82.0,
+   "angle": "解读英伟达消息对算力成本与AI应用层的影响，预判科技股短期波动",
+   "hook_reason": "AI芯片巨头突发重磅消息，关联股市与未来科技走向",
+   "url": "https://s.weibo.com/weibo?q=英伟达两大重磅消息",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:英伟达两大重磅消息"
+  }
+ },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
