@@ -19718,19 +19718,6 @@
    "batch_window": 4
   },
   {
-   "key": "cryptanalyticresultfromanthropicpapertitleleaked",
-   "title": "Cryptanalytic result from Anthropic: paper title leaked",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "深挖泄露内容，分析对大模型安全合规及行业竞争格局的潜在影响",
-   "hook_reason": "Anthropic内部文件泄露，AI巨头安全边界受冲击",
-   "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:cryptanalyticresultfromanthropicpapertit",
-   "batch_window": 5
-  },
-  {
    "key": "如何看待刘炽平称腾讯ai没有达到预期会降低开支姚顺雨等ai程序员会被裁员降薪吗",
    "title": "如何看待刘炽平称腾讯ai没有达到预期会降低开支，姚顺雨等ai程序员会被裁员/降薪吗？",
    "rating": "A",
@@ -26545,7 +26532,8 @@
   "执金钗田曦薇陈星旭",
   "以色列监管机构与meta就whatsapp人工智能代理达成协议instinct",
   "anthropic全球大模型营收第一",
-  "whoinwashingtonownsandtradesnvidiastock"
+  "whoinwashingtonownsandtradesnvidiastock",
+  "cryptanalyticresultfromanthropicpapertitleleaked"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29229,7 +29217,8 @@
   "e:执金钗田曦薇陈星旭": "执金钗 田曦薇陈星旭",
   "e:以色列监管机构与meta就whatsapp人工智能代理达成协议instinct": "以色列监管机构与Meta就WhatsApp人工智能代理达成协议，Instinct",
   "e:anthropic全球大模型营收第一": "Anthropic全球大模型营收第一",
-  "e:whoinwashingtonownsandtradesnvidiastock": "Who in Washington owns and trades Nvidia stock"
+  "e:whoinwashingtonownsandtradesnvidiastock": "Who in Washington owns and trades Nvidia stock",
+  "e:cryptanalyticresultfromanthropicpapertit": "Cryptanalytic result from Anthropic: paper title leaked"
  },
  "a_seen": {
   "东京楼市崩了": {
@@ -29246,5 +29235,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
