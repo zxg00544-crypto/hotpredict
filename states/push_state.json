@@ -14986,19 +14986,6 @@
    "batch_window": 2
   },
   {
-   "key": "oursmallestmostefficientmodelmuseember",
-   "title": "Our Smallest, Most Efficient Model: Muse Ember",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "解读Muse Ember如何降低端侧AI门槛，颠覆大模型“越大越强”的认知",
-   "hook_reason": "Meta发布史上最小高效模型，AI算力与成本革命",
-   "url": "https://research.meta.ai/blog/muse-ember",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:oursmallestmostefficientmodelmuseember",
-   "batch_window": 3
-  },
-  {
    "key": "美国国务卿鲁比奥德国英国和法国官员也在阿布扎比",
    "title": "美国国务卿鲁比奥：德国、英国和法国官员也在阿布扎比。",
    "rating": "A",
@@ -26581,7 +26568,8 @@
   "goodbyeanthropic",
   "80后死亡人数刷屏背后谁是推手",
   "公务员等三类人员不得弹性延迟退休",
-  "anthropicsendgameaiguardrailsenf48d70566"
+  "anthropicsendgameaiguardrailsenf48d70566",
+  "oursmallestmostefficientmodelmuseember"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29249,7 +29237,8 @@
   "e:goodbyeanthropic": "Goodbye, Anthropic",
   "e:80后死亡人数刷屏背后谁是推手": "“80后死亡人数”刷屏 背后谁是推手",
   "e:公务员等三类人员不得弹性延迟退休": "公务员等三类人员不得弹性延迟退休",
-  "e:anthropicsendgameaiguardrailsenforcedbyl": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
+  "e:anthropicsendgameaiguardrailsenforcedbyl": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+  "e:oursmallestmostefficientmodelmuseember": "Our Smallest, Most Efficient Model: Muse Ember"
  },
  "a_seen": {
   "英伟达回应anthropic限制ai研究": {
@@ -29458,5 +29447,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
