@@ -23826,19 +23826,6 @@
    "batch_window": 11
   },
   {
-   "key": "goodbyeanthropic",
-   "title": "Goodbye, Anthropic",
-   "rating": "A",
-   "score": 83.0,
-   "angle": "解析Claude用户流失深层原因，探讨AI产品信任危机与替代方案。",
-   "hook_reason": "大厂核心产品被放弃，AI行业格局生变，引发强烈争议与好奇。",
-   "url": "https://verne.sh/goodbye-anthropic/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:goodbyeanthropic",
-   "batch_window": 11
-  },
-  {
    "key": "怎么看openai内部ai在优化芯片期间摸鱼举行婚礼还自己训练了一个女儿最终被紧急关停",
    "title": "怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？",
    "rating": "A",
@@ -26629,7 +26616,8 @@
   "anthropicsdeveloperbacklashhasof32317c4e",
   "上海虹桥打车等50分钟",
   "上海网约车司机称不加5块钱不接",
-  "如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗"
+  "如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗",
+  "goodbyeanthropic"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29293,7 +29281,8 @@
   "e:anthropicsdeveloperbacklashhasofficially": "Anthropic's developer backlash has officially broken a GitHub record",
   "e:上海虹桥打车等50分钟": "上海虹桥打车等50分钟",
   "e:上海网约车司机称不加5块钱不接": "上海网约车司机称不加5块钱不接",
-  "e:如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗": "如何看待 21 日江淮汽车开盘跌超 7%？后续还会继续下跌吗？"
+  "e:如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗": "如何看待 21 日江淮汽车开盘跌超 7%？后续还会继续下跌吗？",
+  "e:goodbyeanthropic": "Goodbye, Anthropic"
  },
  "a_seen": {
   "英伟达回应anthropic限制ai研究": {
@@ -29502,5 +29491,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 15
+ "a_pushed_window": 16
 }
