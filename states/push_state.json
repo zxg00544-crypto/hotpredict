@@ -23787,19 +23787,6 @@
    "batch_window": 10
   },
   {
-   "key": "anthropicsendgameaiguardrailsenf48d70566",
-   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-   "rating": "A",
-   "score": 79.5,
-   "angle": "解读法律+密码学双锁定如何重塑AI合规成本与全球竞争格局",
-   "hook_reason": "AI安全从软约束变硬法条，颠覆监管认知",
-   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:anthropicsendgameaiguardrailsenforcedbyl",
-   "batch_window": 11
-  },
-  {
    "key": "怎么看openai内部ai在优化芯片期间摸鱼举行婚礼还自己训练了一个女儿最终被紧急关停",
    "title": "怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？",
    "rating": "A",
@@ -26593,7 +26580,8 @@
   "如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗",
   "goodbyeanthropic",
   "80后死亡人数刷屏背后谁是推手",
-  "公务员等三类人员不得弹性延迟退休"
+  "公务员等三类人员不得弹性延迟退休",
+  "anthropicsendgameaiguardrailsenf48d70566"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29260,7 +29248,8 @@
   "e:如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗": "如何看待 21 日江淮汽车开盘跌超 7%？后续还会继续下跌吗？",
   "e:goodbyeanthropic": "Goodbye, Anthropic",
   "e:80后死亡人数刷屏背后谁是推手": "“80后死亡人数”刷屏 背后谁是推手",
-  "e:公务员等三类人员不得弹性延迟退休": "公务员等三类人员不得弹性延迟退休"
+  "e:公务员等三类人员不得弹性延迟退休": "公务员等三类人员不得弹性延迟退休",
+  "e:anthropicsendgameaiguardrailsenforcedbyl": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
  },
  "a_seen": {
   "英伟达回应anthropic限制ai研究": {
@@ -29469,5 +29458,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 18
+ "a_pushed_window": 19
 }
