@@ -23813,19 +23813,6 @@
    "batch_window": 14
   },
   {
-   "key": "女童误饮液体身亡厂家称硫酸后改口",
-   "title": "女童误饮液体身亡厂家称硫酸后改口",
-   "rating": "A",
-   "score": 98.0,
-   "angle": "厂家改口疑云：从硫酸到不明液体的反转背后，普通家庭的维权困境与安全标准缺口",
-   "hook_reason": "女童误饮身亡，厂家先称硫酸后改口，反转引众怒",
-   "url": "https://s.weibo.com/weibo?q=女童误饮液体身亡厂家称硫酸后改口",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:女童误饮液体身亡厂家称硫酸后改口",
-   "batch_window": 22
-  },
-  {
    "key": "anthropic全球大模型营收第一",
    "title": "Anthropic全球大模型营收第一",
    "rating": "A",
@@ -23837,6 +23824,19 @@
    "breaking": true,
    "event_id": "e:anthropic全球大模型营收第一",
    "batch_window": 22
+  },
+  {
+   "key": "gptadahelpsphysicistsmakeprogresc05a5c91",
+   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "rating": "A",
+   "score": 77.5,
+   "angle": "解析GPT-Ada如何将前沿AI逻辑应用于基础物理，探讨AI对科研范式的颠覆性影响",
+   "hook_reason": "OpenAI新模型攻克数十年物理难题，AI科研能力再次跃升",
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:gptadahelpsphysicistsmakeprogressondecad",
+   "batch_window": 23
   }
  ],
  "pushed": [
@@ -26571,7 +26571,8 @@
   "anthropicsendgameaiguardrailsenf48d70566",
   "oursmallestmostefficientmodelmuseember",
   "everymaccomeswithanundocumentedffe9d16e1",
-  "fm1workbench"
+  "fm1workbench",
+  "女童误饮液体身亡厂家称硫酸后改口"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29242,7 +29243,8 @@
   "e:anthropicsendgameaiguardrailsenforcedbyl": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
   "e:oursmallestmostefficientmodelmuseember": "Our Smallest, Most Efficient Model: Muse Ember",
   "e:everymaccomeswithanundocumentedfamilymem": "Every Mac comes with an (undocumented) family member classifier",
-  "e:fm1workbench": "FM-1 Workbench"
+  "e:fm1workbench": "FM-1 Workbench",
+  "e:女童误饮液体身亡厂家称硫酸后改口": "女童误饮液体身亡厂家称硫酸后改口"
  },
  "a_seen": {
   "英伟达回应anthropic限制ai研究": {
@@ -29472,8 +29474,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:anthropic全球大模型营收第一"
+  },
+  "gptadahelpsphysicistsmakeprogresc05a5c91": {
+   "key": "gptadahelpsphysicistsmakeprogresc05a5c91",
+   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "rating": "A",
+   "score": 77.5,
+   "angle": "解析GPT-Ada如何将前沿AI逻辑应用于基础物理，探讨AI对科研范式的颠覆性影响",
+   "hook_reason": "OpenAI新模型攻克数十年物理难题，AI科研能力再次跃升",
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:gptadahelpsphysicistsmakeprogressondecad"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
