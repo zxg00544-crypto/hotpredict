@@ -23865,19 +23865,6 @@
    "batch_window": 13
   },
   {
-   "key": "上海网约车司机称不加5块钱不接",
-   "title": "上海网约车司机称不加5块钱不接",
-   "rating": "A",
-   "score": 92.35,
-   "angle": "剖析算法压榨与生存底线：为何普通司机开始学会对平台说‘不’",
-   "hook_reason": "打工人怒拒加价，揭开平台与司机利益矛盾",
-   "url": "https://s.weibo.com/weibo?q=上海网约车司机称不加5块钱不接",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:上海网约车司机称不加5块钱不接",
-   "batch_window": 13
-  },
-  {
    "key": "发18亿老板辞退嫌母丑员工",
    "title": "发1.8亿老板辞退嫌母丑员工",
    "rating": "A",
@@ -23915,6 +23902,19 @@
    "breaking": true,
    "event_id": "e:openai声称实验ai虚拟办婚礼",
    "batch_window": 13
+  },
+  {
+   "key": "deepseek包揽全球调用量前三",
+   "title": "DeepSeek包揽全球调用量前三",
+   "rating": "A",
+   "score": 59.28,
+   "angle": "解析DeepSeek包揽前三背后的模型架构优势与低成本战略，预判对硅谷巨头及国产芯片链的重构。",
+   "hook_reason": "国产AI逆袭全球前三，技术自信与地缘博弈双重情绪引爆点。",
+   "url": "https://s.weibo.com/weibo?q=DeepSeek包揽全球调用量前三",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseek包揽全球调用量前三",
+   "batch_window": 14
   }
  ],
  "pushed": [
@@ -26640,7 +26640,8 @@
   "英伟达两大重磅消息",
   "为什么说美国必然弃台",
   "anthropicsdeveloperbacklashhasof32317c4e",
-  "上海虹桥打车等50分钟"
+  "上海虹桥打车等50分钟",
+  "上海网约车司机称不加5块钱不接"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29302,7 +29303,8 @@
   "e:英伟达两大重磅消息": "英伟达两大重磅消息",
   "e:为什么说美国必然弃台": "为什么说美国必然“弃台”",
   "e:anthropicsdeveloperbacklashhasofficially": "Anthropic's developer backlash has officially broken a GitHub record",
-  "e:上海虹桥打车等50分钟": "上海虹桥打车等50分钟"
+  "e:上海虹桥打车等50分钟": "上海虹桥打车等50分钟",
+  "e:上海网约车司机称不加5块钱不接": "上海网约车司机称不加5块钱不接"
  },
  "a_seen": {
   "英伟达回应anthropic限制ai研究": {
@@ -29496,8 +29498,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:openai声称实验ai虚拟办婚礼"
+  },
+  "deepseek包揽全球调用量前三": {
+   "key": "deepseek包揽全球调用量前三",
+   "title": "DeepSeek包揽全球调用量前三",
+   "rating": "A",
+   "score": 59.28,
+   "angle": "解析DeepSeek包揽前三背后的模型架构优势与低成本战略，预判对硅谷巨头及国产芯片链的重构。",
+   "hook_reason": "国产AI逆袭全球前三，技术自信与地缘博弈双重情绪引爆点。",
+   "url": "https://s.weibo.com/weibo?q=DeepSeek包揽全球调用量前三",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseek包揽全球调用量前三"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 13
+ "a_pushed_window": 14
 }
