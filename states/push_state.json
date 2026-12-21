@@ -19068,19 +19068,6 @@
    "batch_window": 2
   },
   {
-   "key": "creditcardskimmingscriptsusingweb0f28135",
-   "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "揭秘WebRTC新漏洞如何绕过浏览器防护，普通人如何紧急自查支付安全",
-   "hook_reason": "黑五大促期间网页自动盗刷信用卡，隐私红线被突破，恐慌感极强",
-   "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:creditcardskimmingscriptsusingwebrtcfoun",
-   "batch_window": 2
-  },
-  {
    "key": "a股放量暴涨国家队稳市",
    "title": "A股放量暴涨 国家队稳市",
    "rating": "A",
@@ -23785,6 +23772,19 @@
    "breaking": true,
    "event_id": "e:deepseek包揽全球调用量前三",
    "batch_window": 14
+  },
+  {
+   "key": "河南一女童误饮饮料瓶装工业液体身亡厂家先告知是硫酸后改口是稀释氢氟酸延误救治各方责任该如何认定",
+   "title": "河南一女童误饮饮料瓶装工业液体身亡，厂家先告知是硫酸后改口是稀释氢氟酸延误救治，各方责任该如何认定？",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "剖析厂家改口背后的法律与舆论博弈，各方责任认定关键节点",
+   "hook_reason": "孩子误饮致死，厂家改口致延误救治，责任认定争议巨大",
+   "url": "https://www.zhihu.com/question/2118448410164516079",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:河南一女童误饮饮料瓶装工业液体身亡厂家先告知是硫酸后改口是稀释氢氟酸延误救治各方",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -26533,7 +26533,8 @@
   "以色列监管机构与meta就whatsapp人工智能代理达成协议instinct",
   "anthropic全球大模型营收第一",
   "whoinwashingtonownsandtradesnvidiastock",
-  "cryptanalyticresultfromanthropicpapertitleleaked"
+  "cryptanalyticresultfromanthropicpapertitleleaked",
+  "creditcardskimmingscriptsusingweb0f28135"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29218,7 +29219,8 @@
   "e:以色列监管机构与meta就whatsapp人工智能代理达成协议instinct": "以色列监管机构与Meta就WhatsApp人工智能代理达成协议，Instinct",
   "e:anthropic全球大模型营收第一": "Anthropic全球大模型营收第一",
   "e:whoinwashingtonownsandtradesnvidiastock": "Who in Washington owns and trades Nvidia stock",
-  "e:cryptanalyticresultfromanthropicpapertit": "Cryptanalytic result from Anthropic: paper title leaked"
+  "e:cryptanalyticresultfromanthropicpapertit": "Cryptanalytic result from Anthropic: paper title leaked",
+  "e:creditcardskimmingscriptsusingwebrtcfoun": "Credit card skimming scripts using WebRTC found on popular shopping sites"
  },
  "a_seen": {
   "东京楼市崩了": {
@@ -29232,8 +29234,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:东京楼市崩了"
+  },
+  "河南一女童误饮饮料瓶装工业液体身亡厂家先告知是硫酸后改口是稀释氢氟酸延误救治各方责任该如何认定": {
+   "key": "河南一女童误饮饮料瓶装工业液体身亡厂家先告知是硫酸后改口是稀释氢氟酸延误救治各方责任该如何认定",
+   "title": "河南一女童误饮饮料瓶装工业液体身亡，厂家先告知是硫酸后改口是稀释氢氟酸延误救治，各方责任该如何认定？",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "剖析厂家改口背后的法律与舆论博弈，各方责任认定关键节点",
+   "hook_reason": "孩子误饮致死，厂家改口致延误救治，责任认定争议巨大",
+   "url": "https://www.zhihu.com/question/2118448410164516079",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:河南一女童误饮饮料瓶装工业液体身亡厂家先告知是硫酸后改口是稀释氢氟酸延误救治各方"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
