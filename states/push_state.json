@@ -23863,6 +23863,58 @@
    "breaking": true,
    "event_id": "e:如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗",
    "batch_window": 13
+  },
+  {
+   "key": "上海网约车司机称不加5块钱不接",
+   "title": "上海网约车司机称不加5块钱不接",
+   "rating": "A",
+   "score": 92.35,
+   "angle": "剖析算法压榨与生存底线：为何普通司机开始学会对平台说‘不’",
+   "hook_reason": "打工人怒拒加价，揭开平台与司机利益矛盾",
+   "url": "https://s.weibo.com/weibo?q=上海网约车司机称不加5块钱不接",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:上海网约车司机称不加5块钱不接",
+   "batch_window": 13
+  },
+  {
+   "key": "发18亿老板辞退嫌母丑员工",
+   "title": "发1.8亿老板辞退嫌母丑员工",
+   "rating": "A",
+   "score": 59.58,
+   "angle": "从职场PUA与孝道文化切入，批判老板特权与员工尊严的失衡",
+   "hook_reason": "千万级薪资与嫌弃母亲长相的职场冲突，激发打工人强烈共鸣",
+   "url": "https://s.weibo.com/weibo?q=发1.8亿老板辞退嫌母丑员工",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:发18亿老板辞退嫌母丑员工",
+   "batch_window": 13
+  },
+  {
+   "key": "京沪专线的ai浓度太高了",
+   "title": "京沪专线的AI浓度太高了",
+   "rating": "A",
+   "score": 43.75,
+   "angle": "揭秘京沪高铁背后的AI调度、智能运维等科技细节",
+   "hook_reason": "颠覆常识，将高铁与AI强关联，引发好奇",
+   "url": "https://s.weibo.com/weibo?q=京沪专线的AI浓度太高了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:京沪专线的ai浓度太高了",
+   "batch_window": 13
+  },
+  {
+   "key": "openai声称实验ai虚拟办婚礼",
+   "title": "OpenAI声称实验AI虚拟办婚礼",
+   "rating": "A",
+   "score": 40.85,
+   "angle": "探讨 AI 虚拟社交是否构成新型亲密关系，分析技术对婚姻定义及社会伦理的重塑。",
+   "hook_reason": "AI 竟要办婚礼？虚拟伴侣冲击人类伦理，脑洞大开又细思极恐。",
+   "url": "https://search.bilibili.com/all?keyword=OpenAI声称实验AI虚拟办婚礼",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openai声称实验ai虚拟办婚礼",
+   "batch_window": 13
   }
  ],
  "pushed": [
@@ -29396,6 +29448,54 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗"
+  },
+  "上海网约车司机称不加5块钱不接": {
+   "key": "上海网约车司机称不加5块钱不接",
+   "title": "上海网约车司机称不加5块钱不接",
+   "rating": "A",
+   "score": 92.35,
+   "angle": "剖析算法压榨与生存底线：为何普通司机开始学会对平台说‘不’",
+   "hook_reason": "打工人怒拒加价，揭开平台与司机利益矛盾",
+   "url": "https://s.weibo.com/weibo?q=上海网约车司机称不加5块钱不接",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:上海网约车司机称不加5块钱不接"
+  },
+  "发18亿老板辞退嫌母丑员工": {
+   "key": "发18亿老板辞退嫌母丑员工",
+   "title": "发1.8亿老板辞退嫌母丑员工",
+   "rating": "A",
+   "score": 59.58,
+   "angle": "从职场PUA与孝道文化切入，批判老板特权与员工尊严的失衡",
+   "hook_reason": "千万级薪资与嫌弃母亲长相的职场冲突，激发打工人强烈共鸣",
+   "url": "https://s.weibo.com/weibo?q=发1.8亿老板辞退嫌母丑员工",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:发18亿老板辞退嫌母丑员工"
+  },
+  "京沪专线的ai浓度太高了": {
+   "key": "京沪专线的ai浓度太高了",
+   "title": "京沪专线的AI浓度太高了",
+   "rating": "A",
+   "score": 43.75,
+   "angle": "揭秘京沪高铁背后的AI调度、智能运维等科技细节",
+   "hook_reason": "颠覆常识，将高铁与AI强关联，引发好奇",
+   "url": "https://s.weibo.com/weibo?q=京沪专线的AI浓度太高了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:京沪专线的ai浓度太高了"
+  },
+  "openai声称实验ai虚拟办婚礼": {
+   "key": "openai声称实验ai虚拟办婚礼",
+   "title": "OpenAI声称实验AI虚拟办婚礼",
+   "rating": "A",
+   "score": 40.85,
+   "angle": "探讨 AI 虚拟社交是否构成新型亲密关系，分析技术对婚姻定义及社会伦理的重塑。",
+   "hook_reason": "AI 竟要办婚礼？虚拟伴侣冲击人类伦理，脑洞大开又细思极恐。",
+   "url": "https://search.bilibili.com/all?keyword=OpenAI声称实验AI虚拟办婚礼",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openai声称实验ai虚拟办婚礼"
   }
  },
  "breaking_count": 10,
