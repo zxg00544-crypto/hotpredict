@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-21",
  "a_pending": [
   {
@@ -14518,19 +14518,6 @@
    "batch_window": 20
   },
   {
-   "key": "everymaccomeswithanundocumentedffe9d16e1",
-   "title": "Every Mac comes with an (undocumented) family member classifier",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "苹果AI隐性功能解析：从‘家庭分类器’看科技巨头的隐私博弈与技术黑箱。",
-   "hook_reason": "苹果被曝暗藏亲属识别功能，隐私边界再破？",
-   "url": "https://8rank.ai/game/apple-intelligence-personal-knowledge-graph",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:everymaccomeswithanundocumentedfamilymem",
-   "batch_window": 20
-  },
-  {
    "key": "ai陈建斌越来越逼真陈建斌回应",
    "title": "“AI陈建斌”越来越逼真 陈建斌回应",
    "rating": "A",
@@ -26569,7 +26556,8 @@
   "80后死亡人数刷屏背后谁是推手",
   "公务员等三类人员不得弹性延迟退休",
   "anthropicsendgameaiguardrailsenf48d70566",
-  "oursmallestmostefficientmodelmuseember"
+  "oursmallestmostefficientmodelmuseember",
+  "everymaccomeswithanundocumentedffe9d16e1"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29238,7 +29226,8 @@
   "e:80后死亡人数刷屏背后谁是推手": "“80后死亡人数”刷屏 背后谁是推手",
   "e:公务员等三类人员不得弹性延迟退休": "公务员等三类人员不得弹性延迟退休",
   "e:anthropicsendgameaiguardrailsenforcedbyl": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-  "e:oursmallestmostefficientmodelmuseember": "Our Smallest, Most Efficient Model: Muse Ember"
+  "e:oursmallestmostefficientmodelmuseember": "Our Smallest, Most Efficient Model: Muse Ember",
+  "e:everymaccomeswithanundocumentedfamilymem": "Every Mac comes with an (undocumented) family member classifier"
  },
  "a_seen": {
   "英伟达回应anthropic限制ai研究": {
@@ -29447,5 +29436,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
