@@ -23787,19 +23787,6 @@
    "batch_window": 10
   },
   {
-   "key": "80后死亡人数刷屏背后谁是推手",
-   "title": "“80后死亡人数”刷屏 背后谁是推手",
-   "rating": "A",
-   "score": 81.9,
-   "angle": "揭秘'80后猝死'标签化营销,还原真实医疗数据,警示健康焦虑",
-   "hook_reason": "生死焦虑+代际标签,极具情绪穿透力",
-   "url": "https://www.baidu.com/s?wd=%E2%80%9C80%E5%90%8E%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E2%80%9D%E5%88%B7%E5%B1%8F+%E8%83%8C%E5%90%8E%E8%B0%81%E6%98%AF%E6%8E%A8%E6%89%8B&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:80后死亡人数刷屏背后谁是推手",
-   "batch_window": 9
-  },
-  {
    "key": "公务员等三类人员不得弹性延迟退休",
    "title": "公务员等三类人员不得弹性延迟退休",
    "rating": "A",
@@ -26617,7 +26604,8 @@
   "上海虹桥打车等50分钟",
   "上海网约车司机称不加5块钱不接",
   "如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗",
-  "goodbyeanthropic"
+  "goodbyeanthropic",
+  "80后死亡人数刷屏背后谁是推手"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29282,7 +29270,8 @@
   "e:上海虹桥打车等50分钟": "上海虹桥打车等50分钟",
   "e:上海网约车司机称不加5块钱不接": "上海网约车司机称不加5块钱不接",
   "e:如何看待21日江淮汽车开盘跌超7后续还会继续下跌吗": "如何看待 21 日江淮汽车开盘跌超 7%？后续还会继续下跌吗？",
-  "e:goodbyeanthropic": "Goodbye, Anthropic"
+  "e:goodbyeanthropic": "Goodbye, Anthropic",
+  "e:80后死亡人数刷屏背后谁是推手": "“80后死亡人数”刷屏 背后谁是推手"
  },
  "a_seen": {
   "英伟达回应anthropic限制ai研究": {
@@ -29491,5 +29480,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 16
+ "a_pushed_window": 17
 }
