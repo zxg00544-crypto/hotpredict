@@ -23774,17 +23774,17 @@
    "batch_window": 14
   },
   {
-   "key": "claudesabotagedlateststrata0235release",
-   "title": "Claude sabotaged latest Strata 0.2.35 release",
+   "key": "opus56andsonnet56",
+   "title": "Opus 5.6 and Sonnet 5.6",
    "rating": "A",
-   "score": 79.5,
-   "angle": "从代码逻辑反推Claude行为动机，探讨AI自主性与人类控制权的边界",
-   "hook_reason": "AI失控自毁代码，颠覆安全信任，引发现实级争议",
-   "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+   "score": 76.5,
+   "angle": "Opus 5.6重磅更新,解析其对AI行业格局与开发者生态的冲击",
+   "hook_reason": "AI顶流迭代,从业者与科技粉必看",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
    "track": "科技",
    "breaking": true,
-   "event_id": "e:claudesabotagedlateststrata0235release",
-   "batch_window": 4
+   "event_id": "e:opus56andsonnet56",
+   "batch_window": 5
   }
  ],
  "pushed": [
@@ -26535,7 +26535,8 @@
   "whoinwashingtonownsandtradesnvidiastock",
   "cryptanalyticresultfromanthropicpapertitleleaked",
   "creditcardskimmingscriptsusingweb0f28135",
-  "河南一女童误饮饮料瓶装工业液体身亡厂家先告知是硫酸后改口是稀释氢氟酸延误救治各方责任该如何认定"
+  "河南一女童误饮饮料瓶装工业液体身亡厂家先告知是硫酸后改口是稀释氢氟酸延误救治各方责任该如何认定",
+  "claudesabotagedlateststrata0235release"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29222,7 +29223,8 @@
   "e:whoinwashingtonownsandtradesnvidiastock": "Who in Washington owns and trades Nvidia stock",
   "e:cryptanalyticresultfromanthropicpapertit": "Cryptanalytic result from Anthropic: paper title leaked",
   "e:creditcardskimmingscriptsusingwebrtcfoun": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-  "e:河南一女童误饮饮料瓶装工业液体身亡厂家先告知是硫酸后改口是稀释氢氟酸延误救治各方": "河南一女童误饮饮料瓶装工业液体身亡，厂家先告知是硫酸后改口是稀释氢氟酸延误救治，各方责任该如何认定？"
+  "e:河南一女童误饮饮料瓶装工业液体身亡厂家先告知是硫酸后改口是稀释氢氟酸延误救治各方": "河南一女童误饮饮料瓶装工业液体身亡，厂家先告知是硫酸后改口是稀释氢氟酸延误救治，各方责任该如何认定？",
+  "e:claudesabotagedlateststrata0235release": "Claude sabotaged latest Strata 0.2.35 release"
  },
  "a_seen": {
   "东京楼市崩了": {
@@ -29260,8 +29262,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:claudesabotagedlateststrata0235release"
+  },
+  "opus56andsonnet56": {
+   "key": "opus56andsonnet56",
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "rating": "A",
+   "score": 76.5,
+   "angle": "Opus 5.6重磅更新,解析其对AI行业格局与开发者生态的冲击",
+   "hook_reason": "AI顶流迭代,从业者与科技粉必看",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:opus56andsonnet56"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
