@@ -23813,19 +23813,6 @@
    "batch_window": 11
   },
   {
-   "key": "41名员工替公司贷5000万",
-   "title": "41名员工替公司贷5000万",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "从‘集体连坐’到‘债务转嫁’，拆解职场隐性剥削与法律灰色地带",
-   "hook_reason": "41人背5000万债务，打工人不敢信也不敢不信，代入感极强",
-   "url": "https://www.toutiao.com/trending/7721928902189695515/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:41名员工替公司贷5000万",
-   "batch_window": 11
-  },
-  {
    "key": "金正恩朝鲜进入应对威胁的战备态势",
    "title": "金正恩：朝鲜进入应对威胁的战备态势",
    "rating": "A",
@@ -23863,6 +23850,19 @@
    "breaking": true,
    "event_id": "e:超六成年轻人反向给父母悄悄兜底",
    "batch_window": 11
+  },
+  {
+   "key": "如何评价kimi发布的第一个flash模型kimik32flash",
+   "title": "如何评价 Kimi 发布的第一个 Flash 模型Kimi K3.2 Flash？",
+   "rating": "A",
+   "score": 88.0,
+   "angle": "Kimi Flash模型如何打破大模型推理成本壁垒，重塑AI应用落地格局",
+   "hook_reason": "国产第一Flash模型，性能与成本极致平衡引热议",
+   "url": "https://www.zhihu.com/question/2118653652093232990",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何评价kimi发布的第一个flash模型kimik32flash",
+   "batch_window": 12
   }
  ],
  "pushed": [
@@ -26620,7 +26620,8 @@
   "hashicorphasidentifiedunauthoriz4f93832d",
   "销售回应宝马5系2298万元",
   "耐克终止与杜兰特合作",
-  "女友癌症去世他逃跑愧疚十年"
+  "女友癌症去世他逃跑愧疚十年",
+  "41名员工替公司贷5000万"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29314,7 +29315,8 @@
   "e:hashicorphasidentifiedunauthorizedaccess": "HashiCorp has identified unauthorized access to HCP Terraform",
   "e:销售回应宝马5系2298万元": "销售回应宝马5系22.98万元",
   "e:耐克终止与杜兰特合作": "耐克终止与杜兰特合作",
-  "e:女友癌症去世他逃跑愧疚十年": "女友癌症去世他逃跑愧疚十年"
+  "e:女友癌症去世他逃跑愧疚十年": "女友癌症去世他逃跑愧疚十年",
+  "e:41名员工替公司贷5000万": "41名员工替公司贷5000万"
  },
  "a_seen": {
   "东京楼市崩了": {
@@ -29465,9 +29467,9 @@
    "key": "41名员工替公司贷5000万",
    "title": "41名员工替公司贷5000万",
    "rating": "A",
-   "score": 92.0,
-   "angle": "从‘集体连坐’到‘债务转嫁’，拆解职场隐性剥削与法律灰色地带",
-   "hook_reason": "41人背5000万债务，打工人不敢信也不敢不信，代入感极强",
+   "score": 81.9,
+   "angle": "深度解析员工连带担保风险，揭示职场与金融责任的边界",
+   "hook_reason": "员工背债公司，利益冲突引发强烈好奇",
    "url": "https://www.toutiao.com/trending/7721928902189695515/",
    "track": "社会热点",
    "breaking": true,
@@ -29489,9 +29491,9 @@
    "key": "公司让41名员工替公司贷款5000万",
    "title": "公司让41名员工替公司贷款5000万",
    "rating": "A",
-   "score": 90.5,
-   "angle": "深挖公司转嫁债务的法律风险与员工维权路径",
-   "hook_reason": "公司逼员工背5000万贷款，职场人身份共鸣极强",
+   "score": 80.4,
+   "angle": "剖析企业将经营风险转嫁给员工的违法逻辑，呼吁员工维权与舆论监督。",
+   "hook_reason": "员工被迫背债5000万，打工人权益与资本压榨冲突激烈，极易引发共鸣与愤怒。",
    "url": "https://s.weibo.com/weibo?q=公司让41名员工替公司贷款5000万",
    "track": "社会热点",
    "breaking": true,
@@ -29501,9 +29503,9 @@
    "key": "iphone18工艺开倒车换来不涨价",
    "title": "iPhone18工艺开倒车换来不涨价",
    "rating": "A",
-   "score": 88.5,
-   "angle": "拆解iPhone18‘减配’真相：哪些工艺真开倒车？不涨价背后是供应链压力还是策略性妥协？",
-   "hook_reason": "工艺倒退保价格，揭秘苹果降本狠招",
+   "score": 79.55,
+   "angle": "拆解iPhone18工艺降本细节，揭示苹果定价策略转向",
+   "hook_reason": "苹果罕见降价，工艺倒退引热议",
    "url": "https://s.weibo.com/weibo?q=iPhone18工艺开倒车换来不涨价",
    "track": "科技",
    "breaking": true,
@@ -29532,8 +29534,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:耐克终止与杜兰特合作"
+  },
+  "如何评价kimi发布的第一个flash模型kimik32flash": {
+   "key": "如何评价kimi发布的第一个flash模型kimik32flash",
+   "title": "如何评价 Kimi 发布的第一个 Flash 模型Kimi K3.2 Flash？",
+   "rating": "A",
+   "score": 88.0,
+   "angle": "Kimi Flash模型如何打破大模型推理成本壁垒，重塑AI应用落地格局",
+   "hook_reason": "国产第一Flash模型，性能与成本极致平衡引热议",
+   "url": "https://www.zhihu.com/question/2118653652093232990",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何评价kimi发布的第一个flash模型kimik32flash"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
