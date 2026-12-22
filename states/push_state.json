@@ -23800,17 +23800,17 @@
    "batch_window": 9
   },
   {
-   "key": "女友癌症去世他逃跑愧疚十年",
-   "title": "女友癌症去世他逃跑愧疚十年",
+   "key": "朋友圈把所有人塞进一个观众席",
+   "title": "朋友圈把所有人塞进一个观众席",
    "rating": "A",
-   "score": 90.5,
-   "angle": "探讨亲密关系中的责任边界：面对伴侣绝症，陪伴或逃离背后的道德与人性博弈",
-   "hook_reason": "生死与背叛的极端冲突，十年愧疚引发强烈情绪共鸣",
-   "url": "https://s.weibo.com/weibo?q=女友癌症去世他逃跑愧疚十年",
+   "score": 88.0,
+   "angle": "从‘点赞之交’到‘集体凝视’，剖析朋友圈的表演性与孤独感",
+   "hook_reason": "社交审判感拉满，戳中人人被围观的焦虑",
+   "url": "https://s.weibo.com/weibo?q=朋友圈把所有人塞进一个观众席",
    "track": "社会热点",
    "breaking": true,
-   "event_id": "e:女友癌症去世他逃跑愧疚十年",
-   "batch_window": 10
+   "event_id": "e:朋友圈把所有人塞进一个观众席",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -26567,7 +26567,8 @@
   "mistralvibethecodingagentforchonkycodebases",
   "hashicorphasidentifiedunauthoriz4f93832d",
   "销售回应宝马5系2298万元",
-  "耐克终止与杜兰特合作"
+  "耐克终止与杜兰特合作",
+  "女友癌症去世他逃跑愧疚十年"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29260,7 +29261,8 @@
   "e:mistralvibethecodingagentforchonkycodeba": "Mistral Vibe: The coding agent for chonky codebases",
   "e:hashicorphasidentifiedunauthorizedaccess": "HashiCorp has identified unauthorized access to HCP Terraform",
   "e:销售回应宝马5系2298万元": "销售回应宝马5系22.98万元",
-  "e:耐克终止与杜兰特合作": "耐克终止与杜兰特合作"
+  "e:耐克终止与杜兰特合作": "耐克终止与杜兰特合作",
+  "e:女友癌症去世他逃跑愧疚十年": "女友癌症去世他逃跑愧疚十年"
  },
  "a_seen": {
   "东京楼市崩了": {
@@ -29394,8 +29396,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:女友癌症去世他逃跑愧疚十年"
+  },
+  "朋友圈把所有人塞进一个观众席": {
+   "key": "朋友圈把所有人塞进一个观众席",
+   "title": "朋友圈把所有人塞进一个观众席",
+   "rating": "A",
+   "score": 88.0,
+   "angle": "从‘点赞之交’到‘集体凝视’，剖析朋友圈的表演性与孤独感",
+   "hook_reason": "社交审判感拉满，戳中人人被围观的焦虑",
+   "url": "https://s.weibo.com/weibo?q=朋友圈把所有人塞进一个观众席",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:朋友圈把所有人塞进一个观众席"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
