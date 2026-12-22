@@ -23774,17 +23774,17 @@
    "batch_window": 15
   },
   {
-   "key": "starshipcaught",
-   "title": "Starship Caught",
+   "key": "美国芯片管制遭盟友抵制",
+   "title": "美国芯片管制遭盟友抵制",
    "rating": "A",
-   "score": 80.5,
-   "angle": "解读Starship双着陆技术突破：为何马斯克押注双着陆是星舰成本破局关键",
-   "hook_reason": "Starship双着陆成功标志新纪元，马斯克里程碑引全网震动",
-   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "score": 90.5,
+   "angle": "深度解析：为何这次抵制是芯片格局的临界点？",
+   "hook_reason": "芯片卡脖子，美国盟友竟然集体反水，太解气！",
+   "url": "https://s.weibo.com/weibo?q=美国芯片管制遭盟友抵制",
    "track": "科技",
    "breaking": true,
-   "event_id": "e:starshipcaught",
-   "batch_window": 5
+   "event_id": "e:美国芯片管制遭盟友抵制",
+   "batch_window": 6
   }
  ],
  "pushed": [
@@ -26570,7 +26570,8 @@
   "opus56cantwriteatokenizer",
   "mistral5flashandnano",
   "liesdamnedliesandaibenchmarks",
-  "showhn1079toksononertx3090withmi59ac82e1"
+  "showhn1079toksononertx3090withmi59ac82e1",
+  "starshipcaught"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29292,7 +29293,8 @@
   "e:opus56cantwriteatokenizer": "Opus 5.6 can't write a tokenizer",
   "e:mistral5flashandnano": "Mistral 5 Flash and Nano",
   "e:liesdamnedliesandaibenchmarks": "Lies, Damned Lies, and AI Benchmarks",
-  "e:showhn1079toksononertx3090withmistral5na": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)"
+  "e:showhn1079toksononertx3090withmistral5na": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+  "e:starshipcaught": "Starship Caught"
  },
  "a_seen": {
   "starshipcaught": {
@@ -29306,8 +29308,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:starshipcaught"
+  },
+  "美国芯片管制遭盟友抵制": {
+   "key": "美国芯片管制遭盟友抵制",
+   "title": "美国芯片管制遭盟友抵制",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "深度解析：为何这次抵制是芯片格局的临界点？",
+   "hook_reason": "芯片卡脖子，美国盟友竟然集体反水，太解气！",
+   "url": "https://s.weibo.com/weibo?q=美国芯片管制遭盟友抵制",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:美国芯片管制遭盟友抵制"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
