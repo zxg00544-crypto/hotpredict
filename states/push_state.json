@@ -23876,6 +23876,19 @@
    "breaking": true,
    "event_id": "e:董明珠直播透露自己又骂人",
    "batch_window": 16
+  },
+  {
+   "key": "浏阳烟花厂爆炸事故调查报告公布",
+   "title": "浏阳烟花厂爆炸事故调查报告公布",
+   "rating": "A",
+   "score": 86.3,
+   "angle": "深挖报告细节，对比网络谣言，聚焦后续赔偿与追责机制",
+   "hook_reason": "官方报告揭秘真相，反转舆论期待安全答案",
+   "url": "https://search.bilibili.com/all?keyword=浏阳烟花厂爆炸事故调查报告公布",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:浏阳烟花厂爆炸事故调查报告公布",
+   "batch_window": 19
   }
  ],
  "pushed": [
@@ -29669,6 +29682,18 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:董明珠空降格力极寒营地包饺子"
+  },
+  "浏阳烟花厂爆炸事故调查报告公布": {
+   "key": "浏阳烟花厂爆炸事故调查报告公布",
+   "title": "浏阳烟花厂爆炸事故调查报告公布",
+   "rating": "A",
+   "score": 86.3,
+   "angle": "深挖报告细节，对比网络谣言，聚焦后续赔偿与追责机制",
+   "hook_reason": "官方报告揭秘真相，反转舆论期待安全答案",
+   "url": "https://search.bilibili.com/all?keyword=浏阳烟花厂爆炸事故调查报告公布",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:浏阳烟花厂爆炸事故调查报告公布"
   }
  },
  "breaking_count": 10,
