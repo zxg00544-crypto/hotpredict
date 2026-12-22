@@ -23798,19 +23798,6 @@
    "breaking": true,
    "event_id": "e:黄仁勋发布年终信再次为出轨事件致歉称英伟达将从地球上的ai工厂走向太空计算还有哪",
    "batch_window": 15
-  },
-  {
-   "key": "claudeopus56requiresdataretentionbydefault",
-   "title": "Claude Opus 5.6 requires data retention by default",
-   "rating": "A",
-   "score": 75.6,
-   "angle": "深度解析Claude Opus 5.6默认数据留存策略，揭示大厂在合规与商业利益间的博弈，提示个人用户数据风险。",
-   "hook_reason": "默认留存数据意味着AI隐私底线失守，用户安全焦虑激增。",
-   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:claudeopus56requiresdataretentionbydefau",
-   "batch_window": 3
   }
  ],
  "pushed": [
@@ -29316,20 +29303,7 @@
   "e:opus56cantwriteatokenizer": "Opus 5.6 can't write a tokenizer",
   "e:mistral5flashandnano": "Mistral 5 Flash and Nano"
  },
- "a_seen": {
-  "claudeopus56requiresdataretentionbydefault": {
-   "key": "claudeopus56requiresdataretentionbydefault",
-   "title": "Claude Opus 5.6 requires data retention by default",
-   "rating": "A",
-   "score": 75.6,
-   "angle": "深度解析Claude Opus 5.6默认数据留存策略，揭示大厂在合规与商业利益间的博弈，提示个人用户数据风险。",
-   "hook_reason": "默认留存数据意味着AI隐私底线失守，用户安全焦虑激增。",
-   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:claudeopus56requiresdataretentionbydefau"
-  }
- },
+ "a_seen": {},
  "breaking_count": 10,
  "a_pushed_window": 3
 }
