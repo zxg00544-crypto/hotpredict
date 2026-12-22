@@ -23787,19 +23787,6 @@
    "batch_window": 9
   },
   {
-   "key": "opus56cantwriteatokenizer",
-   "title": "Opus 5.6 can't write a tokenizer",
-   "rating": "A",
-   "score": 77.0,
-   "angle": "解析Opus 5.6为何无法编写tokenizer，揭示当前LLM在底层系统编程上的短板",
-   "hook_reason": "顶级模型翻车写基础组件，AI能力边界引争议",
-   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:opus56cantwriteatokenizer",
-   "batch_window": 9
-  },
-  {
    "key": "a股心电图画横线了",
    "title": "A股心电图画横线了",
    "rating": "A",
@@ -26605,7 +26592,8 @@
   "俄罗斯天然气工业股份公司表示预计该集团2027年息税折旧摊销前利润至少为35",
   "谷歌表示2027款凯迪拉克lyriq将成为首款搭载由gemini支持的onst",
   "浏阳烟花厂爆炸事故调查报告公布",
-  "电影院为抓大臭脚暂停电影"
+  "电影院为抓大臭脚暂停电影",
+  "opus56cantwriteatokenizer"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29323,9 +29311,10 @@
   "e:俄罗斯天然气工业股份公司表示预计该集团2027年息税折旧摊销前利润至少为35": "俄罗斯天然气工业股份公司表示，预计该集团2027年息税折旧摊销前利润至少为3.5",
   "e:谷歌表示2027款凯迪拉克lyriq将成为首款搭载由gemini支持的onst": "谷歌表示，2027款凯迪拉克Lyriq将成为首款搭载由Gemini支持的OnSt",
   "e:浏阳烟花厂爆炸事故调查报告公布": "浏阳烟花厂爆炸事故调查报告公布",
-  "e:电影院为抓大臭脚暂停电影": "电影院为抓大臭脚暂停电影"
+  "e:电影院为抓大臭脚暂停电影": "电影院为抓大臭脚暂停电影",
+  "e:opus56cantwriteatokenizer": "Opus 5.6 can't write a tokenizer"
  },
  "a_seen": {},
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
