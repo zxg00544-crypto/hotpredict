@@ -23772,19 +23772,6 @@
    "breaking": true,
    "event_id": "e:黄仁勋发布年终信再次为出轨事件致歉称英伟达将从地球上的ai工厂走向太空计算还有哪",
    "batch_window": 15
-  },
-  {
-   "key": "美国芯片管制遭盟友抵制",
-   "title": "美国芯片管制遭盟友抵制",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "深度解析：为何这次抵制是芯片格局的临界点？",
-   "hook_reason": "芯片卡脖子，美国盟友竟然集体反水，太解气！",
-   "url": "https://s.weibo.com/weibo?q=美国芯片管制遭盟友抵制",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:美国芯片管制遭盟友抵制",
-   "batch_window": 6
   }
  ],
  "pushed": [
@@ -26571,7 +26558,8 @@
   "mistral5flashandnano",
   "liesdamnedliesandaibenchmarks",
   "showhn1079toksononertx3090withmi59ac82e1",
-  "starshipcaught"
+  "starshipcaught",
+  "美国芯片管制遭盟友抵制"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29294,7 +29282,8 @@
   "e:mistral5flashandnano": "Mistral 5 Flash and Nano",
   "e:liesdamnedliesandaibenchmarks": "Lies, Damned Lies, and AI Benchmarks",
   "e:showhn1079toksononertx3090withmistral5na": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-  "e:starshipcaught": "Starship Caught"
+  "e:starshipcaught": "Starship Caught",
+  "e:美国芯片管制遭盟友抵制": "美国芯片管制遭盟友抵制"
  },
  "a_seen": {
   "starshipcaught": {
@@ -29323,5 +29312,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
