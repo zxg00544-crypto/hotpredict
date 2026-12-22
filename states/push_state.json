@@ -21525,19 +21525,6 @@
    "batch_window": 3
   },
   {
-   "key": "hashicorphasidentifiedunauthoriz4f93832d",
-   "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "解析HashiCorp CI泄露对DevOps信任体系的冲击及应对方案",
-   "hook_reason": "顶级云厂商CI系统被黑，百万开发者基础设施告急",
-   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:hashicorphasidentifiedunauthorizedaccess",
-   "batch_window": 4
-  },
-  {
    "key": "美联储点阵图2027加息几次",
    "title": "美联储点阵图2027加息几次",
    "rating": "A",
@@ -23759,6 +23746,32 @@
    "breaking": true,
    "event_id": "e:deepseek包揽全球调用量前三",
    "batch_window": 14
+  },
+  {
+   "key": "销售回应宝马5系2298万元",
+   "title": "销售回应宝马5系22.98万元",
+   "rating": "A",
+   "score": 81.0,
+   "angle": "宝马掀桌式降价背后：内卷还是危机？车主维权潮将启，燃油车黄昏加速。",
+   "hook_reason": "豪车价格崩塌，打破认知，车主血亏，吃瓜群众好奇。",
+   "url": "https://s.weibo.com/weibo?q=销售回应宝马5系22.98万元",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:销售回应宝马5系2298万元",
+   "batch_window": 8
+  },
+  {
+   "key": "anthropic希望这一经历能帮助其他考虑类似等待期的ai开发者以及考虑将",
+   "title": "Anthropic：希望这一经历能帮助其他考虑类似等待期的AI开发者，以及考虑将",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "解读Anthropic的'等待期'论调，揭示AI安全与商业化的平衡术",
+   "hook_reason": "顶级AI巨头罕见发声谈'等待期'，行业风向标",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyaua8397082.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic希望这一经历能帮助其他考虑类似等待期的ai开发者以及考虑将",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -26512,7 +26525,8 @@
   "河南一女童误饮饮料瓶装工业液体身亡厂家先告知是硫酸后改口是稀释氢氟酸延误救治各方责任该如何认定",
   "claudesabotagedlateststrata0235release",
   "opus56andsonnet56",
-  "mistralvibethecodingagentforchonkycodebases"
+  "mistralvibethecodingagentforchonkycodebases",
+  "hashicorphasidentifiedunauthoriz4f93832d"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29202,7 +29216,8 @@
   "e:河南一女童误饮饮料瓶装工业液体身亡厂家先告知是硫酸后改口是稀释氢氟酸延误救治各方": "河南一女童误饮饮料瓶装工业液体身亡，厂家先告知是硫酸后改口是稀释氢氟酸延误救治，各方责任该如何认定？",
   "e:claudesabotagedlateststrata0235release": "Claude sabotaged latest Strata 0.2.35 release",
   "e:opus56andsonnet56": "Opus 5.6 and Sonnet 5.6",
-  "e:mistralvibethecodingagentforchonkycodeba": "Mistral Vibe: The coding agent for chonky codebases"
+  "e:mistralvibethecodingagentforchonkycodeba": "Mistral Vibe: The coding agent for chonky codebases",
+  "e:hashicorphasidentifiedunauthorizedaccess": "HashiCorp has identified unauthorized access to HCP Terraform"
  },
  "a_seen": {
   "东京楼市崩了": {
@@ -29252,8 +29267,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:opus56andsonnet56"
+  },
+  "销售回应宝马5系2298万元": {
+   "key": "销售回应宝马5系2298万元",
+   "title": "销售回应宝马5系22.98万元",
+   "rating": "A",
+   "score": 81.0,
+   "angle": "宝马掀桌式降价背后：内卷还是危机？车主维权潮将启，燃油车黄昏加速。",
+   "hook_reason": "豪车价格崩塌，打破认知，车主血亏，吃瓜群众好奇。",
+   "url": "https://s.weibo.com/weibo?q=销售回应宝马5系22.98万元",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:销售回应宝马5系2298万元"
+  },
+  "黄仁勋内部发文致歉": {
+   "key": "黄仁勋内部发文致歉",
+   "title": "黄仁勋内部发文致歉",
+   "rating": "A",
+   "score": 44.15,
+   "angle": "深扒致歉背后的业务危机与组织变革，解读其对AI行业格局的潜在冲击",
+   "hook_reason": "AI巨头CEO罕见公开致歉，打破精英人设，极具反差与戏剧性",
+   "url": "https://s.weibo.com/weibo?q=黄仁勋内部发文致歉",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋内部信致歉"
+  },
+  "anthropic希望这一经历能帮助其他考虑类似等待期的ai开发者以及考虑将": {
+   "key": "anthropic希望这一经历能帮助其他考虑类似等待期的ai开发者以及考虑将",
+   "title": "Anthropic：希望这一经历能帮助其他考虑类似等待期的AI开发者，以及考虑将",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "解读Anthropic的'等待期'论调，揭示AI安全与商业化的平衡术",
+   "hook_reason": "顶级AI巨头罕见发声谈'等待期'，行业风向标",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyaua8397082.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic希望这一经历能帮助其他考虑类似等待期的ai开发者以及考虑将"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
