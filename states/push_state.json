@@ -23811,6 +23811,58 @@
    "breaking": true,
    "event_id": "e:朋友圈把所有人塞进一个观众席",
    "batch_window": 11
+  },
+  {
+   "key": "41名员工替公司贷5000万",
+   "title": "41名员工替公司贷5000万",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "从‘集体连坐’到‘债务转嫁’，拆解职场隐性剥削与法律灰色地带",
+   "hook_reason": "41人背5000万债务，打工人不敢信也不敢不信，代入感极强",
+   "url": "https://www.toutiao.com/trending/7721928902189695515/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:41名员工替公司贷5000万",
+   "batch_window": 11
+  },
+  {
+   "key": "金正恩朝鲜进入应对威胁的战备态势",
+   "title": "金正恩：朝鲜进入应对威胁的战备态势",
+   "rating": "A",
+   "score": 91.0,
+   "angle": "深度解析金正恩‘战备态势’言论的深层意图及半岛局势最新动向",
+   "hook_reason": "朝鲜最高领导人突发强硬表态，地缘政治风险急剧升温",
+   "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E6%9C%9D%E9%B2%9C%E8%BF%9B%E5%85%A5%E5%BA%94%E5%AF%B9%E5%A8%81%E8%83%81%E7%9A%84%E6%88%98%E5%A4%87%E6%80%81%E5%8A%BF&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:金正恩朝鲜进入应对威胁的战备态势",
+   "batch_window": 11
+  },
+  {
+   "key": "iphone18工艺开倒车换来不涨价",
+   "title": "iPhone18工艺开倒车换来不涨价",
+   "rating": "A",
+   "score": 88.5,
+   "angle": "拆解iPhone18‘减配’真相：哪些工艺真开倒车？不涨价背后是供应链压力还是策略性妥协？",
+   "hook_reason": "工艺倒退保价格，揭秘苹果降本狠招",
+   "url": "https://s.weibo.com/weibo?q=iPhone18工艺开倒车换来不涨价",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:iphone18工艺开倒车换来不涨价",
+   "batch_window": 11
+  },
+  {
+   "key": "超六成年轻人反向给父母悄悄兜底",
+   "title": "超六成年轻人反向给父母悄悄兜底",
+   "rating": "A",
+   "score": 87.1,
+   "angle": "挖掘年轻人“静默赡养”背后的经济安全感与代际关系变化",
+   "hook_reason": "打破“啃老”刻板印象，展现新一代成年人的经济自觉",
+   "url": "https://s.weibo.com/weibo?q=超六成年轻人反向给父母悄悄兜底",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:超六成年轻人反向给父母悄悄兜底",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -29408,6 +29460,78 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:朋友圈把所有人塞进一个观众席"
+  },
+  "41名员工替公司贷5000万": {
+   "key": "41名员工替公司贷5000万",
+   "title": "41名员工替公司贷5000万",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "从‘集体连坐’到‘债务转嫁’，拆解职场隐性剥削与法律灰色地带",
+   "hook_reason": "41人背5000万债务，打工人不敢信也不敢不信，代入感极强",
+   "url": "https://www.toutiao.com/trending/7721928902189695515/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:41名员工替公司贷5000万"
+  },
+  "金正恩朝鲜进入应对威胁的战备态势": {
+   "key": "金正恩朝鲜进入应对威胁的战备态势",
+   "title": "金正恩：朝鲜进入应对威胁的战备态势",
+   "rating": "A",
+   "score": 91.0,
+   "angle": "深度解析金正恩‘战备态势’言论的深层意图及半岛局势最新动向",
+   "hook_reason": "朝鲜最高领导人突发强硬表态，地缘政治风险急剧升温",
+   "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E6%9C%9D%E9%B2%9C%E8%BF%9B%E5%85%A5%E5%BA%94%E5%AF%B9%E5%A8%81%E8%83%81%E7%9A%84%E6%88%98%E5%A4%87%E6%80%81%E5%8A%BF&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:金正恩朝鲜进入应对威胁的战备态势"
+  },
+  "公司让41名员工替公司贷款5000万": {
+   "key": "公司让41名员工替公司贷款5000万",
+   "title": "公司让41名员工替公司贷款5000万",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "深挖公司转嫁债务的法律风险与员工维权路径",
+   "hook_reason": "公司逼员工背5000万贷款，职场人身份共鸣极强",
+   "url": "https://s.weibo.com/weibo?q=公司让41名员工替公司贷款5000万",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:41名员工替公司贷5000万"
+  },
+  "iphone18工艺开倒车换来不涨价": {
+   "key": "iphone18工艺开倒车换来不涨价",
+   "title": "iPhone18工艺开倒车换来不涨价",
+   "rating": "A",
+   "score": 88.5,
+   "angle": "拆解iPhone18‘减配’真相：哪些工艺真开倒车？不涨价背后是供应链压力还是策略性妥协？",
+   "hook_reason": "工艺倒退保价格，揭秘苹果降本狠招",
+   "url": "https://s.weibo.com/weibo?q=iPhone18工艺开倒车换来不涨价",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:iphone18工艺开倒车换来不涨价"
+  },
+  "超六成年轻人反向给父母悄悄兜底": {
+   "key": "超六成年轻人反向给父母悄悄兜底",
+   "title": "超六成年轻人反向给父母悄悄兜底",
+   "rating": "A",
+   "score": 87.1,
+   "angle": "挖掘年轻人“静默赡养”背后的经济安全感与代际关系变化",
+   "hook_reason": "打破“啃老”刻板印象，展现新一代成年人的经济自觉",
+   "url": "https://s.weibo.com/weibo?q=超六成年轻人反向给父母悄悄兜底",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:超六成年轻人反向给父母悄悄兜底"
+  },
+  "如何看待耐克终止与凯文杜兰特近20年的代言及终身合同背后有哪些商业考量": {
+   "key": "如何看待耐克终止与凯文杜兰特近20年的代言及终身合同背后有哪些商业考量",
+   "title": "如何看待耐克终止与凯文·杜兰特近20年的代言及终身合同？背后有哪些商业考量？",
+   "rating": "A",
+   "score": 83.5,
+   "angle": "拆解耐克战略转向：从个人英雄叙事到群体社群运营的商业逻辑重构",
+   "hook_reason": "体育顶流被品牌抛弃，背后商业利益与品牌战略冲突强烈",
+   "url": "https://www.zhihu.com/question/2118620249520071001",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:耐克终止与杜兰特合作"
   }
  },
  "breaking_count": 10,
