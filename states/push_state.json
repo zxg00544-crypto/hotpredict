@@ -23163,19 +23163,6 @@
    "batch_window": 22
   },
   {
-   "key": "mistral5flashandnano",
-   "title": "Mistral 5 Flash and Nano",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "1M上下文+免费nano，AI平民化新拐点，开发者成本骤降",
-   "hook_reason": "1M上下文+免费nano，AI平民化新拐点",
-   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:mistral5flashandnano",
-   "batch_window": 2
-  },
-  {
    "key": "死亡数月留学生曾向校方发性内容邮件",
    "title": "死亡数月留学生曾向校方发性内容邮件",
    "rating": "A",
@@ -23811,6 +23798,19 @@
    "breaking": true,
    "event_id": "e:黄仁勋发布年终信再次为出轨事件致歉称英伟达将从地球上的ai工厂走向太空计算还有哪",
    "batch_window": 15
+  },
+  {
+   "key": "claudeopus56requiresdataretentionbydefault",
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "rating": "A",
+   "score": 75.6,
+   "angle": "深度解析Claude Opus 5.6默认数据留存策略，揭示大厂在合规与商业利益间的博弈，提示个人用户数据风险。",
+   "hook_reason": "默认留存数据意味着AI隐私底线失守，用户安全焦虑激增。",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:claudeopus56requiresdataretentionbydefau",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -26593,7 +26593,8 @@
   "谷歌表示2027款凯迪拉克lyriq将成为首款搭载由gemini支持的onst",
   "浏阳烟花厂爆炸事故调查报告公布",
   "电影院为抓大臭脚暂停电影",
-  "opus56cantwriteatokenizer"
+  "opus56cantwriteatokenizer",
+  "mistral5flashandnano"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29312,9 +29313,23 @@
   "e:谷歌表示2027款凯迪拉克lyriq将成为首款搭载由gemini支持的onst": "谷歌表示，2027款凯迪拉克Lyriq将成为首款搭载由Gemini支持的OnSt",
   "e:浏阳烟花厂爆炸事故调查报告公布": "浏阳烟花厂爆炸事故调查报告公布",
   "e:电影院为抓大臭脚暂停电影": "电影院为抓大臭脚暂停电影",
-  "e:opus56cantwriteatokenizer": "Opus 5.6 can't write a tokenizer"
+  "e:opus56cantwriteatokenizer": "Opus 5.6 can't write a tokenizer",
+  "e:mistral5flashandnano": "Mistral 5 Flash and Nano"
  },
- "a_seen": {},
+ "a_seen": {
+  "claudeopus56requiresdataretentionbydefault": {
+   "key": "claudeopus56requiresdataretentionbydefault",
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "rating": "A",
+   "score": 75.6,
+   "angle": "深度解析Claude Opus 5.6默认数据留存策略，揭示大厂在合规与商业利益间的博弈，提示个人用户数据风险。",
+   "hook_reason": "默认留存数据意味着AI隐私底线失守，用户安全焦虑激增。",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:claudeopus56requiresdataretentionbydefau"
+  }
+ },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
