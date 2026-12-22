@@ -23774,19 +23774,6 @@
    "batch_window": 9
   },
   {
-   "key": "耐克终止与杜兰特合作",
-   "title": "耐克终止与杜兰特合作",
-   "rating": "A",
-   "score": 87.95,
-   "angle": "从体育营销角度剖析耐克与KD的利益分歧及品牌危机公关",
-   "hook_reason": "顶流球星与顶流品牌撕破脸，吃瓜群众必看",
-   "url": "https://s.weibo.com/weibo?q=耐克终止与杜兰特合作",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:耐克终止与杜兰特合作",
-   "batch_window": 9
-  },
-  {
    "key": "黄仁勋年终信英伟达将走向太空计算",
    "title": "黄仁勋年终信：英伟达将走向太空计算",
    "rating": "A",
@@ -23811,6 +23798,19 @@
    "breaking": true,
    "event_id": "e:opus56cantwriteatokenizer",
    "batch_window": 9
+  },
+  {
+   "key": "女友癌症去世他逃跑愧疚十年",
+   "title": "女友癌症去世他逃跑愧疚十年",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "探讨亲密关系中的责任边界：面对伴侣绝症，陪伴或逃离背后的道德与人性博弈",
+   "hook_reason": "生死与背叛的极端冲突，十年愧疚引发强烈情绪共鸣",
+   "url": "https://s.weibo.com/weibo?q=女友癌症去世他逃跑愧疚十年",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:女友癌症去世他逃跑愧疚十年",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -26566,7 +26566,8 @@
   "opus56andsonnet56",
   "mistralvibethecodingagentforchonkycodebases",
   "hashicorphasidentifiedunauthoriz4f93832d",
-  "销售回应宝马5系2298万元"
+  "销售回应宝马5系2298万元",
+  "耐克终止与杜兰特合作"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29258,7 +29259,8 @@
   "e:opus56andsonnet56": "Opus 5.6 and Sonnet 5.6",
   "e:mistralvibethecodingagentforchonkycodeba": "Mistral Vibe: The coding agent for chonky codebases",
   "e:hashicorphasidentifiedunauthorizedaccess": "HashiCorp has identified unauthorized access to HCP Terraform",
-  "e:销售回应宝马5系2298万元": "销售回应宝马5系22.98万元"
+  "e:销售回应宝马5系2298万元": "销售回应宝马5系22.98万元",
+  "e:耐克终止与杜兰特合作": "耐克终止与杜兰特合作"
  },
  "a_seen": {
   "东京楼市崩了": {
@@ -29361,9 +29363,9 @@
    "key": "黄仁勋年终信英伟达将走向太空计算",
    "title": "黄仁勋年终信：英伟达将走向太空计算",
    "rating": "A",
-   "score": 55.13,
-   "angle": "黄仁勋年终信披露太空计算战略，英伟达算力版图扩至深空",
-   "hook_reason": "英伟达进军太空，黄仁勋重磅战略发布",
+   "score": 64.27,
+   "angle": "深度解读黄仁勋太空计算战略，分析英伟达如何重塑AI基础设施格局",
+   "hook_reason": "黄仁勋罕见提及太空计算，颠覆传统认知，极具话题性",
    "url": "https://www.toutiao.com/trending/7721895758718307867/",
    "track": "科技",
    "breaking": true,
@@ -29380,8 +29382,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:opus56cantwriteatokenizer"
+  },
+  "女友癌症去世他逃跑愧疚十年": {
+   "key": "女友癌症去世他逃跑愧疚十年",
+   "title": "女友癌症去世他逃跑愧疚十年",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "探讨亲密关系中的责任边界：面对伴侣绝症，陪伴或逃离背后的道德与人性博弈",
+   "hook_reason": "生死与背叛的极端冲突，十年愧疚引发强烈情绪共鸣",
+   "url": "https://s.weibo.com/weibo?q=女友癌症去世他逃跑愧疚十年",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:女友癌症去世他逃跑愧疚十年"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
