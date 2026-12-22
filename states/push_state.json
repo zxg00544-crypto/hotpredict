@@ -23319,19 +23319,6 @@
    "batch_window": 18
   },
   {
-   "key": "liesdamnedliesandaibenchmarks",
-   "title": "Lies, Damned Lies, and AI Benchmarks",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "揭秘AI基准测试背后的利益博弈与数据泡沫，警示技术评估陷阱",
-   "hook_reason": "大佬揭示AI基准测试造假真相，行业数据可信度受挑战",
-   "url": "https://hamel.dev/blog/posts/benchmarks/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:liesdamnedliesandaibenchmarks",
-   "batch_window": 19
-  },
-  {
    "key": "比利时央行警告政府垮台可能危及市场信任",
    "title": "比利时央行警告，政府垮台可能危及市场信任。",
    "rating": "A",
@@ -26581,7 +26568,8 @@
   "浏阳烟花厂爆炸事故调查报告公布",
   "电影院为抓大臭脚暂停电影",
   "opus56cantwriteatokenizer",
-  "mistral5flashandnano"
+  "mistral5flashandnano",
+  "liesdamnedliesandaibenchmarks"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29301,9 +29289,10 @@
   "e:浏阳烟花厂爆炸事故调查报告公布": "浏阳烟花厂爆炸事故调查报告公布",
   "e:电影院为抓大臭脚暂停电影": "电影院为抓大臭脚暂停电影",
   "e:opus56cantwriteatokenizer": "Opus 5.6 can't write a tokenizer",
-  "e:mistral5flashandnano": "Mistral 5 Flash and Nano"
+  "e:mistral5flashandnano": "Mistral 5 Flash and Nano",
+  "e:liesdamnedliesandaibenchmarks": "Lies, Damned Lies, and AI Benchmarks"
  },
  "a_seen": {},
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
