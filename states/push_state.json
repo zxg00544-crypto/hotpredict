@@ -23813,19 +23813,6 @@
    "batch_window": 11
   },
   {
-   "key": "如何评价kimi发布的第一个flash模型kimik32flash",
-   "title": "如何评价 Kimi 发布的第一个 Flash 模型Kimi K3.2 Flash？",
-   "rating": "A",
-   "score": 88.0,
-   "angle": "Kimi Flash模型如何打破大模型推理成本壁垒，重塑AI应用落地格局",
-   "hook_reason": "国产第一Flash模型，性能与成本极致平衡引热议",
-   "url": "https://www.zhihu.com/question/2118653652093232990",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:如何评价kimi发布的第一个flash模型kimik32flash",
-   "batch_window": 12
-  },
-  {
    "key": "a股心电图画横线了",
    "title": "A股心电图画横线了",
    "rating": "A",
@@ -26654,7 +26641,8 @@
   "千问连催15次男子就医捡回一命",
   "iphone18工艺开倒车换来不涨价",
   "董明珠空降格力极寒营地包饺子",
-  "朋友圈把所有人塞进一个观众席"
+  "朋友圈把所有人塞进一个观众席",
+  "如何评价kimi发布的第一个flash模型kimik32flash"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29356,7 +29344,8 @@
   "e:千问连催15次男子就医捡回一命": "千问连催15次男子就医捡回一命",
   "e:iphone18工艺开倒车换来不涨价": "iPhone18工艺开倒车换来不涨价",
   "e:董明珠空降格力极寒营地包饺子": "董明珠空降格力极寒营地包饺子",
-  "e:朋友圈把所有人塞进一个观众席": "朋友圈把所有人塞进一个观众席"
+  "e:朋友圈把所有人塞进一个观众席": "朋友圈把所有人塞进一个观众席",
+  "e:如何评价kimi发布的第一个flash模型kimik32flash": "如何评价 Kimi 发布的第一个 Flash 模型Kimi K3.2 Flash？"
  },
  "a_seen": {
   "东京楼市崩了": {
@@ -29697,5 +29686,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
