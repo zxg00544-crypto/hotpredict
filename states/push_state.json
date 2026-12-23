@@ -23785,6 +23785,32 @@
    "breaking": true,
    "event_id": "e:gptada让硬件支出成本降7成",
    "batch_window": 8
+  },
+  {
+   "key": "刘强东为何救俞浩于水火",
+   "title": "刘强东为何救俞浩于水火",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "刘强东为何跨界救俞浩：从资本运作到江湖义气的商业逻辑拆解",
+   "hook_reason": "刘强东与俞浩（星图维塔）的跨界资本运作与江湖救急",
+   "url": "https://www.toutiao.com/trending/7722271169151402003/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:刘强东为何救俞浩于水火",
+   "batch_window": 8
+  },
+  {
+   "key": "雷军在线吃瓜",
+   "title": "雷军在线吃瓜",
+   "rating": "A",
+   "score": 44.35,
+   "angle": "从雷军'在线吃瓜'切入，剖析其放下身段的领导力及对小米品牌年轻化的深层影响",
+   "hook_reason": "雷军罕见接地气互动，科技圈顶流反差萌引发围观",
+   "url": "https://s.weibo.com/weibo?q=雷军在线吃瓜",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:雷军在线吃瓜",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -29348,6 +29374,30 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:gptada让硬件支出成本降7成"
+  },
+  "刘强东为何救俞浩于水火": {
+   "key": "刘强东为何救俞浩于水火",
+   "title": "刘强东为何救俞浩于水火",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "刘强东为何跨界救俞浩：从资本运作到江湖义气的商业逻辑拆解",
+   "hook_reason": "刘强东与俞浩（星图维塔）的跨界资本运作与江湖救急",
+   "url": "https://www.toutiao.com/trending/7722271169151402003/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:刘强东为何救俞浩于水火"
+  },
+  "雷军在线吃瓜": {
+   "key": "雷军在线吃瓜",
+   "title": "雷军在线吃瓜",
+   "rating": "A",
+   "score": 44.35,
+   "angle": "从雷军'在线吃瓜'切入，剖析其放下身段的领导力及对小米品牌年轻化的深层影响",
+   "hook_reason": "雷军罕见接地气互动，科技圈顶流反差萌引发围观",
+   "url": "https://s.weibo.com/weibo?q=雷军在线吃瓜",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:雷军在线吃瓜"
   }
  },
  "breaking_count": 10,
