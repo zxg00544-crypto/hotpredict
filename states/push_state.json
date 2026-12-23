@@ -7628,19 +7628,6 @@
    "batch_window": 9
   },
   {
-   "key": "红果短剧宣布将下线金币功能这一商业决策背后有哪些考虑是不需要靠薅羊毛引流实现增长了吗",
-   "title": "红果短剧宣布将下线金币功能，这一商业决策背后有哪些考虑？是不需要靠「薅羊毛」引流实现增长了吗？",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "从补贴依赖到自我造血，短剧赛道竞争进入新阶段，分析平台盈利模式转向对用户和内容创作者的影响",
-   "hook_reason": "薅羊毛时代结束？红果短剧砍掉金币功能，用户流量变现逻辑生变",
-   "url": "https://www.zhihu.com/question/2096299255153391558",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:红果短剧宣布将下线金币功能这一商业决策背后有哪些考虑是不需要靠薅羊毛引流实现增长",
-   "batch_window": 10
-  },
-  {
    "key": "如何评价offer8医学季定档后引发医学生集体吐槽真实的医学生规培现状与节目呈现差别有多大",
    "title": "如何评价《offer8》医学季定档后引发医学生集体吐槽？真实的医学生规培现状与节目呈现差别有多大？",
    "rating": "A",
@@ -26566,7 +26553,8 @@
   "showhndeathplanswitchaselfhostedc8fcd887",
   "llamacpponajailbrokenps5runanyggc5fe03dd",
   "红果短剧严管ai短剧",
-  "publishfakestatsgetcitedinllms"
+  "publishfakestatsgetcitedinllms",
+  "红果短剧宣布将下线金币功能这一商业决策背后有哪些考虑是不需要靠薅羊毛引流实现增长了吗"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29323,7 +29311,8 @@
   "e:showhndeathplanswitchaselfhosteddeadmans": "Show HN: Death Plan Switch, a self-hosted dead man's switch for solo devs",
   "e:llamacpponajailbrokenps5runanyggufmodeln": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
   "e:红果短剧严管ai短剧": "红果短剧严管AI短剧",
-  "e:publishfakestatsgetcitedinllms": "Publish fake stats, get cited in LLMs"
+  "e:publishfakestatsgetcitedinllms": "Publish fake stats, get cited in LLMs",
+  "e:红果短剧宣布将下线金币功能这一商业决策背后有哪些考虑是不需要靠薅羊毛引流实现增长": "红果短剧宣布将下线金币功能，这一商业决策背后有哪些考虑？是不需要靠「薅羊毛」引流实现增长了吗？"
  },
  "a_seen": {
   "山西运城一厂区发生爆炸": {
@@ -29376,5 +29365,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
