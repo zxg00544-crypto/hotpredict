@@ -6861,19 +6861,6 @@
    "batch_window": 10
   },
   {
-   "key": "showhndeathplanswitchaselfhostedc8fcd887",
-   "title": "Show HN: Death Plan Switch, a self-hosted dead man's switch for solo devs",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "技术视角切入：一个开源工具解决开发者的\"数字遗产\"焦虑，折射独立开发者群体的身份脆弱性",
-   "hook_reason": "开发者终极痛点：你的代码仓库在你死后归谁？Solo founder刚需",
-   "url": "https://deathplanswitch.com/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:showhndeathplanswitchaselfhosteddeadmans",
-   "batch_window": 15
-  },
-  {
    "key": "埃及镑离岸汇率跌破1美元兑54埃及镑",
    "title": "埃及镑离岸汇率跌破1美元兑54埃及镑。",
    "rating": "A",
@@ -26588,7 +26575,8 @@
   "人民日报经济寒冬论是流感病毒",
   "applemacossilentlyremovedfromoff5cb0819a",
   "tinylittleoffice",
-  "程序员被ai烤到074"
+  "程序员被ai烤到074",
+  "showhndeathplanswitchaselfhostedc8fcd887"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29341,7 +29329,8 @@
   "e:人民日报经济寒冬论是流感病毒": "人民日报：“经济寒冬论”是流感病毒",
   "e:applemacossilentlyremovedfromofficialuni": "Apple/macOS silently removed from official Unix registry",
   "e:tinylittleoffice": "Tiny Little Office",
-  "e:程序员被ai烤到074": "程序员被AI烤到0.74"
+  "e:程序员被ai烤到074": "程序员被AI烤到0.74",
+  "e:showhndeathplanswitchaselfhosteddeadmans": "Show HN: Death Plan Switch, a self-hosted dead man's switch for solo devs"
  },
  "a_seen": {
   "山西运城一厂区发生爆炸": {
@@ -29370,5 +29359,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
