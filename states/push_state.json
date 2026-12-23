@@ -23800,19 +23800,6 @@
    "batch_window": 8
   },
   {
-   "key": "曝字节阿里腾讯等预采购英特尔芯片",
-   "title": "曝字节阿里腾讯等预采购英特尔芯片",
-   "rating": "A",
-   "score": 87.75,
-   "angle": "拆解大厂采购逻辑：是供应链安全还是AI算力需求激增",
-   "hook_reason": "巨头集体转向，背后供应链与AI算力博弈大揭秘",
-   "url": "https://s.weibo.com/weibo?q=曝字节阿里腾讯等预采购英特尔芯片",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:曝字节阿里腾讯等预采购英特尔芯片",
-   "batch_window": 9
-  },
-  {
    "key": "追觅年收入400亿怎么就崩了",
    "title": "追觅年收入400亿怎么就崩了",
    "rating": "A",
@@ -23824,6 +23811,19 @@
    "breaking": true,
    "event_id": "e:追觅年收入400亿怎么就崩了",
    "batch_window": 9
+  },
+  {
+   "key": "spacex星舰一塔双捕马斯克激动发文",
+   "title": "SpaceX星舰一塔双捕马斯克激动发文",
+   "rating": "A",
+   "score": 61.72,
+   "angle": "解读马斯克激动发文背后星舰一塔双捕的技术意义",
+   "hook_reason": "马斯克激动发文，星舰重大技术突破",
+   "url": "https://s.weibo.com/weibo?q=SpaceX星舰一塔双捕马斯克激动发文",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:spacex星舰一塔双捕马斯克激动发文",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -26613,7 +26613,8 @@
   "starshipcaught",
   "美国芯片管制遭盟友抵制",
   "高中学龄人口将在2029年达峰",
-  "gptada让硬件支出成本降7成"
+  "gptada让硬件支出成本降7成",
+  "曝字节阿里腾讯等预采购英特尔芯片"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29339,7 +29340,8 @@
   "e:starshipcaught": "Starship Caught",
   "e:美国芯片管制遭盟友抵制": "美国芯片管制遭盟友抵制",
   "e:高中学龄人口将在2029年达峰": "高中学龄人口将在2029年达峰",
-  "e:gptada让硬件支出成本降7成": "GPTAda让硬件支出成本降7成"
+  "e:gptada让硬件支出成本降7成": "GPTAda让硬件支出成本降7成",
+  "e:曝字节阿里腾讯等预采购英特尔芯片": "曝字节阿里腾讯等预采购英特尔芯片"
  },
  "a_seen": {
   "starshipcaught": {
@@ -29437,8 +29439,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:追觅年收入400亿怎么就崩了"
+  },
+  "spacex星舰一塔双捕马斯克激动发文": {
+   "key": "spacex星舰一塔双捕马斯克激动发文",
+   "title": "SpaceX星舰一塔双捕马斯克激动发文",
+   "rating": "A",
+   "score": 61.72,
+   "angle": "解读马斯克激动发文背后星舰一塔双捕的技术意义",
+   "hook_reason": "马斯克激动发文，星舰重大技术突破",
+   "url": "https://s.weibo.com/weibo?q=SpaceX星舰一塔双捕马斯克激动发文",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:spacex星舰一塔双捕马斯克激动发文"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
