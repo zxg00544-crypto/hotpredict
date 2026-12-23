@@ -23837,19 +23837,6 @@
    "breaking": true,
    "event_id": "e:我从未如此讨厌ai",
    "batch_window": 12
-  },
-  {
-   "key": "上海打车现状",
-   "title": "上海打车现状",
-   "rating": "A",
-   "score": 89.5,
-   "angle": "揭秘上海打车难背后的运力荒与平台抽成逻辑，普通人的出行困境",
-   "hook_reason": "上海出行痛点，打工人共鸣强，易引发集体吐槽",
-   "url": "https://s.weibo.com/weibo?q=上海打车现状",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:上海打车现状",
-   "batch_window": 17
   }
  ],
  "pushed": [
@@ -26647,7 +26634,8 @@
   "美芯片封锁对中国影响越来越小",
   "陌生人凌晨从床上抬走女子送戒瘾机构",
   "国台办回应台南设安倍晋三铜像",
-  "clinteastwooddeadat96"
+  "clinteastwooddeadat96",
+  "上海打车现状"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29381,7 +29369,8 @@
   "e:美芯片封锁对中国影响越来越小": "美芯片封锁对中国影响越来越小",
   "e:陌生人凌晨从床上抬走女子送戒瘾机构": "陌生人凌晨从床上抬走女子送戒瘾机构",
   "e:国台办回应台南设安倍晋三铜像": "国台办回应台南设安倍晋三铜像",
-  "e:clinteastwooddeadat96": "Clint Eastwood Dead at 96"
+  "e:clinteastwooddeadat96": "Clint Eastwood Dead at 96",
+  "e:上海打车现状": "上海打车现状"
  },
  "a_seen": {
   "starshipcaught": {
@@ -29602,5 +29591,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 17
+ "a_pushed_window": 18
 }
