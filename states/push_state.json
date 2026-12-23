@@ -23800,19 +23800,6 @@
    "batch_window": 8
   },
   {
-   "key": "追觅年收入400亿怎么就崩了",
-   "title": "追觅年收入400亿怎么就崩了",
-   "rating": "A",
-   "score": 82.5,
-   "angle": "拆解追觅财务结构与现金流断裂点，揭示高营收低利润的陷阱",
-   "hook_reason": "400亿营收却崩了，反差大，打工人和老板都关心",
-   "url": "https://s.weibo.com/weibo?q=追觅年收入400亿怎么就崩了",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:追觅年收入400亿怎么就崩了",
-   "batch_window": 9
-  },
-  {
    "key": "spacex星舰一塔双捕马斯克激动发文",
    "title": "SpaceX星舰一塔双捕马斯克激动发文",
    "rating": "A",
@@ -23824,6 +23811,45 @@
    "breaking": true,
    "event_id": "e:spacex星舰一塔双捕马斯克激动发文",
    "batch_window": 10
+  },
+  {
+   "key": "美国国会通过2026年出口管制现代化法案意味着什么",
+   "title": "美国国会通过《2026 年出口管制现代化法案》，意味着什么？",
+   "rating": "A",
+   "score": 83.0,
+   "angle": "拆解法案核心条款对芯片、AI及关键矿物的实质影响，预判A股与港股相关板块震荡逻辑",
+   "hook_reason": "新法案震动全球供应链，关乎中企生死与美股波动",
+   "url": "https://www.zhihu.com/question/2118996238175691929",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美国国会通过2026年出口管制现代化法案意味着什么",
+   "batch_window": 11
+  },
+  {
+   "key": "clinteastwooddeadat96",
+   "title": "Clint Eastwood Dead at 96",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "复盘东木导演的‘反叛者’美学如何重塑好莱坞,及其对当下电影工业的启示",
+   "hook_reason": "影史传奇逝世,引发全球缅怀与时代终结感",
+   "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:clinteastwooddeadat96",
+   "batch_window": 11
+  },
+  {
+   "key": "ai开始在生化环材领域造假",
+   "title": "AI开始在生化环材领域造假",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "深扒AI生成虚假生化环材论文的机制，探讨大模型在垂直科学领域的可靠性危机。",
+   "hook_reason": "揭示AI科研造假黑幕，颠覆传统学科认知，引发技术伦理恐慌。",
+   "url": "https://search.bilibili.com/all?keyword=AI开始在生化环材领域造假",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:ai开始在生化环材领域造假",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -26614,7 +26640,8 @@
   "美国芯片管制遭盟友抵制",
   "高中学龄人口将在2029年达峰",
   "gptada让硬件支出成本降7成",
-  "曝字节阿里腾讯等预采购英特尔芯片"
+  "曝字节阿里腾讯等预采购英特尔芯片",
+  "追觅年收入400亿怎么就崩了"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29341,7 +29368,8 @@
   "e:美国芯片管制遭盟友抵制": "美国芯片管制遭盟友抵制",
   "e:高中学龄人口将在2029年达峰": "高中学龄人口将在2029年达峰",
   "e:gptada让硬件支出成本降7成": "GPTAda让硬件支出成本降7成",
-  "e:曝字节阿里腾讯等预采购英特尔芯片": "曝字节阿里腾讯等预采购英特尔芯片"
+  "e:曝字节阿里腾讯等预采购英特尔芯片": "曝字节阿里腾讯等预采购英特尔芯片",
+  "e:追觅年收入400亿怎么就崩了": "追觅年收入400亿怎么就崩了"
  },
  "a_seen": {
   "starshipcaught": {
@@ -29451,8 +29479,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:spacex星舰一塔双捕马斯克激动发文"
+  },
+  "美国国会通过2026年出口管制现代化法案意味着什么": {
+   "key": "美国国会通过2026年出口管制现代化法案意味着什么",
+   "title": "美国国会通过《2026 年出口管制现代化法案》，意味着什么？",
+   "rating": "A",
+   "score": 83.0,
+   "angle": "拆解法案核心条款对芯片、AI及关键矿物的实质影响，预判A股与港股相关板块震荡逻辑",
+   "hook_reason": "新法案震动全球供应链，关乎中企生死与美股波动",
+   "url": "https://www.zhihu.com/question/2118996238175691929",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:美国国会通过2026年出口管制现代化法案意味着什么"
+  },
+  "clinteastwooddeadat96": {
+   "key": "clinteastwooddeadat96",
+   "title": "Clint Eastwood Dead at 96",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "复盘东木导演的‘反叛者’美学如何重塑好莱坞,及其对当下电影工业的启示",
+   "hook_reason": "影史传奇逝世,引发全球缅怀与时代终结感",
+   "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:clinteastwooddeadat96"
+  },
+  "ai开始在生化环材领域造假": {
+   "key": "ai开始在生化环材领域造假",
+   "title": "AI开始在生化环材领域造假",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "深扒AI生成虚假生化环材论文的机制，探讨大模型在垂直科学领域的可靠性危机。",
+   "hook_reason": "揭示AI科研造假黑幕，颠覆传统学科认知，引发技术伦理恐慌。",
+   "url": "https://search.bilibili.com/all?keyword=AI开始在生化环材领域造假",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:ai开始在生化环材领域造假"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
