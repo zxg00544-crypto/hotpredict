@@ -21746,19 +21746,6 @@
    "batch_window": 10
   },
   {
-   "key": "高中学龄人口将在2029年达峰",
-   "title": "高中学龄人口将在2029年达峰",
-   "rating": "A",
-   "score": 75.84,
-   "angle": "2029人口达峰：教育退潮下的千亿投资陷阱与反共识机会",
-   "hook_reason": "人口拐点引爆教育股与地产逻辑，关乎钱袋子",
-   "url": "https://s.weibo.com/weibo?q=高中学龄人口将在2029年达峰",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:高中学龄人口将在2029年达峰",
-   "batch_window": 11
-  },
-  {
    "key": "马斯克称ai数据中心债务危机已至",
    "title": "马斯克称AI数据中心债务危机已至",
    "rating": "A",
@@ -23772,6 +23759,32 @@
    "breaking": true,
    "event_id": "e:黄仁勋发布年终信再次为出轨事件致歉称英伟达将从地球上的ai工厂走向太空计算还有哪",
    "batch_window": 15
+  },
+  {
+   "key": "非常恐怖的ai侦查过程",
+   "title": "非常恐怖的AI侦查过程",
+   "rating": "A",
+   "score": 78.0,
+   "angle": "科普AI侦查的技术边界，警示隐私风险，提供普通人防护指南。",
+   "hook_reason": "“恐怖”“侦查”制造悬疑与不安，直击AI监控与隐私焦虑。",
+   "url": "https://s.weibo.com/weibo?q=非常恐怖的AI侦查过程",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:非常恐怖的ai侦查过程",
+   "batch_window": 8
+  },
+  {
+   "key": "gptada让硬件支出成本降7成",
+   "title": "GPTAda让硬件支出成本降7成",
+   "rating": "A",
+   "score": 79.45,
+   "angle": "从GPT Ada架构突破切入，解析算力成本暴跌70%如何改写AI硬件格局。",
+   "hook_reason": "硬核技术带来颠覆性降本，关乎AI算力生死线。",
+   "url": "https://s.weibo.com/weibo?q=GPTAda让硬件支出成本降7成",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:gptada让硬件支出成本降7成",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -26559,7 +26572,8 @@
   "liesdamnedliesandaibenchmarks",
   "showhn1079toksononertx3090withmi59ac82e1",
   "starshipcaught",
-  "美国芯片管制遭盟友抵制"
+  "美国芯片管制遭盟友抵制",
+  "高中学龄人口将在2029年达峰"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29283,7 +29297,8 @@
   "e:liesdamnedliesandaibenchmarks": "Lies, Damned Lies, and AI Benchmarks",
   "e:showhn1079toksononertx3090withmistral5na": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
   "e:starshipcaught": "Starship Caught",
-  "e:美国芯片管制遭盟友抵制": "美国芯片管制遭盟友抵制"
+  "e:美国芯片管制遭盟友抵制": "美国芯片管制遭盟友抵制",
+  "e:高中学龄人口将在2029年达峰": "高中学龄人口将在2029年达峰"
  },
  "a_seen": {
   "starshipcaught": {
@@ -29309,8 +29324,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:美国芯片管制遭盟友抵制"
+  },
+  "非常恐怖的ai侦查过程": {
+   "key": "非常恐怖的ai侦查过程",
+   "title": "非常恐怖的AI侦查过程",
+   "rating": "A",
+   "score": 78.0,
+   "angle": "科普AI侦查的技术边界，警示隐私风险，提供普通人防护指南。",
+   "hook_reason": "“恐怖”“侦查”制造悬疑与不安，直击AI监控与隐私焦虑。",
+   "url": "https://s.weibo.com/weibo?q=非常恐怖的AI侦查过程",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:非常恐怖的ai侦查过程"
+  },
+  "gptada让硬件支出成本降7成": {
+   "key": "gptada让硬件支出成本降7成",
+   "title": "GPTAda让硬件支出成本降7成",
+   "rating": "A",
+   "score": 79.45,
+   "angle": "从GPT Ada架构突破切入，解析算力成本暴跌70%如何改写AI硬件格局。",
+   "hook_reason": "硬核技术带来颠覆性降本，关乎AI算力生死线。",
+   "url": "https://s.weibo.com/weibo?q=GPTAda让硬件支出成本降7成",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:gptada让硬件支出成本降7成"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
