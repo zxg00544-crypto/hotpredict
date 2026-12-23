@@ -4742,19 +4742,6 @@
    "batch_window": 7
   },
   {
-   "key": "tinylittleoffice",
-   "title": "Tiny Little Office",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "从微创业/独立开发者视角，解读小团队如何用极简产品快速验证市场",
-   "hook_reason": "新人快速登顶HN，展示小而美创业路径",
-   "url": "https://tinylittleoffice.com/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:tinylittleoffice",
-   "batch_window": 8
-  },
-  {
    "key": "openai员工涉嫌在高管会议室安装窃听器结果被自家ai协助破案如何评价这起事件",
    "title": "OpenAI 员工涉嫌在高管会议室安装窃听器，结果被自家 AI 协助破案，如何评价这起事件？",
    "rating": "A",
@@ -23785,6 +23772,19 @@
    "breaking": true,
    "event_id": "e:我从未如此讨厌ai",
    "batch_window": 12
+  },
+  {
+   "key": "程序员被ai烤到074",
+   "title": "程序员被AI烤到0.74",
+   "rating": "A",
+   "score": 83.93,
+   "angle": "借“被AI烤到0.74”的梗，解读程序员在AI浪潮下的身份焦虑与工具依赖困局",
+   "hook_reason": "程序员被AI“烤焦”的梗，戳中技术人焦虑与自嘲，易引发行业共鸣",
+   "url": "https://s.weibo.com/weibo?q=程序员被AI烤到0.74",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:程序员被ai烤到074",
+   "batch_window": 1
   }
  ],
  "pushed": [
@@ -26599,7 +26599,8 @@
   "男子想一夜暴富偷4万元彩票刮到天亮",
   "住院114天44万账单自付9万4",
   "人民日报经济寒冬论是流感病毒",
-  "applemacossilentlyremovedfromoff5cb0819a"
+  "applemacossilentlyremovedfromoff5cb0819a",
+  "tinylittleoffice"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29350,7 +29351,8 @@
   "e:男子想一夜暴富偷4万元彩票刮到天亮": "男子想一夜暴富 偷4万元彩票刮到天亮",
   "e:住院114天44万账单自付9万4": "住院114天44万账单自付9万4",
   "e:人民日报经济寒冬论是流感病毒": "人民日报：“经济寒冬论”是流感病毒",
-  "e:applemacossilentlyremovedfromofficialuni": "Apple/macOS silently removed from official Unix registry"
+  "e:applemacossilentlyremovedfromofficialuni": "Apple/macOS silently removed from official Unix registry",
+  "e:tinylittleoffice": "Tiny Little Office"
  },
  "a_seen": {
   "山西运城一厂区发生爆炸": {
@@ -29364,8 +29366,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:山西运城一厂区发生爆炸"
+  },
+  "程序员被ai烤到074": {
+   "key": "程序员被ai烤到074",
+   "title": "程序员被AI烤到0.74",
+   "rating": "A",
+   "score": 83.93,
+   "angle": "借“被AI烤到0.74”的梗，解读程序员在AI浪潮下的身份焦虑与工具依赖困局",
+   "hook_reason": "程序员被AI“烤焦”的梗，戳中技术人焦虑与自嘲，易引发行业共鸣",
+   "url": "https://s.weibo.com/weibo?q=程序员被AI烤到0.74",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:程序员被ai烤到074"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
