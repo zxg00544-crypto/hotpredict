@@ -6939,19 +6939,6 @@
    "batch_window": 22
   },
   {
-   "key": "publishfakestatsgetcitedinllms",
-   "title": "Publish fake stats, get cited in LLMs",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "LLM幻觉新路径：虚假数据产业化攻击，科技圈如何防",
-   "hook_reason": "AI被假数据污染？有人故意用垃圾统计训练LLM",
-   "url": "https://peec.ai/blog/publish-stats-get-cited-the-tactic-that-put-my-data-all-over-the-web",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:publishfakestatsgetcitedinllms",
-   "batch_window": 23
-  },
-  {
    "key": "日美利剑演习是否为介入台海做准备",
    "title": "日美利剑演习是否为介入台海做准备",
    "rating": "A",
@@ -23746,6 +23733,19 @@
    "breaking": true,
    "event_id": "e:我从未如此讨厌ai",
    "batch_window": 12
+  },
+  {
+   "key": "丰田全固态电池进入生产线准备阶段",
+   "title": "丰田全固态电池进入生产线准备阶段",
+   "rating": "A",
+   "score": 55.37,
+   "angle": "解析丰田固态电池产业化路径，预判对电动车续航与固态材料产业链的颠覆性影响",
+   "hook_reason": "丰田官宣全固态电池量产在即，新能源格局或生变",
+   "url": "https://s.weibo.com/weibo?q=丰田全固态电池进入生产线准备阶段",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:丰田全固态电池进入生产线准备阶段",
+   "batch_window": 6
   }
  ],
  "pushed": [
@@ -26565,7 +26565,8 @@
   "程序员被ai烤到074",
   "showhndeathplanswitchaselfhostedc8fcd887",
   "llamacpponajailbrokenps5runanyggc5fe03dd",
-  "红果短剧严管ai短剧"
+  "红果短剧严管ai短剧",
+  "publishfakestatsgetcitedinllms"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29321,7 +29322,8 @@
   "e:程序员被ai烤到074": "程序员被AI烤到0.74",
   "e:showhndeathplanswitchaselfhosteddeadmans": "Show HN: Death Plan Switch, a self-hosted dead man's switch for solo devs",
   "e:llamacpponajailbrokenps5runanyggufmodeln": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
-  "e:红果短剧严管ai短剧": "红果短剧严管AI短剧"
+  "e:红果短剧严管ai短剧": "红果短剧严管AI短剧",
+  "e:publishfakestatsgetcitedinllms": "Publish fake stats, get cited in LLMs"
  },
  "a_seen": {
   "山西运城一厂区发生爆炸": {
@@ -29359,8 +29361,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:红果短剧严管ai短剧"
+  },
+  "丰田全固态电池进入生产线准备阶段": {
+   "key": "丰田全固态电池进入生产线准备阶段",
+   "title": "丰田全固态电池进入生产线准备阶段",
+   "rating": "A",
+   "score": 55.37,
+   "angle": "解析丰田固态电池产业化路径，预判对电动车续航与固态材料产业链的颠覆性影响",
+   "hook_reason": "丰田官宣全固态电池量产在即，新能源格局或生变",
+   "url": "https://s.weibo.com/weibo?q=丰田全固态电池进入生产线准备阶段",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:丰田全固态电池进入生产线准备阶段"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
