@@ -23813,19 +23813,6 @@
    "batch_window": 10
   },
   {
-   "key": "clinteastwooddeadat96",
-   "title": "Clint Eastwood Dead at 96",
-   "rating": "A",
-   "score": 79.5,
-   "angle": "复盘东木导演的‘反叛者’美学如何重塑好莱坞,及其对当下电影工业的启示",
-   "hook_reason": "影史传奇逝世,引发全球缅怀与时代终结感",
-   "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:clinteastwooddeadat96",
-   "batch_window": 11
-  },
-  {
    "key": "ai开始在生化环材领域造假",
    "title": "AI开始在生化环材领域造假",
    "rating": "A",
@@ -23850,6 +23837,19 @@
    "breaking": true,
    "event_id": "e:我从未如此讨厌ai",
    "batch_window": 12
+  },
+  {
+   "key": "上海打车现状",
+   "title": "上海打车现状",
+   "rating": "A",
+   "score": 89.5,
+   "angle": "揭秘上海打车难背后的运力荒与平台抽成逻辑，普通人的出行困境",
+   "hook_reason": "上海出行痛点，打工人共鸣强，易引发集体吐槽",
+   "url": "https://s.weibo.com/weibo?q=上海打车现状",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:上海打车现状",
+   "batch_window": 17
   }
  ],
  "pushed": [
@@ -26646,7 +26646,8 @@
   "31岁女子做游戏陪玩被父亲送戒瘾机构",
   "美芯片封锁对中国影响越来越小",
   "陌生人凌晨从床上抬走女子送戒瘾机构",
-  "国台办回应台南设安倍晋三铜像"
+  "国台办回应台南设安倍晋三铜像",
+  "clinteastwooddeadat96"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29379,7 +29380,8 @@
   "e:31岁女子做游戏陪玩被父亲送戒瘾机构": "31岁女子做游戏陪玩被父亲送戒瘾机构",
   "e:美芯片封锁对中国影响越来越小": "美芯片封锁对中国影响越来越小",
   "e:陌生人凌晨从床上抬走女子送戒瘾机构": "陌生人凌晨从床上抬走女子送戒瘾机构",
-  "e:国台办回应台南设安倍晋三铜像": "国台办回应台南设安倍晋三铜像"
+  "e:国台办回应台南设安倍晋三铜像": "国台办回应台南设安倍晋三铜像",
+  "e:clinteastwooddeadat96": "Clint Eastwood Dead at 96"
  },
  "a_seen": {
   "starshipcaught": {
@@ -29585,8 +29587,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:国台办回应台南设安倍晋三铜像"
+  },
+  "上海打车现状": {
+   "key": "上海打车现状",
+   "title": "上海打车现状",
+   "rating": "A",
+   "score": 89.5,
+   "angle": "揭秘上海打车难背后的运力荒与平台抽成逻辑，普通人的出行困境",
+   "hook_reason": "上海出行痛点，打工人共鸣强，易引发集体吐槽",
+   "url": "https://s.weibo.com/weibo?q=上海打车现状",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:上海打车现状"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 16
+ "a_pushed_window": 17
 }
