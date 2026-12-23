@@ -23772,19 +23772,6 @@
    "breaking": true,
    "event_id": "e:我从未如此讨厌ai",
    "batch_window": 12
-  },
-  {
-   "key": "程序员被ai烤到074",
-   "title": "程序员被AI烤到0.74",
-   "rating": "A",
-   "score": 83.93,
-   "angle": "借“被AI烤到0.74”的梗，解读程序员在AI浪潮下的身份焦虑与工具依赖困局",
-   "hook_reason": "程序员被AI“烤焦”的梗，戳中技术人焦虑与自嘲，易引发行业共鸣",
-   "url": "https://s.weibo.com/weibo?q=程序员被AI烤到0.74",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:程序员被ai烤到074",
-   "batch_window": 1
   }
  ],
  "pushed": [
@@ -26600,7 +26587,8 @@
   "住院114天44万账单自付9万4",
   "人民日报经济寒冬论是流感病毒",
   "applemacossilentlyremovedfromoff5cb0819a",
-  "tinylittleoffice"
+  "tinylittleoffice",
+  "程序员被ai烤到074"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29352,7 +29340,8 @@
   "e:住院114天44万账单自付9万4": "住院114天44万账单自付9万4",
   "e:人民日报经济寒冬论是流感病毒": "人民日报：“经济寒冬论”是流感病毒",
   "e:applemacossilentlyremovedfromofficialuni": "Apple/macOS silently removed from official Unix registry",
-  "e:tinylittleoffice": "Tiny Little Office"
+  "e:tinylittleoffice": "Tiny Little Office",
+  "e:程序员被ai烤到074": "程序员被AI烤到0.74"
  },
  "a_seen": {
   "山西运城一厂区发生爆炸": {
@@ -29381,5 +29370,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
