@@ -23746,19 +23746,6 @@
    "breaking": true,
    "event_id": "e:我从未如此讨厌ai",
    "batch_window": 12
-  },
-  {
-   "key": "红果短剧严管ai短剧",
-   "title": "红果短剧严管AI短剧",
-   "rating": "A",
-   "score": 83.48,
-   "angle": "红果封杀AI短剧背后，是版权护城河还是行业洗牌？揭秘影视人转型暗道。",
-   "hook_reason": "短剧巨头亮剑AI，影视行业变天，普通人创作机会还是危机？",
-   "url": "https://s.weibo.com/weibo?q=红果短剧严管AI短剧",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:红果短剧严管ai短剧",
-   "batch_window": 4
   }
  ],
  "pushed": [
@@ -26577,7 +26564,8 @@
   "tinylittleoffice",
   "程序员被ai烤到074",
   "showhndeathplanswitchaselfhostedc8fcd887",
-  "llamacpponajailbrokenps5runanyggc5fe03dd"
+  "llamacpponajailbrokenps5runanyggc5fe03dd",
+  "红果短剧严管ai短剧"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29332,7 +29320,8 @@
   "e:tinylittleoffice": "Tiny Little Office",
   "e:程序员被ai烤到074": "程序员被AI烤到0.74",
   "e:showhndeathplanswitchaselfhosteddeadmans": "Show HN: Death Plan Switch, a self-hosted dead man's switch for solo devs",
-  "e:llamacpponajailbrokenps5runanyggufmodeln": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console"
+  "e:llamacpponajailbrokenps5runanyggufmodeln": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
+  "e:红果短剧严管ai短剧": "红果短剧严管AI短剧"
  },
  "a_seen": {
   "山西运城一厂区发生爆炸": {
@@ -29373,5 +29362,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
