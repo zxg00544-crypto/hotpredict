@@ -1115,19 +1115,6 @@
    "batch_window": 4
   },
   {
-   "key": "paramountcompletes111bwarnermergfca5ebdd",
-   "title": "Paramount completes $111B Warner merger, creating \"Skydance\" behemoth",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "从资本视角拆解百亿合并背后：谁受益谁出局，对流媒体和院线意味着什么",
-   "hook_reason": "1110亿美元重塑好莱坞，流媒体格局生变",
-   "url": "https://arstechnica.com/tech-policy/2026/10/paramount-completes-111b-warner-merger-creating-skydance-behemoth/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:paramountcompletes111bwarnermergercreati",
-   "batch_window": 5
-  },
-  {
    "key": "特朗普预计明日可以通报相关磋商情况",
    "title": "特朗普：预计明日可以通报相关磋商情况。",
    "rating": "A",
@@ -26623,7 +26610,8 @@
   "国台办回应台南设安倍晋三铜像",
   "clinteastwooddeadat96",
   "上海打车现状",
-  "非常恐怖的ai侦查过程"
+  "非常恐怖的ai侦查过程",
+  "paramountcompletes111bwarnermergfca5ebdd"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29359,7 +29347,8 @@
   "e:国台办回应台南设安倍晋三铜像": "国台办回应台南设安倍晋三铜像",
   "e:clinteastwooddeadat96": "Clint Eastwood Dead at 96",
   "e:上海打车现状": "上海打车现状",
-  "e:非常恐怖的ai侦查过程": "非常恐怖的AI侦查过程"
+  "e:非常恐怖的ai侦查过程": "非常恐怖的AI侦查过程",
+  "e:paramountcompletes111bwarnermergercreati": "Paramount completes $111B Warner merger, creating \"Skydance\" behemoth"
  },
  "a_seen": {
   "starshipcaught": {
@@ -29580,5 +29569,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
