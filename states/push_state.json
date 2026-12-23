@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-23",
  "a_pending": [
   {
@@ -2933,19 +2933,6 @@
    "breaking": true,
    "event_id": "e:跻身顶级富豪46岁数学家ai炒股做市一年大赚超640亿网页链接网页链接",
    "batch_window": 12
-  },
-  {
-   "key": "decadeoldramismakingacomeback",
-   "title": "Decade-old RAM is making a comeback",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "从DDR4重返市场切入，解读Intel/AMD供应链博弈与芯片短周期背后的产业逻辑",
-   "hook_reason": "DDR4老旧内存因供应紧张回归，折射芯片周期逆转",
-   "url": "https://www.theverge.com/games/1009140/ram-shortage-intel-amd-ddr4-comeback",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:decadeoldramismakingacomeback",
-   "batch_window": 16
   },
   {
    "key": "李连杰澄清抛妻弃子传闻",
@@ -23811,6 +23798,19 @@
    "breaking": true,
    "event_id": "e:我从未如此讨厌ai",
    "batch_window": 12
+  },
+  {
+   "key": "a股回踩基本结束非常有盼头",
+   "title": "A股回踩基本结束非常有盼头",
+   "rating": "A",
+   "score": 78.0,
+   "angle": "拆解‘回踩结束’的技术信号，给出明日应对策略",
+   "hook_reason": "散户最关心，解盘定心丸情绪强烈",
+   "url": "https://s.weibo.com/weibo?q=A股回踩基本结束非常有盼头",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股回踩基本结束非常有盼头",
+   "batch_window": 21
   }
  ],
  "pushed": [
@@ -26611,7 +26611,8 @@
   "clinteastwooddeadat96",
   "上海打车现状",
   "非常恐怖的ai侦查过程",
-  "paramountcompletes111bwarnermergfca5ebdd"
+  "paramountcompletes111bwarnermergfca5ebdd",
+  "decadeoldramismakingacomeback"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29348,7 +29349,8 @@
   "e:clinteastwooddeadat96": "Clint Eastwood Dead at 96",
   "e:上海打车现状": "上海打车现状",
   "e:非常恐怖的ai侦查过程": "非常恐怖的AI侦查过程",
-  "e:paramountcompletes111bwarnermergercreati": "Paramount completes $111B Warner merger, creating \"Skydance\" behemoth"
+  "e:paramountcompletes111bwarnermergercreati": "Paramount completes $111B Warner merger, creating \"Skydance\" behemoth",
+  "e:decadeoldramismakingacomeback": "Decade-old RAM is making a comeback"
  },
  "a_seen": {
   "starshipcaught": {
@@ -29566,8 +29568,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:上海打车现状"
+  },
+  "a股回踩基本结束非常有盼头": {
+   "key": "a股回踩基本结束非常有盼头",
+   "title": "A股回踩基本结束非常有盼头",
+   "rating": "A",
+   "score": 78.0,
+   "angle": "拆解‘回踩结束’的技术信号，给出明日应对策略",
+   "hook_reason": "散户最关心，解盘定心丸情绪强烈",
+   "url": "https://s.weibo.com/weibo?q=A股回踩基本结束非常有盼头",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股回踩基本结束非常有盼头"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
