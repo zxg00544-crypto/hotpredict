@@ -5639,19 +5639,6 @@
    "batch_window": 3
   },
   {
-   "key": "llamacpponajailbrokenps5runanyggc5fe03dd",
-   "title": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "从PS5越狱运行GGUF模型切入，探讨边缘设备本地推理的崛起与极客社区的开源创新力",
-   "hook_reason": "PS5跑本地大模型？极客玩家的AI新玩具引爆技术圈",
-   "url": "https://github.com/cobanov/PS5LM",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:llamacpponajailbrokenps5runanyggufmodeln",
-   "batch_window": 3
-  },
-  {
    "key": "官方拟修订中国禁止出口限制出口技术目录增列部分人工智能生物医药光伏技术背后有哪些考量",
    "title": "官方拟修订《中国禁止出口限制出口技术目录》，增列部分人工智能、生物医药、光伏技术，背后有哪些考量？",
    "rating": "A",
@@ -26576,7 +26563,8 @@
   "applemacossilentlyremovedfromoff5cb0819a",
   "tinylittleoffice",
   "程序员被ai烤到074",
-  "showhndeathplanswitchaselfhostedc8fcd887"
+  "showhndeathplanswitchaselfhostedc8fcd887",
+  "llamacpponajailbrokenps5runanyggc5fe03dd"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29330,7 +29318,8 @@
   "e:applemacossilentlyremovedfromofficialuni": "Apple/macOS silently removed from official Unix registry",
   "e:tinylittleoffice": "Tiny Little Office",
   "e:程序员被ai烤到074": "程序员被AI烤到0.74",
-  "e:showhndeathplanswitchaselfhosteddeadmans": "Show HN: Death Plan Switch, a self-hosted dead man's switch for solo devs"
+  "e:showhndeathplanswitchaselfhosteddeadmans": "Show HN: Death Plan Switch, a self-hosted dead man's switch for solo devs",
+  "e:llamacpponajailbrokenps5runanyggufmodeln": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console"
  },
  "a_seen": {
   "山西运城一厂区发生爆炸": {
@@ -29359,5 +29348,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
