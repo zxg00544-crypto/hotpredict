@@ -23761,19 +23761,6 @@
    "batch_window": 15
   },
   {
-   "key": "非常恐怖的ai侦查过程",
-   "title": "非常恐怖的AI侦查过程",
-   "rating": "A",
-   "score": 78.0,
-   "angle": "科普AI侦查的技术边界，警示隐私风险，提供普通人防护指南。",
-   "hook_reason": "“恐怖”“侦查”制造悬疑与不安，直击AI监控与隐私焦虑。",
-   "url": "https://s.weibo.com/weibo?q=非常恐怖的AI侦查过程",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:非常恐怖的ai侦查过程",
-   "batch_window": 8
-  },
-  {
    "key": "刘强东为何救俞浩于水火",
    "title": "刘强东为何救俞浩于水火",
    "rating": "A",
@@ -26635,7 +26622,8 @@
   "陌生人凌晨从床上抬走女子送戒瘾机构",
   "国台办回应台南设安倍晋三铜像",
   "clinteastwooddeadat96",
-  "上海打车现状"
+  "上海打车现状",
+  "非常恐怖的ai侦查过程"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29370,7 +29358,8 @@
   "e:陌生人凌晨从床上抬走女子送戒瘾机构": "陌生人凌晨从床上抬走女子送戒瘾机构",
   "e:国台办回应台南设安倍晋三铜像": "国台办回应台南设安倍晋三铜像",
   "e:clinteastwooddeadat96": "Clint Eastwood Dead at 96",
-  "e:上海打车现状": "上海打车现状"
+  "e:上海打车现状": "上海打车现状",
+  "e:非常恐怖的ai侦查过程": "非常恐怖的AI侦查过程"
  },
  "a_seen": {
   "starshipcaught": {
@@ -29591,5 +29580,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 18
+ "a_pushed_window": 19
 }
