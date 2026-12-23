@@ -23798,6 +23798,19 @@
    "breaking": true,
    "event_id": "e:我从未如此讨厌ai",
    "batch_window": 12
+  },
+  {
+   "key": "李斌谈折叠方向盘折叠起来干嘛",
+   "title": "李斌谈折叠方向盘：折叠起来干嘛",
+   "rating": "A",
+   "score": 81.85,
+   "angle": "借李斌反问剖析折叠方向盘的伪需求，揭示车企营销与用户实际体验的错位",
+   "hook_reason": "大佬金句挑战常识，制造强烈反差与好奇心",
+   "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E6%96%8C%E8%B0%88%E6%8A%98%E5%8F%A0%E6%96%B9%E5%90%91%E7%9B%98%EF%BC%9A%E6%8A%98%E5%8F%A0%E8%B5%B7%E6%9D%A5%E5%B9%B2%E5%98%9B&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:李斌谈折叠方向盘折叠起来干嘛",
+   "batch_window": 22
   }
  ],
  "pushed": [
@@ -29569,6 +29582,18 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:a股回踩基本结束非常有盼头"
+  },
+  "李斌谈折叠方向盘折叠起来干嘛": {
+   "key": "李斌谈折叠方向盘折叠起来干嘛",
+   "title": "李斌谈折叠方向盘：折叠起来干嘛",
+   "rating": "A",
+   "score": 81.85,
+   "angle": "借李斌反问剖析折叠方向盘的伪需求，揭示车企营销与用户实际体验的错位",
+   "hook_reason": "大佬金句挑战常识，制造强烈反差与好奇心",
+   "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E6%96%8C%E8%B0%88%E6%8A%98%E5%8F%A0%E6%96%B9%E5%90%91%E7%9B%98%EF%BC%9A%E6%8A%98%E5%8F%A0%E8%B5%B7%E6%9D%A5%E5%B9%B2%E5%98%9B&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:李斌谈折叠方向盘折叠起来干嘛"
   }
  },
  "breaking_count": 10,
