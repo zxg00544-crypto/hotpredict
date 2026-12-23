@@ -23774,19 +23774,6 @@
    "batch_window": 8
   },
   {
-   "key": "gptada让硬件支出成本降7成",
-   "title": "GPTAda让硬件支出成本降7成",
-   "rating": "A",
-   "score": 79.45,
-   "angle": "从GPT Ada架构突破切入，解析算力成本暴跌70%如何改写AI硬件格局。",
-   "hook_reason": "硬核技术带来颠覆性降本，关乎AI算力生死线。",
-   "url": "https://s.weibo.com/weibo?q=GPTAda让硬件支出成本降7成",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:gptada让硬件支出成本降7成",
-   "batch_window": 8
-  },
-  {
    "key": "刘强东为何救俞浩于水火",
    "title": "刘强东为何救俞浩于水火",
    "rating": "A",
@@ -23811,6 +23798,32 @@
    "breaking": true,
    "event_id": "e:雷军在线吃瓜",
    "batch_window": 8
+  },
+  {
+   "key": "曝字节阿里腾讯等预采购英特尔芯片",
+   "title": "曝字节阿里腾讯等预采购英特尔芯片",
+   "rating": "A",
+   "score": 87.75,
+   "angle": "拆解大厂采购逻辑：是供应链安全还是AI算力需求激增",
+   "hook_reason": "巨头集体转向，背后供应链与AI算力博弈大揭秘",
+   "url": "https://s.weibo.com/weibo?q=曝字节阿里腾讯等预采购英特尔芯片",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:曝字节阿里腾讯等预采购英特尔芯片",
+   "batch_window": 9
+  },
+  {
+   "key": "追觅年收入400亿怎么就崩了",
+   "title": "追觅年收入400亿怎么就崩了",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "拆解追觅财务结构与现金流断裂点，揭示高营收低利润的陷阱",
+   "hook_reason": "400亿营收却崩了，反差大，打工人和老板都关心",
+   "url": "https://s.weibo.com/weibo?q=追觅年收入400亿怎么就崩了",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:追觅年收入400亿怎么就崩了",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -26599,7 +26612,8 @@
   "showhn1079toksononertx3090withmi59ac82e1",
   "starshipcaught",
   "美国芯片管制遭盟友抵制",
-  "高中学龄人口将在2029年达峰"
+  "高中学龄人口将在2029年达峰",
+  "gptada让硬件支出成本降7成"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29324,7 +29338,8 @@
   "e:showhn1079toksononertx3090withmistral5na": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
   "e:starshipcaught": "Starship Caught",
   "e:美国芯片管制遭盟友抵制": "美国芯片管制遭盟友抵制",
-  "e:高中学龄人口将在2029年达峰": "高中学龄人口将在2029年达峰"
+  "e:高中学龄人口将在2029年达峰": "高中学龄人口将在2029年达峰",
+  "e:gptada让硬件支出成本降7成": "GPTAda让硬件支出成本降7成"
  },
  "a_seen": {
   "starshipcaught": {
@@ -29379,11 +29394,11 @@
    "key": "刘强东为何救俞浩于水火",
    "title": "刘强东为何救俞浩于水火",
    "rating": "A",
-   "score": 46.75,
-   "angle": "刘强东为何跨界救俞浩：从资本运作到江湖义气的商业逻辑拆解",
-   "hook_reason": "刘强东与俞浩（星图维塔）的跨界资本运作与江湖救急",
+   "score": 59.17,
+   "angle": null,
+   "hook_reason": "双巨头罕见互动，揭秘背后商业利益与江湖规则。",
    "url": "https://www.toutiao.com/trending/7722271169151402003/",
-   "track": "财经",
+   "track": "大咖发言",
    "breaking": true,
    "event_id": "e:刘强东为何救俞浩于水火"
   },
@@ -29398,8 +29413,32 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:雷军在线吃瓜"
+  },
+  "曝字节阿里腾讯等预采购英特尔芯片": {
+   "key": "曝字节阿里腾讯等预采购英特尔芯片",
+   "title": "曝字节阿里腾讯等预采购英特尔芯片",
+   "rating": "A",
+   "score": 87.75,
+   "angle": "拆解大厂采购逻辑：是供应链安全还是AI算力需求激增",
+   "hook_reason": "巨头集体转向，背后供应链与AI算力博弈大揭秘",
+   "url": "https://s.weibo.com/weibo?q=曝字节阿里腾讯等预采购英特尔芯片",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:曝字节阿里腾讯等预采购英特尔芯片"
+  },
+  "追觅年收入400亿怎么就崩了": {
+   "key": "追觅年收入400亿怎么就崩了",
+   "title": "追觅年收入400亿怎么就崩了",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "拆解追觅财务结构与现金流断裂点，揭示高营收低利润的陷阱",
+   "hook_reason": "400亿营收却崩了，反差大，打工人和老板都关心",
+   "url": "https://s.weibo.com/weibo?q=追觅年收入400亿怎么就崩了",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:追觅年收入400亿怎么就崩了"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
