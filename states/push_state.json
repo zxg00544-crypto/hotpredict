@@ -23722,19 +23722,6 @@
    "batch_window": 6
   },
   {
-   "key": "weareenteringthesoftwaresingularity",
-   "title": "We are entering the software singularity",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "解析AI如何压缩软件价值周期, 预测下一个被消灭的工种",
-   "hook_reason": "软件奇点将至, AI重写行业底层逻辑, 颠覆认知",
-   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:weareenteringthesoftwaresingularity",
-   "batch_window": 8
-  },
-  {
    "key": "雷军中国手机市场竞争太离谱",
    "title": "雷军：中国手机市场竞争太离谱",
    "rating": "A",
@@ -26603,7 +26590,8 @@
   "当地回应4架无人机抬棺上山",
   "刘强东父母双手冻红给员工煮饺子",
   "上海交通委回应打车变慢",
-  "持械入唐"
+  "持械入唐",
+  "weareenteringthesoftwaresingularity"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29371,7 +29359,8 @@
   "e:当地回应4架无人机抬棺上山": "当地回应4架无人机抬棺上山",
   "e:刘强东父母双手冻红给员工煮饺子": "刘强东父母双手冻红给员工煮饺子",
   "e:上海交通委回应打车变慢": "上海交通委回应打车变慢",
-  "e:持械入唐": "持械入唐"
+  "e:持械入唐": "持械入唐",
+  "e:weareenteringthesoftwaresingularity": "We are entering the software singularity"
  },
  "a_seen": {
   "山西运城一厂区发生爆炸": {
@@ -29592,5 +29581,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 17
+ "a_pushed_window": 18
 }
