@@ -18665,19 +18665,6 @@
    "batch_window": 6
   },
   {
-   "key": "英伟达东南亚停供或影响评级",
-   "title": "英伟达东南亚停供或影响评级",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "拆解英伟达东南亚停供背后的地缘政治博弈，以及这对AI算力供应链和二级市场估值的连锁反应",
-   "hook_reason": "顶级科技巨头突发断供，全球半导体市场震动，影响投资评级",
-   "url": "https://s.weibo.com/weibo?q=英伟达东南亚停供或影响评级",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:英伟达东南亚停供或影响评级",
-   "batch_window": 8
-  },
-  {
    "key": "a股明年或迎春天",
    "title": "A股明年或迎春天",
    "rating": "A",
@@ -26518,7 +26505,8 @@
   "starfallaffordableroutineaccesstomicrogravity",
   "退休副总两次申请返岗被拒",
   "anthropicipo",
-  "gemini4neon"
+  "gemini4neon",
+  "英伟达东南亚停供或影响评级"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29305,7 +29293,8 @@
   "e:starfallaffordableroutineaccesstomicrogr": "Starfall – Affordable, routine access to microgravity",
   "e:退休副总两次申请返岗被拒": "退休副总两次申请返岗被拒",
   "e:anthropicipo": "Anthropic IPO",
-  "e:gemini4neon": "Gemini 4 Neon"
+  "e:gemini4neon": "Gemini 4 Neon",
+  "e:英伟达东南亚停供或影响评级": "英伟达东南亚停供或影响评级"
  },
  "a_seen": {
   "退休副总两次申请返岗被拒": {
@@ -29322,5 +29311,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
