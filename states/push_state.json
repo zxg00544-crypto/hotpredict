@@ -10592,19 +10592,6 @@
    "batch_window": 2
   },
   {
-   "key": "dayjobtaxevaluatingaiagentson50p0de356c1",
-   "title": "Dayjob: Tax – evaluating AI agents on 50 professional tax assignments",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "从AI能否替代专业税务师切入，探讨AI agent在垂直领域的真实能力边界",
-   "hook_reason": "AI代理挑战专业税务师，50份真实案例实测引发职业替代焦虑",
-   "url": "https://surgehq.ai/blog/dayjob-tax",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:dayjobtaxevaluatingaiagentson50professio",
-   "batch_window": 3
-  },
-  {
    "key": "macbookprowithproledxdrdisplayandtouch",
    "title": "MacBook Pro with PROLED XDR Display and Touch",
    "rating": "A",
@@ -26579,7 +26566,8 @@
   "上海交通委回应打车变慢",
   "持械入唐",
   "weareenteringthesoftwaresingularity",
-  "simdacceleratedcomputervisionona2microcontroller"
+  "simdacceleratedcomputervisionona2microcontroller",
+  "dayjobtaxevaluatingaiagentson50p0de356c1"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29349,7 +29337,8 @@
   "e:上海交通委回应打车变慢": "上海交通委回应打车变慢",
   "e:持械入唐": "持械入唐",
   "e:weareenteringthesoftwaresingularity": "We are entering the software singularity",
-  "e:simdacceleratedcomputervisionona2microco": "SIMD-accelerated computer vision on a $2 microcontroller"
+  "e:simdacceleratedcomputervisionona2microco": "SIMD-accelerated computer vision on a $2 microcontroller",
+  "e:dayjobtaxevaluatingaiagentson50professio": "Dayjob: Tax – evaluating AI agents on 50 professional tax assignments"
  },
  "a_seen": {
   "山西运城一厂区发生爆炸": {
@@ -29570,5 +29559,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
