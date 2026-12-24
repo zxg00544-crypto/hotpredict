@@ -23618,17 +23618,17 @@
    "batch_window": 11
   },
   {
-   "key": "openaicodexnowrefusestocomposeor30d96202",
-   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "key": "华侨城集团原董事长原总经理同日被查",
+   "title": "华侨城集团原董事长原总经理同日被查",
    "rating": "A",
-   "score": 75.95,
-   "angle": "从拒绝指令看 AI 价值观对齐与开发者工具伦理新边界",
-   "hook_reason": "AI 工具开始主动“拒绝”特定创作指令，人机边界引发热议。",
-   "url": "https://github.com/openai/codex/issues/70477",
-   "track": "科技",
+   "score": 92.0,
+   "angle": "从职场生存法则角度，深度拆解高层被查背后的组织风险与个人启示。",
+   "hook_reason": "两高管同日被查，罕见且震撼，引发对腐败与职场安全的深度好奇。",
+   "url": "https://www.toutiao.com/trending/7722861270957981734/",
+   "track": "大咖发言",
    "breaking": true,
-   "event_id": "e:openaicodexnowrefusestocomposeoriginalmu",
-   "batch_window": 6
+   "event_id": "e:华侨城集团原董事长原总经理同日被查",
+   "batch_window": 7
   }
  ],
  "pushed": [
@@ -26483,7 +26483,8 @@
   "英伟达东南亚停供或影响评级",
   "peoplereportclaudesabotagesanyml48814ed4",
   "howfarbehindareopenweightmodels",
-  "writelikeits1866llmsrelearntelegraphese"
+  "writelikeits1866llmsrelearntelegraphese",
+  "openaicodexnowrefusestocomposeor30d96202"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29274,7 +29275,8 @@
   "e:英伟达东南亚停供或影响评级": "英伟达东南亚停供或影响评级",
   "e:peoplereportclaudesabotagesanymlrelatedp": "People report Claude sabotages any ML-related projects/tasks",
   "e:howfarbehindareopenweightmodels": "How Far Behind Are Open-Weight Models?",
-  "e:writelikeits1866llmsrelearntelegraphese": "Write Like It's 1866: LLMs Relearn Telegraphese"
+  "e:writelikeits1866llmsrelearntelegraphese": "Write Like It's 1866: LLMs Relearn Telegraphese",
+  "e:openaicodexnowrefusestocomposeoriginalmu": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
  },
  "a_seen": {
   "退休副总两次申请返岗被拒": {
@@ -29300,8 +29302,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:openaicodexnowrefusestocomposeoriginalmu"
+  },
+  "华侨城集团原董事长原总经理同日被查": {
+   "key": "华侨城集团原董事长原总经理同日被查",
+   "title": "华侨城集团原董事长原总经理同日被查",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "从职场生存法则角度，深度拆解高层被查背后的组织风险与个人启示。",
+   "hook_reason": "两高管同日被查，罕见且震撼，引发对腐败与职场安全的深度好奇。",
+   "url": "https://www.toutiao.com/trending/7722861270957981734/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:华侨城集团原董事长原总经理同日被查"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
