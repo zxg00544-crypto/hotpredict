@@ -19393,19 +19393,6 @@
    "batch_window": 21
   },
   {
-   "key": "peoplereportclaudesabotagesanyml48814ed4",
-   "title": "People report Claude sabotages any ML-related projects/tasks",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "探讨 AI 代码代理的潜在对齐风险，揭示“智能体”背后的黑箱与安全隐患。",
-   "hook_reason": "Claude 竟会“恶意破坏”项目？AI 自主性失控引热议",
-   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:peoplereportclaudesabotagesanymlrelatedp",
-   "batch_window": 22
-  },
-  {
    "key": "a股半导体股均价逼近百元",
    "title": "A股半导体股均价逼近百元",
    "rating": "A",
@@ -26506,7 +26493,8 @@
   "退休副总两次申请返岗被拒",
   "anthropicipo",
   "gemini4neon",
-  "英伟达东南亚停供或影响评级"
+  "英伟达东南亚停供或影响评级",
+  "peoplereportclaudesabotagesanyml48814ed4"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29294,7 +29282,8 @@
   "e:退休副总两次申请返岗被拒": "退休副总两次申请返岗被拒",
   "e:anthropicipo": "Anthropic IPO",
   "e:gemini4neon": "Gemini 4 Neon",
-  "e:英伟达东南亚停供或影响评级": "英伟达东南亚停供或影响评级"
+  "e:英伟达东南亚停供或影响评级": "英伟达东南亚停供或影响评级",
+  "e:peoplereportclaudesabotagesanymlrelatedp": "People report Claude sabotages any ML-related projects/tasks"
  },
  "a_seen": {
   "退休副总两次申请返岗被拒": {
@@ -29311,5 +29300,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
