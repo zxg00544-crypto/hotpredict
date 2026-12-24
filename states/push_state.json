@@ -23761,19 +23761,6 @@
    "batch_window": 9
   },
   {
-   "key": "雷军称苹果三星华为都是科技巨头",
-   "title": "雷军称苹果三星华为都是科技巨头",
-   "rating": "A",
-   "score": 87.5,
-   "angle": "拆解雷军言论背后的小米战略意图及对国产高端机市场的信号释放",
-   "hook_reason": "雷军罕见公开点评苹果三星华为，引发科技圈大佬地位之争",
-   "url": "https://s.weibo.com/weibo?q=雷军称苹果三星华为都是科技巨头",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:雷军称苹果三星华为都是科技巨头",
-   "batch_window": 10
-  },
-  {
    "key": "上海一大学生吐槽同学花200美金买ai会员一天做完8周作业导致老师拉高评分标准真的是ai的锅吗",
    "title": "上海一大学生吐槽同学花200美金买AI会员一天做完8周作业，导致老师拉高评分标准，真的是AI的锅吗？",
    "rating": "A",
@@ -23785,6 +23772,19 @@
    "breaking": true,
    "event_id": "e:上海一大学生吐槽同学花200美金买ai会员一天做完8周作业导致老师拉高评分标准真",
    "batch_window": 10
+  },
+  {
+   "key": "陶晶莹遭攻击国台办发声",
+   "title": "陶晶莹遭攻击国台办发声",
+   "rating": "A",
+   "score": 63.85,
+   "angle": "拆解陶晶莹言论背后台媒的叙事逻辑，结合国台办表态分析两岸舆论战新动向",
+   "hook_reason": "台媒借机发难，大陆官方罕见点名回应，民族情绪强烈",
+   "url": "https://s.weibo.com/weibo?q=陶晶莹遭攻击国台办发声",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:陶晶莹遭攻击国台办发声",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -26609,7 +26609,8 @@
   "红果短剧宣布将下线金币功能这一商业决策背后有哪些考虑是不需要靠薅羊毛引流实现增长了吗",
   "worldtuiitraineda360mmodeltopretendtobeaterminal",
   "山西新绛化工厂爆炸5人失联",
-  "istandwithasml"
+  "istandwithasml",
+  "雷军称苹果三星华为都是科技巨头"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29370,7 +29371,8 @@
   "e:红果短剧宣布将下线金币功能这一商业决策背后有哪些考虑是不需要靠薅羊毛引流实现增长": "红果短剧宣布将下线金币功能，这一商业决策背后有哪些考虑？是不需要靠「薅羊毛」引流实现增长了吗？",
   "e:worldtuiitraineda360mmodeltopretendtobea": "WorldTUI: I trained a 360M model to pretend to be a terminal",
   "e:山西新绛化工厂爆炸5人失联": "山西新绛化工厂爆炸5人失联",
-  "e:istandwithasml": "I Stand with ASML"
+  "e:istandwithasml": "I Stand with ASML",
+  "e:雷军称苹果三星华为都是科技巨头": "雷军称苹果三星华为都是科技巨头"
  },
  "a_seen": {
   "山西运城一厂区发生爆炸": {
@@ -29516,8 +29518,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:上海一大学生吐槽同学花200美金买ai会员一天做完8周作业导致老师拉高评分标准真"
+  },
+  "陶晶莹遭攻击国台办发声": {
+   "key": "陶晶莹遭攻击国台办发声",
+   "title": "陶晶莹遭攻击国台办发声",
+   "rating": "A",
+   "score": 63.85,
+   "angle": "拆解陶晶莹言论背后台媒的叙事逻辑，结合国台办表态分析两岸舆论战新动向",
+   "hook_reason": "台媒借机发难，大陆官方罕见点名回应，民族情绪强烈",
+   "url": "https://s.weibo.com/weibo?q=陶晶莹遭攻击国台办发声",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:陶晶莹遭攻击国台办发声"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
