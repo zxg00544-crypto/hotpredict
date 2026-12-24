@@ -1466,19 +1466,6 @@
    "batch_window": 21
   },
   {
-   "key": "writelikeits1866llmsrelearntelegraphese",
-   "title": "Write Like It's 1866: LLMs Relearn Telegraphese",
-   "rating": "A",
-   "score": 75.75,
-   "angle": "从LLM自然输出电报体切入，探讨大模型行为模式与训练数据的深层关联，引发对AI'复古本能'的好奇",
-   "hook_reason": "AI写出19世纪电报腔？大模型行为反常引关注",
-   "url": "https://fiveminutesforward.com/post/2026-10-04-telegraph-test/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:writelikeits1866llmsrelearntelegraphese",
-   "batch_window": 22
-  },
-  {
    "key": "柬埔寨太子集团头目陈志押解画面曝光太子集团以及陈志曾犯下过哪些罪行接下来他可能面对哪些刑罚",
    "title": "柬埔寨太子集团头目陈志押解画面曝光，太子集团以及陈志曾犯下过哪些罪行？接下来他可能面对哪些刑罚？",
    "rating": "A",
@@ -23629,6 +23616,19 @@
    "breaking": true,
    "event_id": "e:陶晶莹遭攻击国台办发声",
    "batch_window": 11
+  },
+  {
+   "key": "openaicodexnowrefusestocomposeor30d96202",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "从拒绝指令看 AI 价值观对齐与开发者工具伦理新边界",
+   "hook_reason": "AI 工具开始主动“拒绝”特定创作指令，人机边界引发热议。",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openaicodexnowrefusestocomposeoriginalmu",
+   "batch_window": 6
   }
  ],
  "pushed": [
@@ -26482,7 +26482,8 @@
   "gemini4neon",
   "英伟达东南亚停供或影响评级",
   "peoplereportclaudesabotagesanyml48814ed4",
-  "howfarbehindareopenweightmodels"
+  "howfarbehindareopenweightmodels",
+  "writelikeits1866llmsrelearntelegraphese"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29272,7 +29273,8 @@
   "e:gemini4neon": "Gemini 4 Neon",
   "e:英伟达东南亚停供或影响评级": "英伟达东南亚停供或影响评级",
   "e:peoplereportclaudesabotagesanymlrelatedp": "People report Claude sabotages any ML-related projects/tasks",
-  "e:howfarbehindareopenweightmodels": "How Far Behind Are Open-Weight Models?"
+  "e:howfarbehindareopenweightmodels": "How Far Behind Are Open-Weight Models?",
+  "e:writelikeits1866llmsrelearntelegraphese": "Write Like It's 1866: LLMs Relearn Telegraphese"
  },
  "a_seen": {
   "退休副总两次申请返岗被拒": {
@@ -29286,8 +29288,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:退休副总两次申请返岗被拒"
+  },
+  "openaicodexnowrefusestocomposeor30d96202": {
+   "key": "openaicodexnowrefusestocomposeor30d96202",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "从拒绝指令看 AI 价值观对齐与开发者工具伦理新边界",
+   "hook_reason": "AI 工具开始主动“拒绝”特定创作指令，人机边界引发热议。",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openaicodexnowrefusestocomposeoriginalmu"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
