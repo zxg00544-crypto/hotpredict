@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-24",
  "a_pending": [
   {
@@ -12321,19 +12321,6 @@
    "batch_window": 10
   },
   {
-   "key": "occupysaas",
-   "title": "OccupySaaS",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "解读OccupySaaS运动的背景与诉求，分析对SaaS行业的冲击及各方回应",
-   "hook_reason": "SaaS圈突发占领运动，创始人投资人必看",
-   "url": "https://occupysaas.com/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:occupysaas",
-   "batch_window": 11
-  },
-  {
    "key": "ai漫剧概念持续走强海看股份20cm涨停芒果超媒涨超12上海电影奥飞娱",
    "title": "AI漫剧概念持续走强，海看股份20cm涨停，芒果超媒涨超12%，上海电影、奥飞娱",
    "rating": "A",
@@ -23733,6 +23720,19 @@
    "breaking": true,
    "event_id": "e:陶晶莹遭攻击国台办发声",
    "batch_window": 11
+  },
+  {
+   "key": "央行行长与证监会主席会谈",
+   "title": "央行行长与证监会主席会谈",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "解读两会高层对话背后的流动性与监管协同逻辑",
+   "hook_reason": "顶流官员罕见联动，释放重磅政策信号",
+   "url": "https://s.weibo.com/weibo?q=央行行长与证监会主席会谈",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:央行行长与证监会主席会谈",
+   "batch_window": 21
   }
  ],
  "pushed": [
@@ -26567,7 +26567,8 @@
   "持械入唐",
   "weareenteringthesoftwaresingularity",
   "simdacceleratedcomputervisionona2microcontroller",
-  "dayjobtaxevaluatingaiagentson50p0de356c1"
+  "dayjobtaxevaluatingaiagentson50p0de356c1",
+  "occupysaas"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29338,7 +29339,8 @@
   "e:持械入唐": "持械入唐",
   "e:weareenteringthesoftwaresingularity": "We are entering the software singularity",
   "e:simdacceleratedcomputervisionona2microco": "SIMD-accelerated computer vision on a $2 microcontroller",
-  "e:dayjobtaxevaluatingaiagentson50professio": "Dayjob: Tax – evaluating AI agents on 50 professional tax assignments"
+  "e:dayjobtaxevaluatingaiagentson50professio": "Dayjob: Tax – evaluating AI agents on 50 professional tax assignments",
+  "e:occupysaas": "OccupySaaS"
  },
  "a_seen": {
   "山西运城一厂区发生爆炸": {
@@ -29556,8 +29558,20 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:刘强东父母双手冻红给员工煮饺子"
+  },
+  "央行行长与证监会主席会谈": {
+   "key": "央行行长与证监会主席会谈",
+   "title": "央行行长与证监会主席会谈",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "解读两会高层对话背后的流动性与监管协同逻辑",
+   "hook_reason": "顶流官员罕见联动，释放重磅政策信号",
+   "url": "https://s.weibo.com/weibo?q=央行行长与证监会主席会谈",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:央行行长与证监会主席会谈"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
