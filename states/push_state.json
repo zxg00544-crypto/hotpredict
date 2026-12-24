@@ -20147,19 +20147,6 @@
    "batch_window": 2
   },
   {
-   "key": "howfarbehindareopenweightmodels",
-   "title": "How Far Behind Are Open-Weight Models?",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "结合拉施卡最新博客数据，量化开源与闭源模型差距，分析国产开源生态追赶路径与技术瓶颈。",
-   "hook_reason": "开源AI落后闭源多远？大厂技术护城河解析",
-   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:howfarbehindareopenweightmodels",
-   "batch_window": 2
-  },
-  {
    "key": "人工智能编程初创公司cognition在新一轮融资中估值达780亿美元",
    "title": "人工智能编程初创公司Cognition在新一轮融资中估值达780亿美元。",
    "rating": "A",
@@ -26494,7 +26481,8 @@
   "anthropicipo",
   "gemini4neon",
   "英伟达东南亚停供或影响评级",
-  "peoplereportclaudesabotagesanyml48814ed4"
+  "peoplereportclaudesabotagesanyml48814ed4",
+  "howfarbehindareopenweightmodels"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29283,7 +29271,8 @@
   "e:anthropicipo": "Anthropic IPO",
   "e:gemini4neon": "Gemini 4 Neon",
   "e:英伟达东南亚停供或影响评级": "英伟达东南亚停供或影响评级",
-  "e:peoplereportclaudesabotagesanymlrelatedp": "People report Claude sabotages any ML-related projects/tasks"
+  "e:peoplereportclaudesabotagesanymlrelatedp": "People report Claude sabotages any ML-related projects/tasks",
+  "e:howfarbehindareopenweightmodels": "How Far Behind Are Open-Weight Models?"
  },
  "a_seen": {
   "退休副总两次申请返岗被拒": {
@@ -29300,5 +29289,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
