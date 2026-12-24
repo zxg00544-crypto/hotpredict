@@ -12633,19 +12633,6 @@
    "batch_window": 1
   },
   {
-   "key": "askhnwhoishiringnovember2026",
-   "title": "Ask HN: Who is hiring? (November 2026)",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "从HN招聘帖看2026年底科技创业圈人才争夺战，哪些赛道还在放量招人",
-   "hook_reason": "全球程序员都在看的招聘帖，创业公司能否招到人直接关系生死",
-   "url": "https://news.ycombinator.com/item?id=50338728",
-   "track": "创业",
-   "breaking": true,
-   "event_id": "e:askhnwhoishiringnovember2026",
-   "batch_window": 2
-  },
-  {
    "key": "中国公务团组人员被瑞典警方拘押",
    "title": "中国公务团组人员被瑞典警方拘押",
    "rating": "A",
@@ -26556,7 +26543,8 @@
   "simdacceleratedcomputervisionona2microcontroller",
   "dayjobtaxevaluatingaiagentson50p0de356c1",
   "occupysaas",
-  "央行行长与证监会主席会谈"
+  "央行行长与证监会主席会谈",
+  "askhnwhoishiringnovember2026"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29329,7 +29317,8 @@
   "e:simdacceleratedcomputervisionona2microco": "SIMD-accelerated computer vision on a $2 microcontroller",
   "e:dayjobtaxevaluatingaiagentson50professio": "Dayjob: Tax – evaluating AI agents on 50 professional tax assignments",
   "e:occupysaas": "OccupySaaS",
-  "e:央行行长与证监会主席会谈": "央行行长与证监会主席会谈"
+  "e:央行行长与证监会主席会谈": "央行行长与证监会主席会谈",
+  "e:askhnwhoishiringnovember2026": "Ask HN: Who is hiring? (November 2026)"
  },
  "a_seen": {
   "山西运城一厂区发生爆炸": {
@@ -29562,5 +29551,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
