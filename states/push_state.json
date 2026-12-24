@@ -15168,19 +15168,6 @@
    "batch_window": 20
   },
   {
-   "key": "anthropicipo",
-   "title": "Anthropic IPO",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "Anthropic上市信号释放，解读大模型商业化与资本闭环",
-   "hook_reason": "顶级AI公司冲刺IPO，巨头资本动向引发关注",
-   "url": "https://ipo.anthropic.com/us/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:anthropicipo",
-   "batch_window": 21
-  },
-  {
    "key": "黄仁勋辞职",
    "title": "黄仁勋辞职",
    "rating": "A",
@@ -26542,7 +26529,8 @@
   "俄罗斯总统普京俄罗斯将继续解放由基辅控制的顿巴斯和新俄罗斯地区",
   "市场消息日本大型通信控股集团ntt最早将于2029年启动下一代光纤线缆",
   "starfallaffordableroutineaccesstomicrogravity",
-  "退休副总两次申请返岗被拒"
+  "退休副总两次申请返岗被拒",
+  "anthropicipo"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29327,7 +29315,8 @@
   "e:俄罗斯总统普京俄罗斯将继续解放由基辅控制的顿巴斯和新俄罗斯地区": "俄罗斯总统普京：俄罗斯将继续解放由基辅控制的顿巴斯和新俄罗斯地区。",
   "e:市场消息日本大型通信控股集团ntt最早将于2029年启动下一代光纤线缆": "市场消息：日本大型通信控股集团 NTT 最早将于 2029 年启动下一代光纤线缆",
   "e:starfallaffordableroutineaccesstomicrogr": "Starfall – Affordable, routine access to microgravity",
-  "e:退休副总两次申请返岗被拒": "退休副总两次申请返岗被拒"
+  "e:退休副总两次申请返岗被拒": "退休副总两次申请返岗被拒",
+  "e:anthropicipo": "Anthropic IPO"
  },
  "a_seen": {
   "退休副总两次申请返岗被拒": {
@@ -29344,5 +29333,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
