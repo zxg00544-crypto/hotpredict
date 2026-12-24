@@ -26541,7 +26541,8 @@
   "午餐肉是王楚然在现发的代称",
   "俄罗斯总统普京俄罗斯将继续解放由基辅控制的顿巴斯和新俄罗斯地区",
   "市场消息日本大型通信控股集团ntt最早将于2029年启动下一代光纤线缆",
-  "starfallaffordableroutineaccesstomicrogravity"
+  "starfallaffordableroutineaccesstomicrogravity",
+  "退休副总两次申请返岗被拒"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29325,9 +29326,23 @@
   "e:午餐肉是王楚然在现发的代称": "午餐肉是王楚然在现发的代称",
   "e:俄罗斯总统普京俄罗斯将继续解放由基辅控制的顿巴斯和新俄罗斯地区": "俄罗斯总统普京：俄罗斯将继续解放由基辅控制的顿巴斯和新俄罗斯地区。",
   "e:市场消息日本大型通信控股集团ntt最早将于2029年启动下一代光纤线缆": "市场消息：日本大型通信控股集团 NTT 最早将于 2029 年启动下一代光纤线缆",
-  "e:starfallaffordableroutineaccesstomicrogr": "Starfall – Affordable, routine access to microgravity"
+  "e:starfallaffordableroutineaccesstomicrogr": "Starfall – Affordable, routine access to microgravity",
+  "e:退休副总两次申请返岗被拒": "退休副总两次申请返岗被拒"
  },
- "a_seen": {},
- "breaking_count": 9,
+ "a_seen": {
+  "退休副总两次申请返岗被拒": {
+   "key": "退休副总两次申请返岗被拒",
+   "title": "退休副总两次申请返岗被拒",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "体制内返岗潜规则与职场公平性博弈",
+   "hook_reason": "体制内特权与现实落差，职场生存焦虑",
+   "url": "https://s.weibo.com/weibo?q=退休副总两次申请返岗被拒",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:退休副总两次申请返岗被拒"
+  }
+ },
+ "breaking_count": 10,
  "a_pushed_window": 0
 }
