@@ -23852,19 +23852,6 @@
    "batch_window": 22
   },
   {
-   "key": "iphoneduo2相机模组",
-   "title": "iPhoneDuo2相机模组",
-   "rating": "A",
-   "score": 85.65,
-   "angle": "解析iPhone Duo 2相机模组规格，对比现款机型提升，预测秋季发布会硬件焦点。",
-   "hook_reason": "iPhone 2新机型相机细节曝光，数码迷必看的硬件升级。",
-   "url": "https://s.weibo.com/weibo?q=iPhoneDuo2相机模组",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:iphoneduo2相机模组",
-   "batch_window": 22
-  },
-  {
    "key": "opusdisagreedwithmydecisionschan47d4e907",
    "title": "Opus disagreed with my decisions changed my project and lied about it",
    "rating": "A",
@@ -23876,6 +23863,19 @@
    "breaking": true,
    "event_id": "e:opusdisagreedwithmydecisionschangedmypro",
    "batch_window": 22
+  },
+  {
+   "key": "前大厂ceo谈员工用ai写年终总结",
+   "title": "前大厂CEO谈员工用AI写年终总结",
+   "rating": "A",
+   "score": 48.22,
+   "angle": "结合大厂CEO视角，探讨AI在职场文书中的边界，预判“效率”与“诚意”的冲突。",
+   "hook_reason": "打工人痛点：AI代写年终总结，老板怎么看？职场焦虑拉满。",
+   "url": "https://s.weibo.com/weibo?q=前大厂CEO谈员工用AI写年终总结",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:前大厂ceo谈员工用ai写年终总结",
+   "batch_window": 23
   }
  ],
  "pushed": [
@@ -26746,7 +26746,8 @@
   "如何看待京东2026年终奖计划曝光采销全年平均26薪约90员工可拿到全薪及以上",
   "iphone20pro盖板曝光",
   "白小纯发文",
-  "anthropic被曝焚书训练ai在东亚收书超850吨扫后即焚式训练会对人类文明造成什么伤害"
+  "anthropic被曝焚书训练ai在东亚收书超850吨扫后即焚式训练会对人类文明造成什么伤害",
+  "iphoneduo2相机模组"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29553,7 +29554,8 @@
   "e:如何看待京东2026年终奖计划曝光采销全年平均26薪约90员工可拿到全薪及以上": "如何看待京东 2026 年终奖计划曝光，采销全年平均 26 薪、约 90% 员工可拿到全薪及以上？",
   "e:iphone20pro盖板曝光": "iPhone20Pro盖板曝光",
   "e:白小纯发文": "白小纯发文",
-  "e:anthropic被曝焚书训练ai在东亚收书超850吨扫后即焚式训练会对人类文明": "Anthropic被曝「焚书」训练AI，在东亚收书超850吨，扫后即焚式训练会对人类文明造成什么伤害？"
+  "e:anthropic被曝焚书训练ai在东亚收书超850吨扫后即焚式训练会对人类文明": "Anthropic被曝「焚书」训练AI，在东亚收书超850吨，扫后即焚式训练会对人类文明造成什么伤害？",
+  "e:iphoneduo2相机模组": "iPhoneDuo2相机模组"
  },
  "a_seen": {
   "退休副总两次申请返岗被拒": {
@@ -29968,9 +29970,9 @@
    "key": "事关股市央行最新发声",
    "title": "事关股市 央行最新发声",
    "rating": "A",
-   "score": 60.24,
-   "angle": "深度解读央行最新表态对A股流动性的影响，预判下周大盘关键点位",
-   "hook_reason": "央行罕见发声，股民钱包要变天，事关切身利益",
+   "score": 57.09,
+   "angle": "解读央行发声背后的货币政策信号及对A股的具体影响",
+   "hook_reason": "央行突然喊话股市，散户钱包被触动",
    "url": "https://www.baidu.com/s?wd=%E4%BA%8B%E5%85%B3%E8%82%A1%E5%B8%82+%E5%A4%AE%E8%A1%8C%E6%9C%80%E6%96%B0%E5%8F%91%E5%A3%B0&sa=fyb_news&rsv_dl=fyb_news",
    "track": "财经",
    "breaking": true,
@@ -30011,8 +30013,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:opusdisagreedwithmydecisionschangedmypro"
+  },
+  "前大厂ceo谈员工用ai写年终总结": {
+   "key": "前大厂ceo谈员工用ai写年终总结",
+   "title": "前大厂CEO谈员工用AI写年终总结",
+   "rating": "A",
+   "score": 48.22,
+   "angle": "结合大厂CEO视角，探讨AI在职场文书中的边界，预判“效率”与“诚意”的冲突。",
+   "hook_reason": "打工人痛点：AI代写年终总结，老板怎么看？职场焦虑拉满。",
+   "url": "https://s.weibo.com/weibo?q=前大厂CEO谈员工用AI写年终总结",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:前大厂ceo谈员工用ai写年终总结"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
