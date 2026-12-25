@@ -23904,19 +23904,6 @@
    "batch_window": 2
   },
   {
-   "key": "娃哈哈为何走到停产边缘",
-   "title": "娃哈哈为何走到停产边缘",
-   "rating": "A",
-   "score": 85.5,
-   "angle": "拆解娃哈哈从神坛跌落停产边缘的深层原因，复盘中国快消品代际更替的商业铁律",
-   "hook_reason": "民族品牌生死存亡，引发国货情怀与商业逻辑双重好奇",
-   "url": "https://www.toutiao.com/trending/7723220341295681066/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:娃哈哈为何走到停产边缘",
-   "batch_window": 3
-  },
-  {
    "key": "继续发挥国家队稳市作用",
    "title": "继续发挥国家队稳市作用",
    "rating": "A",
@@ -23928,6 +23915,19 @@
    "breaking": true,
    "event_id": "e:继续发挥国家队稳市作用",
    "batch_window": 3
+  },
+  {
+   "key": "援引伊朗伊斯兰革命卫队发言人伊朗誓言若战争重启将摧毁美国人工智能基础设施",
+   "title": "援引伊朗伊斯兰革命卫队发言人：伊朗誓言，若战争重启，将摧毁美国人工智能基础设施。",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "解析地缘冲突对全球算力供应链的潜在冲击与AI韧性建设",
+   "hook_reason": "战争威胁AI基建，颠覆科技安全认知",
+   "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfkwwn6784623.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:援引伊朗伊斯兰革命卫队发言人伊朗誓言若战争重启将摧毁美国人工智能基础设施",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -26813,7 +26813,8 @@
   "妻子被丈夫扔下悬崖坠亡案细节曝光",
   "aiagentcrackshdmishdcp2xencryptib3354eac",
   "麦当劳回应河南餐厅暂停营业",
-  "askhndoesanthropicuseoptedoutcla32c301d5"
+  "askhndoesanthropicuseoptedoutcla32c301d5",
+  "娃哈哈为何走到停产边缘"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29635,7 +29636,8 @@
   "e:妻子被丈夫扔下悬崖坠亡案细节曝光": "妻子被丈夫扔下悬崖坠亡案细节曝光",
   "e:aiagentcrackshdmishdcp2xencryptionwithke": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
   "e:麦当劳回应河南餐厅暂停营业": "麦当劳回应河南餐厅暂停营业",
-  "e:askhndoesanthropicuseoptedoutclaudetrace": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
+  "e:askhndoesanthropicuseoptedoutclaudetrace": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "e:娃哈哈为何走到停产边缘": "娃哈哈为何走到停产边缘"
  },
  "a_seen": {
   "foundabackdooronmynixoslaptop": {
@@ -29745,8 +29747,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:继续发挥国家队稳市作用"
+  },
+  "援引伊朗伊斯兰革命卫队发言人伊朗誓言若战争重启将摧毁美国人工智能基础设施": {
+   "key": "援引伊朗伊斯兰革命卫队发言人伊朗誓言若战争重启将摧毁美国人工智能基础设施",
+   "title": "援引伊朗伊斯兰革命卫队发言人：伊朗誓言，若战争重启，将摧毁美国人工智能基础设施。",
+   "rating": "A",
+   "score": 46.75,
+   "angle": "解析地缘冲突对全球算力供应链的潜在冲击与AI韧性建设",
+   "hook_reason": "战争威胁AI基建，颠覆科技安全认知",
+   "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfkwwn6784623.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:援引伊朗伊斯兰革命卫队发言人伊朗誓言若战争重启将摧毁美国人工智能基础设施"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
