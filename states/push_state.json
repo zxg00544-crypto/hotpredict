@@ -1609,19 +1609,6 @@
    "batch_window": 3
   },
   {
-   "key": "dockeragent",
-   "title": "Docker Agent",
-   "rating": "A",
-   "score": 75.75,
-   "angle": "Docker从容器工具到Agent平台的战略转型，解读对开发者的工作流变革与商业影响",
-   "hook_reason": "Docker跨界推出AI Agent，开发者生态大地震",
-   "url": "https://github.com/docker/docker-agent",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:dockeragent",
-   "batch_window": 4
-  },
-  {
    "key": "metaandmicrosoftlimitemployeeuseofclaudeaitools",
    "title": "Meta and Microsoft Limit Employee Use of Claude AI Tools",
    "rating": "A",
@@ -23928,6 +23915,19 @@
    "breaking": true,
    "event_id": "e:援引伊朗伊斯兰革命卫队发言人伊朗誓言若战争重启将摧毁美国人工智能基础设施",
    "batch_window": 4
+  },
+  {
+   "key": "伊朗presstv报道伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
+   "title": "伊朗Press TV报道，伊朗称又有两艘油轮在霍尔木兹海峡附近触雷。",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "霍尔木兹海峡油轮触雷，国际油价跳涨在即，A股能源股与全球通胀预期将迎重大变盘",
+   "hook_reason": "油价暴涨预警，钱包和通胀直接受影响",
+   "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfkwwn6821534.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:伊朗presstv报道伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
+   "batch_window": 5
   }
  ],
  "pushed": [
@@ -26814,7 +26814,8 @@
   "aiagentcrackshdmishdcp2xencryptib3354eac",
   "麦当劳回应河南餐厅暂停营业",
   "askhndoesanthropicuseoptedoutcla32c301d5",
-  "娃哈哈为何走到停产边缘"
+  "娃哈哈为何走到停产边缘",
+  "dockeragent"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29637,7 +29638,8 @@
   "e:aiagentcrackshdmishdcp2xencryptionwithke": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
   "e:麦当劳回应河南餐厅暂停营业": "麦当劳回应河南餐厅暂停营业",
   "e:askhndoesanthropicuseoptedoutclaudetrace": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-  "e:娃哈哈为何走到停产边缘": "娃哈哈为何走到停产边缘"
+  "e:娃哈哈为何走到停产边缘": "娃哈哈为何走到停产边缘",
+  "e:dockeragent": "Docker Agent"
  },
  "a_seen": {
   "foundabackdooronmynixoslaptop": {
@@ -29759,8 +29761,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:援引伊朗伊斯兰革命卫队发言人伊朗誓言若战争重启将摧毁美国人工智能基础设施"
+  },
+  "伊朗presstv报道伊朗称又有两艘油轮在霍尔木兹海峡附近触雷": {
+   "key": "伊朗presstv报道伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
+   "title": "伊朗Press TV报道，伊朗称又有两艘油轮在霍尔木兹海峡附近触雷。",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "霍尔木兹海峡油轮触雷，国际油价跳涨在即，A股能源股与全球通胀预期将迎重大变盘",
+   "hook_reason": "油价暴涨预警，钱包和通胀直接受影响",
+   "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfkwwn6821534.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:伊朗presstv报道伊朗称又有两艘油轮在霍尔木兹海峡附近触雷"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
