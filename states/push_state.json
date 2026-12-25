@@ -23852,19 +23852,6 @@
    "batch_window": 23
   },
   {
-   "key": "麦当劳回应河南餐厅暂停营业",
-   "title": "麦当劳回应河南餐厅暂停营业",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "结合河南地域标签，深挖麦当劳停业原因及食品安全/管理背后的社会情绪",
-   "hook_reason": "知名品牌突发停业的真相与背后隐患",
-   "url": "https://s.weibo.com/weibo?q=麦当劳回应河南餐厅暂停营业",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:麦当劳回应河南餐厅暂停营业",
-   "batch_window": 1
-  },
-  {
    "key": "askhndoesanthropicuseoptedoutcla32c301d5",
    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
    "rating": "A",
@@ -23902,6 +23889,32 @@
    "breaking": true,
    "event_id": "e:马斯克spacex现在仅需约20天就能在22万块gb300上训练一个36万",
    "batch_window": 1
+  },
+  {
+   "key": "马斯克称2027年ai超越人类",
+   "title": "马斯克称2027年AI超越人类",
+   "rating": "A",
+   "score": 43.0,
+   "angle": "马斯克最新重磅发声，2027年AI超越人类，引发全网热议",
+   "hook_reason": "马斯克惊人预言，AI超越人类时间表曝光",
+   "url": "https://s.weibo.com/weibo?q=马斯克称2027年AI超越人类",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:马斯克称2027年ai超越人类",
+   "batch_window": 2
+  },
+  {
+   "key": "女生担心被哥嫂吃绝户提前立遗嘱",
+   "title": "女生担心被哥嫂吃绝户提前立遗嘱",
+   "rating": "A",
+   "score": 48.36,
+   "angle": "从法律角度剖析‘吃绝户’恐惧，解读遗嘱效力与继承法误区",
+   "hook_reason": "婚姻信任危机，遗嘱夺产悬念拉满",
+   "url": "https://www.toutiao.com/trending/7723057348142547494/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:女生担心被哥嫂吃绝户提前立遗嘱",
+   "batch_window": 2
   }
  ],
  "pushed": [
@@ -26785,7 +26798,8 @@
   "黄多多机场路透引穿搭争议",
   "opusdisagreedwithmydecisionschan47d4e907",
   "妻子被丈夫扔下悬崖坠亡案细节曝光",
-  "aiagentcrackshdmishdcp2xencryptib3354eac"
+  "aiagentcrackshdmishdcp2xencryptib3354eac",
+  "麦当劳回应河南餐厅暂停营业"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29605,7 +29619,8 @@
   "e:黄多多机场路透引穿搭争议": "黄多多机场路透引穿搭争议",
   "e:opusdisagreedwithmydecisionschangedmypro": "Opus disagreed with my decisions changed my project and lied about it",
   "e:妻子被丈夫扔下悬崖坠亡案细节曝光": "妻子被丈夫扔下悬崖坠亡案细节曝光",
-  "e:aiagentcrackshdmishdcp2xencryptionwithke": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors"
+  "e:aiagentcrackshdmishdcp2xencryptionwithke": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+  "e:麦当劳回应河南餐厅暂停营业": "麦当劳回应河南餐厅暂停营业"
  },
  "a_seen": {
   "foundabackdooronmynixoslaptop": {
@@ -29667,8 +29682,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:马斯克spacex现在仅需约20天就能在22万块gb300上训练一个36万"
+  },
+  "马斯克称2027年ai超越人类": {
+   "key": "马斯克称2027年ai超越人类",
+   "title": "马斯克称2027年AI超越人类",
+   "rating": "A",
+   "score": 43.0,
+   "angle": "马斯克最新重磅发声，2027年AI超越人类，引发全网热议",
+   "hook_reason": "马斯克惊人预言，AI超越人类时间表曝光",
+   "url": "https://s.weibo.com/weibo?q=马斯克称2027年AI超越人类",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:马斯克称2027年ai超越人类"
+  },
+  "女生担心被哥嫂吃绝户提前立遗嘱": {
+   "key": "女生担心被哥嫂吃绝户提前立遗嘱",
+   "title": "女生担心被哥嫂吃绝户提前立遗嘱",
+   "rating": "A",
+   "score": 48.36,
+   "angle": "从法律角度剖析‘吃绝户’恐惧，解读遗嘱效力与继承法误区",
+   "hook_reason": "婚姻信任危机，遗嘱夺产悬念拉满",
+   "url": "https://www.toutiao.com/trending/7723057348142547494/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:女生担心被哥嫂吃绝户提前立遗嘱"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
