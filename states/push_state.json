@@ -3481,19 +3481,6 @@
    "batch_window": 2
   },
   {
-   "key": "launchhnagent37ycf26lowcostagente2d3582b",
-   "title": "Launch HN: Agent37 (YC F26) – Low-cost agent sandboxes for running agents",
-   "rating": "A",
-   "score": 75.75,
-   "angle": "AI Agent基础设施赛道拥挤度分析，YC新玩家入局意味着什么",
-   "hook_reason": "YC F26新项目登顶HN，AI Agent基础设施竞争加剧",
-   "url": "https://news.ycombinator.com/item?id=50059096",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:launchhnagent37ycf26lowcostagentsandboxe",
-   "batch_window": 3
-  },
-  {
    "key": "辛达克斯制药特发性肺纤维化ipf临床试验失败盘后股价暴跌34",
    "title": "辛达克斯制药特发性肺纤维化（IPF）临床试验失败，盘后股价暴跌34%。",
    "rating": "A",
@@ -26815,7 +26802,8 @@
   "麦当劳回应河南餐厅暂停营业",
   "askhndoesanthropicuseoptedoutcla32c301d5",
   "娃哈哈为何走到停产边缘",
-  "dockeragent"
+  "dockeragent",
+  "launchhnagent37ycf26lowcostagente2d3582b"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29639,7 +29627,8 @@
   "e:麦当劳回应河南餐厅暂停营业": "麦当劳回应河南餐厅暂停营业",
   "e:askhndoesanthropicuseoptedoutclaudetrace": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
   "e:娃哈哈为何走到停产边缘": "娃哈哈为何走到停产边缘",
-  "e:dockeragent": "Docker Agent"
+  "e:dockeragent": "Docker Agent",
+  "e:launchhnagent37ycf26lowcostagentsandboxe": "Launch HN: Agent37 (YC F26) – Low-cost agent sandboxes for running agents"
  },
  "a_seen": {
   "foundabackdooronmynixoslaptop": {
@@ -29776,5 +29765,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
