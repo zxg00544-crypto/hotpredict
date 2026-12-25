@@ -23644,17 +23644,17 @@
    "batch_window": 8
   },
   {
-   "key": "asml游说美国会保中国维修权",
-   "title": "ASML游说美国会保中国维修权",
+   "key": "华为供应商被虐到崩溃",
+   "title": "华为供应商被虐到崩溃",
    "rating": "A",
-   "score": 88.0,
-   "angle": "深度解析ASML此举对半导体供应链及中国用户权益的深层影响",
-   "hook_reason": "光刻机巨头发声，涉及中美科技博弈与维修权，极具争议",
-   "url": "https://s.weibo.com/weibo?q=ASML游说美国会保中国维修权",
+   "score": 90.5,
+   "angle": "从供应商视角拆解华为供应链高压策略，分析其商业逻辑与行业影响",
+   "hook_reason": "供应链博弈内幕，揭示巨头对供应商的强势控制与生存困境",
+   "url": "https://s.weibo.com/weibo?q=华为供应商被虐到崩溃",
    "track": "科技",
    "breaking": true,
-   "event_id": "e:asml游说美国会保中国维修权",
-   "batch_window": 9
+   "event_id": "e:华为供应商被虐到崩溃",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -26512,7 +26512,8 @@
   "writelikeits1866llmsrelearntelegraphese",
   "openaicodexnowrefusestocomposeor30d96202",
   "华侨城集团原董事长原总经理同日被查",
-  "特朗普将签署芯片出口管制法案"
+  "特朗普将签署芯片出口管制法案",
+  "asml游说美国会保中国维修权"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29306,7 +29307,8 @@
   "e:writelikeits1866llmsrelearntelegraphese": "Write Like It's 1866: LLMs Relearn Telegraphese",
   "e:openaicodexnowrefusestocomposeoriginalmu": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
   "e:华侨城集团原董事长原总经理同日被查": "华侨城集团原董事长原总经理同日被查",
-  "e:特朗普将签署芯片出口管制法案": "特朗普将签署芯片出口管制法案"
+  "e:特朗普将签署芯片出口管制法案": "特朗普将签署芯片出口管制法案",
+  "e:asml游说美国会保中国维修权": "ASML游说美国会保中国维修权"
  },
  "a_seen": {
   "退休副总两次申请返岗被拒": {
@@ -29392,8 +29394,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:asml游说美国会保中国维修权"
+  },
+  "华为供应商被虐到崩溃": {
+   "key": "华为供应商被虐到崩溃",
+   "title": "华为供应商被虐到崩溃",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "从供应商视角拆解华为供应链高压策略，分析其商业逻辑与行业影响",
+   "hook_reason": "供应链博弈内幕，揭示巨头对供应商的强势控制与生存困境",
+   "url": "https://s.weibo.com/weibo?q=华为供应商被虐到崩溃",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:华为供应商被虐到崩溃"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
