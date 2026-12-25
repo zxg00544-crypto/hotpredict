@@ -23889,6 +23889,19 @@
    "breaking": true,
    "event_id": "e:中际旭创a股股价创年内新低",
    "batch_window": 1
+  },
+  {
+   "key": "马斯克spacex现在仅需约20天就能在22万块gb300上训练一个36万",
+   "title": "马斯克：SpaceX现在仅需约20天，就能在22万块GB300上训练一个3.6万",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "马斯克预言：SpaceX 20天搞定万亿参数训练，AI算力格局变天",
+   "hook_reason": "SpaceX跨界AI训练，马斯克言论颠覆行业认知",
+   "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqx6838592.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克spacex现在仅需约20天就能在22万块gb300上训练一个36万",
+   "batch_window": 1
   }
  ],
  "pushed": [
@@ -29624,8 +29637,8 @@
    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
    "rating": "A",
    "score": 75.8,
-   "angle": "Anthropic被质疑用用户数据训练模型，AI隐私信任危机",
-   "hook_reason": "Claude隐私争议，AI圈热议，涉及核心用户利益",
+   "angle": "深挖Anthropic数据使用伦理，RL训练与用户隐私的博弈",
+   "hook_reason": "AI巨头数据隐私黑箱，技术圈热议",
    "url": "https://news.ycombinator.com/item?id=51050528",
    "track": "科技",
    "breaking": true,
@@ -29642,6 +29655,18 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:中际旭创a股股价创年内新低"
+  },
+  "马斯克spacex现在仅需约20天就能在22万块gb300上训练一个36万": {
+   "key": "马斯克spacex现在仅需约20天就能在22万块gb300上训练一个36万",
+   "title": "马斯克：SpaceX现在仅需约20天，就能在22万块GB300上训练一个3.6万",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "马斯克预言：SpaceX 20天搞定万亿参数训练，AI算力格局变天",
+   "hook_reason": "SpaceX跨界AI训练，马斯克言论颠覆行业认知",
+   "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqx6838592.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克spacex现在仅需约20天就能在22万块gb300上训练一个36万"
   }
  },
  "breaking_count": 10,
