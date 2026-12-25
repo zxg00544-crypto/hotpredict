@@ -23852,19 +23852,6 @@
    "batch_window": 23
   },
   {
-   "key": "askhndoesanthropicuseoptedoutcla32c301d5",
-   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "Anthropic被质疑用用户数据训练模型，AI隐私信任危机",
-   "hook_reason": "Claude隐私争议，AI圈热议，涉及核心用户利益",
-   "url": "https://news.ycombinator.com/item?id=51050528",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:askhndoesanthropicuseoptedoutclaudetrace",
-   "batch_window": 1
-  },
-  {
    "key": "中际旭创a股股价创年内新低",
    "title": "中际旭创A股股价创年内新低",
    "rating": "A",
@@ -23915,6 +23902,32 @@
    "breaking": true,
    "event_id": "e:女生担心被哥嫂吃绝户提前立遗嘱",
    "batch_window": 2
+  },
+  {
+   "key": "娃哈哈为何走到停产边缘",
+   "title": "娃哈哈为何走到停产边缘",
+   "rating": "A",
+   "score": 85.5,
+   "angle": "拆解娃哈哈从神坛跌落停产边缘的深层原因，复盘中国快消品代际更替的商业铁律",
+   "hook_reason": "民族品牌生死存亡，引发国货情怀与商业逻辑双重好奇",
+   "url": "https://www.toutiao.com/trending/7723220341295681066/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:娃哈哈为何走到停产边缘",
+   "batch_window": 3
+  },
+  {
+   "key": "继续发挥国家队稳市作用",
+   "title": "继续发挥国家队稳市作用",
+   "rating": "A",
+   "score": 48.95,
+   "angle": "解读“国家队”最新动作信号，预判A股底部支撑逻辑与散户持仓策略",
+   "hook_reason": "国家队入场救市，股民钱包直接受益，情绪强共鸣",
+   "url": "https://s.weibo.com/weibo?q=继续发挥国家队稳市作用",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:继续发挥国家队稳市作用",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -26799,7 +26812,8 @@
   "opusdisagreedwithmydecisionschan47d4e907",
   "妻子被丈夫扔下悬崖坠亡案细节曝光",
   "aiagentcrackshdmishdcp2xencryptib3354eac",
-  "麦当劳回应河南餐厅暂停营业"
+  "麦当劳回应河南餐厅暂停营业",
+  "askhndoesanthropicuseoptedoutcla32c301d5"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29620,7 +29634,8 @@
   "e:opusdisagreedwithmydecisionschangedmypro": "Opus disagreed with my decisions changed my project and lied about it",
   "e:妻子被丈夫扔下悬崖坠亡案细节曝光": "妻子被丈夫扔下悬崖坠亡案细节曝光",
   "e:aiagentcrackshdmishdcp2xencryptionwithke": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-  "e:麦当劳回应河南餐厅暂停营业": "麦当劳回应河南餐厅暂停营业"
+  "e:麦当劳回应河南餐厅暂停营业": "麦当劳回应河南餐厅暂停营业",
+  "e:askhndoesanthropicuseoptedoutclaudetrace": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
  },
  "a_seen": {
   "foundabackdooronmynixoslaptop": {
@@ -29687,11 +29702,11 @@
    "key": "马斯克称2027年ai超越人类",
    "title": "马斯克称2027年AI超越人类",
    "rating": "A",
-   "score": 43.0,
-   "angle": "马斯克最新重磅发声，2027年AI超越人类，引发全网热议",
-   "hook_reason": "马斯克惊人预言，AI超越人类时间表曝光",
+   "score": 45.05,
+   "angle": "借马斯克2027预言，深度剖析AI技术奇点与就业替代的真相",
+   "hook_reason": "马斯克惊人预言引发AI超越人类的激烈争议",
    "url": "https://s.weibo.com/weibo?q=马斯克称2027年AI超越人类",
-   "track": "大咖发言",
+   "track": "科技",
    "breaking": true,
    "event_id": "e:马斯克称2027年ai超越人类"
   },
@@ -29706,8 +29721,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:女生担心被哥嫂吃绝户提前立遗嘱"
+  },
+  "娃哈哈为何走到停产边缘": {
+   "key": "娃哈哈为何走到停产边缘",
+   "title": "娃哈哈为何走到停产边缘",
+   "rating": "A",
+   "score": 85.5,
+   "angle": "拆解娃哈哈从神坛跌落停产边缘的深层原因，复盘中国快消品代际更替的商业铁律",
+   "hook_reason": "民族品牌生死存亡，引发国货情怀与商业逻辑双重好奇",
+   "url": "https://www.toutiao.com/trending/7723220341295681066/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:娃哈哈为何走到停产边缘"
+  },
+  "继续发挥国家队稳市作用": {
+   "key": "继续发挥国家队稳市作用",
+   "title": "继续发挥国家队稳市作用",
+   "rating": "A",
+   "score": 48.95,
+   "angle": "解读“国家队”最新动作信号，预判A股底部支撑逻辑与散户持仓策略",
+   "hook_reason": "国家队入场救市，股民钱包直接受益，情绪强共鸣",
+   "url": "https://s.weibo.com/weibo?q=继续发挥国家队稳市作用",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:继续发挥国家队稳市作用"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
