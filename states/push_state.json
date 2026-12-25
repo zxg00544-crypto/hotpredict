@@ -23683,19 +23683,6 @@
    "batch_window": 11
   },
   {
-   "key": "柯洁称职业棋手经验价值趋零",
-   "title": "柯洁称职业棋手经验价值趋零",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "深度解析柯洁言论背后AI对传统顶尖技能的价值重构与职业护城河危机",
-   "hook_reason": "柯洁神坛崩塌？AI碾压下，人类十年苦修是否一文不值？",
-   "url": "https://s.weibo.com/weibo?q=柯洁称职业棋手经验价值趋零",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:柯洁称职业棋手经验价值趋零",
-   "batch_window": 12
-  },
-  {
    "key": "马斯克日本正在走向衰亡",
    "title": "马斯克：日本正在走向衰亡",
    "rating": "A",
@@ -23733,6 +23720,19 @@
    "breaking": true,
    "event_id": "e:美国限制中国获取先进芯片",
    "batch_window": 14
+  },
+  {
+   "key": "iphone20pro盖板曝光",
+   "title": "iPhone20Pro盖板曝光",
+   "rating": "A",
+   "score": 78.8,
+   "angle": "拆解盖板曝光图，预测iPhone 20Pro外观细节",
+   "hook_reason": "果粉急！20Pro外观大曝光",
+   "url": "https://s.weibo.com/weibo?q=iPhone20Pro盖板曝光",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:iphone20pro盖板曝光",
+   "batch_window": 15
   }
  ],
  "pushed": [
@@ -26595,7 +26595,8 @@
   "华为供应商被虐到崩溃",
   "家长称学校反复施压接种9价hpv疫苗",
   "公司回应老人贷款买880万保险",
-  "医院通报15岁少年做ct摔落后身亡"
+  "医院通报15岁少年做ct摔落后身亡",
+  "柯洁称职业棋手经验价值趋零"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29394,7 +29395,8 @@
   "e:华为供应商被虐到崩溃": "华为供应商被虐到崩溃",
   "e:家长称学校反复施压接种9价hpv疫苗": "家长称学校反复施压接种9价HPV疫苗",
   "e:公司回应老人贷款买880万保险": "公司回应老人贷款买880万保险",
-  "e:医院通报15岁少年做ct摔落后身亡": "医院通报15岁少年做CT摔落后身亡"
+  "e:医院通报15岁少年做ct摔落后身亡": "医院通报15岁少年做CT摔落后身亡",
+  "e:柯洁称职业棋手经验价值趋零": "柯洁称职业棋手经验价值趋零"
  },
  "a_seen": {
   "退休副总两次申请返岗被拒": {
@@ -29612,8 +29614,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:美国限制中国获取先进芯片"
+  },
+  "iphone20pro盖板曝光": {
+   "key": "iphone20pro盖板曝光",
+   "title": "iPhone20Pro盖板曝光",
+   "rating": "A",
+   "score": 78.8,
+   "angle": "拆解盖板曝光图，预测iPhone 20Pro外观细节",
+   "hook_reason": "果粉急！20Pro外观大曝光",
+   "url": "https://s.weibo.com/weibo?q=iPhone20Pro盖板曝光",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:iphone20pro盖板曝光"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 14
+ "a_pushed_window": 15
 }
