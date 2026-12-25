@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-25",
  "a_pending": [
   {
@@ -23787,19 +23787,6 @@
    "batch_window": 19
   },
   {
-   "key": "白小纯发文",
-   "title": "白小纯发文",
-   "rating": "A",
-   "score": 87.5,
-   "angle": "拆解白小纯发文背后的行业信号与个人品牌打法,解读其流量密码",
-   "hook_reason": "顶流作者动态,粉丝与吃瓜党秒点",
-   "url": "https://s.weibo.com/weibo?q=白小纯发文",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:白小纯发文",
-   "batch_window": 20
-  },
-  {
    "key": "马斯克称明年ai几乎全面超越人类",
    "title": "马斯克称明年AI几乎全面超越人类",
    "rating": "A",
@@ -23811,6 +23798,45 @@
    "breaking": true,
    "event_id": "e:马斯克称明年ai几乎全面超越人类",
    "batch_window": 20
+  },
+  {
+   "key": "anthropic被曝焚书训练ai在东亚收书超850吨扫后即焚式训练会对人类文明造成什么伤害",
+   "title": "Anthropic被曝「焚书」训练AI，在东亚收书超850吨，扫后即焚式训练会对人类文明造成什么伤害？",
+   "rating": "A",
+   "score": 83.0,
+   "angle": "深度解析Anthropic焚书传闻，探讨AI训练伦理与文明冲突",
+   "hook_reason": "AI巨头被曝焚毁书籍训练模型，质疑其摧毁人类文明",
+   "url": "https://www.zhihu.com/question/2119802131851101542",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic被曝焚书训练ai在东亚收书超850吨扫后即焚式训练会对人类文明",
+   "batch_window": 21
+  },
+  {
+   "key": "第一批严重依赖ai者已经出现了",
+   "title": "第一批严重依赖AI者已经出现了",
+   "rating": "A",
+   "score": 45.05,
+   "angle": "AI依赖导致的能力退化与人类主体性危机",
+   "hook_reason": "引发焦虑，质疑人类独立能力",
+   "url": "https://s.weibo.com/weibo?q=第一批严重依赖AI者已经出现了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:第一批严重依赖ai者已经出现了",
+   "batch_window": 21
+  },
+  {
+   "key": "10项高难题目测各ai模型能力",
+   "title": "10项高难题目测各AI模型能力",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "拆解 10 道高难题，看顶流模型谁翻车",
+   "hook_reason": "AI 模型 PK 战，谁在掉链子？",
+   "url": "https://search.bilibili.com/all?keyword=10项高难题目测各AI模型能力",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:10项高难题目测各ai模型能力",
+   "batch_window": 21
   }
  ],
  "pushed": [
@@ -26679,7 +26705,8 @@
   "小鹏副董事长套现6800万",
   "女子花3万相亲被介绍负债4000万男子",
   "如何看待京东2026年终奖计划曝光采销全年平均26薪约90员工可拿到全薪及以上",
-  "iphone20pro盖板曝光"
+  "iphone20pro盖板曝光",
+  "白小纯发文"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29484,7 +29511,8 @@
   "e:小鹏副董事长套现6800万": "小鹏副董事长套现6800万",
   "e:女子花3万相亲被介绍负债4000万男子": "女子花3万相亲被介绍负债4000万男子",
   "e:如何看待京东2026年终奖计划曝光采销全年平均26薪约90员工可拿到全薪及以上": "如何看待京东 2026 年终奖计划曝光，采销全年平均 26 薪、约 90% 员工可拿到全薪及以上？",
-  "e:iphone20pro盖板曝光": "iPhone20Pro盖板曝光"
+  "e:iphone20pro盖板曝光": "iPhone20Pro盖板曝光",
+  "e:白小纯发文": "白小纯发文"
  },
  "a_seen": {
   "退休副总两次申请返岗被拒": {
@@ -29858,8 +29886,44 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:马斯克称明年ai几乎全面超越人类"
+  },
+  "anthropic被曝焚书训练ai在东亚收书超850吨扫后即焚式训练会对人类文明造成什么伤害": {
+   "key": "anthropic被曝焚书训练ai在东亚收书超850吨扫后即焚式训练会对人类文明造成什么伤害",
+   "title": "Anthropic被曝「焚书」训练AI，在东亚收书超850吨，扫后即焚式训练会对人类文明造成什么伤害？",
+   "rating": "A",
+   "score": 83.0,
+   "angle": "深度解析Anthropic焚书传闻，探讨AI训练伦理与文明冲突",
+   "hook_reason": "AI巨头被曝焚毁书籍训练模型，质疑其摧毁人类文明",
+   "url": "https://www.zhihu.com/question/2119802131851101542",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropic被曝焚书训练ai在东亚收书超850吨扫后即焚式训练会对人类文明"
+  },
+  "第一批严重依赖ai者已经出现了": {
+   "key": "第一批严重依赖ai者已经出现了",
+   "title": "第一批严重依赖AI者已经出现了",
+   "rating": "A",
+   "score": 45.05,
+   "angle": "AI依赖导致的能力退化与人类主体性危机",
+   "hook_reason": "引发焦虑，质疑人类独立能力",
+   "url": "https://s.weibo.com/weibo?q=第一批严重依赖AI者已经出现了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:第一批严重依赖ai者已经出现了"
+  },
+  "10项高难题目测各ai模型能力": {
+   "key": "10项高难题目测各ai模型能力",
+   "title": "10项高难题目测各AI模型能力",
+   "rating": "A",
+   "score": 40.9,
+   "angle": "拆解 10 道高难题，看顶流模型谁翻车",
+   "hook_reason": "AI 模型 PK 战，谁在掉链子？",
+   "url": "https://search.bilibili.com/all?keyword=10项高难题目测各AI模型能力",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:10项高难题目测各ai模型能力"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
