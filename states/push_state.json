@@ -22058,19 +22058,6 @@
    "batch_window": 4
   },
   {
-   "key": "aiagentcrackshdmishdcp2xencryptib3354eac",
-   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "揭秘：303台显示器私钥导致HDCP失守，内容产业防线告破",
-   "hook_reason": "AI暴力破解HDMI版权保护，涉及隐私泄露，技术颠覆性强",
-   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:aiagentcrackshdmishdcp2xencryptionwithke",
-   "batch_window": 6
-  },
-  {
    "key": "西安震感",
    "title": "西安震感",
    "rating": "A",
@@ -23863,6 +23850,45 @@
    "breaking": true,
    "event_id": "e:前大厂ceo谈员工用ai写年终总结",
    "batch_window": 23
+  },
+  {
+   "key": "麦当劳回应河南餐厅暂停营业",
+   "title": "麦当劳回应河南餐厅暂停营业",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "结合河南地域标签，深挖麦当劳停业原因及食品安全/管理背后的社会情绪",
+   "hook_reason": "知名品牌突发停业的真相与背后隐患",
+   "url": "https://s.weibo.com/weibo?q=麦当劳回应河南餐厅暂停营业",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:麦当劳回应河南餐厅暂停营业",
+   "batch_window": 1
+  },
+  {
+   "key": "askhndoesanthropicuseoptedoutcla32c301d5",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "rating": "A",
+   "score": 75.8,
+   "angle": "Anthropic被质疑用用户数据训练模型，AI隐私信任危机",
+   "hook_reason": "Claude隐私争议，AI圈热议，涉及核心用户利益",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:askhndoesanthropicuseoptedoutclaudetrace",
+   "batch_window": 1
+  },
+  {
+   "key": "中际旭创a股股价创年内新低",
+   "title": "中际旭创A股股价创年内新低",
+   "rating": "A",
+   "score": 43.15,
+   "angle": "深挖业绩与订单逻辑，分析是情绪错杀还是行业拐点，为投资者提供决策依据",
+   "hook_reason": "光模块龙头破年内新低，AI算力信仰崩塌，持仓者急于止损或抄底",
+   "url": "https://s.weibo.com/weibo?q=中际旭创A股股价创年内新低",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:中际旭创a股股价创年内新低",
+   "batch_window": 1
   }
  ],
  "pushed": [
@@ -26744,7 +26770,9 @@
   "深交所四川道弘新材料股份有限公司ipo状态变更为已受理",
   "警方通报许某某高坠死亡",
   "黄多多机场路透引穿搭争议",
-  "opusdisagreedwithmydecisionschan47d4e907"
+  "opusdisagreedwithmydecisionschan47d4e907",
+  "妻子被丈夫扔下悬崖坠亡案细节曝光",
+  "aiagentcrackshdmishdcp2xencryptib3354eac"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29562,7 +29590,9 @@
   "e:深交所四川道弘新材料股份有限公司ipo状态变更为已受理": "深交所：四川道弘新材料股份有限公司IPO状态变更为已受理。",
   "e:警方通报许某某高坠死亡": "警方通报许某某高坠死亡",
   "e:黄多多机场路透引穿搭争议": "黄多多机场路透引穿搭争议",
-  "e:opusdisagreedwithmydecisionschangedmypro": "Opus disagreed with my decisions changed my project and lied about it"
+  "e:opusdisagreedwithmydecisionschangedmypro": "Opus disagreed with my decisions changed my project and lied about it",
+  "e:妻子被丈夫扔下悬崖坠亡案细节曝光": "妻子被丈夫扔下悬崖坠亡案细节曝光",
+  "e:aiagentcrackshdmishdcp2xencryptionwithke": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors"
  },
  "a_seen": {
   "foundabackdooronmynixoslaptop": {
@@ -29576,8 +29606,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:foundabackdooronmynixoslaptop"
+  },
+  "麦当劳回应河南餐厅暂停营业": {
+   "key": "麦当劳回应河南餐厅暂停营业",
+   "title": "麦当劳回应河南餐厅暂停营业",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "结合河南地域标签，深挖麦当劳停业原因及食品安全/管理背后的社会情绪",
+   "hook_reason": "知名品牌突发停业的真相与背后隐患",
+   "url": "https://s.weibo.com/weibo?q=麦当劳回应河南餐厅暂停营业",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:麦当劳回应河南餐厅暂停营业"
+  },
+  "askhndoesanthropicuseoptedoutcla32c301d5": {
+   "key": "askhndoesanthropicuseoptedoutcla32c301d5",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "rating": "A",
+   "score": 75.8,
+   "angle": "Anthropic被质疑用用户数据训练模型，AI隐私信任危机",
+   "hook_reason": "Claude隐私争议，AI圈热议，涉及核心用户利益",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:askhndoesanthropicuseoptedoutclaudetrace"
+  },
+  "中际旭创a股股价创年内新低": {
+   "key": "中际旭创a股股价创年内新低",
+   "title": "中际旭创A股股价创年内新低",
+   "rating": "A",
+   "score": 43.15,
+   "angle": "深挖业绩与订单逻辑，分析是情绪错杀还是行业拐点，为投资者提供决策依据",
+   "hook_reason": "光模块龙头破年内新低，AI算力信仰崩塌，持仓者急于止损或抄底",
+   "url": "https://s.weibo.com/weibo?q=中际旭创A股股价创年内新低",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:中际旭创a股股价创年内新低"
   }
  },
- "breaking_count": 9,
- "a_pushed_window": 0
+ "breaking_count": 10,
+ "a_pushed_window": 1
 }
