@@ -3507,19 +3507,6 @@
    "batch_window": 4
   },
   {
-   "key": "aicodingagentsgeneratemorecodebutnotmoresoftware",
-   "title": "AI coding agents generate more code, but not more software",
-   "rating": "A",
-   "score": 75.75,
-   "angle": "借Ars Technica报道切入AI coding agent能力边界讨论，关联开发者生态与软件行业变革",
-   "hook_reason": "AI能写代码却造不出软件？程序员该焦虑还是该偷笑",
-   "url": "https://arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software/",
-   "track": "科技",
-   "breaking": false,
-   "event_id": "e:aicodingagentsgeneratemorecodebutnotmore",
-   "batch_window": 4
-  },
-  {
    "key": "特朗普可能取消对哥伦比亚的关税",
    "title": "特朗普：可能取消对哥伦比亚的关税。",
    "rating": "A",
@@ -26817,7 +26804,8 @@
   "娃哈哈为何走到停产边缘",
   "dockeragent",
   "launchhnagent37ycf26lowcostagente2d3582b",
-  "theranosworld"
+  "theranosworld",
+  "aicodingagentsgeneratemorecodebutnotmoresoftware"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29643,7 +29631,8 @@
   "e:娃哈哈为何走到停产边缘": "娃哈哈为何走到停产边缘",
   "e:dockeragent": "Docker Agent",
   "e:launchhnagent37ycf26lowcostagentsandboxe": "Launch HN: Agent37 (YC F26) – Low-cost agent sandboxes for running agents",
-  "e:theranosworld": "Theranos.world"
+  "e:theranosworld": "Theranos.world",
+  "e:aicodingagentsgeneratemorecodebutnotmore": "AI coding agents generate more code, but not more software"
  },
  "a_seen": {
   "foundabackdooronmynixoslaptop": {
@@ -29782,11 +29771,11 @@
    "key": "人类简史作者预言ai两种结局",
    "title": "人类简史作者预言AI两种结局",
    "rating": "A",
-   "score": 43.35,
-   "angle": "解读赫拉利AI两种结局，结合当下职场与财富分配变化，给出普通人的生存策略建议",
-   "hook_reason": "顶级思想家预言AI终局，满足认知升级与生存焦虑的双重点击需求",
+   "score": 90.5,
+   "angle": "解析赫拉利AI预言的双结局，警示人类未来",
+   "hook_reason": "《人类简史》大V预言AI终极命运，颠覆认知",
    "url": "https://s.weibo.com/weibo?q=人类简史作者预言AI两种结局",
-   "track": "大咖发言",
+   "track": "科技",
    "breaking": true,
    "event_id": "e:人类简史作者预言ai两种结局"
   },
@@ -29804,5 +29793,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
