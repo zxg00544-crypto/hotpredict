@@ -23930,17 +23930,43 @@
    "batch_window": 10
   },
   {
-   "key": "妈妈陪读职高孩子爸爸第一个反对",
-   "title": "妈妈陪读职高孩子 爸爸第一个反对",
+   "key": "金价暴跌核心原因",
+   "title": "金价暴跌核心原因",
    "rating": "A",
-   "score": 87.5,
-   "angle": "职高陪读背后的家庭权力博弈与教育公平争议",
-   "hook_reason": "家庭矛盾与教育焦虑叠加，引发广泛共鸣",
-   "url": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E9%99%AA%E8%AF%BB%E8%81%8C%E9%AB%98%E5%AD%A9%E5%AD%90+%E7%88%B8%E7%88%B8%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8F%8D%E5%AF%B9&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "社会热点",
+   "score": 90.5,
+   "angle": "拆解暴跌三诱因：美联储鹰派、实物需求弱、避险情绪退",
+   "hook_reason": "钱包直接受损，暴涨暴跌引发全网焦虑",
+   "url": "https://s.weibo.com/weibo?q=金价暴跌核心原因",
+   "track": "财经",
    "breaking": true,
-   "event_id": "e:妈妈陪读职高孩子爸爸第一个反对",
-   "batch_window": 10
+   "event_id": "e:金价暴跌核心原因",
+   "batch_window": 11
+  },
+  {
+   "key": "车船税即将调整你家车受影响吗",
+   "title": "车船税即将调整 你家车受影响吗",
+   "rating": "A",
+   "score": 81.9,
+   "angle": "车船税调整背后的环保税逻辑与普通家庭养车成本变化全解析",
+   "hook_reason": "直击车主钱包，涉及养车成本核心痛点，人人关心",
+   "url": "https://www.baidu.com/s?wd=%E8%BD%A6%E8%88%B9%E7%A8%8E%E5%8D%B3%E5%B0%86%E8%B0%83%E6%95%B4+%E4%BD%A0%E5%AE%B6%E8%BD%A6%E5%8F%97%E5%BD%B1%E5%93%8D%E5%90%97&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:车船税即将调整你家车受影响吗",
+   "batch_window": 11
+  },
+  {
+   "key": "claudeopus56takesthe1spotonthear0b3b9c80",
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "rating": "A",
+   "score": 75.85,
+   "angle": "Opus 5.6登顶意味着什么：成本、能力与行业洗牌",
+   "hook_reason": "AI新王登基，性能碾压，格局将变",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:claudeopus56takesthe1spotontheartificial",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -26833,7 +26859,8 @@
   "theranosworld",
   "aicodingagentsgeneratemorecodebutnotmoresoftware",
   "superliteafasteralternatietosuperpowers",
-  "spacex一员工病痛中轻生其家属称其每周工作80小时无时间接受治疗哪些信息值得关注"
+  "spacex一员工病痛中轻生其家属称其每周工作80小时无时间接受治疗哪些信息值得关注",
+  "妈妈陪读职高孩子爸爸第一个反对"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29662,7 +29689,8 @@
   "e:theranosworld": "Theranos.world",
   "e:aicodingagentsgeneratemorecodebutnotmore": "AI coding agents generate more code, but not more software",
   "e:superliteafasteralternatietosuperpowers": "Superlite: A Faster Alternatie to Superpowers",
-  "e:spacex一员工病痛中轻生其家属称其每周工作80小时无时间接受治疗哪些信息值得": "SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？"
+  "e:spacex一员工病痛中轻生其家属称其每周工作80小时无时间接受治疗哪些信息值得": "SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？",
+  "e:妈妈陪读职高孩子爸爸第一个反对": "妈妈陪读职高孩子 爸爸第一个反对"
  },
  "a_seen": {
   "foundabackdooronmynixoslaptop": {
@@ -29868,8 +29896,44 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:妈妈陪读职高孩子爸爸第一个反对"
+  },
+  "金价暴跌核心原因": {
+   "key": "金价暴跌核心原因",
+   "title": "金价暴跌核心原因",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "拆解暴跌三诱因：美联储鹰派、实物需求弱、避险情绪退",
+   "hook_reason": "钱包直接受损，暴涨暴跌引发全网焦虑",
+   "url": "https://s.weibo.com/weibo?q=金价暴跌核心原因",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:金价暴跌核心原因"
+  },
+  "车船税即将调整你家车受影响吗": {
+   "key": "车船税即将调整你家车受影响吗",
+   "title": "车船税即将调整 你家车受影响吗",
+   "rating": "A",
+   "score": 81.9,
+   "angle": "车船税调整背后的环保税逻辑与普通家庭养车成本变化全解析",
+   "hook_reason": "直击车主钱包，涉及养车成本核心痛点，人人关心",
+   "url": "https://www.baidu.com/s?wd=%E8%BD%A6%E8%88%B9%E7%A8%8E%E5%8D%B3%E5%B0%86%E8%B0%83%E6%95%B4+%E4%BD%A0%E5%AE%B6%E8%BD%A6%E5%8F%97%E5%BD%B1%E5%93%8D%E5%90%97&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:车船税即将调整你家车受影响吗"
+  },
+  "claudeopus56takesthe1spotonthear0b3b9c80": {
+   "key": "claudeopus56takesthe1spotonthear0b3b9c80",
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "rating": "A",
+   "score": 75.85,
+   "angle": "Opus 5.6登顶意味着什么：成本、能力与行业洗牌",
+   "hook_reason": "AI新王登基，性能碾压，格局将变",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:claudeopus56takesthe1spotontheartificial"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
