@@ -19588,19 +19588,6 @@
    "batch_window": 7
   },
   {
-   "key": "warrenbuffetthasdied",
-   "title": "Warren Buffett has died",
-   "rating": "A",
-   "score": 75.75,
-   "angle": "复盘巴菲特最后一笔投资：给后疫情时代普通人的财富传承启示录",
-   "hook_reason": "股神谢幕！96岁巴菲特离世，百年财经传奇落幕",
-   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:warrenbuffetthasdied",
-   "batch_window": 9
-  },
-  {
    "key": "英伟达似乎在与黄仁勋松绑",
    "title": "英伟达似乎在与黄仁勋松绑",
    "rating": "A",
@@ -26771,7 +26758,8 @@
   "hetznerinferenceapi",
   "frontieraiarrivesinlaptopsizedop2ebc974d",
   "whenwillthisstoptheraspberrypi5196373129",
-  "pilldesignedtoremoveradioactivem58890af0"
+  "pilldesignedtoremoveradioactivem58890af0",
+  "warrenbuffetthasdied"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29629,7 +29617,8 @@
   "e:hetznerinferenceapi": "Hetzner Inference API",
   "e:frontieraiarrivesinlaptopsizedopenmodels": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
   "e:whenwillthisstoptheraspberrypi516gbsbcno": "When will this stop? The Raspberry Pi 5 16GB SBC now sells for $385",
-  "e:pilldesignedtoremoveradioactivemetalswel": "Pill designed to remove radioactive metals well tolerated in first human trial"
+  "e:pilldesignedtoremoveradioactivemetalswel": "Pill designed to remove radioactive metals well tolerated in first human trial",
+  "e:warrenbuffetthasdied": "Warren Buffett has died"
  },
  "a_seen": {
   "frontieraiarrivesinlaptopsizedop2ebc974d": {
@@ -29658,5 +29647,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
