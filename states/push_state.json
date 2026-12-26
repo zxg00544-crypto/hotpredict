@@ -20654,19 +20654,6 @@
    "batch_window": 4
   },
   {
-   "key": "lutnickmeddledinnvidiaprobessomu82b3b7ad",
-   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-   "rating": "A",
-   "score": 75.75,
-   "angle": "Lutnick越界调查引发FBI介入，解读华尔街与白宫权力边界及市场信心冲击。",
-   "hook_reason": "财长干预调查致副手报警，政商关系大爆雷",
-   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:lutnickmeddledinnvidiaprobessomuchthathi",
-   "batch_window": 5
-  },
-  {
    "key": "你转发的现场可能是ai造的",
    "title": "你转发的现场可能是AI造的",
    "rating": "A",
@@ -26759,7 +26746,8 @@
   "frontieraiarrivesinlaptopsizedop2ebc974d",
   "whenwillthisstoptheraspberrypi5196373129",
   "pilldesignedtoremoveradioactivem58890af0",
-  "warrenbuffetthasdied"
+  "warrenbuffetthasdied",
+  "lutnickmeddledinnvidiaprobessomu82b3b7ad"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29618,7 +29606,8 @@
   "e:frontieraiarrivesinlaptopsizedopenmodels": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
   "e:whenwillthisstoptheraspberrypi516gbsbcno": "When will this stop? The Raspberry Pi 5 16GB SBC now sells for $385",
   "e:pilldesignedtoremoveradioactivemetalswel": "Pill designed to remove radioactive metals well tolerated in first human trial",
-  "e:warrenbuffetthasdied": "Warren Buffett has died"
+  "e:warrenbuffetthasdied": "Warren Buffett has died",
+  "e:lutnickmeddledinnvidiaprobessomuchthathi": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI"
  },
  "a_seen": {
   "frontieraiarrivesinlaptopsizedop2ebc974d": {
@@ -29647,5 +29636,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
