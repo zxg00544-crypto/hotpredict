@@ -7914,19 +7914,6 @@
    "batch_window": 21
   },
   {
-   "key": "womanfacessixyearsinprisonoverca9475f1bd",
-   "title": "Woman faces six years in prison over Cash App account she never opened",
-   "rating": "A",
-   "score": 75.75,
-   "angle": "聚焦普通人被系统误伤的司法漏洞，Cash App等平台身份验证缺失导致极端后果",
-   "hook_reason": "普通人因从未注册的支付账户面临6年监禁，司法+平台双重漏洞直击安全感",
-   "url": "https://www.techspot.com/news/114296-woman-spends-three-nights-jail-faces-six-years.html",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:womanfacessixyearsinprisonovercashappacc",
-   "batch_window": 22
-  },
-  {
    "key": "交易员不再完全押注美联储在年底前加息",
    "title": "交易员不再完全押注美联储在年底前加息。",
    "rating": "A",
@@ -26819,7 +26806,8 @@
   "bashistheonlytoolacodingagentneeds",
   "换个后视镜花了近6000元为什么新能源车买得起修不起",
   "claudeopus56takesthe1spotonthear0b3b9c80",
-  "whywindows11stillshipswithwindowad262652"
+  "whywindows11stillshipswithwindowad262652",
+  "womanfacessixyearsinprisonoverca9475f1bd"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29660,7 +29648,8 @@
   "e:bashistheonlytoolacodingagentneeds": "Bash is the only tool a coding agent needs",
   "e:换个后视镜花了近6000元为什么新能源车买得起修不起": "换个后视镜花了近6000元，为什么新能源车买得起修不起？",
   "e:claudeopus56takesthe1spotontheartificial": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-  "e:whywindows11stillshipswithwindows95smemo": "Why Windows 11 still ships with Windows 95's memory manager hidden inside it"
+  "e:whywindows11stillshipswithwindows95smemo": "Why Windows 11 still ships with Windows 95's memory manager hidden inside it",
+  "e:womanfacessixyearsinprisonovercashappacc": "Woman faces six years in prison over Cash App account she never opened"
  },
  "a_seen": {
   "foundabackdooronmynixoslaptop": {
@@ -29989,5 +29978,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
