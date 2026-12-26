@@ -23928,6 +23928,19 @@
    "breaking": true,
    "event_id": "e:bashistheonlytoolacodingagentneeds",
    "batch_window": 10
+  },
+  {
+   "key": "妈妈陪读职高孩子爸爸第一个反对",
+   "title": "妈妈陪读职高孩子 爸爸第一个反对",
+   "rating": "A",
+   "score": 87.5,
+   "angle": "职高陪读背后的家庭权力博弈与教育公平争议",
+   "hook_reason": "家庭矛盾与教育焦虑叠加，引发广泛共鸣",
+   "url": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E9%99%AA%E8%AF%BB%E8%81%8C%E9%AB%98%E5%AD%A9%E5%AD%90+%E7%88%B8%E7%88%B8%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8F%8D%E5%AF%B9&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:妈妈陪读职高孩子爸爸第一个反对",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -29824,9 +29837,9 @@
    "key": "中国ai公司拒绝向anthropic授权",
    "title": "中国AI公司拒绝向Anthropic授权",
    "rating": "A",
-   "score": 44.15,
-   "angle": "分析拒绝授权的底层逻辑：技术自持还是地缘政治？对全球AI开源生态及国产大模型商业化路径的深远影响。",
-   "hook_reason": "中美AI博弈升级，国产模型硬刚国际巨头，民族情绪与科技自立双重引爆",
+   "score": 80.25,
+   "angle": "解析“拒绝授权”背后的技术自研底气、商业止损逻辑及中美AI生态脱钩信号",
+   "hook_reason": "国产AI反击美国巨头，技术主权与商业利益激烈碰撞，极具民族情绪与行业博弈感。",
    "url": "https://s.weibo.com/weibo?q=中国AI公司拒绝向Anthropic授权",
    "track": "科技",
    "breaking": true,
@@ -29843,6 +29856,18 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:bashistheonlytoolacodingagentneeds"
+  },
+  "妈妈陪读职高孩子爸爸第一个反对": {
+   "key": "妈妈陪读职高孩子爸爸第一个反对",
+   "title": "妈妈陪读职高孩子 爸爸第一个反对",
+   "rating": "A",
+   "score": 87.5,
+   "angle": "职高陪读背后的家庭权力博弈与教育公平争议",
+   "hook_reason": "家庭矛盾与教育焦虑叠加，引发广泛共鸣",
+   "url": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E9%99%AA%E8%AF%BB%E8%81%8C%E9%AB%98%E5%AD%A9%E5%AD%90+%E7%88%B8%E7%88%B8%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8F%8D%E5%AF%B9&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:妈妈陪读职高孩子爸爸第一个反对"
   }
  },
  "breaking_count": 10,
