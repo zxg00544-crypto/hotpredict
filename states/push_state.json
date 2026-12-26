@@ -23917,19 +23917,6 @@
    "batch_window": 9
   },
   {
-   "key": "bashistheonlytoolacodingagentneeds",
-   "title": "Bash is the only tool a coding agent needs",
-   "rating": "A",
-   "score": 79.5,
-   "angle": "批判“Bash万能论”，梳理 Agent 工具调用的实际边界与幻觉风险",
-   "hook_reason": "极简主义挑战 AI 复杂工程，技术人极度好奇",
-   "url": "https://ytimesy.com/blog/bash-only",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:bashistheonlytoolacodingagentneeds",
-   "batch_window": 10
-  },
-  {
    "key": "claudeopus56takesthe1spotonthear0b3b9c80",
    "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
    "rating": "A",
@@ -26867,7 +26854,8 @@
   "车船税即将调整你家车受影响吗",
   "校方回应乡镇女教师厕所烧炭身亡",
   "雷军说回京请俞敏洪喝酒",
-  "如何评价deepseek在deepswe所得80分中有50分为假阳性修正后得分不足gpt一半"
+  "如何评价deepseek在deepswe所得80分中有50分为假阳性修正后得分不足gpt一半",
+  "bashistheonlytoolacodingagentneeds"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29704,7 +29692,8 @@
   "e:车船税即将调整你家车受影响吗": "车船税即将调整 你家车受影响吗",
   "e:校方回应乡镇女教师厕所烧炭身亡": "校方回应乡镇女教师厕所烧炭身亡",
   "e:雷军说回京请俞敏洪喝酒": "雷军说回京请俞敏洪喝酒",
-  "e:如何评价deepseek在deepswe所得80分中有50分为假阳性修正后得分不": "如何评价DeepSeek在DeepSWE所得80分中有50分为假阳性，修正后得分不足GPT一半？"
+  "e:如何评价deepseek在deepswe所得80分中有50分为假阳性修正后得分不": "如何评价DeepSeek在DeepSWE所得80分中有50分为假阳性，修正后得分不足GPT一半？",
+  "e:bashistheonlytoolacodingagentneeds": "Bash is the only tool a coding agent needs"
  },
  "a_seen": {
   "foundabackdooronmynixoslaptop": {
@@ -30033,5 +30022,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 18
+ "a_pushed_window": 19
 }
