@@ -23969,19 +23969,6 @@
    "batch_window": 12
   },
   {
-   "key": "女子一周内累计变现4公斤黄金",
-   "title": "女子一周内累计变现4公斤黄金",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "深挖黄金市场波动下的散户行为与资金安全，警示非理性投资与交易风险。",
-   "hook_reason": "一周变现4公斤黄金，巨额资金流水引发财富效应与安全焦虑。",
-   "url": "https://www.toutiao.com/trending/7722667583408783411/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:女子一周内累计变现4公斤黄金",
-   "batch_window": 12
-  },
-  {
    "key": "校方回应乡镇女教师厕所烧炭身亡",
    "title": "校方回应乡镇女教师厕所烧炭身亡",
    "rating": "A",
@@ -26900,7 +26887,8 @@
   "superliteafasteralternatietosuperpowers",
   "spacex一员工病痛中轻生其家属称其每周工作80小时无时间接受治疗哪些信息值得关注",
   "妈妈陪读职高孩子爸爸第一个反对",
-  "金价暴跌核心原因"
+  "金价暴跌核心原因",
+  "女子一周内累计变现4公斤黄金"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29731,7 +29719,8 @@
   "e:superliteafasteralternatietosuperpowers": "Superlite: A Faster Alternatie to Superpowers",
   "e:spacex一员工病痛中轻生其家属称其每周工作80小时无时间接受治疗哪些信息值得": "SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？",
   "e:妈妈陪读职高孩子爸爸第一个反对": "妈妈陪读职高孩子 爸爸第一个反对",
-  "e:金价暴跌核心原因": "金价暴跌核心原因"
+  "e:金价暴跌核心原因": "金价暴跌核心原因",
+  "e:女子一周内累计变现4公斤黄金": "女子一周内累计变现4公斤黄金"
  },
  "a_seen": {
   "foundabackdooronmynixoslaptop": {
@@ -30024,5 +30013,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
