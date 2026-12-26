@@ -23904,19 +23904,6 @@
    "batch_window": 7
   },
   {
-   "key": "spacex一员工病痛中轻生其家属称其每周工作80小时无时间接受治疗哪些信息值得关注",
-   "title": "SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？",
-   "rating": "A",
-   "score": 80.0,
-   "angle": "剖析'太空探索'光环下的996异化，探讨科技行业高压文化与员工身心健康的矛盾",
-   "hook_reason": "顶尖科技公司内卷致死，打工人对过劳与职场霸凌的极致共鸣",
-   "url": "https://www.zhihu.com/question/2119833953964253442",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:spacex一员工病痛中轻生其家属称其每周工作80小时无时间接受治疗哪些信息值得",
-   "batch_window": 9
-  },
-  {
    "key": "中国ai公司拒绝向anthropic授权",
    "title": "中国AI公司拒绝向Anthropic授权",
    "rating": "A",
@@ -23928,6 +23915,19 @@
    "breaking": true,
    "event_id": "e:中国ai公司拒绝向anthropic授权",
    "batch_window": 9
+  },
+  {
+   "key": "bashistheonlytoolacodingagentneeds",
+   "title": "Bash is the only tool a coding agent needs",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "批判“Bash万能论”，梳理 Agent 工具调用的实际边界与幻觉风险",
+   "hook_reason": "极简主义挑战 AI 复杂工程，技术人极度好奇",
+   "url": "https://ytimesy.com/blog/bash-only",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:bashistheonlytoolacodingagentneeds",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -26819,7 +26819,8 @@
   "launchhnagent37ycf26lowcostagente2d3582b",
   "theranosworld",
   "aicodingagentsgeneratemorecodebutnotmoresoftware",
-  "superliteafasteralternatietosuperpowers"
+  "superliteafasteralternatietosuperpowers",
+  "spacex一员工病痛中轻生其家属称其每周工作80小时无时间接受治疗哪些信息值得关注"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29647,7 +29648,8 @@
   "e:launchhnagent37ycf26lowcostagentsandboxe": "Launch HN: Agent37 (YC F26) – Low-cost agent sandboxes for running agents",
   "e:theranosworld": "Theranos.world",
   "e:aicodingagentsgeneratemorecodebutnotmore": "AI coding agents generate more code, but not more software",
-  "e:superliteafasteralternatietosuperpowers": "Superlite: A Faster Alternatie to Superpowers"
+  "e:superliteafasteralternatietosuperpowers": "Superlite: A Faster Alternatie to Superpowers",
+  "e:spacex一员工病痛中轻生其家属称其每周工作80小时无时间接受治疗哪些信息值得": "SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？"
  },
  "a_seen": {
   "foundabackdooronmynixoslaptop": {
@@ -29829,8 +29831,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:中国ai公司拒绝向anthropic授权"
+  },
+  "bashistheonlytoolacodingagentneeds": {
+   "key": "bashistheonlytoolacodingagentneeds",
+   "title": "Bash is the only tool a coding agent needs",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "批判“Bash万能论”，梳理 Agent 工具调用的实际边界与幻觉风险",
+   "hook_reason": "极简主义挑战 AI 复杂工程，技术人极度好奇",
+   "url": "https://ytimesy.com/blog/bash-only",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:bashistheonlytoolacodingagentneeds"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
