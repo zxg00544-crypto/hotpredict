@@ -23863,19 +23863,6 @@
    "breaking": true,
    "event_id": "e:美国一ai公司囤了850吨实体书",
    "batch_window": 14
-  },
-  {
-   "key": "frontieraiarrivesinlaptopsizedop2ebc974d",
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "rating": "A",
-   "score": 75.95,
-   "angle": "解读开源模型缩小与闭源差距的里程碑意义，分析本地化AI的可行性与行业洗牌",
-   "hook_reason": "笔记本电脑跑前沿AI，打破算力垄断想象",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:frontieraiarrivesinlaptopsizedopenmodels",
-   "batch_window": 2
   }
  ],
  "pushed": [
@@ -26794,7 +26781,8 @@
   "伊朗议长卡利巴夫美国和以色列在军事和政治两个领域均告失败",
   "schoolsthatblockgooglesaiwilllos41dafd8a",
   "declarativedragging",
-  "hetznerinferenceapi"
+  "hetznerinferenceapi",
+  "frontieraiarrivesinlaptopsizedop2ebc974d"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29649,7 +29637,8 @@
   "e:伊朗议长卡利巴夫美国和以色列在军事和政治两个领域均告失败": "伊朗议长卡利巴夫：美国和以色列在军事和政治两个领域均告失败。",
   "e:schoolsthatblockgooglesaiwilllosestudent": "Schools that block Google’s A.I. will lose student access to its search engine",
   "e:declarativedragging": "Declarative Dragging",
-  "e:hetznerinferenceapi": "Hetzner Inference API"
+  "e:hetznerinferenceapi": "Hetzner Inference API",
+  "e:frontieraiarrivesinlaptopsizedopenmodels": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
  },
  "a_seen": {
   "frontieraiarrivesinlaptopsizedop2ebc974d": {
@@ -29657,8 +29646,8 @@
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "rating": "A",
    "score": 75.95,
-   "angle": "解读开源模型缩小与闭源差距的里程碑意义，分析本地化AI的可行性与行业洗牌",
-   "hook_reason": "笔记本电脑跑前沿AI，打破算力垄断想象",
+   "angle": "深度解读Epoch数据：本地小模型逼近前沿能力对算力民主化与端侧AI落地的颠覆性意义",
+   "hook_reason": "11个月缩小10倍差距，本地部署前沿AI时代已至",
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
    "track": "科技",
    "breaking": true,
@@ -29666,5 +29655,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
