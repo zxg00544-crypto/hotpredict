@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-26",
  "a_pending": [
   {
@@ -23917,19 +23917,6 @@
    "batch_window": 9
   },
   {
-   "key": "claudeopus56takesthe1spotonthear0b3b9c80",
-   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "Opus 5.6登顶意味着什么：成本、能力与行业洗牌",
-   "hook_reason": "AI新王登基，性能碾压，格局将变",
-   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:claudeopus56takesthe1spotontheartificial",
-   "batch_window": 11
-  },
-  {
    "key": "美国一ai公司囤了850吨实体书",
    "title": "美国一AI公司囤了850吨实体书",
    "rating": "A",
@@ -26843,7 +26830,8 @@
   "雷军说回京请俞敏洪喝酒",
   "如何评价deepseek在deepswe所得80分中有50分为假阳性修正后得分不足gpt一半",
   "bashistheonlytoolacodingagentneeds",
-  "换个后视镜花了近6000元为什么新能源车买得起修不起"
+  "换个后视镜花了近6000元为什么新能源车买得起修不起",
+  "claudeopus56takesthe1spotonthear0b3b9c80"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29682,7 +29670,8 @@
   "e:雷军说回京请俞敏洪喝酒": "雷军说回京请俞敏洪喝酒",
   "e:如何评价deepseek在deepswe所得80分中有50分为假阳性修正后得分不": "如何评价DeepSeek在DeepSWE所得80分中有50分为假阳性，修正后得分不足GPT一半？",
   "e:bashistheonlytoolacodingagentneeds": "Bash is the only tool a coding agent needs",
-  "e:换个后视镜花了近6000元为什么新能源车买得起修不起": "换个后视镜花了近6000元，为什么新能源车买得起修不起？"
+  "e:换个后视镜花了近6000元为什么新能源车买得起修不起": "换个后视镜花了近6000元，为什么新能源车买得起修不起？",
+  "e:claudeopus56takesthe1spotontheartificial": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index"
  },
  "a_seen": {
   "foundabackdooronmynixoslaptop": {
@@ -30011,5 +30000,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
