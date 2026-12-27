@@ -4521,19 +4521,6 @@
    "batch_window": 3
   },
   {
-   "key": "banksarenowtryingtooffloadtheaid9464c005",
-   "title": "Banks are now trying to offload the AI data center debt they just underwrote",
-   "rating": "A",
-   "score": 75.6,
-   "angle": "银行抢跑卖出AI基建债务，市场是否在预警泡沫？拆解背后信号",
-   "hook_reason": "银行刚承销AI数据中心债就急于甩卖，暗示什么风险？",
-   "url": "https://startupfortune.com/banks-are-now-trying-to-offload-the-ai-data-center-debt-they-just-underwrote/",
-   "track": "财经",
-   "breaking": false,
-   "event_id": "e:banksarenowtryingtooffloadtheaidatacente",
-   "batch_window": 4
-  },
-  {
    "key": "特朗普谈及埃隆马斯克埃隆八成是超级天才剩下两成有点问题我一直这么跟他说",
    "title": "特朗普谈及埃隆・马斯克：埃隆八成是超级天才，剩下两成有点问题。我一直这么跟他说。",
    "rating": "A",
@@ -26724,7 +26711,8 @@
   "加共体对美国军事威胁古巴表示关切",
   "华裔店主掏枪闹事者秒冷静",
   "aiandtheenclosureofthescientificcommons",
-  "mandiscovershisparentscoffeemachbe58f88f"
+  "mandiscovershisparentscoffeemachbe58f88f",
+  "banksarenowtryingtooffloadtheaid9464c005"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29613,7 +29601,8 @@
   "e:加共体对美国军事威胁古巴表示关切": "加共体对美国军事威胁古巴表示关切",
   "e:华裔店主掏枪闹事者秒冷静": "华裔店主掏枪闹事者秒冷静",
   "e:aiandtheenclosureofthescientificcommons": "AI and the Enclosure of the Scientific Commons",
-  "e:mandiscovershisparentscoffeemachineused1": "Man discovers his parents' coffee machine used 1TB of data in 10 days"
+  "e:mandiscovershisparentscoffeemachineused1": "Man discovers his parents' coffee machine used 1TB of data in 10 days",
+  "e:banksarenowtryingtooffloadtheaidatacente": "Banks are now trying to offload the AI data center debt they just underwrote"
  },
  "a_seen": {
   "nvidiasaichipsuse69ofworldeuvcap86a187bd": {
@@ -29630,5 +29619,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
