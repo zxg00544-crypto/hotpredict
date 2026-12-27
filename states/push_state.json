@@ -12685,19 +12685,6 @@
    "batch_window": 15
   },
   {
-   "key": "广电把肖战放第一位",
-   "title": "广电把肖战放第一位",
-   "rating": "A",
-   "score": 75.7,
-   "angle": "从广电排位变化解读官方对顶流态度的信号释放，粉丝狂欢vs理性质疑双视角碰撞",
-   "hook_reason": "官方排位变动能否被解读为态度转向，粉圈必燃争议",
-   "url": "https://s.weibo.com/weibo?q=广电把肖战放第一位",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:广电把肖战放第一位",
-   "batch_window": 16
-  },
-  {
    "key": "a股集体回调原因找到了",
    "title": "A股集体回调原因找到了",
    "rating": "A",
@@ -26785,7 +26772,8 @@
   "a股下周迎来红包雨",
   "马斯克预判ai明年走向",
   "女子称被自家12斤猫踹进手术室",
-  "chatgpt说a股股民懂全世界"
+  "chatgpt说a股股民懂全世界",
+  "广电把肖战放第一位"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29657,7 +29645,8 @@
   "e:a股下周迎来红包雨": "A股下周迎来红包雨",
   "e:马斯克预判ai明年走向": "马斯克预判AI明年走向",
   "e:女子称被自家12斤猫踹进手术室": "女子称被自家12斤猫踹进手术室",
-  "e:chatgpt说a股股民懂全世界": "ChatGPT说A股股民懂全世界"
+  "e:chatgpt说a股股民懂全世界": "ChatGPT说A股股民懂全世界",
+  "e:广电把肖战放第一位": "广电把肖战放第一位"
  },
  "a_seen": {
   "frontieraiarrivesinlaptopsizedop2ebc974d": {
@@ -29854,5 +29843,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
