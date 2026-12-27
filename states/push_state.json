@@ -22799,19 +22799,6 @@
    "batch_window": 20
   },
   {
-   "key": "anthropicsrattlelanguage",
-   "title": "Anthropic's Rattle Language",
-   "rating": "A",
-   "score": 75.7,
-   "angle": "解析 Rattle 语言背后的 Agent 编程新范式",
-   "hook_reason": "Anthropic 再出编程新物种，开发者圈炸了",
-   "url": "https://github.com/anthropics/rattle",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:anthropicsrattlelanguage",
-   "batch_window": 2
-  },
-  {
    "key": "普京与泽连斯基做出罕见政治表态",
    "title": "普京与泽连斯基做出罕见政治表态",
    "rating": "A",
@@ -23824,6 +23811,19 @@
    "breaking": true,
    "event_id": "e:存不下钱是因为有人兜底",
    "batch_window": 12
+  },
+  {
+   "key": "有了ai后最大的受益人出现了",
+   "title": "有了AI后最大的受益人出现了",
+   "rating": "A",
+   "score": 85.0,
+   "angle": "盘点AI时代赢家与输家，揭示权力结构重塑",
+   "hook_reason": "AI改变社会规则，谁是最大赢家引发身份共鸣",
+   "url": "https://s.weibo.com/weibo?q=有了AI后最大的受益人出现了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:有了ai后最大的受益人出现了",
+   "batch_window": 22
   }
  ],
  "pushed": [
@@ -26761,7 +26761,8 @@
   "女子称被自家12斤猫踹进手术室",
   "chatgpt说a股股民懂全世界",
   "广电把肖战放第一位",
-  "anthropicsuspendedusinthemostcrie0cd399d"
+  "anthropicsuspendedusinthemostcrie0cd399d",
+  "anthropicsrattlelanguage"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29635,7 +29636,8 @@
   "e:女子称被自家12斤猫踹进手术室": "女子称被自家12斤猫踹进手术室",
   "e:chatgpt说a股股民懂全世界": "ChatGPT说A股股民懂全世界",
   "e:广电把肖战放第一位": "广电把肖战放第一位",
-  "e:anthropicsuspendedusinthemostcriticaltim": "Anthropic suspended us in the most critical time of the year"
+  "e:anthropicsuspendedusinthemostcriticaltim": "Anthropic suspended us in the most critical time of the year",
+  "e:anthropicsrattlelanguage": "Anthropic's Rattle Language"
  },
  "a_seen": {
   "frontieraiarrivesinlaptopsizedop2ebc974d": {
@@ -29829,8 +29831,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:chatgpt说a股股民懂全世界"
+  },
+  "有了ai后最大的受益人出现了": {
+   "key": "有了ai后最大的受益人出现了",
+   "title": "有了AI后最大的受益人出现了",
+   "rating": "A",
+   "score": 85.0,
+   "angle": "盘点AI时代赢家与输家，揭示权力结构重塑",
+   "hook_reason": "AI改变社会规则，谁是最大赢家引发身份共鸣",
+   "url": "https://s.weibo.com/weibo?q=有了AI后最大的受益人出现了",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:有了ai后最大的受益人出现了"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 21
+ "a_pushed_window": 22
 }
