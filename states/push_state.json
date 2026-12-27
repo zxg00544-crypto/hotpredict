@@ -17846,19 +17846,6 @@
    "batch_window": 15
   },
   {
-   "key": "胡锡进呼吁把a股认真搞好吧",
-   "title": "胡锡进呼吁把A股认真搞好吧",
-   "rating": "A",
-   "score": 75.54,
-   "angle": "胡锡进为何此时发声？解读A股信心重建与政策博弈",
-   "hook_reason": "大V下场喊话A股，情绪拉满，散户共鸣极强",
-   "url": "https://s.weibo.com/weibo?q=胡锡进呼吁把A股认真搞好吧",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:胡锡进呼吁把a股认真搞好吧",
-   "batch_window": 17
-  },
-  {
    "key": "外交部回应黄仁勋重回英伟达",
    "title": "外交部回应“黄仁勋重回英伟达”",
    "rating": "A",
@@ -26700,7 +26687,8 @@
   "aiandtheenclosureofthescientificcommons",
   "mandiscovershisparentscoffeemachbe58f88f",
   "banksarenowtryingtooffloadtheaid9464c005",
-  "韩国就股市召开紧急会议"
+  "韩国就股市召开紧急会议",
+  "胡锡进呼吁把a股认真搞好吧"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29591,7 +29579,8 @@
   "e:aiandtheenclosureofthescientificcommons": "AI and the Enclosure of the Scientific Commons",
   "e:mandiscovershisparentscoffeemachineused1": "Man discovers his parents' coffee machine used 1TB of data in 10 days",
   "e:banksarenowtryingtooffloadtheaidatacente": "Banks are now trying to offload the AI data center debt they just underwrote",
-  "e:韩国就股市召开紧急会议": "韩国就股市召开紧急会议"
+  "e:韩国就股市召开紧急会议": "韩国就股市召开紧急会议",
+  "e:胡锡进呼吁把a股认真搞好吧": "胡锡进呼吁把A股认真搞好吧"
  },
  "a_seen": {
   "nvidiasaichipsuse69ofworldeuvcap86a187bd": {
@@ -29608,5 +29597,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
