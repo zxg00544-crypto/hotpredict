@@ -20875,19 +20875,6 @@
    "batch_window": 2
   },
   {
-   "key": "stateofai2026byopenrouter",
-   "title": "State of AI 2026 by OpenRouter",
-   "rating": "A",
-   "score": 75.75,
-   "angle": "解析OpenRouter 2026报告，揭示下一波AI技术风口",
-   "hook_reason": "OpenRouter发布2026 AI状态报告，技术趋势预警",
-   "url": "https://openrouter.ai/state-of-ai/2026",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:stateofai2026byopenrouter",
-   "batch_window": 3
-  },
-  {
    "key": "中国女子日本遇袭监控曝光",
    "title": "中国女子日本遇袭监控曝光",
    "rating": "A",
@@ -23824,6 +23811,19 @@
    "breaking": true,
    "event_id": "e:美国一ai公司囤了850吨实体书",
    "batch_window": 14
+  },
+  {
+   "key": "高盛今年存储芯片价格已暴涨300预计2028年转跌",
+   "title": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "深度解析存储芯片供需错配逻辑，预判2028年下跌对半导体板块估值的连锁反应",
+   "hook_reason": "价格暴涨300%且预计反转，直击投资者对芯片赛道估值泡沫的焦虑",
+   "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfpnkx9957519.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:高盛今年存储芯片价格已暴涨300预计2028年转跌",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -26747,7 +26747,8 @@
   "whenwillthisstoptheraspberrypi5196373129",
   "pilldesignedtoremoveradioactivem58890af0",
   "warrenbuffetthasdied",
-  "lutnickmeddledinnvidiaprobessomu82b3b7ad"
+  "lutnickmeddledinnvidiaprobessomu82b3b7ad",
+  "stateofai2026byopenrouter"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29607,7 +29608,8 @@
   "e:whenwillthisstoptheraspberrypi516gbsbcno": "When will this stop? The Raspberry Pi 5 16GB SBC now sells for $385",
   "e:pilldesignedtoremoveradioactivemetalswel": "Pill designed to remove radioactive metals well tolerated in first human trial",
   "e:warrenbuffetthasdied": "Warren Buffett has died",
-  "e:lutnickmeddledinnvidiaprobessomuchthathi": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI"
+  "e:lutnickmeddledinnvidiaprobessomuchthathi": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+  "e:stateofai2026byopenrouter": "State of AI 2026 by OpenRouter"
  },
  "a_seen": {
   "frontieraiarrivesinlaptopsizedop2ebc974d": {
@@ -29633,8 +29635,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:pilldesignedtoremoveradioactivemetalswel"
+  },
+  "高盛今年存储芯片价格已暴涨300预计2028年转跌": {
+   "key": "高盛今年存储芯片价格已暴涨300预计2028年转跌",
+   "title": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "深度解析存储芯片供需错配逻辑，预判2028年下跌对半导体板块估值的连锁反应",
+   "hook_reason": "价格暴涨300%且预计反转，直击投资者对芯片赛道估值泡沫的焦虑",
+   "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfpnkx9957519.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:高盛今年存储芯片价格已暴涨300预计2028年转跌"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
