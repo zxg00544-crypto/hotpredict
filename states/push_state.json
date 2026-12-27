@@ -8018,19 +8018,6 @@
    "batch_window": 6
   },
   {
-   "key": "aiandtheenclosureofthescientificcommons",
-   "title": "AI and the Enclosure of the Scientific Commons",
-   "rating": "A",
-   "score": 75.65,
-   "angle": "从arxiv论文切入，剖析AI企业如何垄断科研数据与工具，探讨科学共同体如何反制技术霸权",
-   "hook_reason": "AI圈占科学知识，研究者是否沦为'训练数据劳工'？",
-   "url": "https://arxiv.org/abs/2610.27251",
-   "track": "科技",
-   "breaking": false,
-   "event_id": "e:aiandtheenclosureofthescientificcommons",
-   "batch_window": 6
-  },
-  {
    "key": "aianalysisofctscansfinds429ofpat19de7155",
    "title": "AI analysis of CT scans finds 42.9% of patients have coronary inflammation",
    "rating": "A",
@@ -26748,7 +26735,8 @@
   "openai一口气发布8篇论文",
   "胡塞武装媒体称沙特空袭也门多地致11人死亡",
   "加共体对美国军事威胁古巴表示关切",
-  "华裔店主掏枪闹事者秒冷静"
+  "华裔店主掏枪闹事者秒冷静",
+  "aiandtheenclosureofthescientificcommons"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29635,7 +29623,8 @@
   "e:openai一口气发布8篇论文": "OpenAI一口气发布8篇论文",
   "e:胡塞武装媒体称沙特空袭也门多地致11人死亡": "胡塞武装媒体称沙特空袭也门多地致11人死亡",
   "e:加共体对美国军事威胁古巴表示关切": "加共体对美国军事威胁古巴表示关切",
-  "e:华裔店主掏枪闹事者秒冷静": "华裔店主掏枪闹事者秒冷静"
+  "e:华裔店主掏枪闹事者秒冷静": "华裔店主掏枪闹事者秒冷静",
+  "e:aiandtheenclosureofthescientificcommons": "AI and the Enclosure of the Scientific Commons"
  },
  "a_seen": {
   "nvidiasaichipsuse69ofworldeuvcap86a187bd": {
@@ -29652,5 +29641,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
