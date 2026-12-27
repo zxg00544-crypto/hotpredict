@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-27",
  "a_pending": [
   {
@@ -19523,19 +19523,6 @@
    "batch_window": 2
   },
   {
-   "key": "anthropicsuspendedusinthemostcrie0cd399d",
-   "title": "Anthropic suspended us in the most critical time of the year",
-   "rating": "A",
-   "score": 75.7,
-   "angle": "分析Anthropic封号背后的合规逻辑，预警AI开发者的依赖风险",
-   "hook_reason": "AI巨头突然封号，开发者遭遇致命打击",
-   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:anthropicsuspendedusinthemostcriticaltim",
-   "batch_window": 3
-  },
-  {
    "key": "deepseek开源昇腾推理代码",
    "title": "DeepSeek开源昇腾推理代码",
    "rating": "A",
@@ -26773,7 +26760,8 @@
   "马斯克预判ai明年走向",
   "女子称被自家12斤猫踹进手术室",
   "chatgpt说a股股民懂全世界",
-  "广电把肖战放第一位"
+  "广电把肖战放第一位",
+  "anthropicsuspendedusinthemostcrie0cd399d"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29646,7 +29634,8 @@
   "e:马斯克预判ai明年走向": "马斯克预判AI明年走向",
   "e:女子称被自家12斤猫踹进手术室": "女子称被自家12斤猫踹进手术室",
   "e:chatgpt说a股股民懂全世界": "ChatGPT说A股股民懂全世界",
-  "e:广电把肖战放第一位": "广电把肖战放第一位"
+  "e:广电把肖战放第一位": "广电把肖战放第一位",
+  "e:anthropicsuspendedusinthemostcriticaltim": "Anthropic suspended us in the most critical time of the year"
  },
  "a_seen": {
   "frontieraiarrivesinlaptopsizedop2ebc974d": {
@@ -29843,5 +29832,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
