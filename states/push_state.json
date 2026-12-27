@@ -22942,19 +22942,6 @@
    "batch_window": 9
   },
   {
-   "key": "musevideo2",
-   "title": "Muse Video 2",
-   "rating": "A",
-   "score": 75.75,
-   "angle": "解读Meta Muse Video 2技术突破及对AI视频赛道的冲击",
-   "hook_reason": "Meta突发发布Muse视频模型，AI竞争白热化",
-   "url": "https://dev.meta.ai/models/muse-video",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:musevideo2",
-   "batch_window": 11
-  },
-  {
    "key": "anthropic总市值突破2万亿美元",
    "title": "Anthropic总市值突破2万亿美元",
    "rating": "A",
@@ -26818,7 +26805,8 @@
   "月薪5000一年存4万生活变廉价",
   "13岁少年遭6名同龄人殴打警方称视频灭失两个月后却在同学群传播派出所是否存在失职应担哪些责任",
   "gocontributionsinthellmera",
-  "10元学生午餐鸡腿炒面配四杯饮品"
+  "10元学生午餐鸡腿炒面配四杯饮品",
+  "musevideo2"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29684,7 +29672,8 @@
   "e:月薪5000一年存4万生活变廉价": "月薪5000一年存4万生活变廉价",
   "e:13岁少年遭6名同龄人殴打警方称视频灭失两个月后却在同学群传播派出所是否存在失职": "13岁少年遭6名同龄人殴打，警方称视频灭失，两个月后却在同学群传播，派出所是否存在失职？应担哪些责任？",
   "e:gocontributionsinthellmera": "Go Contributions in the LLM Era",
-  "e:10元学生午餐鸡腿炒面配四杯饮品": "10元学生午餐鸡腿炒面配四杯饮品"
+  "e:10元学生午餐鸡腿炒面配四杯饮品": "10元学生午餐鸡腿炒面配四杯饮品",
+  "e:musevideo2": "Muse Video 2"
  },
  "a_seen": {
   "frontieraiarrivesinlaptopsizedop2ebc974d": {
@@ -29845,5 +29834,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 13
+ "a_pushed_window": 14
 }
