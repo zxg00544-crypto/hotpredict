@@ -1947,19 +1947,6 @@
    "batch_window": 4
   },
   {
-   "key": "mandiscovershisparentscoffeemachbe58f88f",
-   "title": "Man discovers his parents' coffee machine used 1TB of data in 10 days",
-   "rating": "A",
-   "score": 75.6,
-   "angle": "以咖啡机为例切入IoT设备数据黑洞，揭示智能家居背后的隐私与安全风险",
-   "hook_reason": "咖啡机10天偷跑1TB流量，智能设备隐私危机引发全民警觉",
-   "url": "https://www.dexerto.com/entertainment/man-discovers-his-parents-coffee-machine-used-1tb-of-data-in-10-days-3416399/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:mandiscovershisparentscoffeemachineused1",
-   "batch_window": 6
-  },
-  {
    "key": "马斯克这听起来可能极其疯狂但我看到一条路径能让spacexspcxo",
    "title": "马斯克：这听起来可能极其疯狂，但我看到一条路径，能让SpaceX(SPCX.O)",
    "rating": "A",
@@ -26736,7 +26723,8 @@
   "胡塞武装媒体称沙特空袭也门多地致11人死亡",
   "加共体对美国军事威胁古巴表示关切",
   "华裔店主掏枪闹事者秒冷静",
-  "aiandtheenclosureofthescientificcommons"
+  "aiandtheenclosureofthescientificcommons",
+  "mandiscovershisparentscoffeemachbe58f88f"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29624,7 +29612,8 @@
   "e:胡塞武装媒体称沙特空袭也门多地致11人死亡": "胡塞武装媒体称沙特空袭也门多地致11人死亡",
   "e:加共体对美国军事威胁古巴表示关切": "加共体对美国军事威胁古巴表示关切",
   "e:华裔店主掏枪闹事者秒冷静": "华裔店主掏枪闹事者秒冷静",
-  "e:aiandtheenclosureofthescientificcommons": "AI and the Enclosure of the Scientific Commons"
+  "e:aiandtheenclosureofthescientificcommons": "AI and the Enclosure of the Scientific Commons",
+  "e:mandiscovershisparentscoffeemachineused1": "Man discovers his parents' coffee machine used 1TB of data in 10 days"
  },
  "a_seen": {
   "nvidiasaichipsuse69ofworldeuvcap86a187bd": {
@@ -29641,5 +29630,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
