@@ -23811,19 +23811,6 @@
    "breaking": true,
    "event_id": "e:存不下钱是因为有人兜底",
    "batch_window": 12
-  },
-  {
-   "key": "有了ai后最大的受益人出现了",
-   "title": "有了AI后最大的受益人出现了",
-   "rating": "A",
-   "score": 85.0,
-   "angle": "盘点AI时代赢家与输家，揭示权力结构重塑",
-   "hook_reason": "AI改变社会规则，谁是最大赢家引发身份共鸣",
-   "url": "https://s.weibo.com/weibo?q=有了AI后最大的受益人出现了",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:有了ai后最大的受益人出现了",
-   "batch_window": 22
   }
  ],
  "pushed": [
@@ -26762,7 +26749,8 @@
   "chatgpt说a股股民懂全世界",
   "广电把肖战放第一位",
   "anthropicsuspendedusinthemostcrie0cd399d",
-  "anthropicsrattlelanguage"
+  "anthropicsrattlelanguage",
+  "有了ai后最大的受益人出现了"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29637,7 +29625,8 @@
   "e:chatgpt说a股股民懂全世界": "ChatGPT说A股股民懂全世界",
   "e:广电把肖战放第一位": "广电把肖战放第一位",
   "e:anthropicsuspendedusinthemostcriticaltim": "Anthropic suspended us in the most critical time of the year",
-  "e:anthropicsrattlelanguage": "Anthropic's Rattle Language"
+  "e:anthropicsrattlelanguage": "Anthropic's Rattle Language",
+  "e:有了ai后最大的受益人出现了": "有了AI后最大的受益人出现了"
  },
  "a_seen": {
   "frontieraiarrivesinlaptopsizedop2ebc974d": {
@@ -29846,5 +29835,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
