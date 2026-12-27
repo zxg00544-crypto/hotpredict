@@ -23878,19 +23878,6 @@
    "batch_window": 11
   },
   {
-   "key": "10元学生午餐鸡腿炒面配四杯饮品",
-   "title": "10元学生午餐鸡腿炒面配四杯饮品",
-   "rating": "A",
-   "score": 80.3,
-   "angle": "高校食堂性价比与大学生消费观的碰撞",
-   "hook_reason": "10元四杯饮品配鸡腿面，低价消费引热议",
-   "url": "https://s.weibo.com/weibo?q=10元学生午餐鸡腿炒面配四杯饮品",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:10元学生午餐鸡腿炒面配四杯饮品",
-   "batch_window": 12
-  },
-  {
    "key": "存不下钱是因为有人兜底",
    "title": "存不下钱是因为有人兜底",
    "rating": "A",
@@ -26830,7 +26817,8 @@
   "鲜牛肉43元一斤卤好只卖39块9",
   "月薪5000一年存4万生活变廉价",
   "13岁少年遭6名同龄人殴打警方称视频灭失两个月后却在同学群传播派出所是否存在失职应担哪些责任",
-  "gocontributionsinthellmera"
+  "gocontributionsinthellmera",
+  "10元学生午餐鸡腿炒面配四杯饮品"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29695,7 +29683,8 @@
   "e:鲜牛肉43元一斤卤好只卖39块9": "鲜牛肉43元一斤卤好只卖39块9",
   "e:月薪5000一年存4万生活变廉价": "月薪5000一年存4万生活变廉价",
   "e:13岁少年遭6名同龄人殴打警方称视频灭失两个月后却在同学群传播派出所是否存在失职": "13岁少年遭6名同龄人殴打，警方称视频灭失，两个月后却在同学群传播，派出所是否存在失职？应担哪些责任？",
-  "e:gocontributionsinthellmera": "Go Contributions in the LLM Era"
+  "e:gocontributionsinthellmera": "Go Contributions in the LLM Era",
+  "e:10元学生午餐鸡腿炒面配四杯饮品": "10元学生午餐鸡腿炒面配四杯饮品"
  },
  "a_seen": {
   "frontieraiarrivesinlaptopsizedop2ebc974d": {
@@ -29856,5 +29845,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
