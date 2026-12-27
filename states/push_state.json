@@ -14362,19 +14362,6 @@
    "batch_window": 6
   },
   {
-   "key": "nvidiaceojensenhuangslettertostaffaboutaffair",
-   "title": "Nvidia CEO Jensen Huang's letter to staff about affair",
-   "rating": "A",
-   "score": 75.5,
-   "angle": "剖析CEO私德与公德的边界，探讨科技巨头治理结构与舆论反噬",
-   "hook_reason": "芯片霸主黄仁勋因婚外情致信全员，科技巨头内部动荡引热议",
-   "url": "https://www.axios.com/2026/11/08/nvidia-ceo-jensen-huang-affair-email-to-company",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:nvidiaceojensenhuangslettertostaffabouta",
-   "batch_window": 8
-  },
-  {
    "key": "黄仁勋我对妻子不忠承担全部责任",
    "title": "黄仁勋：我对妻子不忠 承担全部责任",
    "rating": "A",
@@ -26688,7 +26675,8 @@
   "mandiscovershisparentscoffeemachbe58f88f",
   "banksarenowtryingtooffloadtheaid9464c005",
   "韩国就股市召开紧急会议",
-  "胡锡进呼吁把a股认真搞好吧"
+  "胡锡进呼吁把a股认真搞好吧",
+  "nvidiaceojensenhuangslettertostaffaboutaffair"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29580,7 +29568,8 @@
   "e:mandiscovershisparentscoffeemachineused1": "Man discovers his parents' coffee machine used 1TB of data in 10 days",
   "e:banksarenowtryingtooffloadtheaidatacente": "Banks are now trying to offload the AI data center debt they just underwrote",
   "e:韩国就股市召开紧急会议": "韩国就股市召开紧急会议",
-  "e:胡锡进呼吁把a股认真搞好吧": "胡锡进呼吁把A股认真搞好吧"
+  "e:胡锡进呼吁把a股认真搞好吧": "胡锡进呼吁把A股认真搞好吧",
+  "e:nvidiaceojensenhuangslettertostaffabouta": "Nvidia CEO Jensen Huang's letter to staff about affair"
  },
  "a_seen": {
   "nvidiasaichipsuse69ofworldeuvcap86a187bd": {
@@ -29597,5 +29586,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
