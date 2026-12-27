@@ -6471,19 +6471,6 @@
    "batch_window": 6
   },
   {
-   "key": "没退休就意外离世交的社保怎么办",
-   "title": "没退休就意外离世交的社保怎么办",
-   "rating": "A",
-   "score": 75.7,
-   "angle": "社保继承政策科普+常见坑点梳理，配官方渠道指引",
-   "hook_reason": "生死大事+真金白银，戳中每个人的社保焦虑",
-   "url": "https://www.toutiao.com/trending/7697347017676439593/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:没退休就意外离世交的社保怎么办",
-   "batch_window": 9
-  },
-  {
    "key": "被曝光后江苏丹阳连夜通报",
    "title": "被曝光后 江苏丹阳连夜通报",
    "rating": "A",
@@ -23876,6 +23863,19 @@
    "breaking": true,
    "event_id": "e:存不下钱是因为有人兜底",
    "batch_window": 12
+  },
+  {
+   "key": "a股下周迎来红包雨",
+   "title": "A股下周迎来红包雨",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "拆解\"红包雨\"背后的政策或业绩利好，预判下周板块轮动与避坑指南",
+   "hook_reason": "A股红包雨暗示利好，投资者渴望解读下周操作策略",
+   "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E4%B8%8B%E5%91%A8%E8%BF%8E%E6%9D%A5%E7%BA%A2%E5%8C%85%E9%9B%A8&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股下周迎来红包雨",
+   "batch_window": 15
   }
  ],
  "pushed": [
@@ -26806,7 +26806,8 @@
   "13岁少年遭6名同龄人殴打警方称视频灭失两个月后却在同学群传播派出所是否存在失职应担哪些责任",
   "gocontributionsinthellmera",
   "10元学生午餐鸡腿炒面配四杯饮品",
-  "musevideo2"
+  "musevideo2",
+  "没退休就意外离世交的社保怎么办"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29673,7 +29674,8 @@
   "e:13岁少年遭6名同龄人殴打警方称视频灭失两个月后却在同学群传播派出所是否存在失职": "13岁少年遭6名同龄人殴打，警方称视频灭失，两个月后却在同学群传播，派出所是否存在失职？应担哪些责任？",
   "e:gocontributionsinthellmera": "Go Contributions in the LLM Era",
   "e:10元学生午餐鸡腿炒面配四杯饮品": "10元学生午餐鸡腿炒面配四杯饮品",
-  "e:musevideo2": "Muse Video 2"
+  "e:musevideo2": "Muse Video 2",
+  "e:没退休就意外离世交的社保怎么办": "没退休就意外离世交的社保怎么办"
  },
  "a_seen": {
   "frontieraiarrivesinlaptopsizedop2ebc974d": {
@@ -29831,8 +29833,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:存不下钱是因为有人兜底"
+  },
+  "a股下周迎来红包雨": {
+   "key": "a股下周迎来红包雨",
+   "title": "A股下周迎来红包雨",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "拆解\"红包雨\"背后的政策或业绩利好，预判下周板块轮动与避坑指南",
+   "hook_reason": "A股红包雨暗示利好，投资者渴望解读下周操作策略",
+   "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E4%B8%8B%E5%91%A8%E8%BF%8E%E6%9D%A5%E7%BA%A2%E5%8C%85%E9%9B%A8&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股下周迎来红包雨"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 14
+ "a_pushed_window": 15
 }
