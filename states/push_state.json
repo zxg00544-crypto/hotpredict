@@ -2727,19 +2727,6 @@
    "batch_window": 6
   },
   {
-   "key": "nvidiaintalkstoacquireusopenmode0e9bb98f",
-   "title": "Nvidia in talks to acquire US 'open' model startup Reflection AI",
-   "rating": "A",
-   "score": 75.5,
-   "angle": "剖析Nvidia收购Reflection AI背后的战略逻辑，开源生态是扩张还是背叛",
-   "hook_reason": "英伟达收购开源模型公司，开放AI与商业化的终极碰撞",
-   "url": "https://www.ft.com/content/052610c5-22b4-4dd4-932e-b7f9f0628b6a",
-   "track": "科技",
-   "breaking": false,
-   "event_id": "e:nvidiaintalkstoacquireusopenmodelstartup",
-   "batch_window": 6
-  },
-  {
    "key": "转载史上最大ai生物学计划启动投资18亿美元谷歌meta联手攻克疾病ai创新药",
    "title": "转载：史上最大AI生物学计划启动！投资18亿美元，谷歌、Meta联手攻克疾病 #AI # 创新药",
    "rating": "A",
@@ -26676,7 +26663,8 @@
   "banksarenowtryingtooffloadtheaid9464c005",
   "韩国就股市召开紧急会议",
   "胡锡进呼吁把a股认真搞好吧",
-  "nvidiaceojensenhuangslettertostaffaboutaffair"
+  "nvidiaceojensenhuangslettertostaffaboutaffair",
+  "nvidiaintalkstoacquireusopenmode0e9bb98f"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29569,7 +29557,8 @@
   "e:banksarenowtryingtooffloadtheaidatacente": "Banks are now trying to offload the AI data center debt they just underwrote",
   "e:韩国就股市召开紧急会议": "韩国就股市召开紧急会议",
   "e:胡锡进呼吁把a股认真搞好吧": "胡锡进呼吁把A股认真搞好吧",
-  "e:nvidiaceojensenhuangslettertostaffabouta": "Nvidia CEO Jensen Huang's letter to staff about affair"
+  "e:nvidiaceojensenhuangslettertostaffabouta": "Nvidia CEO Jensen Huang's letter to staff about affair",
+  "e:nvidiaintalkstoacquireusopenmodelstartup": "Nvidia in talks to acquire US 'open' model startup Reflection AI"
  },
  "a_seen": {
   "nvidiasaichipsuse69ofworldeuvcap86a187bd": {
@@ -29586,5 +29575,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
