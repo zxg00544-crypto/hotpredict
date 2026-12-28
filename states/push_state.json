@@ -23722,19 +23722,6 @@
    "batch_window": 12
   },
   {
-   "key": "deepseek研究员自曝将失业",
-   "title": "DeepSeek研究员自曝将失业",
-   "rating": "A",
-   "score": 87.0,
-   "angle": "深度解析该研究员言论背后的技术逻辑：AI不仅是工具更将成为“数字劳动力”，探讨普通人如何应对人机协作新常态下的技能重塑。",
-   "hook_reason": "AI颠覆自身岗位，冲击从业者认知，引发职业焦虑与对未来的深度担忧。",
-   "url": "https://s.weibo.com/weibo?q=DeepSeek研究员自曝将失业",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:deepseek研究员自曝将失业",
-   "batch_window": 13
-  },
-  {
    "key": "女教师遭多名男生围堵画面曝光",
    "title": "女教师遭多名男生围堵画面曝光",
    "rating": "A",
@@ -23746,6 +23733,19 @@
    "breaking": true,
    "event_id": "e:女教师遭多名男生围堵画面曝光",
    "batch_window": 13
+  },
+  {
+   "key": "gdp最终核实减少1306亿",
+   "title": "GDP最终核实减少1306亿",
+   "rating": "A",
+   "score": 44.5,
+   "angle": "GDP为何“挤水分”？解读宏观统计修正对下半年经济政策及市场预期的深层影响。",
+   "hook_reason": "官方GDP被下调1306亿，宏观数据重大修正，直击经济基本盘。",
+   "url": "https://s.weibo.com/weibo?q=GDP最终核实减少1306亿",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:gdp最终核实减少1306亿",
+   "batch_window": 15
   }
  ],
  "pushed": [
@@ -26710,7 +26710,8 @@
   "桂林3人遇害案家属披露事发经过",
   "asmedicalbillscrushamericanshealb1090a18",
   "anthropicengineerconfirmsputting1d774e8c",
-  "中科院原院士徐红星被查"
+  "中科院原院士徐红星被查",
+  "deepseek研究员自曝将失业"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29611,7 +29612,8 @@
   "e:桂林3人遇害案家属披露事发经过": "桂林3人遇害案家属披露事发经过",
   "e:asmedicalbillscrushamericanshealthcarece": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
   "e:anthropicengineerconfirmsputtingatrojani": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-  "e:中科院原院士徐红星被查": "中科院原院士徐红星被查"
+  "e:中科院原院士徐红星被查": "中科院原院士徐红星被查",
+  "e:deepseek研究员自曝将失业": "DeepSeek研究员自曝将失业"
  },
  "a_seen": {
   "nvidiasaichipsuse69ofworldeuvcap86a187bd": {
@@ -29745,8 +29747,20 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:女教师遭多名男生围堵画面曝光"
+  },
+  "gdp最终核实减少1306亿": {
+   "key": "gdp最终核实减少1306亿",
+   "title": "GDP最终核实减少1306亿",
+   "rating": "A",
+   "score": 44.5,
+   "angle": "GDP为何“挤水分”？解读宏观统计修正对下半年经济政策及市场预期的深层影响。",
+   "hook_reason": "官方GDP被下调1306亿，宏观数据重大修正，直击经济基本盘。",
+   "url": "https://s.weibo.com/weibo?q=GDP最终核实减少1306亿",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:gdp最终核实减少1306亿"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 14
+ "a_pushed_window": 15
 }
