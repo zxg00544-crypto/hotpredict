@@ -7875,19 +7875,6 @@
    "batch_window": 2
   },
   {
-   "key": "googlecleared300hectaresoffinnishforest",
-   "title": "Google cleared 300 hectares of Finnish forest",
-   "rating": "A",
-   "score": 75.45,
-   "angle": "科技巨头基建狂魔背后：300公顷森林消失，绿色承诺还能信吗？",
-   "hook_reason": "Google砍芬兰森林建数据中心，环保vs科技冲突拉满",
-   "url": "https://www.techspot.com/news/114100-google-cleared-300-hectares-finnish-forest-data-center.html",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:googlecleared300hectaresoffinnishforest",
-   "batch_window": 2
-  },
-  {
    "key": "特朗普要求马斯克解除对乌星链限速",
    "title": "特朗普要求马斯克解除对乌星链限速",
    "rating": "A",
@@ -23707,6 +23694,19 @@
    "breaking": true,
    "event_id": "e:存不下钱是因为有人兜底",
    "batch_window": 12
+  },
+  {
+   "key": "特朗普拒签芯片管制法案",
+   "title": "特朗普拒签芯片管制法案",
+   "rating": "A",
+   "score": 87.9,
+   "angle": "深度解析拒签内幕：地缘博弈下芯片供应链的紧急转向",
+   "hook_reason": "突发拒签！芯片管制生变，科技圈大洗牌",
+   "url": "https://s.weibo.com/weibo?q=特朗普拒签芯片管制法案",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特朗普拒签芯片管制法案",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -26664,7 +26664,8 @@
   "韩国就股市召开紧急会议",
   "胡锡进呼吁把a股认真搞好吧",
   "nvidiaceojensenhuangslettertostaffaboutaffair",
-  "nvidiaintalkstoacquireusopenmode0e9bb98f"
+  "nvidiaintalkstoacquireusopenmode0e9bb98f",
+  "googlecleared300hectaresoffinnishforest"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29558,7 +29559,8 @@
   "e:韩国就股市召开紧急会议": "韩国就股市召开紧急会议",
   "e:胡锡进呼吁把a股认真搞好吧": "胡锡进呼吁把A股认真搞好吧",
   "e:nvidiaceojensenhuangslettertostaffabouta": "Nvidia CEO Jensen Huang's letter to staff about affair",
-  "e:nvidiaintalkstoacquireusopenmodelstartup": "Nvidia in talks to acquire US 'open' model startup Reflection AI"
+  "e:nvidiaintalkstoacquireusopenmodelstartup": "Nvidia in talks to acquire US 'open' model startup Reflection AI",
+  "e:googlecleared300hectaresoffinnishforest": "Google cleared 300 hectares of Finnish forest"
  },
  "a_seen": {
   "nvidiasaichipsuse69ofworldeuvcap86a187bd": {
@@ -29572,8 +29574,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:nvidiasaichipsuse69ofworldeuvcapacityupf"
+  },
+  "特朗普拒签芯片管制法案": {
+   "key": "特朗普拒签芯片管制法案",
+   "title": "特朗普拒签芯片管制法案",
+   "rating": "A",
+   "score": 87.9,
+   "angle": "深度解析拒签内幕：地缘博弈下芯片供应链的紧急转向",
+   "hook_reason": "突发拒签！芯片管制生变，科技圈大洗牌",
+   "url": "https://s.weibo.com/weibo?q=特朗普拒签芯片管制法案",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特朗普拒签芯片管制法案"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
