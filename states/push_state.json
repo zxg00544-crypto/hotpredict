@@ -6640,19 +6640,6 @@
    "batch_window": 3
   },
   {
-   "key": "theobscuretrustloomingoveranthropicsipo",
-   "title": "The obscure trust looming over Anthropic's IPO",
-   "rating": "A",
-   "score": 75.25,
-   "angle": "深挖Trust结构对Anthropic控制权与IPO估值的影响，类比OpenAI治理争议，解读AI公司'暗箱'风险",
-   "hook_reason": "Anthropic IPO前夕曝信托暗角，AI巨头合规黑盒引市场警惕",
-   "url": "https://www.wsj.com/tech/ai/anthropic-ipo-private-trust-188f41f7?st=RtdGHg&reflink=desktopwebshare_permalink",
-   "track": "科技",
-   "breaking": false,
-   "event_id": "e:theobscuretrustloomingoveranthropicsipo",
-   "batch_window": 5
-  },
-  {
    "key": "早小米18pro系列",
    "title": "早！ #小米18Pro系列#",
    "rating": "A",
@@ -26680,7 +26667,8 @@
   "曹骏参加披哥的原因",
   "黄渤因阿尔兹海默遗传风险恐惧多年",
   "今年的诺贝尔经济学奖解释了我们为什么不敢花钱网页链接网页链接",
-  "nvidiaboardofdirectorsisinvestigatingjensenhuang"
+  "nvidiaboardofdirectorsisinvestigatingjensenhuang",
+  "theobscuretrustloomingoveranthropicsipo"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29603,9 +29591,10 @@
   "e:曹骏参加披哥的原因": "曹骏参加披哥的原因",
   "e:黄渤因阿尔兹海默遗传风险恐惧多年": "黄渤因阿尔兹海默遗传风险恐惧多年",
   "e:今年的诺贝尔经济学奖解释了我们为什么不敢花钱网页链接网页链接": "今年的诺贝尔经济学奖，解释了我们为什么不敢花钱 网页链接 网页链接",
-  "e:nvidiaboardofdirectorsisinvestigatingjen": "Nvidia Board of Directors Is Investigating Jensen Huang"
+  "e:nvidiaboardofdirectorsisinvestigatingjen": "Nvidia Board of Directors Is Investigating Jensen Huang",
+  "e:theobscuretrustloomingoveranthropicsipo": "The obscure trust looming over Anthropic's IPO"
  },
  "a_seen": {},
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
