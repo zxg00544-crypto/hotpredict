@@ -23696,19 +23696,6 @@
    "batch_window": 12
   },
   {
-   "key": "桂林3人遇害案家属披露事发经过",
-   "title": "桂林3人遇害案家属披露事发经过",
-   "rating": "A",
-   "score": 84.5,
-   "angle": "还原案发惊魂时刻，剖析受害者生前最后状态，警示居家安全",
-   "hook_reason": "惨剧+家属视角+细节披露，引发极强同理心与窥私欲",
-   "url": "https://s.weibo.com/weibo?q=桂林3人遇害案家属披露事发经过",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:桂林3人遇害案家属披露事发经过",
-   "batch_window": 10
-  },
-  {
    "key": "大厂裁员说成释放去外部生态",
    "title": "大厂裁员说成释放去外部生态",
    "rating": "A",
@@ -26693,7 +26680,8 @@
   "nvidiaintalkstoacquireusopenmode0e9bb98f",
   "googlecleared300hectaresoffinnishforest",
   "特朗普拒签芯片管制法案",
-  "高空抛物砸残骑车男子找不到抛物人55户邻居各赔1437元如何评价此事"
+  "高空抛物砸残骑车男子找不到抛物人55户邻居各赔1437元如何评价此事",
+  "桂林3人遇害案家属披露事发经过"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29590,7 +29578,8 @@
   "e:nvidiaintalkstoacquireusopenmodelstartup": "Nvidia in talks to acquire US 'open' model startup Reflection AI",
   "e:googlecleared300hectaresoffinnishforest": "Google cleared 300 hectares of Finnish forest",
   "e:特朗普拒签芯片管制法案": "特朗普拒签芯片管制法案",
-  "e:高空抛物砸残骑车男子找不到抛物人55户邻居各赔1437元如何评价此事": "高空抛物砸残骑车男子，找不到抛物人，55 户邻居各赔 1437 元，如何评价此事？"
+  "e:高空抛物砸残骑车男子找不到抛物人55户邻居各赔1437元如何评价此事": "高空抛物砸残骑车男子，找不到抛物人，55 户邻居各赔 1437 元，如何评价此事？",
+  "e:桂林3人遇害案家属披露事发经过": "桂林3人遇害案家属披露事发经过"
  },
  "a_seen": {
   "nvidiasaichipsuse69ofworldeuvcap86a187bd": {
@@ -29667,5 +29656,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
