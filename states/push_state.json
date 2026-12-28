@@ -21629,19 +21629,6 @@
    "batch_window": 18
   },
   {
-   "key": "asmedicalbillscrushamericanshealb1090a18",
-   "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
-   "rating": "A",
-   "score": 75.45,
-   "angle": "深度解析：为何美国医疗CEO薪酬暴涨19%？揭秘资本如何掏空医疗体系",
-   "hook_reason": "天价CEO薪酬与看病难形成极致冲突，引发对医疗资本化的愤怒",
-   "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:asmedicalbillscrushamericanshealthcarece",
-   "batch_window": 23
-  },
-  {
    "key": "央视曝光后苏州连夜核查处置",
    "title": "央视曝光后苏州连夜核查处置",
    "rating": "A",
@@ -23720,6 +23707,32 @@
    "breaking": true,
    "event_id": "e:金价大幅回落水贝柜台前人挤人",
    "batch_window": 10
+  },
+  {
+   "key": "anthropicengineerconfirmsputting1d774e8c",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "rating": "A",
+   "score": 78.5,
+   "angle": "Anthropic工程师确认Claude桌面版存在木马，AI巨头安全承诺崩塌，用户隐私面临裸奔风险",
+   "hook_reason": "顶级AI厂商工程师自曝植入木马，颠覆信任",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropicengineerconfirmsputtingatrojani",
+   "batch_window": 12
+  },
+  {
+   "key": "泰达电将投资399亿美元以扩大ai相关产能",
+   "title": "泰达电将投资3.99亿美元以扩大AI相关产能",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解析泰达电巨额投资的战略意图，深挖AI硬件产能扩张对算力租赁市场的利好逻辑",
+   "hook_reason": "近4亿美元加码AI，泰达电扩产引爆算力供应链预期",
+   "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfshhn6063197.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:泰达电将投资399亿美元以扩大ai相关产能",
+   "batch_window": 12
   }
  ],
  "pushed": [
@@ -26681,7 +26694,8 @@
   "googlecleared300hectaresoffinnishforest",
   "特朗普拒签芯片管制法案",
   "高空抛物砸残骑车男子找不到抛物人55户邻居各赔1437元如何评价此事",
-  "桂林3人遇害案家属披露事发经过"
+  "桂林3人遇害案家属披露事发经过",
+  "asmedicalbillscrushamericanshealb1090a18"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29579,7 +29593,8 @@
   "e:googlecleared300hectaresoffinnishforest": "Google cleared 300 hectares of Finnish forest",
   "e:特朗普拒签芯片管制法案": "特朗普拒签芯片管制法案",
   "e:高空抛物砸残骑车男子找不到抛物人55户邻居各赔1437元如何评价此事": "高空抛物砸残骑车男子，找不到抛物人，55 户邻居各赔 1437 元，如何评价此事？",
-  "e:桂林3人遇害案家属披露事发经过": "桂林3人遇害案家属披露事发经过"
+  "e:桂林3人遇害案家属披露事发经过": "桂林3人遇害案家属披露事发经过",
+  "e:asmedicalbillscrushamericanshealthcarece": "As medical bills crush Americans, healthcare CEOs take home $4.3B"
  },
  "a_seen": {
   "nvidiasaichipsuse69ofworldeuvcap86a187bd": {
@@ -29653,8 +29668,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:金价大幅回落水贝柜台前人挤人"
+  },
+  "anthropicengineerconfirmsputting1d774e8c": {
+   "key": "anthropicengineerconfirmsputting1d774e8c",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "rating": "A",
+   "score": 78.5,
+   "angle": "Anthropic工程师确认Claude桌面版存在木马，AI巨头安全承诺崩塌，用户隐私面临裸奔风险",
+   "hook_reason": "顶级AI厂商工程师自曝植入木马，颠覆信任",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropicengineerconfirmsputtingatrojani"
+  },
+  "泰达电将投资399亿美元以扩大ai相关产能": {
+   "key": "泰达电将投资399亿美元以扩大ai相关产能",
+   "title": "泰达电将投资3.99亿美元以扩大AI相关产能",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解析泰达电巨额投资的战略意图，深挖AI硬件产能扩张对算力租赁市场的利好逻辑",
+   "hook_reason": "近4亿美元加码AI，泰达电扩产引爆算力供应链预期",
+   "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfshhn6063197.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:泰达电将投资399亿美元以扩大ai相关产能"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
