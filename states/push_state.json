@@ -23722,19 +23722,6 @@
    "batch_window": 12
   },
   {
-   "key": "中科院原院士徐红星被查",
-   "title": "中科院原院士徐红星被查",
-   "rating": "A",
-   "score": 92.2,
-   "angle": "从科学界反腐视角切入，探讨学术圈利益链条与权力异化的深层逻辑",
-   "hook_reason": "顶尖学者落马，打破体制内清廉幻觉，满足猎奇与正义情绪",
-   "url": "https://s.weibo.com/weibo?q=中科院原院士徐红星被查",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:中科院原院士徐红星被查",
-   "batch_window": 13
-  },
-  {
    "key": "deepseek研究员自曝将失业",
    "title": "DeepSeek研究员自曝将失业",
    "rating": "A",
@@ -26722,7 +26709,8 @@
   "高空抛物砸残骑车男子找不到抛物人55户邻居各赔1437元如何评价此事",
   "桂林3人遇害案家属披露事发经过",
   "asmedicalbillscrushamericanshealb1090a18",
-  "anthropicengineerconfirmsputting1d774e8c"
+  "anthropicengineerconfirmsputting1d774e8c",
+  "中科院原院士徐红星被查"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29622,7 +29610,8 @@
   "e:高空抛物砸残骑车男子找不到抛物人55户邻居各赔1437元如何评价此事": "高空抛物砸残骑车男子，找不到抛物人，55 户邻居各赔 1437 元，如何评价此事？",
   "e:桂林3人遇害案家属披露事发经过": "桂林3人遇害案家属披露事发经过",
   "e:asmedicalbillscrushamericanshealthcarece": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
-  "e:anthropicengineerconfirmsputtingatrojani": "Anthropic engineer confirms putting a trojan in Claude Desktop"
+  "e:anthropicengineerconfirmsputtingatrojani": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "e:中科院原院士徐红星被查": "中科院原院士徐红星被查"
  },
  "a_seen": {
   "nvidiasaichipsuse69ofworldeuvcap86a187bd": {
@@ -29759,5 +29748,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 13
+ "a_pushed_window": 14
 }
