@@ -23735,17 +23735,17 @@
    "batch_window": 15
   },
   {
-   "key": "特朗普在海湖庄园下令打击古巴",
-   "title": "特朗普在海湖庄园下令打击古巴",
+   "key": "a股成交113万亿",
+   "title": "A股成交1.13万亿",
    "rating": "A",
-   "score": 92.15,
-   "angle": "美古关系破裂？特朗普为何突然动手？背后地缘逻辑解析",
-   "hook_reason": "突发军事冲突，大国博弈，极度危险",
-   "url": "https://s.weibo.com/weibo?q=特朗普在海湖庄园下令打击古巴",
-   "track": "社会热点",
+   "score": 58.37,
+   "angle": "解读1.13万亿成交量背后的主力意图与散户跟风风险",
+   "hook_reason": "巨量成交引发牛市猜想，散户急于确认进场时机",
+   "url": "https://s.weibo.com/weibo?q=A股成交1.13万亿",
+   "track": "财经",
    "breaking": true,
-   "event_id": "e:特朗普在海湖庄园下令打击古巴",
-   "batch_window": 16
+   "event_id": "e:a股成交113万亿",
+   "batch_window": 17
   }
  ],
  "pushed": [
@@ -26712,7 +26712,8 @@
   "anthropicengineerconfirmsputting1d774e8c",
   "中科院原院士徐红星被查",
   "deepseek研究员自曝将失业",
-  "女教师遭多名男生围堵画面曝光"
+  "女教师遭多名男生围堵画面曝光",
+  "特朗普在海湖庄园下令打击古巴"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29615,7 +29616,8 @@
   "e:anthropicengineerconfirmsputtingatrojani": "Anthropic engineer confirms putting a trojan in Claude Desktop",
   "e:中科院原院士徐红星被查": "中科院原院士徐红星被查",
   "e:deepseek研究员自曝将失业": "DeepSeek研究员自曝将失业",
-  "e:女教师遭多名男生围堵画面曝光": "女教师遭多名男生围堵画面曝光"
+  "e:女教师遭多名男生围堵画面曝光": "女教师遭多名男生围堵画面曝光",
+  "e:特朗普在海湖庄园下令打击古巴": "特朗普在海湖庄园下令打击古巴"
  },
  "a_seen": {
   "nvidiasaichipsuse69ofworldeuvcap86a187bd": {
@@ -29773,8 +29775,44 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:特朗普在海湖庄园下令打击古巴"
+  },
+  "美国打击古巴": {
+   "key": "美国打击古巴",
+   "title": "美国打击古巴",
+   "rating": "A",
+   "score": 87.95,
+   "angle": "美古关系骤变：地缘风险如何重塑全球资产与旅行格局",
+   "hook_reason": "突发地缘政治冲突，大国博弈引发全民情绪共鸣",
+   "url": "https://s.weibo.com/weibo?q=美国打击古巴",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:特朗普在海湖庄园下令打击古巴"
+  },
+  "a股成交113万亿": {
+   "key": "a股成交113万亿",
+   "title": "A股成交1.13万亿",
+   "rating": "A",
+   "score": 58.37,
+   "angle": "解读1.13万亿成交量背后的主力意图与散户跟风风险",
+   "hook_reason": "巨量成交引发牛市猜想，散户急于确认进场时机",
+   "url": "https://s.weibo.com/weibo?q=A股成交1.13万亿",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:a股成交113万亿"
+  },
+  "美国总统特朗普称对古巴的打击完全成功所有进攻性武器均已被摧毁有哪些信息值得关注": {
+   "key": "美国总统特朗普称对古巴的打击完全成功所有进攻性武器均已被摧毁有哪些信息值得关注",
+   "title": "美国总统特朗普称对古巴的打击完全成功，所有进攻性武器均已被摧毁，有哪些信息值得关注？",
+   "rating": "A",
+   "score": 78.95,
+   "angle": "解析特朗普'完全成功'声明背后的军事逻辑与对全球能源/金融链的即时冲击",
+   "hook_reason": "美军实战突袭古巴，地缘政治黑天鹅事件，颠覆全球认知",
+   "url": "https://www.zhihu.com/question/2120901671320666347",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:特朗普在海湖庄园下令打击古巴"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 16
+ "a_pushed_window": 17
 }
