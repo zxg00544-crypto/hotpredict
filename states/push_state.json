@@ -23709,19 +23709,6 @@
    "batch_window": 10
   },
   {
-   "key": "anthropicengineerconfirmsputting1d774e8c",
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "rating": "A",
-   "score": 78.5,
-   "angle": "Anthropic工程师确认Claude桌面版存在木马，AI巨头安全承诺崩塌，用户隐私面临裸奔风险",
-   "hook_reason": "顶级AI厂商工程师自曝植入木马，颠覆信任",
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:anthropicengineerconfirmsputtingatrojani",
-   "batch_window": 12
-  },
-  {
    "key": "泰达电将投资399亿美元以扩大ai相关产能",
    "title": "泰达电将投资3.99亿美元以扩大AI相关产能",
    "rating": "A",
@@ -23733,6 +23720,32 @@
    "breaking": true,
    "event_id": "e:泰达电将投资399亿美元以扩大ai相关产能",
    "batch_window": 12
+  },
+  {
+   "key": "中科院原院士徐红星被查",
+   "title": "中科院原院士徐红星被查",
+   "rating": "A",
+   "score": 92.2,
+   "angle": "从科学界反腐视角切入，探讨学术圈利益链条与权力异化的深层逻辑",
+   "hook_reason": "顶尖学者落马，打破体制内清廉幻觉，满足猎奇与正义情绪",
+   "url": "https://s.weibo.com/weibo?q=中科院原院士徐红星被查",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:中科院原院士徐红星被查",
+   "batch_window": 13
+  },
+  {
+   "key": "deepseek研究员自曝将失业",
+   "title": "DeepSeek研究员自曝将失业",
+   "rating": "A",
+   "score": 87.0,
+   "angle": "深度解析该研究员言论背后的技术逻辑：AI不仅是工具更将成为“数字劳动力”，探讨普通人如何应对人机协作新常态下的技能重塑。",
+   "hook_reason": "AI颠覆自身岗位，冲击从业者认知，引发职业焦虑与对未来的深度担忧。",
+   "url": "https://s.weibo.com/weibo?q=DeepSeek研究员自曝将失业",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseek研究员自曝将失业",
+   "batch_window": 13
   }
  ],
  "pushed": [
@@ -26695,7 +26708,8 @@
   "特朗普拒签芯片管制法案",
   "高空抛物砸残骑车男子找不到抛物人55户邻居各赔1437元如何评价此事",
   "桂林3人遇害案家属披露事发经过",
-  "asmedicalbillscrushamericanshealb1090a18"
+  "asmedicalbillscrushamericanshealb1090a18",
+  "anthropicengineerconfirmsputting1d774e8c"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29594,7 +29608,8 @@
   "e:特朗普拒签芯片管制法案": "特朗普拒签芯片管制法案",
   "e:高空抛物砸残骑车男子找不到抛物人55户邻居各赔1437元如何评价此事": "高空抛物砸残骑车男子，找不到抛物人，55 户邻居各赔 1437 元，如何评价此事？",
   "e:桂林3人遇害案家属披露事发经过": "桂林3人遇害案家属披露事发经过",
-  "e:asmedicalbillscrushamericanshealthcarece": "As medical bills crush Americans, healthcare CEOs take home $4.3B"
+  "e:asmedicalbillscrushamericanshealthcarece": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+  "e:anthropicengineerconfirmsputtingatrojani": "Anthropic engineer confirms putting a trojan in Claude Desktop"
  },
  "a_seen": {
   "nvidiasaichipsuse69ofworldeuvcap86a187bd": {
@@ -29673,9 +29688,9 @@
    "key": "anthropicengineerconfirmsputting1d774e8c",
    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
    "rating": "A",
-   "score": 78.5,
-   "angle": "Anthropic工程师确认Claude桌面版存在木马，AI巨头安全承诺崩塌，用户隐私面临裸奔风险",
-   "hook_reason": "顶级AI厂商工程师自曝植入木马，颠覆信任",
+   "score": 75.8,
+   "angle": "独家揭秘Anthropic工程师言论，深度解读技术安全危机与商业道德底线。",
+   "hook_reason": "AI巨头员工植入木马，行业信任崩塌，内幕曝光。",
    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
    "track": "科技",
    "breaking": true,
@@ -29692,8 +29707,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:泰达电将投资399亿美元以扩大ai相关产能"
+  },
+  "中科院原院士徐红星被查": {
+   "key": "中科院原院士徐红星被查",
+   "title": "中科院原院士徐红星被查",
+   "rating": "A",
+   "score": 92.2,
+   "angle": "从科学界反腐视角切入，探讨学术圈利益链条与权力异化的深层逻辑",
+   "hook_reason": "顶尖学者落马，打破体制内清廉幻觉，满足猎奇与正义情绪",
+   "url": "https://s.weibo.com/weibo?q=中科院原院士徐红星被查",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:中科院原院士徐红星被查"
+  },
+  "deepseek研究员自曝将失业": {
+   "key": "deepseek研究员自曝将失业",
+   "title": "DeepSeek研究员自曝将失业",
+   "rating": "A",
+   "score": 87.0,
+   "angle": "深度解析该研究员言论背后的技术逻辑：AI不仅是工具更将成为“数字劳动力”，探讨普通人如何应对人机协作新常态下的技能重塑。",
+   "hook_reason": "AI颠覆自身岗位，冲击从业者认知，引发职业焦虑与对未来的深度担忧。",
+   "url": "https://s.weibo.com/weibo?q=DeepSeek研究员自曝将失业",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:deepseek研究员自曝将失业"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
