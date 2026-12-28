@@ -14271,19 +14271,6 @@
    "batch_window": 5
   },
   {
-   "key": "nvidiaboardofdirectorsisinvestigatingjensenhuang",
-   "title": "Nvidia Board of Directors Is Investigating Jensen Huang",
-   "rating": "A",
-   "score": 75.3,
-   "angle": "剖析黄仁勋调查对 Nvidia 股价及 AI 算力供应链的即时冲击与长期治理隐忧。",
-   "hook_reason": "芯片之王黄仁勋遭董事会调查，AI 霸主内部动荡，冲击全球科技圈。",
-   "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:nvidiaboardofdirectorsisinvestigatingjen",
-   "batch_window": 6
-  },
-  {
    "key": "美国国务卿鲁比奥伊朗的要求令人愤慨部分要求甚至荒谬可笑",
    "title": "美国国务卿鲁比奥：伊朗的要求令人愤慨，部分要求甚至荒谬可笑。",
    "rating": "A",
@@ -26692,7 +26679,8 @@
   "美国打击古巴古巴宣布将予以军事回应特朗普称或发动更多军事打击以古巴的军事力量能撑多久",
   "曹骏参加披哥的原因",
   "黄渤因阿尔兹海默遗传风险恐惧多年",
-  "今年的诺贝尔经济学奖解释了我们为什么不敢花钱网页链接网页链接"
+  "今年的诺贝尔经济学奖解释了我们为什么不敢花钱网页链接网页链接",
+  "nvidiaboardofdirectorsisinvestigatingjensenhuang"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29614,9 +29602,10 @@
   "e:美国打击古巴古巴宣布将予以军事回应特朗普称或发动更多军事打击以古巴的军事力量能撑": "美国打击古巴，古巴宣布将予以军事回应，特朗普称或发动更多军事打击，以古巴的军事力量能撑多久？",
   "e:曹骏参加披哥的原因": "曹骏参加披哥的原因",
   "e:黄渤因阿尔兹海默遗传风险恐惧多年": "黄渤因阿尔兹海默遗传风险恐惧多年",
-  "e:今年的诺贝尔经济学奖解释了我们为什么不敢花钱网页链接网页链接": "今年的诺贝尔经济学奖，解释了我们为什么不敢花钱 网页链接 网页链接"
+  "e:今年的诺贝尔经济学奖解释了我们为什么不敢花钱网页链接网页链接": "今年的诺贝尔经济学奖，解释了我们为什么不敢花钱 网页链接 网页链接",
+  "e:nvidiaboardofdirectorsisinvestigatingjen": "Nvidia Board of Directors Is Investigating Jensen Huang"
  },
  "a_seen": {},
  "breaking_count": 10,
- "a_pushed_window": 1
+ "a_pushed_window": 2
 }
