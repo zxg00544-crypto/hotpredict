@@ -23696,17 +23696,43 @@
    "batch_window": 12
   },
   {
-   "key": "高空抛物砸残骑车男子找不到抛物人55户邻居各赔1437元如何评价此事",
-   "title": "高空抛物砸残骑车男子，找不到抛物人，55 户邻居各赔 1437 元，如何评价此事？",
+   "key": "桂林3人遇害案家属披露事发经过",
+   "title": "桂林3人遇害案家属披露事发经过",
    "rating": "A",
-   "score": 79.5,
-   "angle": "从高空抛物入刑与民法典条款切入，评析“连坐式”赔偿的合理性及维权难点",
-   "hook_reason": "砸残骑车男子仍找不到人，55户邻居每人赔1437元，公平性引热议",
-   "url": "https://www.zhihu.com/question/2119210821498754403",
+   "score": 84.5,
+   "angle": "还原案发惊魂时刻，剖析受害者生前最后状态，警示居家安全",
+   "hook_reason": "惨剧+家属视角+细节披露，引发极强同理心与窥私欲",
+   "url": "https://s.weibo.com/weibo?q=桂林3人遇害案家属披露事发经过",
    "track": "社会热点",
    "breaking": true,
-   "event_id": "e:高空抛物砸残骑车男子找不到抛物人55户邻居各赔1437元如何评价此事",
-   "batch_window": 9
+   "event_id": "e:桂林3人遇害案家属披露事发经过",
+   "batch_window": 10
+  },
+  {
+   "key": "大厂裁员说成释放去外部生态",
+   "title": "大厂裁员说成释放去外部生态",
+   "rating": "A",
+   "score": 67.69,
+   "angle": "拆解大厂“黑话”洗白裁员，引发职场人共鸣与吐槽",
+   "hook_reason": "戳中打工人裁员焦虑，话术双标引反感",
+   "url": "https://s.weibo.com/weibo?q=大厂裁员说成释放去外部生态",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:大厂裁员说成释放去外部生态",
+   "batch_window": 10
+  },
+  {
+   "key": "金价大幅回落水贝柜台前人挤人",
+   "title": "金价大幅回落 水贝柜台前人挤人",
+   "rating": "A",
+   "score": 52.55,
+   "angle": "水贝排队买金狂潮：金价回落为何越跌越买？普通人的财富焦虑与逆向投资逻辑",
+   "hook_reason": "金价暴跌引发挤兑式抢购，揭秘财富缩水与恐慌消费真相",
+   "url": "https://www.toutiao.com/trending/7723546135708647460/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:金价大幅回落水贝柜台前人挤人",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -26666,7 +26692,8 @@
   "nvidiaceojensenhuangslettertostaffaboutaffair",
   "nvidiaintalkstoacquireusopenmode0e9bb98f",
   "googlecleared300hectaresoffinnishforest",
-  "特朗普拒签芯片管制法案"
+  "特朗普拒签芯片管制法案",
+  "高空抛物砸残骑车男子找不到抛物人55户邻居各赔1437元如何评价此事"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29562,7 +29589,8 @@
   "e:nvidiaceojensenhuangslettertostaffabouta": "Nvidia CEO Jensen Huang's letter to staff about affair",
   "e:nvidiaintalkstoacquireusopenmodelstartup": "Nvidia in talks to acquire US 'open' model startup Reflection AI",
   "e:googlecleared300hectaresoffinnishforest": "Google cleared 300 hectares of Finnish forest",
-  "e:特朗普拒签芯片管制法案": "特朗普拒签芯片管制法案"
+  "e:特朗普拒签芯片管制法案": "特朗普拒签芯片管制法案",
+  "e:高空抛物砸残骑车男子找不到抛物人55户邻居各赔1437元如何评价此事": "高空抛物砸残骑车男子，找不到抛物人，55 户邻居各赔 1437 元，如何评价此事？"
  },
  "a_seen": {
   "nvidiasaichipsuse69ofworldeuvcap86a187bd": {
@@ -29600,8 +29628,44 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:高空抛物砸残骑车男子找不到抛物人55户邻居各赔1437元如何评价此事"
+  },
+  "桂林3人遇害案家属披露事发经过": {
+   "key": "桂林3人遇害案家属披露事发经过",
+   "title": "桂林3人遇害案家属披露事发经过",
+   "rating": "A",
+   "score": 84.5,
+   "angle": "还原案发惊魂时刻，剖析受害者生前最后状态，警示居家安全",
+   "hook_reason": "惨剧+家属视角+细节披露，引发极强同理心与窥私欲",
+   "url": "https://s.weibo.com/weibo?q=桂林3人遇害案家属披露事发经过",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:桂林3人遇害案家属披露事发经过"
+  },
+  "大厂裁员说成释放去外部生态": {
+   "key": "大厂裁员说成释放去外部生态",
+   "title": "大厂裁员说成释放去外部生态",
+   "rating": "A",
+   "score": 67.69,
+   "angle": "拆解大厂“黑话”洗白裁员，引发职场人共鸣与吐槽",
+   "hook_reason": "戳中打工人裁员焦虑，话术双标引反感",
+   "url": "https://s.weibo.com/weibo?q=大厂裁员说成释放去外部生态",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:大厂裁员说成释放去外部生态"
+  },
+  "金价大幅回落水贝柜台前人挤人": {
+   "key": "金价大幅回落水贝柜台前人挤人",
+   "title": "金价大幅回落 水贝柜台前人挤人",
+   "rating": "A",
+   "score": 52.55,
+   "angle": "水贝排队买金狂潮：金价回落为何越跌越买？普通人的财富焦虑与逆向投资逻辑",
+   "hook_reason": "金价暴跌引发挤兑式抢购，揭秘财富缩水与恐慌消费真相",
+   "url": "https://www.toutiao.com/trending/7723546135708647460/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:金价大幅回落水贝柜台前人挤人"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
