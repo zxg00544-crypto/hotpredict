@@ -23746,6 +23746,19 @@
    "breaking": true,
    "event_id": "e:deepseek研究员自曝将失业",
    "batch_window": 13
+  },
+  {
+   "key": "女教师遭多名男生围堵画面曝光",
+   "title": "女教师遭多名男生围堵画面曝光",
+   "rating": "A",
+   "score": 83.0,
+   "angle": "透视校园隐性暴力：当围堵发生，沉默的旁观者是谁？",
+   "hook_reason": "师生冲突升级，性别与权力不对等引发强烈共情与愤怒",
+   "url": "https://s.weibo.com/weibo?q=女教师遭多名男生围堵画面曝光",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:女教师遭多名男生围堵画面曝光",
+   "batch_window": 13
   }
  ],
  "pushed": [
@@ -29724,13 +29737,25 @@
    "key": "deepseek研究员自曝将失业",
    "title": "DeepSeek研究员自曝将失业",
    "rating": "A",
-   "score": 87.0,
-   "angle": "深度解析该研究员言论背后的技术逻辑：AI不仅是工具更将成为“数字劳动力”，探讨普通人如何应对人机协作新常态下的技能重塑。",
-   "hook_reason": "AI颠覆自身岗位，冲击从业者认知，引发职业焦虑与对未来的深度担忧。",
+   "score": 81.0,
+   "angle": "DeepSeek核心研究员为何突然‘失业’？AI能力边界与人类价值的终极博弈",
+   "hook_reason": "AI大牛自曝失业，揭示技术替代人类的残酷真相",
    "url": "https://s.weibo.com/weibo?q=DeepSeek研究员自曝将失业",
    "track": "科技",
    "breaking": true,
    "event_id": "e:deepseek研究员自曝将失业"
+  },
+  "女教师遭多名男生围堵画面曝光": {
+   "key": "女教师遭多名男生围堵画面曝光",
+   "title": "女教师遭多名男生围堵画面曝光",
+   "rating": "A",
+   "score": 83.0,
+   "angle": "透视校园隐性暴力：当围堵发生，沉默的旁观者是谁？",
+   "hook_reason": "师生冲突升级，性别与权力不对等引发强烈共情与愤怒",
+   "url": "https://s.weibo.com/weibo?q=女教师遭多名男生围堵画面曝光",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:女教师遭多名男生围堵画面曝光"
   }
  },
  "breaking_count": 10,
