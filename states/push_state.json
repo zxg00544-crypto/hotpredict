@@ -23733,19 +23733,6 @@
    "breaking": true,
    "event_id": "e:马斯克15年前称比亚迪不是竞争对手",
    "batch_window": 18
-  },
-  {
-   "key": "a股尾盘又爆天量",
-   "title": "A股尾盘又爆天量",
-   "rating": "A",
-   "score": 94.0,
-   "angle": "拆解‘假突破’或‘真主力’资金逻辑，给短线客吃定心丸或止损建议",
-   "hook_reason": "尾盘天量异动，散户持仓焦虑与资金博弈强共鸣",
-   "url": "https://www.toutiao.com/trending/7724243805273145866/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:a股尾盘又爆天量",
-   "batch_window": 22
   }
  ],
  "pushed": [
@@ -26718,7 +26705,8 @@
   "aiisntreplacingsresitsdeskillingthem",
   "中方回应特朗普称台湾为中国一部分",
   "44岁ai公司创始人坠楼身亡",
-  "ushasattackedcuba"
+  "ushasattackedcuba",
+  "a股尾盘又爆天量"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29627,7 +29615,8 @@
   "e:aiisntreplacingsresitsdeskillingthem": "AI isn't replacing SREs, it's deskilling them",
   "e:中方回应特朗普称台湾为中国一部分": "中方回应特朗普称台湾为中国一部分",
   "e:44岁ai公司创始人坠楼身亡": "44岁AI公司创始人坠楼身亡",
-  "e:ushasattackedcuba": "US Has Attacked Cuba"
+  "e:ushasattackedcuba": "US Has Attacked Cuba",
+  "e:a股尾盘又爆天量": "A股尾盘又爆天量"
  },
  "a_seen": {
   "nvidiasaichipsuse69ofworldeuvcap86a187bd": {
@@ -29874,9 +29863,9 @@
    "key": "a股尾盘又爆天量",
    "title": "A股尾盘又爆天量",
    "rating": "A",
-   "score": 94.0,
-   "angle": "拆解‘假突破’或‘真主力’资金逻辑，给短线客吃定心丸或止损建议",
-   "hook_reason": "尾盘天量异动，散户持仓焦虑与资金博弈强共鸣",
+   "score": 87.7,
+   "angle": "解读尾盘放量背后的主力意图，是诱多还是真拉升",
+   "hook_reason": "A股尾盘天量异动，散户焦虑赚钱效应与风险并存",
    "url": "https://www.toutiao.com/trending/7724243805273145866/",
    "track": "财经",
    "breaking": true,
@@ -29884,5 +29873,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
