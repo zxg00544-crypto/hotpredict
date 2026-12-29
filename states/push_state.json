@@ -23657,19 +23657,6 @@
    "batch_window": 8
   },
   {
-   "key": "黄仁勋赠出933万股股票",
-   "title": "黄仁勋赠出93.3万股股票",
-   "rating": "A",
-   "score": 87.25,
-   "angle": "剖析黄仁勋赠股背后的科技巨擘财富观与行业信号",
-   "hook_reason": "英伟达CEO巨额赠股引发财富与科技权力关注",
-   "url": "https://www.toutiao.com/trending/7724475906755936818/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:黄仁勋赠出933万股股票",
-   "batch_window": 9
-  },
-  {
    "key": "普京确认俄导弹飞入芬兰",
    "title": "普京确认俄导弹飞入芬兰",
    "rating": "A",
@@ -23681,6 +23668,32 @@
    "breaking": true,
    "event_id": "e:普京确认俄导弹飞入芬兰",
    "batch_window": 9
+  },
+  {
+   "key": "蚂蚁灵波完成60亿元a轮融资蚂蚁集团持续参投加速推进机器人通用大脑商业化",
+   "title": "蚂蚁灵波完成60亿元A轮融资，蚂蚁集团持续参投，加速推进机器人“通用大脑”商业化",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "深度解析蚂蚁布局机器人赛道，60亿资金将如何重构行业竞争格局？",
+   "hook_reason": "蚂蚁60亿押注机器人，AI通用大脑落地在即",
+   "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexs1360189.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:蚂蚁灵波完成60亿元a轮融资蚂蚁集团持续参投加速推进机器人通用大脑商业化",
+   "batch_window": 10
+  },
+  {
+   "key": "金价大跌深圳水贝市场爆满",
+   "title": "金价大跌深圳水贝市场爆满",
+   "rating": "A",
+   "score": 57.99,
+   "angle": "从‘跌得越狠买得越疯’切入，解析水贝现象背后的散户FOMO情绪与机构理性割裂",
+   "hook_reason": "黄金大降价，散户蜂拥抄底，市场情绪极致反转",
+   "url": "https://s.weibo.com/weibo?q=金价大跌深圳水贝市场爆满",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:金价大跌深圳水贝市场爆满",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -26674,7 +26687,8 @@
   "anthropictrainedclaudeonillegall71eb14db",
   "checkifclaudestrojanranonyourdevice",
   "美国总统特朗普抵达深圳出席apec深圳峰会本次迎接仪式有哪些亮点还有哪些信息值得关注",
-  "理想汽车建议向李想授出购股权"
+  "理想汽车建议向李想授出购股权",
+  "黄仁勋赠出933万股股票"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29604,7 +29618,8 @@
   "e:anthropictrainedclaudeonillegallyobtaine": "Anthropic trained Claude on illegally obtained Stanford professors' books",
   "e:checkifclaudestrojanranonyourdevice": "Check if Claude's trojan ran on your device",
   "e:美国总统特朗普抵达深圳出席apec深圳峰会本次迎接仪式有哪些亮点还有哪些信息值得": "美国总统特朗普抵达深圳，出席 APEC 深圳峰会，本次迎接仪式有哪些亮点？还有哪些信息值得关注？",
-  "e:理想汽车建议向李想授出购股权": "理想汽车：建议向李想授出购股权"
+  "e:理想汽车建议向李想授出购股权": "理想汽车：建议向李想授出购股权",
+  "e:黄仁勋赠出933万股股票": "黄仁勋赠出93.3万股股票"
  },
  "a_seen": {
   "checkifclaudestrojanranonyourdevice": {
@@ -29678,8 +29693,32 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:普京确认俄导弹飞入芬兰"
+  },
+  "蚂蚁灵波完成60亿元a轮融资蚂蚁集团持续参投加速推进机器人通用大脑商业化": {
+   "key": "蚂蚁灵波完成60亿元a轮融资蚂蚁集团持续参投加速推进机器人通用大脑商业化",
+   "title": "蚂蚁灵波完成60亿元A轮融资，蚂蚁集团持续参投，加速推进机器人“通用大脑”商业化",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "深度解析蚂蚁布局机器人赛道，60亿资金将如何重构行业竞争格局？",
+   "hook_reason": "蚂蚁60亿押注机器人，AI通用大脑落地在即",
+   "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexs1360189.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:蚂蚁灵波完成60亿元a轮融资蚂蚁集团持续参投加速推进机器人通用大脑商业化"
+  },
+  "金价大跌深圳水贝市场爆满": {
+   "key": "金价大跌深圳水贝市场爆满",
+   "title": "金价大跌深圳水贝市场爆满",
+   "rating": "A",
+   "score": 57.99,
+   "angle": "从‘跌得越狠买得越疯’切入，解析水贝现象背后的散户FOMO情绪与机构理性割裂",
+   "hook_reason": "黄金大降价，散户蜂拥抄底，市场情绪极致反转",
+   "url": "https://s.weibo.com/weibo?q=金价大跌深圳水贝市场爆满",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:金价大跌深圳水贝市场爆满"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
