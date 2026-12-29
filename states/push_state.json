@@ -23603,19 +23603,6 @@
    "breaking": true,
    "event_id": "e:黄仁勋捐赠933万股英伟达股票",
    "batch_window": 11
-  },
-  {
-   "key": "anthropictheterriblehorriblenogoodbadcompany",
-   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-   "rating": "A",
-   "score": 77.5,
-   "angle": "扒出Anthropic公关翻车现场，AI行业集体破防内幕",
-   "hook_reason": "AI头部公司被骂“邪恶”，反转打脸名场面",
-   "url": "https://osano.ai/words/anthropic-is-evil",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:anthropictheterriblehorriblenogoodbadcom",
-   "batch_window": 4
   }
  ],
  "pushed": [
@@ -26638,7 +26625,8 @@
   "9位华人科学家成诺奖热门人选",
   "付费可进天眼大国重器不容商业蚕食",
   "中国籍研究生投毒潜逃回国时被捕",
-  "ajevthatcanaskopusforhelpgivesop1e80b7a6"
+  "ajevthatcanaskopusforhelpgivesop1e80b7a6",
+  "anthropictheterriblehorriblenogoodbadcompany"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29597,7 +29585,8 @@
   "e:9位华人科学家成诺奖热门人选": "9位华人科学家成诺奖热门人选",
   "e:付费可进天眼大国重器不容商业蚕食": "付费可进天眼 大国重器不容商业蚕食",
   "e:中国籍研究生投毒潜逃回国时被捕": "中国籍研究生投毒 潜逃回国时被捕",
-  "e:ajevthatcanaskopusforhelpgivesopusaccura": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost"
+  "e:ajevthatcanaskopusforhelpgivesopusaccura": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
+  "e:anthropictheterriblehorriblenogoodbadcom": "Anthropic: The Terrible, Horrible, No Good, Bad Company"
  },
  "a_seen": {
   "多家央国企股价跌入1元区国资委出手": {
@@ -29626,5 +29615,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
