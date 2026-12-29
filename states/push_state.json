@@ -1,7 +1,7 @@
 {
- "date": "2026-12-29",
- "daily_done": true,
- "alert_date": "2026-12-29",
+ "date": "2026-12-30",
+ "daily_done": false,
+ "alert_date": "2026-12-30",
  "a_pending": [
   {
    "key": "曾预警金融危机的whitney称美国经济有暗伤ai投资热恐是纸牌屋",
@@ -3036,19 +3036,6 @@
    "track": "大咖发言",
    "breaking": true,
    "event_id": "e:美国参议员要求特朗普撤销俄燃料进口相关政策称白宫未按规定征询国会意见",
-   "batch_window": 3
-  },
-  {
-   "key": "央视曝光个别地区蔬菜大棚撂荒",
-   "title": "央视曝光个别地区蔬菜大棚撂荒",
-   "rating": "A",
-   "score": 75.17,
-   "angle": "从菜篮子安全切入，探讨撂荒背后的农民困境与监管责任",
-   "hook_reason": "央视曝光+食品安全，人人关心菜篮子，情绪浓度高",
-   "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E4%B8%AA%E5%88%AB%E5%9C%B0%E5%8C%BA%E8%94%AC%E8%8F%9C%E5%A4%A7%E6%A3%9A%E6%92%82%E8%8D%92&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "社会热点",
-   "breaking": false,
-   "event_id": "e:央视曝光个别地区蔬菜大棚撂荒",
    "batch_window": 3
   },
   {
@@ -23668,19 +23655,6 @@
    "breaking": true,
    "event_id": "e:黄仁勋捐赠933万股英伟达股票",
    "batch_window": 11
-  },
-  {
-   "key": "多家央国企股价跌入1元区国资委出手",
-   "title": "多家央国企股价跌入1元区 国资委出手",
-   "rating": "A",
-   "score": 97.5,
-   "angle": "解析国资委‘市值管理’新规落地细节，预判哪些央国企能躲过退市红线。",
-   "hook_reason": "央国企破1元触发退市预警，国资委紧急出手护盘。",
-   "url": "https://www.toutiao.com/trending/7724718075953548828/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:多家央国企股价跌入1元区国资委出手",
-   "batch_window": 23
   }
  ],
  "pushed": [
@@ -26688,7 +26662,18 @@
   "fraudeanthropicwallofshame",
   "王楚钦孙颖莎落选年度最佳",
   "北京菜价都进入几毛时代了",
-  "如何评价刘强东启动京东涅槃计划希望在ai时代尽可能保住员工岗位这个计划能实现吗"
+  "如何评价刘强东启动京东涅槃计划希望在ai时代尽可能保住员工岗位这个计划能实现吗",
+  "多家央国企股价跌入1元区国资委出手",
+  "内娱拍不出的上位感ai短剧给了",
+  "2027年手机国补正式退出",
+  "古巴现存军事力量规模曝光",
+  "鸿茅官方店铺恢复商品链接",
+  "showhnkantitts254kbcpuonlyopensod89b100a",
+  "googlesaysattackercopiedgemini4hff2f16c6",
+  "claimedleanproofsoflanglandsrecid67ae6bb",
+  "爷爷被爷爷的爷爷教育了",
+  "井柏然路上认出粉丝主动打招呼",
+  "央视曝光个别地区蔬菜大棚撂荒"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29632,244 +29617,27 @@
   "e:fraudeanthropicwallofshame": "Fraude – Anthropic Wall of Shame",
   "e:王楚钦孙颖莎落选年度最佳": "王楚钦孙颖莎落选年度最佳",
   "e:北京菜价都进入几毛时代了": "北京菜价都进入几毛时代了",
-  "e:如何评价刘强东启动京东涅槃计划希望在ai时代尽可能保住员工岗位这个计划能实现吗": "如何评价刘强东启动京东「涅槃计划」，希望在AI时代尽可能保住员工岗位？这个计划能实现吗？"
+  "e:如何评价刘强东启动京东涅槃计划希望在ai时代尽可能保住员工岗位这个计划能实现吗": "如何评价刘强东启动京东「涅槃计划」，希望在AI时代尽可能保住员工岗位？这个计划能实现吗？",
+  "e:多家央国企股价跌入1元区国资委出手": "多家央国企股价跌入1元区 国资委出手",
+  "e:内娱拍不出的上位感ai短剧给了": "内娱拍不出的上位感AI短剧给了",
+  "e:2027年手机国补正式退出": "2027年手机国补正式退出",
+  "e:古巴现存军事力量规模曝光": "古巴现存军事力量规模曝光",
+  "e:鸿茅官方店铺恢复商品链接": "鸿茅官方店铺恢复商品链接",
+  "e:showhnkantitts254kbcpuonlyopensourceneur": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+  "e:googlesaysattackercopiedgemini4hydrogena": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+  "e:claimedleanproofsoflanglandsreciprocityg": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+  "e:爷爷被爷爷的爷爷教育了": "爷爷被爷爷的爷爷教育了",
+  "e:井柏然路上认出粉丝主动打招呼": "井柏然路上认出粉丝主动打招呼",
+  "e:央视曝光个别地区蔬菜大棚撂荒": "央视曝光个别地区蔬菜大棚撂荒"
  },
  "a_seen": {
-  "checkifclaudestrojanranonyourdevice": {
-   "key": "checkifclaudestrojanranonyourdevice",
-   "title": "Check if Claude's trojan ran on your device",
-   "rating": "A",
-   "score": 77.0,
-   "angle": "揭秘Claude疑似植入木马，手把手教你3步检查设备安全",
-   "hook_reason": "AI安全警报，你的Claude可能已被植木马，快自查",
-   "url": "https://github.com/LayoutXML/Umber-Finch-check",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:checkifclaudestrojanranonyourdevice"
-  },
-  "马斯克2027预言业内分歧": {
-   "key": "马斯克2027预言业内分歧",
-   "title": "马斯克2027预言业内分歧",
-   "rating": "A",
-   "score": 81.5,
-   "angle": "解析2027预言技术逻辑，对比业内巨头观点",
-   "hook_reason": "马斯克大胆预言引发争议，科技圈震动",
-   "url": "https://s.weibo.com/weibo?q=马斯克2027预言业内分歧",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:马斯克2027预言业内分歧"
-  },
-  "fraudeanthropicwallofshame": {
-   "key": "fraudeanthropicwallofshame",
-   "title": "Fraude – Anthropic Wall of Shame",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "深度拆解Anthropic“Fraude”事件：是误报还是系统性欺诈？AI行业的信任红线正在重绘",
-   "hook_reason": "AI巨头Anthropic被扒出“耻辱墙”，信任危机引爆行业",
-   "url": "https://edison-land.github.io/fraude/?lang=en",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:fraudeanthropicwallofshame"
-  },
-  "理想汽车建议向李想授出购股权": {
-   "key": "理想汽车建议向李想授出购股权",
-   "title": "理想汽车：建议向李想授出购股权",
-   "rating": "A",
-   "score": 82.82,
-   "angle": "解析理想汽车向李想授出购股权的财务影响及市场反应",
-   "hook_reason": "李想股权激励，理想高管待遇引争议",
-   "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexq5658274.d.html",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:理想汽车建议向李想授出购股权"
-  },
-  "黄仁勋赠出933万股股票": {
-   "key": "黄仁勋赠出933万股股票",
-   "title": "黄仁勋赠出93.3万股股票",
-   "rating": "A",
-   "score": 87.25,
-   "angle": "剖析黄仁勋赠股背后的科技巨擘财富观与行业信号",
-   "hook_reason": "英伟达CEO巨额赠股引发财富与科技权力关注",
-   "url": "https://www.toutiao.com/trending/7724475906755936818/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:黄仁勋赠出933万股股票"
-  },
-  "普京确认俄导弹飞入芬兰": {
-   "key": "普京确认俄导弹飞入芬兰",
-   "title": "普京确认俄导弹飞入芬兰",
-   "rating": "A",
-   "score": 80.4,
-   "angle": "解析普京确认背后的战略信号与西方回应",
-   "hook_reason": "普京亲口证实，打破地缘政治猜想",
-   "url": "https://s.weibo.com/weibo?q=普京确认俄导弹飞入芬兰",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:普京确认俄导弹飞入芬兰"
-  },
-  "蚂蚁灵波完成60亿元a轮融资蚂蚁集团持续参投加速推进机器人通用大脑商业化": {
-   "key": "蚂蚁灵波完成60亿元a轮融资蚂蚁集团持续参投加速推进机器人通用大脑商业化",
-   "title": "蚂蚁灵波完成60亿元A轮融资，蚂蚁集团持续参投，加速推进机器人“通用大脑”商业化",
-   "rating": "A",
-   "score": 46.95,
-   "angle": "深度解析蚂蚁布局机器人赛道，60亿资金将如何重构行业竞争格局？",
-   "hook_reason": "蚂蚁60亿押注机器人，AI通用大脑落地在即",
-   "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexs1360189.d.html",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:蚂蚁灵波完成60亿元a轮融资蚂蚁集团持续参投加速推进机器人通用大脑商业化"
-  },
-  "金价大跌深圳水贝市场爆满": {
-   "key": "金价大跌深圳水贝市场爆满",
-   "title": "金价大跌深圳水贝市场爆满",
-   "rating": "A",
-   "score": 57.99,
-   "angle": "从‘跌得越狠买得越疯’切入，解析水贝现象背后的散户FOMO情绪与机构理性割裂",
-   "hook_reason": "黄金大降价，散户蜂拥抄底，市场情绪极致反转",
-   "url": "https://s.weibo.com/weibo?q=金价大跌深圳水贝市场爆满",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:金价大跌深圳水贝市场爆满"
-  },
-  "美国将长鑫存储从涉军企业名单移除": {
-   "key": "美国将长鑫存储从涉军企业名单移除",
-   "title": "美国将长鑫存储从涉军企业名单移除",
-   "rating": "A",
-   "score": 87.1,
-   "angle": "解读长芯移除对A股芯片链的即时映射，提示情绪反转下的仓位管理",
-   "hook_reason": "制裁松绑利好国产芯片，散户直接受益",
-   "url": "https://www.toutiao.com/trending/7724360181585035802/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:美国将长鑫存储从涉军企业名单移除"
-  },
-  "飞马事变": {
-   "key": "飞马事变",
-   "title": "飞马事变",
-   "rating": "A",
-   "score": 85.0,
-   "angle": "拆解“飞马”隐喻：谁在变阵？大佬们的新站队逻辑",
-   "hook_reason": "突发热词，高热度增速，具极强社交窥探欲",
-   "url": "https://s.weibo.com/weibo?q=飞马事变",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:飞马事变"
-  },
-  "人民日报评李乃文批一些演员不如ai": {
-   "key": "人民日报评李乃文批一些演员不如ai",
-   "title": "人民日报评李乃文批一些演员不如AI",
-   "rating": "A",
-   "score": 65.36,
-   "angle": "从李乃文吐槽切入，分析AI技术冲击演艺行业现状及央媒定调下的行业洗牌",
-   "hook_reason": "央媒下场回应演员言论，AI与人类演技大PK，情绪炸裂",
-   "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E6%9D%8E%E4%B9%83%E6%96%87%E6%89%B9%E4%B8%80%E4%BA%9B%E6%BC%94%E5%91%98%E4%B8%8D%E5%A6%82AI&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:人民日报评李乃文批一些演员不如ai"
-  },
-  "黄仁勋捐赠933万股英伟达股票": {
-   "key": "黄仁勋捐赠933万股英伟达股票",
-   "title": "黄仁勋捐赠93.3万股英伟达股票",
-   "rating": "A",
-   "score": 43.5,
-   "angle": "黄仁勋捐赠英伟达股票背后的财富伦理与科技资本运作解读",
-   "hook_reason": "巨头CEO巨额捐赠，慈善与商业利益冲突引关注",
-   "url": "https://s.weibo.com/weibo?q=黄仁勋捐赠93.3万股英伟达股票",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:黄仁勋捐赠933万股英伟达股票"
-  },
-  "婚礼上新娘的爸爸给她剥虾": {
-   "key": "婚礼上新娘的爸爸给她剥虾",
-   "title": "婚礼上新娘的爸爸给她剥虾",
-   "rating": "A",
-   "score": 85.2,
-   "angle": "从'爸爸笨拙剥虾'切入，探讨中国式父爱的克制与深沉",
-   "hook_reason": "父爱无声却震撼，戳中全民亲情痛点",
-   "url": "https://s.weibo.com/weibo?q=婚礼上新娘的爸爸给她剥虾",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:婚礼上新娘的爸爸给她剥虾"
-  },
-  "官方通报网传疑似学生欺负教师": {
-   "key": "官方通报网传疑似学生欺负教师",
-   "title": "官方通报网传疑似学生欺负教师",
-   "rating": "A",
-   "score": 79.8,
-   "angle": "从职场PUA延伸校园权力结构，解析通报背后的管理失位",
-   "hook_reason": "师生关系反转，引发职场/教育权力焦虑共鸣",
-   "url": "https://s.weibo.com/weibo?q=官方通报网传疑似学生欺负教师",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:官方通报网传疑似学生欺负教师"
-  },
-  "部分地区结婚发钱对女方年龄限制": {
-   "key": "部分地区结婚发钱对女方年龄限制",
-   "title": "部分地区结婚发钱对女方年龄限制",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "拆解政策动机：是生育激励还是人口结构调控？分析性别公平争议",
-   "hook_reason": "结婚发钱涉年龄限制，直击婚恋公平与政策落地痛点，引发现场争议",
-   "url": "https://s.weibo.com/weibo?q=部分地区结婚发钱对女方年龄限制",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:部分地区结婚发钱对女方年龄限制"
-  },
-  "摩尔线程创始人称中美ai算力1比7": {
-   "key": "摩尔线程创始人称中美ai算力1比7",
-   "title": "摩尔线程创始人称中美AI算力1比7",
-   "rating": "A",
-   "score": 80.0,
-   "angle": "1比7怎么算的？摩尔线程是谦虚还是卖惨？拆算力对比真实口径。",
-   "hook_reason": "中美AI算力差7倍？数字炸裂，评论区秒吵。",
-   "url": "https://s.weibo.com/weibo?q=摩尔线程创始人称中美AI算力1比7",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:摩尔线程创始人称中美ai算力1比7"
-  },
-  "校园跑前五名被人工智能学院包揽有人日行5000公里校方称已按作弊处理如何看待这波操作": {
-   "key": "校园跑前五名被人工智能学院包揽有人日行5000公里校方称已按作弊处理如何看待这波操作",
-   "title": "校园跑前五名被人工智能学院包揽，有人「日行 5000 公里」，校方称已按作弊处理，如何看待这波操作？",
-   "rating": "A",
-   "score": 86.5,
-   "angle": "当算力思维入侵体育：AI学院为何把跑步变成数据竞赛",
-   "hook_reason": "AI学院卷王日行5000公里，颠覆认知的校园作弊",
-   "url": "https://www.zhihu.com/question/2121224237600068192",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:校园跑前五名被人工智能学院包揽有人日行5000公里校方称已按作弊处理如何看待这波"
-  },
-  "王楚钦孙颖莎落选年度最佳": {
-   "key": "王楚钦孙颖莎落选年度最佳",
-   "title": "王楚钦孙颖莎落选年度最佳",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "聚焦球迷质疑选评标准，结合王楚钦孙颖莎全年战绩，探讨‘最佳’定义背后的行业话语权",
-   "hook_reason": "顶流落选引发争议，情绪拉满，体育迷必点",
-   "url": "https://s.weibo.com/weibo?q=王楚钦孙颖莎落选年度最佳",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:王楚钦孙颖莎落选年度最佳"
-  },
-  "如何评价刘强东启动京东涅槃计划希望在ai时代尽可能保住员工岗位这个计划能实现吗": {
-   "key": "如何评价刘强东启动京东涅槃计划希望在ai时代尽可能保住员工岗位这个计划能实现吗",
-   "title": "如何评价刘强东启动京东「涅槃计划」，希望在AI时代尽可能保住员工岗位？这个计划能实现吗？",
-   "rating": "A",
-   "score": 86.5,
-   "angle": "刘强东的'涅槃'是温情公关还是真转型？解读京东AI战略下的人机协作新逻辑",
-   "hook_reason": "刘强东亲自下场谈AI保就业，大厂裁员焦虑下的稀缺定心丸",
-   "url": "https://www.zhihu.com/question/2121281641649922051",
-   "track": "行业趋势",
-   "breaking": true,
-   "event_id": "e:如何评价刘强东启动京东涅槃计划希望在ai时代尽可能保住员工岗位这个计划能实现吗"
-  },
   "多家央国企股价跌入1元区国资委出手": {
    "key": "多家央国企股价跌入1元区国资委出手",
    "title": "多家央国企股价跌入1元区 国资委出手",
    "rating": "A",
-   "score": 97.5,
-   "angle": "解析国资委‘市值管理’新规落地细节，预判哪些央国企能躲过退市红线。",
-   "hook_reason": "央国企破1元触发退市预警，国资委紧急出手护盘。",
+   "score": 87.9,
+   "angle": "解析国资委动作对资本市场的信号意义及散户影响",
+   "hook_reason": "央国企破1元，国资委紧急出手救市",
    "url": "https://www.toutiao.com/trending/7724718075953548828/",
    "track": "财经",
    "breaking": true,
@@ -29877,5 +29645,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 23
+ "a_pushed_window": 0
 }
