@@ -23631,19 +23631,6 @@
    "batch_window": 18
   },
   {
-   "key": "fraudeanthropicwallofshame",
-   "title": "Fraude – Anthropic Wall of Shame",
-   "rating": "A",
-   "score": 75.8,
-   "angle": "深度拆解Anthropic“Fraude”事件：是误报还是系统性欺诈？AI行业的信任红线正在重绘",
-   "hook_reason": "AI巨头Anthropic被扒出“耻辱墙”，信任危机引爆行业",
-   "url": "https://edison-land.github.io/fraude/?lang=en",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:fraudeanthropicwallofshame",
-   "batch_window": 8
-  },
-  {
    "key": "蚂蚁灵波完成60亿元a轮融资蚂蚁集团持续参投加速推进机器人通用大脑商业化",
    "title": "蚂蚁灵波完成60亿元A轮融资，蚂蚁集团持续参投，加速推进机器人“通用大脑”商业化",
    "rating": "A",
@@ -23694,6 +23681,19 @@
    "breaking": true,
    "event_id": "e:黄仁勋捐赠933万股英伟达股票",
    "batch_window": 11
+  },
+  {
+   "key": "王楚钦孙颖莎落选年度最佳",
+   "title": "王楚钦孙颖莎落选年度最佳",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "聚焦球迷质疑选评标准，结合王楚钦孙颖莎全年战绩，探讨‘最佳’定义背后的行业话语权",
+   "hook_reason": "顶流落选引发争议，情绪拉满，体育迷必点",
+   "url": "https://s.weibo.com/weibo?q=王楚钦孙颖莎落选年度最佳",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:王楚钦孙颖莎落选年度最佳",
+   "batch_window": 20
   }
  ],
  "pushed": [
@@ -26697,7 +26697,8 @@
   "部分地区结婚发钱对女方年龄限制",
   "摩尔线程创始人称中美ai算力1比7",
   "校园跑前五名被人工智能学院包揽有人日行5000公里校方称已按作弊处理如何看待这波操作",
-  "官方通报网传疑似学生欺负教师"
+  "官方通报网传疑似学生欺负教师",
+  "fraudeanthropicwallofshame"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29637,7 +29638,8 @@
   "e:部分地区结婚发钱对女方年龄限制": "部分地区结婚发钱对女方年龄限制",
   "e:摩尔线程创始人称中美ai算力1比7": "摩尔线程创始人称中美AI算力1比7",
   "e:校园跑前五名被人工智能学院包揽有人日行5000公里校方称已按作弊处理如何看待这波": "校园跑前五名被人工智能学院包揽，有人「日行 5000 公里」，校方称已按作弊处理，如何看待这波操作？",
-  "e:官方通报网传疑似学生欺负教师": "官方通报网传疑似学生欺负教师"
+  "e:官方通报网传疑似学生欺负教师": "官方通报网传疑似学生欺负教师",
+  "e:fraudeanthropicwallofshame": "Fraude – Anthropic Wall of Shame"
  },
  "a_seen": {
   "checkifclaudestrojanranonyourdevice": {
@@ -29843,8 +29845,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:校园跑前五名被人工智能学院包揽有人日行5000公里校方称已按作弊处理如何看待这波"
+  },
+  "王楚钦孙颖莎落选年度最佳": {
+   "key": "王楚钦孙颖莎落选年度最佳",
+   "title": "王楚钦孙颖莎落选年度最佳",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "聚焦球迷质疑选评标准，结合王楚钦孙颖莎全年战绩，探讨‘最佳’定义背后的行业话语权",
+   "hook_reason": "顶流落选引发争议，情绪拉满，体育迷必点",
+   "url": "https://s.weibo.com/weibo?q=王楚钦孙颖莎落选年度最佳",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:王楚钦孙颖莎落选年度最佳"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
