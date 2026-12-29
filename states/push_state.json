@@ -19848,19 +19848,6 @@
    "batch_window": 14
   },
   {
-   "key": "敌人看到它得多绝望啊",
-   "title": "“敌人看到它得多绝望啊”",
-   "rating": "A",
-   "score": 75.15,
-   "angle": "深度解析‘它’的技术突破与战略意义，结合‘绝望’一词解读对手视角，强化自信叙事",
-   "hook_reason": "情绪强烈+身份认同：大国重器震撼，激发民族自豪感",
-   "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%95%8C%E4%BA%BA%E7%9C%8B%E5%88%B0%E5%AE%83%E5%BE%97%E5%A4%9A%E7%BB%9D%E6%9C%9B%E5%95%8A%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:敌人看到它得多绝望啊",
-   "batch_window": 14
-  },
-  {
    "key": "沃伦称黄仁勋国会撒谎是重罪",
    "title": "沃伦称黄仁勋国会撒谎是重罪",
    "rating": "A",
@@ -26614,7 +26601,8 @@
   "中国籍研究生投毒潜逃回国时被捕",
   "ajevthatcanaskopusforhelpgivesop1e80b7a6",
   "anthropictheterriblehorriblenogoodbadcompany",
-  "whywerebanningai"
+  "whywerebanningai",
+  "敌人看到它得多绝望啊"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29575,7 +29563,8 @@
   "e:中国籍研究生投毒潜逃回国时被捕": "中国籍研究生投毒 潜逃回国时被捕",
   "e:ajevthatcanaskopusforhelpgivesopusaccura": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
   "e:anthropictheterriblehorriblenogoodbadcom": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-  "e:whywerebanningai": "Why We're Banning AI"
+  "e:whywerebanningai": "Why We're Banning AI",
+  "e:敌人看到它得多绝望啊": "“敌人看到它得多绝望啊”"
  },
  "a_seen": {
   "多家央国企股价跌入1元区国资委出手": {
@@ -29604,5 +29593,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
