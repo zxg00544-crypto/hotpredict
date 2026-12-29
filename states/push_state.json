@@ -13790,19 +13790,6 @@
    "batch_window": 3
   },
   {
-   "key": "ajevthatcanaskopusforhelpgivesop1e80b7a6",
-   "title": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
-   "rating": "A",
-   "score": 75.15,
-   "angle": "揭秘低成本“伪智能”背后的真实逻辑：小模型做路由，大模型做核心，如何实现4倍成本优化？",
-   "hook_reason": "4倍降本神话：AI打杂竟能调用最强大脑，颠覆效率认知",
-   "url": "https://hightouch.com/blog/llm-judges-identity-resolution",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:ajevthatcanaskopusforhelpgivesopusaccura",
-   "batch_window": 5
-  },
-  {
    "key": "车站回应制止旅客救倒地男子",
    "title": "车站回应制止旅客救倒地男子",
    "rating": "A",
@@ -23616,6 +23603,19 @@
    "breaking": true,
    "event_id": "e:黄仁勋捐赠933万股英伟达股票",
    "batch_window": 11
+  },
+  {
+   "key": "anthropictheterriblehorriblenogoodbadcompany",
+   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+   "rating": "A",
+   "score": 77.5,
+   "angle": "扒出Anthropic公关翻车现场，AI行业集体破防内幕",
+   "hook_reason": "AI头部公司被骂“邪恶”，反转打脸名场面",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropictheterriblehorriblenogoodbadcom",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -26637,7 +26637,8 @@
   "央视曝光个别地区蔬菜大棚撂荒",
   "9位华人科学家成诺奖热门人选",
   "付费可进天眼大国重器不容商业蚕食",
-  "中国籍研究生投毒潜逃回国时被捕"
+  "中国籍研究生投毒潜逃回国时被捕",
+  "ajevthatcanaskopusforhelpgivesop1e80b7a6"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29595,7 +29596,8 @@
   "e:央视曝光个别地区蔬菜大棚撂荒": "央视曝光个别地区蔬菜大棚撂荒",
   "e:9位华人科学家成诺奖热门人选": "9位华人科学家成诺奖热门人选",
   "e:付费可进天眼大国重器不容商业蚕食": "付费可进天眼 大国重器不容商业蚕食",
-  "e:中国籍研究生投毒潜逃回国时被捕": "中国籍研究生投毒 潜逃回国时被捕"
+  "e:中国籍研究生投毒潜逃回国时被捕": "中国籍研究生投毒 潜逃回国时被捕",
+  "e:ajevthatcanaskopusforhelpgivesopusaccura": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost"
  },
  "a_seen": {
   "多家央国企股价跌入1元区国资委出手": {
@@ -29609,8 +29611,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:多家央国企股价跌入1元区国资委出手"
+  },
+  "anthropictheterriblehorriblenogoodbadcompany": {
+   "key": "anthropictheterriblehorriblenogoodbadcompany",
+   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+   "rating": "A",
+   "score": 77.5,
+   "angle": "扒出Anthropic公关翻车现场，AI行业集体破防内幕",
+   "hook_reason": "AI头部公司被骂“邪恶”，反转打脸名场面",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:anthropictheterriblehorriblenogoodbadcom"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
