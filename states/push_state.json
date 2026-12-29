@@ -16117,19 +16117,6 @@
    "batch_window": 17
   },
   {
-   "key": "美国总统特朗普抵达深圳出席apec深圳峰会本次迎接仪式有哪些亮点还有哪些信息值得关注",
-   "title": "美国总统特朗普抵达深圳，出席 APEC 深圳峰会，本次迎接仪式有哪些亮点？还有哪些信息值得关注？",
-   "rating": "A",
-   "score": 75.2,
-   "angle": "从特朗普深圳行程看中美高层互动新窗口，结合APEC科技议程解析对全球供应链的潜在影响",
-   "hook_reason": "特朗普现身深圳APEC，顶流政治人物与东方科技重镇碰撞，视觉反差极大",
-   "url": "https://www.zhihu.com/question/2106401577850200853",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:美国总统特朗普抵达深圳出席apec深圳峰会本次迎接仪式有哪些亮点还有哪些信息值得",
-   "batch_window": 19
-  },
-  {
    "key": "普京到访深圳高校并发表演讲",
    "title": "普京到访深圳高校并发表演讲",
    "rating": "A",
@@ -23642,6 +23629,32 @@
    "breaking": true,
    "event_id": "e:马斯克15年前称比亚迪不是竞争对手",
    "batch_window": 18
+  },
+  {
+   "key": "马斯克2027预言业内分歧",
+   "title": "马斯克2027预言业内分歧",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "深挖分歧背后利益链：是技术真瓶颈还是资本话术博弈？",
+   "hook_reason": "马斯克预言落空？业内罕见分歧，科技圈大瓜",
+   "url": "https://s.weibo.com/weibo?q=马斯克2027预言业内分歧",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克2027预言业内分歧",
+   "batch_window": 8
+  },
+  {
+   "key": "fraudeanthropicwallofshame",
+   "title": "Fraude – Anthropic Wall of Shame",
+   "rating": "A",
+   "score": 75.8,
+   "angle": "深度拆解Anthropic“Fraude”事件：是误报还是系统性欺诈？AI行业的信任红线正在重绘",
+   "hook_reason": "AI巨头Anthropic被扒出“耻辱墙”，信任危机引爆行业",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:fraudeanthropicwallofshame",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -26633,7 +26646,8 @@
   "solitaireshowsadsonwindows11char16b483d8",
   "openaimodelsarecomingtogooglecloud",
   "anthropictrainedclaudeonillegall71eb14db",
-  "checkifclaudestrojanranonyourdevice"
+  "checkifclaudestrojanranonyourdevice",
+  "美国总统特朗普抵达深圳出席apec深圳峰会本次迎接仪式有哪些亮点还有哪些信息值得关注"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29561,7 +29575,8 @@
   "e:solitaireshowsadsonwindows11charges1999a": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
   "e:openaimodelsarecomingtogooglecloud": "OpenAI models are coming to Google Cloud",
   "e:anthropictrainedclaudeonillegallyobtaine": "Anthropic trained Claude on illegally obtained Stanford professors' books",
-  "e:checkifclaudestrojanranonyourdevice": "Check if Claude's trojan ran on your device"
+  "e:checkifclaudestrojanranonyourdevice": "Check if Claude's trojan ran on your device",
+  "e:美国总统特朗普抵达深圳出席apec深圳峰会本次迎接仪式有哪些亮点还有哪些信息值得": "美国总统特朗普抵达深圳，出席 APEC 深圳峰会，本次迎接仪式有哪些亮点？还有哪些信息值得关注？"
  },
  "a_seen": {
   "checkifclaudestrojanranonyourdevice": {
@@ -29575,8 +29590,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:checkifclaudestrojanranonyourdevice"
+  },
+  "马斯克2027预言业内分歧": {
+   "key": "马斯克2027预言业内分歧",
+   "title": "马斯克2027预言业内分歧",
+   "rating": "A",
+   "score": 82.5,
+   "angle": "深挖分歧背后利益链：是技术真瓶颈还是资本话术博弈？",
+   "hook_reason": "马斯克预言落空？业内罕见分歧，科技圈大瓜",
+   "url": "https://s.weibo.com/weibo?q=马斯克2027预言业内分歧",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克2027预言业内分歧"
+  },
+  "fraudeanthropicwallofshame": {
+   "key": "fraudeanthropicwallofshame",
+   "title": "Fraude – Anthropic Wall of Shame",
+   "rating": "A",
+   "score": 75.8,
+   "angle": "深度拆解Anthropic“Fraude”事件：是误报还是系统性欺诈？AI行业的信任红线正在重绘",
+   "hook_reason": "AI巨头Anthropic被扒出“耻辱墙”，信任危机引爆行业",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:fraudeanthropicwallofshame"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
