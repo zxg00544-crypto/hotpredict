@@ -361,19 +361,6 @@
    "batch_window": 14
   },
   {
-   "key": "9位华人科学家成诺奖热门人选",
-   "title": "9位华人科学家成诺奖热门人选",
-   "rating": "A",
-   "score": 75.15,
-   "angle": "从诺奖预测切入，盘点9位华人科学家的科研突破，分析获奖概率及中国科技崛起信号",
-   "hook_reason": "9位华人科学家同时入围诺奖热门，民族自豪感+科学荣誉双重引爆",
-   "url": "https://www.baidu.com/s?wd=9%E4%BD%8D%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E6%88%90%E8%AF%BA%E5%A5%96%E7%83%AD%E9%97%A8%E4%BA%BA%E9%80%89&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:9位华人科学家成诺奖热门人选",
-   "batch_window": 14
-  },
-  {
    "key": "报告显示今年以来欧洲国防科技企业获得的风险投资额已达74亿美元接近2025年",
    "title": "报告显示，今年以来欧洲国防科技企业获得的风险投资额已达74亿美元，接近2025年",
    "rating": "A",
@@ -26673,7 +26660,8 @@
   "claimedleanproofsoflanglandsrecid67ae6bb",
   "爷爷被爷爷的爷爷教育了",
   "井柏然路上认出粉丝主动打招呼",
-  "央视曝光个别地区蔬菜大棚撂荒"
+  "央视曝光个别地区蔬菜大棚撂荒",
+  "9位华人科学家成诺奖热门人选"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29628,7 +29616,8 @@
   "e:claimedleanproofsoflanglandsreciprocityg": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
   "e:爷爷被爷爷的爷爷教育了": "爷爷被爷爷的爷爷教育了",
   "e:井柏然路上认出粉丝主动打招呼": "井柏然路上认出粉丝主动打招呼",
-  "e:央视曝光个别地区蔬菜大棚撂荒": "央视曝光个别地区蔬菜大棚撂荒"
+  "e:央视曝光个别地区蔬菜大棚撂荒": "央视曝光个别地区蔬菜大棚撂荒",
+  "e:9位华人科学家成诺奖热门人选": "9位华人科学家成诺奖热门人选"
  },
  "a_seen": {
   "多家央国企股价跌入1元区国资委出手": {
@@ -29645,5 +29634,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
