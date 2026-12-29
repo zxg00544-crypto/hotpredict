@@ -23657,17 +23657,30 @@
    "batch_window": 8
   },
   {
-   "key": "理想汽车建议向李想授出购股权",
-   "title": "理想汽车：建议向李想授出购股权",
+   "key": "黄仁勋赠出933万股股票",
+   "title": "黄仁勋赠出93.3万股股票",
    "rating": "A",
-   "score": 82.82,
-   "angle": "解析理想汽车向李想授出购股权的财务影响及市场反应",
-   "hook_reason": "李想股权激励，理想高管待遇引争议",
-   "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexq5658274.d.html",
-   "track": "财经",
+   "score": 87.25,
+   "angle": "剖析黄仁勋赠股背后的科技巨擘财富观与行业信号",
+   "hook_reason": "英伟达CEO巨额赠股引发财富与科技权力关注",
+   "url": "https://www.toutiao.com/trending/7724475906755936818/",
+   "track": "科技",
    "breaking": true,
-   "event_id": "e:理想汽车建议向李想授出购股权",
-   "batch_window": 8
+   "event_id": "e:黄仁勋赠出933万股股票",
+   "batch_window": 9
+  },
+  {
+   "key": "普京确认俄导弹飞入芬兰",
+   "title": "普京确认俄导弹飞入芬兰",
+   "rating": "A",
+   "score": 80.4,
+   "angle": "解析普京确认背后的战略信号与西方回应",
+   "hook_reason": "普京亲口证实，打破地缘政治猜想",
+   "url": "https://s.weibo.com/weibo?q=普京确认俄导弹飞入芬兰",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:普京确认俄导弹飞入芬兰",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -26660,7 +26673,8 @@
   "openaimodelsarecomingtogooglecloud",
   "anthropictrainedclaudeonillegall71eb14db",
   "checkifclaudestrojanranonyourdevice",
-  "美国总统特朗普抵达深圳出席apec深圳峰会本次迎接仪式有哪些亮点还有哪些信息值得关注"
+  "美国总统特朗普抵达深圳出席apec深圳峰会本次迎接仪式有哪些亮点还有哪些信息值得关注",
+  "理想汽车建议向李想授出购股权"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29589,7 +29603,8 @@
   "e:openaimodelsarecomingtogooglecloud": "OpenAI models are coming to Google Cloud",
   "e:anthropictrainedclaudeonillegallyobtaine": "Anthropic trained Claude on illegally obtained Stanford professors' books",
   "e:checkifclaudestrojanranonyourdevice": "Check if Claude's trojan ran on your device",
-  "e:美国总统特朗普抵达深圳出席apec深圳峰会本次迎接仪式有哪些亮点还有哪些信息值得": "美国总统特朗普抵达深圳，出席 APEC 深圳峰会，本次迎接仪式有哪些亮点？还有哪些信息值得关注？"
+  "e:美国总统特朗普抵达深圳出席apec深圳峰会本次迎接仪式有哪些亮点还有哪些信息值得": "美国总统特朗普抵达深圳，出席 APEC 深圳峰会，本次迎接仪式有哪些亮点？还有哪些信息值得关注？",
+  "e:理想汽车建议向李想授出购股权": "理想汽车：建议向李想授出购股权"
  },
  "a_seen": {
   "checkifclaudestrojanranonyourdevice": {
@@ -29639,8 +29654,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:理想汽车建议向李想授出购股权"
+  },
+  "黄仁勋赠出933万股股票": {
+   "key": "黄仁勋赠出933万股股票",
+   "title": "黄仁勋赠出93.3万股股票",
+   "rating": "A",
+   "score": 87.25,
+   "angle": "剖析黄仁勋赠股背后的科技巨擘财富观与行业信号",
+   "hook_reason": "英伟达CEO巨额赠股引发财富与科技权力关注",
+   "url": "https://www.toutiao.com/trending/7724475906755936818/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:黄仁勋赠出933万股股票"
+  },
+  "普京确认俄导弹飞入芬兰": {
+   "key": "普京确认俄导弹飞入芬兰",
+   "title": "普京确认俄导弹飞入芬兰",
+   "rating": "A",
+   "score": 80.4,
+   "angle": "解析普京确认背后的战略信号与西方回应",
+   "hook_reason": "普京亲口证实，打破地缘政治猜想",
+   "url": "https://s.weibo.com/weibo?q=普京确认俄导弹飞入芬兰",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:普京确认俄导弹飞入芬兰"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
