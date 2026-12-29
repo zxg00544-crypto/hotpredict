@@ -4911,19 +4911,6 @@
    "batch_window": 3
   },
   {
-   "key": "whywerebanningai",
-   "title": "Why We're Banning AI",
-   "rating": "A",
-   "score": 75.15,
-   "angle": "解读AI禁令具体内容+科技巨头/专家立场+对行业生态的冲击",
-   "hook_reason": "AI禁令引发生存恐惧，科技伦理大辩论",
-   "url": "https://www.currentaffairs.org/news/why-were-banning-ai",
-   "track": "科技",
-   "breaking": false,
-   "event_id": "e:whywerebanningai",
-   "batch_window": 4
-  },
-  {
    "key": "newwithingsusersmustpay99yearforbdcfa185",
    "title": "New Withings Users Must Pay $99/Year for Apple Health Syncing",
    "rating": "A",
@@ -26626,7 +26613,8 @@
   "付费可进天眼大国重器不容商业蚕食",
   "中国籍研究生投毒潜逃回国时被捕",
   "ajevthatcanaskopusforhelpgivesop1e80b7a6",
-  "anthropictheterriblehorriblenogoodbadcompany"
+  "anthropictheterriblehorriblenogoodbadcompany",
+  "whywerebanningai"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29586,7 +29574,8 @@
   "e:付费可进天眼大国重器不容商业蚕食": "付费可进天眼 大国重器不容商业蚕食",
   "e:中国籍研究生投毒潜逃回国时被捕": "中国籍研究生投毒 潜逃回国时被捕",
   "e:ajevthatcanaskopusforhelpgivesopusaccura": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
-  "e:anthropictheterriblehorriblenogoodbadcom": "Anthropic: The Terrible, Horrible, No Good, Bad Company"
+  "e:anthropictheterriblehorriblenogoodbadcom": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+  "e:whywerebanningai": "Why We're Banning AI"
  },
  "a_seen": {
   "多家央国企股价跌入1元区国资委出手": {
@@ -29615,5 +29604,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
