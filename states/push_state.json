@@ -23655,6 +23655,19 @@
    "breaking": true,
    "event_id": "e:fraudeanthropicwallofshame",
    "batch_window": 8
+  },
+  {
+   "key": "理想汽车建议向李想授出购股权",
+   "title": "理想汽车：建议向李想授出购股权",
+   "rating": "A",
+   "score": 82.82,
+   "angle": "解析理想汽车向李想授出购股权的财务影响及市场反应",
+   "hook_reason": "李想股权激励，理想高管待遇引争议",
+   "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexq5658274.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:理想汽车建议向李想授出购股权",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -29595,9 +29608,9 @@
    "key": "马斯克2027预言业内分歧",
    "title": "马斯克2027预言业内分歧",
    "rating": "A",
-   "score": 82.5,
-   "angle": "深挖分歧背后利益链：是技术真瓶颈还是资本话术博弈？",
-   "hook_reason": "马斯克预言落空？业内罕见分歧，科技圈大瓜",
+   "score": 81.5,
+   "angle": "解析2027预言技术逻辑，对比业内巨头观点",
+   "hook_reason": "马斯克大胆预言引发争议，科技圈震动",
    "url": "https://s.weibo.com/weibo?q=马斯克2027预言业内分歧",
    "track": "科技",
    "breaking": true,
@@ -29614,6 +29627,18 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:fraudeanthropicwallofshame"
+  },
+  "理想汽车建议向李想授出购股权": {
+   "key": "理想汽车建议向李想授出购股权",
+   "title": "理想汽车：建议向李想授出购股权",
+   "rating": "A",
+   "score": 82.82,
+   "angle": "解析理想汽车向李想授出购股权的财务影响及市场反应",
+   "hook_reason": "李想股权激励，理想高管待遇引争议",
+   "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexq5658274.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:理想汽车建议向李想授出购股权"
   }
  },
  "breaking_count": 10,
