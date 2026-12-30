@@ -22019,19 +22019,6 @@
    "batch_window": 15
   },
   {
-   "key": "特朗普g20晚宴语出惊人",
-   "title": "特朗普G20晚宴语出惊人",
-   "rating": "A",
-   "score": 75.14,
-   "angle": "特朗普G20晚宴突发言论背后的外交信号与个人性格博弈",
-   "hook_reason": "顶流政治人物晚宴失态，戏剧性强，读者好奇具体说了啥",
-   "url": "https://s.weibo.com/weibo?q=特朗普G20晚宴语出惊人",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:特朗普g20晚宴语出惊人",
-   "batch_window": 16
-  },
-  {
    "key": "a股凭什么走出7连阳",
    "title": "A股凭什么走出7连阳",
    "rating": "A",
@@ -26603,7 +26590,8 @@
   "anthropictheterriblehorriblenogoodbadcompany",
   "whywerebanningai",
   "敌人看到它得多绝望啊",
-  "适当提高城乡居民基础养老金"
+  "适当提高城乡居民基础养老金",
+  "特朗普g20晚宴语出惊人"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29566,7 +29554,8 @@
   "e:anthropictheterriblehorriblenogoodbadcom": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
   "e:whywerebanningai": "Why We're Banning AI",
   "e:敌人看到它得多绝望啊": "“敌人看到它得多绝望啊”",
-  "e:适当提高城乡居民基础养老金": "适当提高城乡居民基础养老金"
+  "e:适当提高城乡居民基础养老金": "适当提高城乡居民基础养老金",
+  "e:特朗普g20晚宴语出惊人": "特朗普G20晚宴语出惊人"
  },
  "a_seen": {
   "多家央国企股价跌入1元区国资委出手": {
@@ -29597,9 +29586,9 @@
    "key": "怎么看中国首条8英寸90nm硅光量产线正式通线外媒称中国找到无需euv的ai算力道路",
    "title": "怎么看中国首条 8 英寸 90nm 硅光量产线正式通线，外媒称中国找到无需EUV的 AI 算力道路？",
    "rating": "A",
-   "score": 43.75,
-   "angle": "解析“无需EUV”背后的技术替代逻辑，对比国际AI算力路线分歧",
-   "hook_reason": "外媒惊呼中国绕开EUV，8寸90nm硅光量产线打破算力垄断",
+   "score": 72.87,
+   "angle": "解读90nm硅光对EUV的替代逻辑，论证中国AI算力自主可控的可行性与产业意义",
+   "hook_reason": "中国避开EUV垄断，90nm硅光量产线通线，AI算力弯道超车？",
    "url": "https://www.zhihu.com/question/2121011224519374399",
    "track": "科技",
    "breaking": true,
@@ -29607,5 +29596,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
