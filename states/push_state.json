@@ -14830,19 +14830,6 @@
    "batch_window": 8
   },
   {
-   "key": "媒体曝张一鸣称字节不应依赖蒸馏应长期自主研发追上第一梯队还需三四年目前差距和核心难点在哪",
-   "title": "媒体曝张一鸣称字节不应依赖蒸馏，应长期自主研发，「追上第一梯队还需三四年」，目前差距和核心难点在哪？",
-   "rating": "A",
-   "score": 74.94,
-   "angle": "深度拆解张一鸣'不靠蒸馏'言论，剖析大模型自研的算力与数据死结",
-   "hook_reason": "张一鸣直言需3年追上第一梯队，AI圈震动",
-   "url": "https://www.zhihu.com/question/2104125774148146904",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:媒体曝张一鸣称字节不应依赖蒸馏应长期自主研发追上第一梯队还需三四年目前差距和核心",
-   "batch_window": 11
-  },
-  {
    "key": "20岁男子疑遭拘禁殴打死因曝光",
    "title": "20岁男子疑遭拘禁殴打死因曝光",
    "rating": "A",
@@ -26577,7 +26564,8 @@
   "gpt63算出马航370位置系谣言",
   "金正恩朝中关系发展目标5个最",
   "桑托斯25岁门将遇难",
-  "aiuseleadsucberkeleymathprofessob171dcd3"
+  "aiuseleadsucberkeleymathprofessob171dcd3",
+  "媒体曝张一鸣称字节不应依赖蒸馏应长期自主研发追上第一梯队还需三四年目前差距和核心难点在哪"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29566,9 +29554,10 @@
   "e:gpt63算出马航370位置系谣言": "GPT-6.3算出马航370位置系谣言",
   "e:金正恩朝中关系发展目标5个最": "金正恩：朝中关系发展目标“5个最”",
   "e:桑托斯25岁门将遇难": "桑托斯25岁门将遇难",
-  "e:aiuseleadsucberkeleymathprofessortoseeno": "AI use leads UC Berkeley math professor to see 'no point' in grading homework"
+  "e:aiuseleadsucberkeleymathprofessortoseeno": "AI use leads UC Berkeley math professor to see 'no point' in grading homework",
+  "e:媒体曝张一鸣称字节不应依赖蒸馏应长期自主研发追上第一梯队还需三四年目前差距和核心": "媒体曝张一鸣称字节不应依赖蒸馏，应长期自主研发，「追上第一梯队还需三四年」，目前差距和核心难点在哪？"
  },
  "a_seen": {},
  "breaking_count": 10,
- "a_pushed_window": 0
+ "a_pushed_window": 1
 }
