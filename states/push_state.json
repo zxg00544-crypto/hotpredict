@@ -23579,19 +23579,6 @@
    "batch_window": 10
   },
   {
-   "key": "特朗普涉台表态让民进党跌落悬崖",
-   "title": "特朗普涉台表态让民进党“跌落悬崖”",
-   "rating": "A",
-   "score": 90.0,
-   "angle": "解读特朗普言论对中美台三角关系冲击及民进党内部政治生态震荡",
-   "hook_reason": "特朗普涉台最新表态，民进党处境突变，国际政治风云变幻",
-   "url": "https://www.toutiao.com/trending/7724901819545030198/",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:特朗普涉台表态让民进党跌落悬崖",
-   "batch_window": 11
-  },
-  {
    "key": "aiartistcrashspotifybiggestaiact8adf2ad8",
    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
    "rating": "A",
@@ -23629,6 +23616,32 @@
    "breaking": true,
    "event_id": "e:华为今年销售收入预计超1万亿",
    "batch_window": 12
+  },
+  {
+   "key": "鸿茅药酒礼盒标价10485元",
+   "title": "鸿茅药酒礼盒标价10485元",
+   "rating": "A",
+   "score": 88.0,
+   "angle": "扒开鸿茅药酒营销套路，盘点那些让中产买单的‘新中产陷阱’。",
+   "hook_reason": "天价药酒触碰消费公平底线，极易引发大众对‘智商税’的愤怒讨论。",
+   "url": "https://s.weibo.com/weibo?q=鸿茅药酒礼盒标价10485元",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:鸿茅药酒礼盒标价10485元",
+   "batch_window": 13
+  },
+  {
+   "key": "openai基金会提前完成10亿美元拨款承诺目标已拨付三分之一资金",
+   "title": "OpenAI基金会提前完成10亿美元拨款承诺目标，已拨付三分之一资金",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解析 OpenAI 资金流向，预判 AI 基础设施投资窗口期",
+   "hook_reason": "OpenAI 提前完成巨额拨款，释放 AI 加速落地信号",
+   "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwunn0851943.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openai基金会提前完成10亿美元拨款承诺目标已拨付三分之一资金",
+   "batch_window": 13
   }
  ],
  "pushed": [
@@ -26659,7 +26672,8 @@
   "特朗普g20晚宴语出惊人",
   "jaredkushnerhackedphonerevealsse0f8a9d16",
   "谭秦东入职两天因舆情被辞退",
-  "女子欠赌债找71岁智力残疾老人当老伴"
+  "女子欠赌债找71岁智力残疾老人当老伴",
+  "特朗普涉台表态让民进党跌落悬崖"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29626,7 +29640,8 @@
   "e:特朗普g20晚宴语出惊人": "特朗普G20晚宴语出惊人",
   "e:jaredkushnerhackedphonerevealssecretnego": "Jared Kushner Hacked Phone Reveals Secret Negotiations, Millions in Transactions",
   "e:谭秦东入职两天因舆情被辞退": "谭秦东入职两天因舆情被辞退",
-  "e:女子欠赌债找71岁智力残疾老人当老伴": "女子欠赌债找71岁智力残疾老人当老伴"
+  "e:女子欠赌债找71岁智力残疾老人当老伴": "女子欠赌债找71岁智力残疾老人当老伴",
+  "e:特朗普涉台表态让民进党跌落悬崖": "特朗普涉台表态让民进党“跌落悬崖”"
  },
  "a_seen": {
   "多家央国企股价跌入1元区国资委出手": {
@@ -29760,8 +29775,32 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:华为今年销售收入预计超1万亿"
+  },
+  "鸿茅药酒礼盒标价10485元": {
+   "key": "鸿茅药酒礼盒标价10485元",
+   "title": "鸿茅药酒礼盒标价10485元",
+   "rating": "A",
+   "score": 88.0,
+   "angle": "扒开鸿茅药酒营销套路，盘点那些让中产买单的‘新中产陷阱’。",
+   "hook_reason": "天价药酒触碰消费公平底线，极易引发大众对‘智商税’的愤怒讨论。",
+   "url": "https://s.weibo.com/weibo?q=鸿茅药酒礼盒标价10485元",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:鸿茅药酒礼盒标价10485元"
+  },
+  "openai基金会提前完成10亿美元拨款承诺目标已拨付三分之一资金": {
+   "key": "openai基金会提前完成10亿美元拨款承诺目标已拨付三分之一资金",
+   "title": "OpenAI基金会提前完成10亿美元拨款承诺目标，已拨付三分之一资金",
+   "rating": "A",
+   "score": 46.95,
+   "angle": "解析 OpenAI 资金流向，预判 AI 基础设施投资窗口期",
+   "hook_reason": "OpenAI 提前完成巨额拨款，释放 AI 加速落地信号",
+   "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwunn0851943.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openai基金会提前完成10亿美元拨款承诺目标已拨付三分之一资金"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
