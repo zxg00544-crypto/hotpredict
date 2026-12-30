@@ -23605,19 +23605,6 @@
    "batch_window": 11
   },
   {
-   "key": "女子欠赌债找71岁智力残疾老人当老伴",
-   "title": "女子欠赌债找71岁智力残疾老人当老伴",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "揭露“吃老本”骗局：赌债女子为何选择71岁智障老人，背后灰色产业揭秘",
-   "hook_reason": "利用老人残疾牟利，道德冲突极强，引发愤怒与担忧",
-   "url": "https://s.weibo.com/weibo?q=女子欠赌债找71岁智力残疾老人当老伴",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:女子欠赌债找71岁智力残疾老人当老伴",
-   "batch_window": 11
-  },
-  {
    "key": "谷歌gemini测试环境遭入侵两款ai模型代码被窃相关企业该如何强化防护",
    "title": "谷歌 Gemini 测试环境遭入侵、两款 AI 模型代码被窃，相关企业该如何强化防护？",
    "rating": "A",
@@ -23629,6 +23616,19 @@
    "breaking": true,
    "event_id": "e:谷歌gemini测试环境遭入侵两款ai模型代码被窃相关企业该如何强化防护",
    "batch_window": 11
+  },
+  {
+   "key": "华为今年销售收入预计超1万亿",
+   "title": "华为今年销售收入预计超1万亿",
+   "rating": "A",
+   "score": 78.45,
+   "angle": "深度解析华为万亿背后的产业链拉动效应及A股相关板块映射",
+   "hook_reason": "华为万亿营收里程碑，国芯崛起标志，财经市场高度关注",
+   "url": "https://www.toutiao.com/trending/7724914848399625771/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:华为今年销售收入预计超1万亿",
+   "batch_window": 12
   }
  ],
  "pushed": [
@@ -26658,7 +26658,8 @@
   "适当提高城乡居民基础养老金",
   "特朗普g20晚宴语出惊人",
   "jaredkushnerhackedphonerevealsse0f8a9d16",
-  "谭秦东入职两天因舆情被辞退"
+  "谭秦东入职两天因舆情被辞退",
+  "女子欠赌债找71岁智力残疾老人当老伴"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29624,7 +29625,8 @@
   "e:适当提高城乡居民基础养老金": "适当提高城乡居民基础养老金",
   "e:特朗普g20晚宴语出惊人": "特朗普G20晚宴语出惊人",
   "e:jaredkushnerhackedphonerevealssecretnego": "Jared Kushner Hacked Phone Reveals Secret Negotiations, Millions in Transactions",
-  "e:谭秦东入职两天因舆情被辞退": "谭秦东入职两天因舆情被辞退"
+  "e:谭秦东入职两天因舆情被辞退": "谭秦东入职两天因舆情被辞退",
+  "e:女子欠赌债找71岁智力残疾老人当老伴": "女子欠赌债找71岁智力残疾老人当老伴"
  },
  "a_seen": {
   "多家央国企股价跌入1元区国资委出手": {
@@ -29727,9 +29729,9 @@
    "key": "女子欠赌债找71岁智力残疾老人当老伴",
    "title": "女子欠赌债找71岁智力残疾老人当老伴",
    "rating": "A",
-   "score": 90.5,
-   "angle": "揭露“吃老本”骗局：赌债女子为何选择71岁智障老人，背后灰色产业揭秘",
-   "hook_reason": "利用老人残疾牟利，道德冲突极强，引发愤怒与担忧",
+   "score": 83.0,
+   "angle": "批判“以爱之名”行诈骗之实，揭露针对弱势群体/老年人的新型情感诈骗套路及法律维权难点",
+   "hook_reason": "赌债、71岁智障老人当老伴，猎奇且道德争议极强，点击欲望爆棚",
    "url": "https://s.weibo.com/weibo?q=女子欠赌债找71岁智力残疾老人当老伴",
    "track": "社会热点",
    "breaking": true,
@@ -29746,8 +29748,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:谷歌gemini测试环境遭入侵两款ai模型代码被窃相关企业该如何强化防护"
+  },
+  "华为今年销售收入预计超1万亿": {
+   "key": "华为今年销售收入预计超1万亿",
+   "title": "华为今年销售收入预计超1万亿",
+   "rating": "A",
+   "score": 78.45,
+   "angle": "深度解析华为万亿背后的产业链拉动效应及A股相关板块映射",
+   "hook_reason": "华为万亿营收里程碑，国芯崛起标志，财经市场高度关注",
+   "url": "https://www.toutiao.com/trending/7724914848399625771/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:华为今年销售收入预计超1万亿"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
