@@ -1,7 +1,7 @@
 {
- "date": "2026-12-30",
- "daily_done": true,
- "alert_date": "2026-12-30",
+ "date": "2026-12-31",
+ "daily_done": false,
+ "alert_date": "2026-12-31",
  "a_pending": [
   {
    "key": "曾预警金融危机的whitney称美国经济有暗伤ai投资热恐是纸牌屋",
@@ -9237,19 +9237,6 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:原油从六个月高点小幅回落交易员评估伊朗风险",
-   "batch_window": 6
-  },
-  {
-   "key": "aiuseleadsucberkeleymathprofessob171dcd3",
-   "title": "AI use leads UC Berkeley math professor to see 'no point' in grading homework",
-   "rating": "A",
-   "score": 74.95,
-   "angle": "从UC伯克利数学教授观点切入，探讨AI时代教育评价体系的危机与重构",
-   "hook_reason": "顶级大学教授因AI放弃批改作业，戳中教育焦虑",
-   "url": "https://www.dailycal.org/news/campus/academics/ai-use-leads-uc-berkeley-math-professor-to-see-no-point-in-grading-homework/article_bdf1eae2-c08b-491f-b9f1-81a7cea177de.html",
-   "track": "社会热点",
-   "breaking": false,
-   "event_id": "e:aiuseleadsucberkeleymathprofessortoseeno",
    "batch_window": 6
   },
   {
@@ -26579,7 +26566,18 @@
   "elilillyceopushesbackondarioamod9cba7fd0",
   "工信部公示小米新su7ultra",
   "teslaroadster",
-  "谁在菲律宾围猎中国人"
+  "谁在菲律宾围猎中国人",
+  "debunkingthecatsvssnakesresponsetimemyth",
+  "宁德时代广告商标缩到和大众一样大",
+  "fingerprintingtheterminallyonlind97cc7c2",
+  "今夜a股迎来多则利好消息",
+  "元旦高速不免费将有3个出行高峰",
+  "董子健评论区现状",
+  "a股全球排名倒数第二",
+  "gpt63算出马航370位置系谣言",
+  "金正恩朝中关系发展目标5个最",
+  "桑托斯25岁门将遇难",
+  "aiuseleadsucberkeleymathprofessob171dcd3"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29557,190 +29555,20 @@
   "e:elilillyceopushesbackondarioamodeisludic": "Eli Lilly CEO pushes back on Dario Amodei's ludicrous medical claims",
   "e:工信部公示小米新su7ultra": "工信部公示小米新SU7Ultra",
   "e:teslaroadster": "Tesla Roadster",
-  "e:谁在菲律宾围猎中国人": "谁在菲律宾“围猎”中国人"
+  "e:谁在菲律宾围猎中国人": "谁在菲律宾“围猎”中国人",
+  "e:debunkingthecatsvssnakesresponsetimemyth": "Debunking the cats vs. snakes response time myth",
+  "e:宁德时代广告商标缩到和大众一样大": "宁德时代广告商标缩到和大众一样大",
+  "e:fingerprintingtheterminallyonlineliesdam": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+  "e:今夜a股迎来多则利好消息": "今夜A股迎来多则利好消息",
+  "e:元旦高速不免费将有3个出行高峰": "元旦高速不免费 将有3个出行高峰",
+  "e:董子健评论区现状": "董子健评论区现状",
+  "e:a股全球排名倒数第二": "A股全球排名倒数第二",
+  "e:gpt63算出马航370位置系谣言": "GPT-6.3算出马航370位置系谣言",
+  "e:金正恩朝中关系发展目标5个最": "金正恩：朝中关系发展目标“5个最”",
+  "e:桑托斯25岁门将遇难": "桑托斯25岁门将遇难",
+  "e:aiuseleadsucberkeleymathprofessortoseeno": "AI use leads UC Berkeley math professor to see 'no point' in grading homework"
  },
- "a_seen": {
-  "多家央国企股价跌入1元区国资委出手": {
-   "key": "多家央国企股价跌入1元区国资委出手",
-   "title": "多家央国企股价跌入1元区 国资委出手",
-   "rating": "A",
-   "score": 87.9,
-   "angle": "解析国资委动作对资本市场的信号意义及散户影响",
-   "hook_reason": "央国企破1元，国资委紧急出手救市",
-   "url": "https://www.toutiao.com/trending/7724718075953548828/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:多家央国企股价跌入1元区国资委出手"
-  },
-  "anthropictheterriblehorriblenogoodbadcompany": {
-   "key": "anthropictheterriblehorriblenogoodbadcompany",
-   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-   "rating": "A",
-   "score": 77.5,
-   "angle": "扒出Anthropic公关翻车现场，AI行业集体破防内幕",
-   "hook_reason": "AI头部公司被骂“邪恶”，反转打脸名场面",
-   "url": "https://osano.ai/words/anthropic-is-evil",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:anthropictheterriblehorriblenogoodbadcom"
-  },
-  "怎么看中国首条8英寸90nm硅光量产线正式通线外媒称中国找到无需euv的ai算力道路": {
-   "key": "怎么看中国首条8英寸90nm硅光量产线正式通线外媒称中国找到无需euv的ai算力道路",
-   "title": "怎么看中国首条 8 英寸 90nm 硅光量产线正式通线，外媒称中国找到无需EUV的 AI 算力道路？",
-   "rating": "A",
-   "score": 72.87,
-   "angle": "解读90nm硅光对EUV的替代逻辑，论证中国AI算力自主可控的可行性与产业意义",
-   "hook_reason": "中国避开EUV垄断，90nm硅光量产线通线，AI算力弯道超车？",
-   "url": "https://www.zhihu.com/question/2121011224519374399",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:怎么看中国首条8英寸90nm硅光量产线正式通线外媒称中国找到无需euv的ai算力"
-  },
-  "谭秦东入职两天因舆情被辞退": {
-   "key": "谭秦东入职两天因舆情被辞退",
-   "title": "谭秦东入职两天因舆情被辞退",
-   "rating": "A",
-   "score": 84.5,
-   "angle": "深度解析‘入职即辞退’背后的法律边界与舆情反噬效应，揭示企业危机管理的漏洞",
-   "hook_reason": "入职两天被辞退，反转剧情极具争议性，激发读者对职场规则的质疑",
-   "url": "https://s.weibo.com/weibo?q=谭秦东入职两天因舆情被辞退",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:谭秦东入职两天因舆情被辞退"
-  },
-  "17岁女孩汤泉馆过夜遭陌生男爬床": {
-   "key": "17岁女孩汤泉馆过夜遭陌生男爬床",
-   "title": "17岁女孩汤泉馆过夜遭陌生男爬床",
-   "rating": "A",
-   "score": 83.5,
-   "angle": "聚焦场所安保漏洞与未成年人保护盲区，警示公众安全。",
-   "hook_reason": "未成年少女深夜遇袭，安全感崩塌，愤怒情绪强。",
-   "url": "https://s.weibo.com/weibo?q=17岁女孩汤泉馆过夜遭陌生男爬床",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:17岁女孩汤泉馆过夜遭陌生男爬床"
-  },
-  "长生被儿子嫌弃是傻子": {
-   "key": "长生被儿子嫌弃是傻子",
-   "title": "长生被儿子嫌弃是傻子",
-   "rating": "A",
-   "score": 83.0,
-   "angle": "从‘被嫌弃’切入老年认知障碍的残酷现实，解析家庭照护的隐性成本",
-   "hook_reason": "反常识亲情撕裂，戳中养老焦虑与代际冲突",
-   "url": "https://s.weibo.com/weibo?q=长生被儿子嫌弃是傻子",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:长生被儿子嫌弃是傻子"
-  },
-  "特朗普涉台表态让民进党跌落悬崖": {
-   "key": "特朗普涉台表态让民进党跌落悬崖",
-   "title": "特朗普涉台表态让民进党“跌落悬崖”",
-   "rating": "A",
-   "score": 90.0,
-   "angle": "解读特朗普言论对中美台三角关系冲击及民进党内部政治生态震荡",
-   "hook_reason": "特朗普涉台最新表态，民进党处境突变，国际政治风云变幻",
-   "url": "https://www.toutiao.com/trending/7724901819545030198/",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:特朗普涉台表态让民进党跌落悬崖"
-  },
-  "aiartistcrashspotifybiggestaiact8adf2ad8": {
-   "key": "aiartistcrashspotifybiggestaiact8adf2ad8",
-   "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-   "rating": "A",
-   "score": 77.5,
-   "angle": "剖析Spotify AI艺人6个月流失68%听众背后的技术伦理与平台算法危机",
-   "hook_reason": "AI音乐巨头流量崩盘，行业泡沫破裂警示",
-   "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:aiartistcrashspotifybiggestaiactslost68o"
-  },
-  "女子欠赌债找71岁智力残疾老人当老伴": {
-   "key": "女子欠赌债找71岁智力残疾老人当老伴",
-   "title": "女子欠赌债找71岁智力残疾老人当老伴",
-   "rating": "A",
-   "score": 83.0,
-   "angle": "批判“以爱之名”行诈骗之实，揭露针对弱势群体/老年人的新型情感诈骗套路及法律维权难点",
-   "hook_reason": "赌债、71岁智障老人当老伴，猎奇且道德争议极强，点击欲望爆棚",
-   "url": "https://s.weibo.com/weibo?q=女子欠赌债找71岁智力残疾老人当老伴",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:女子欠赌债找71岁智力残疾老人当老伴"
-  },
-  "谷歌gemini测试环境遭入侵两款ai模型代码被窃相关企业该如何强化防护": {
-   "key": "谷歌gemini测试环境遭入侵两款ai模型代码被窃相关企业该如何强化防护",
-   "title": "谷歌 Gemini 测试环境遭入侵、两款 AI 模型代码被窃，相关企业该如何强化防护？",
-   "rating": "A",
-   "score": 50.31,
-   "angle": "剖析谷歌安全漏洞的技术细节，预警全球AI产业链数据安全危机，探讨企业合规与防护新标准。",
-   "hook_reason": "谷歌安全防线崩塌，AI模型代码被窃，顶级巨头也难敌黑客，引发科技圈与投资者恐慌。",
-   "url": "https://www.zhihu.com/question/2121381224530850139",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:谷歌gemini测试环境遭入侵两款ai模型代码被窃相关企业该如何强化防护"
-  },
-  "华为今年销售收入预计超1万亿": {
-   "key": "华为今年销售收入预计超1万亿",
-   "title": "华为今年销售收入预计超1万亿",
-   "rating": "A",
-   "score": 78.45,
-   "angle": "深度解析华为万亿背后的产业链拉动效应及A股相关板块映射",
-   "hook_reason": "华为万亿营收里程碑，国芯崛起标志，财经市场高度关注",
-   "url": "https://www.toutiao.com/trending/7724914848399625771/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:华为今年销售收入预计超1万亿"
-  },
-  "鸿茅药酒礼盒标价10485元": {
-   "key": "鸿茅药酒礼盒标价10485元",
-   "title": "鸿茅药酒礼盒标价10485元",
-   "rating": "A",
-   "score": 88.0,
-   "angle": "扒开鸿茅药酒营销套路，盘点那些让中产买单的‘新中产陷阱’。",
-   "hook_reason": "天价药酒触碰消费公平底线，极易引发大众对‘智商税’的愤怒讨论。",
-   "url": "https://s.weibo.com/weibo?q=鸿茅药酒礼盒标价10485元",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:鸿茅药酒礼盒标价10485元"
-  },
-  "openai基金会提前完成10亿美元拨款承诺目标已拨付三分之一资金": {
-   "key": "openai基金会提前完成10亿美元拨款承诺目标已拨付三分之一资金",
-   "title": "OpenAI基金会提前完成10亿美元拨款承诺目标，已拨付三分之一资金",
-   "rating": "A",
-   "score": 46.95,
-   "angle": "解析 OpenAI 资金流向，预判 AI 基础设施投资窗口期",
-   "hook_reason": "OpenAI 提前完成巨额拨款，释放 AI 加速落地信号",
-   "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwunn0851943.d.html",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:openai基金会提前完成10亿美元拨款承诺目标已拨付三分之一资金"
-  },
-  "新机发布会直接报国补价": {
-   "key": "新机发布会直接报国补价",
-   "title": "新机发布会直接报国补价",
-   "rating": "A",
-   "score": 43.0,
-   "angle": "新机发布会现场直接亮出国补后价格，科技圈炸了，这届国补终于打到了消费者心巴上",
-   "hook_reason": "国补直接落地，消费者最关心的降价实锤来了",
-   "url": "https://s.weibo.com/weibo?q=新机发布会直接报国补价",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:新机发布会直接报国补价"
-  },
-  "用8元电话套餐怎么成了低端客户": {
-   "key": "用8元电话套餐怎么成了低端客户",
-   "title": "用8元电话套餐怎么成了“低端客户”",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "拆解运营商'杀熟'逻辑，分析低价用户的隐形成本与权益受损",
-   "hook_reason": "低价用户被歧视，戳中大众公平焦虑与消费尊严",
-   "url": "https://www.baidu.com/s?wd=%E7%94%A88%E5%85%83%E7%94%B5%E8%AF%9D%E5%A5%97%E9%A4%90%E6%80%8E%E4%B9%88%E6%88%90%E4%BA%86%E2%80%9C%E4%BD%8E%E7%AB%AF%E5%AE%A2%E6%88%B7%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:用8元电话套餐怎么成了低端客户"
-  }
- },
+ "a_seen": {},
  "breaking_count": 10,
- "a_pushed_window": 23
+ "a_pushed_window": 0
 }
