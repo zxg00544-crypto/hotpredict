@@ -23499,19 +23499,6 @@
    "breaking": true,
    "event_id": "e:新机发布会直接报国补价",
    "batch_window": 14
-  },
-  {
-   "key": "howllmsworkanintuitiveandvisualguide",
-   "title": "How LLMs work, an intuitive and visual guide",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "从HackerNews热帖切入，用图解化视角拆解LLM核心机制，科普技术普惠",
-   "hook_reason": "用极简视觉拆解大模型底层逻辑，满足技术好奇心。",
-   "url": "https://www.jonathanlhuang.com/llms/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:howllmsworkanintuitiveandvisualguide",
-   "batch_window": 2
   }
  ],
  "pushed": [
@@ -26566,7 +26553,8 @@
   "桑托斯25岁门将遇难",
   "aiuseleadsucberkeleymathprofessob171dcd3",
   "媒体曝张一鸣称字节不应依赖蒸馏应长期自主研发追上第一梯队还需三四年目前差距和核心难点在哪",
-  "西安震感"
+  "西安震感",
+  "howllmsworkanintuitiveandvisualguide"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29557,7 +29545,8 @@
   "e:桑托斯25岁门将遇难": "桑托斯25岁门将遇难",
   "e:aiuseleadsucberkeleymathprofessortoseeno": "AI use leads UC Berkeley math professor to see 'no point' in grading homework",
   "e:媒体曝张一鸣称字节不应依赖蒸馏应长期自主研发追上第一梯队还需三四年目前差距和核心": "媒体曝张一鸣称字节不应依赖蒸馏，应长期自主研发，「追上第一梯队还需三四年」，目前差距和核心难点在哪？",
-  "e:西安震感": "西安震感"
+  "e:西安震感": "西安震感",
+  "e:howllmsworkanintuitiveandvisualguide": "How LLMs work, an intuitive and visual guide"
  },
  "a_seen": {
   "howllmsworkanintuitiveandvisualguide": {
@@ -29574,5 +29563,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
