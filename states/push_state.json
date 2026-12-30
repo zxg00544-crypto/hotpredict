@@ -12802,19 +12802,6 @@
    "batch_window": 12
   },
   {
-   "key": "厉娜的工作联系方式变了",
-   "title": "厉娜的工作联系方式变了",
-   "rating": "A",
-   "score": 74.81,
-   "angle": "深挖厉娜身份背景，联系方式变更背后的舆论动因与粉丝反应",
-   "hook_reason": "突发个人信息变动，明星/网红动态引发粉丝围观",
-   "url": "https://s.weibo.com/weibo?q=厉娜的工作联系方式变了",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:厉娜的工作联系方式变了",
-   "batch_window": 14
-  },
-  {
    "key": "马斯克474亿助选刷美国新纪录",
    "title": "马斯克4.74亿助选刷美国新纪录",
    "rating": "A",
@@ -23499,6 +23486,19 @@
    "breaking": true,
    "event_id": "e:新机发布会直接报国补价",
    "batch_window": 14
+  },
+  {
+   "key": "spacexcovertlyusedanthropicaitotraingrok",
+   "title": "SpaceX covertly used Anthropic AI to train Grok",
+   "rating": "A",
+   "score": 76.5,
+   "angle": "拆解SpaceX与Anthropic争议，透视AI巨头资源争夺战",
+   "hook_reason": "马斯克用SpaceX偷训Grok引战，巨头AI内斗",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:spacexcovertlyusedanthropicaitotraingrok",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -26554,7 +26554,8 @@
   "aiuseleadsucberkeleymathprofessob171dcd3",
   "媒体曝张一鸣称字节不应依赖蒸馏应长期自主研发追上第一梯队还需三四年目前差距和核心难点在哪",
   "西安震感",
-  "howllmsworkanintuitiveandvisualguide"
+  "howllmsworkanintuitiveandvisualguide",
+  "厉娜的工作联系方式变了"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29546,7 +29547,8 @@
   "e:aiuseleadsucberkeleymathprofessortoseeno": "AI use leads UC Berkeley math professor to see 'no point' in grading homework",
   "e:媒体曝张一鸣称字节不应依赖蒸馏应长期自主研发追上第一梯队还需三四年目前差距和核心": "媒体曝张一鸣称字节不应依赖蒸馏，应长期自主研发，「追上第一梯队还需三四年」，目前差距和核心难点在哪？",
   "e:西安震感": "西安震感",
-  "e:howllmsworkanintuitiveandvisualguide": "How LLMs work, an intuitive and visual guide"
+  "e:howllmsworkanintuitiveandvisualguide": "How LLMs work, an intuitive and visual guide",
+  "e:厉娜的工作联系方式变了": "厉娜的工作联系方式变了"
  },
  "a_seen": {
   "howllmsworkanintuitiveandvisualguide": {
@@ -29560,8 +29562,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:howllmsworkanintuitiveandvisualguide"
+  },
+  "spacexcovertlyusedanthropicaitotraingrok": {
+   "key": "spacexcovertlyusedanthropicaitotraingrok",
+   "title": "SpaceX covertly used Anthropic AI to train Grok",
+   "rating": "A",
+   "score": 76.5,
+   "angle": "拆解SpaceX与Anthropic争议，透视AI巨头资源争夺战",
+   "hook_reason": "马斯克用SpaceX偷训Grok引战，巨头AI内斗",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:spacexcovertlyusedanthropicaitotraingrok"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
