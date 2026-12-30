@@ -4326,19 +4326,6 @@
    "batch_window": 22
   },
   {
-   "key": "passkeysarenotatrap",
-   "title": "Passkeys are not a trap",
-   "rating": "A",
-   "score": 74.7,
-   "angle": "解读Passkeys安全性争议，分析大厂推进密码管理新标准背后的技术博弈",
-   "hook_reason": "Passkeys安全争议引爆技术圈，大厂力推标准遭质疑",
-   "url": "https://scotthelme.co.uk/passkeys-are-not-a-trap/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:passkeysarenotatrap",
-   "batch_window": 1
-  },
-  {
    "key": "anduril将以约900亿美元估值出售内部人士持股",
    "title": "Anduril将以约900亿美元估值出售内部人士持股。",
    "rating": "A",
@@ -26543,7 +26530,8 @@
   "西安震感",
   "howllmsworkanintuitiveandvisualguide",
   "厉娜的工作联系方式变了",
-  "spacexcovertlyusedanthropicaitotraingrok"
+  "spacexcovertlyusedanthropicaitotraingrok",
+  "passkeysarenotatrap"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29537,7 +29525,8 @@
   "e:西安震感": "西安震感",
   "e:howllmsworkanintuitiveandvisualguide": "How LLMs work, an intuitive and visual guide",
   "e:厉娜的工作联系方式变了": "厉娜的工作联系方式变了",
-  "e:spacexcovertlyusedanthropicaitotraingrok": "SpaceX covertly used Anthropic AI to train Grok"
+  "e:spacexcovertlyusedanthropicaitotraingrok": "SpaceX covertly used Anthropic AI to train Grok",
+  "e:passkeysarenotatrap": "Passkeys are not a trap"
  },
  "a_seen": {
   "howllmsworkanintuitiveandvisualguide": {
@@ -29566,5 +29555,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 5
+ "a_pushed_window": 6
 }
