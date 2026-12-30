@@ -23553,19 +23553,6 @@
    "batch_window": 8
   },
   {
-   "key": "aiartistcrashspotifybiggestaiact8adf2ad8",
-   "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-   "rating": "A",
-   "score": 77.5,
-   "angle": "剖析Spotify AI艺人6个月流失68%听众背后的技术伦理与平台算法危机",
-   "hook_reason": "AI音乐巨头流量崩盘，行业泡沫破裂警示",
-   "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:aiartistcrashspotifybiggestaiactslost68o",
-   "batch_window": 11
-  },
-  {
    "key": "谷歌gemini测试环境遭入侵两款ai模型代码被窃相关企业该如何强化防护",
    "title": "谷歌 Gemini 测试环境遭入侵、两款 AI 模型代码被窃，相关企业该如何强化防护？",
    "rating": "A",
@@ -26639,7 +26626,8 @@
   "17岁女孩汤泉馆过夜遭陌生男爬床",
   "用8元电话套餐怎么成了低端客户",
   "长生被儿子嫌弃是傻子",
-  "华为今年销售收入预计超1万亿"
+  "华为今年销售收入预计超1万亿",
+  "aiartistcrashspotifybiggestaiact8adf2ad8"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29612,7 +29600,8 @@
   "e:17岁女孩汤泉馆过夜遭陌生男爬床": "17岁女孩汤泉馆过夜遭陌生男爬床",
   "e:用8元电话套餐怎么成了低端客户": "用8元电话套餐怎么成了“低端客户”",
   "e:长生被儿子嫌弃是傻子": "长生被儿子嫌弃是傻子",
-  "e:华为今年销售收入预计超1万亿": "华为今年销售收入预计超1万亿"
+  "e:华为今年销售收入预计超1万亿": "华为今年销售收入预计超1万亿",
+  "e:aiartistcrashspotifybiggestaiactslost68o": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months"
  },
  "a_seen": {
   "多家央国企股价跌入1元区国资委出手": {
@@ -29797,5 +29786,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 18
+ "a_pushed_window": 19
 }
