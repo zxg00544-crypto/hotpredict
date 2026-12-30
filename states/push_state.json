@@ -7862,19 +7862,6 @@
    "batch_window": 7
   },
   {
-   "key": "jaredkushnerhackedphonerevealsse0f8a9d16",
-   "title": "Jared Kushner Hacked Phone Reveals Secret Negotiations, Millions in Transactions",
-   "rating": "A",
-   "score": 75.1,
-   "angle": "从政治人物秘密交易切入，拆解美国权力与资本的隐秘链条，突出",
-   "hook_reason": "白宫核心人物手机被黑，秘密谈判+百万交易曝光，政治丑闻+金钱博弈双重爆点",
-   "url": "https://www.vanityfair.com/story/jared-kushner-hacked-phone-secret-negotiations",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:jaredkushnerhackedphonerevealssecretnego",
-   "batch_window": 8
-  },
-  {
    "key": "震区酒店前台整个房子抖起来了",
    "title": "震区酒店前台：整个房子抖起来了",
    "rating": "A",
@@ -23564,6 +23551,45 @@
    "breaking": true,
    "event_id": "e:怎么看中国首条8英寸90nm硅光量产线正式通线外媒称中国找到无需euv的ai算力",
    "batch_window": 8
+  },
+  {
+   "key": "谭秦东入职两天因舆情被辞退",
+   "title": "谭秦东入职两天因舆情被辞退",
+   "rating": "A",
+   "score": 84.5,
+   "angle": "深度解析‘入职即辞退’背后的法律边界与舆情反噬效应，揭示企业危机管理的漏洞",
+   "hook_reason": "入职两天被辞退，反转剧情极具争议性，激发读者对职场规则的质疑",
+   "url": "https://s.weibo.com/weibo?q=谭秦东入职两天因舆情被辞退",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:谭秦东入职两天因舆情被辞退",
+   "batch_window": 10
+  },
+  {
+   "key": "17岁女孩汤泉馆过夜遭陌生男爬床",
+   "title": "17岁女孩汤泉馆过夜遭陌生男爬床",
+   "rating": "A",
+   "score": 83.5,
+   "angle": "聚焦场所安保漏洞与未成年人保护盲区，警示公众安全。",
+   "hook_reason": "未成年少女深夜遇袭，安全感崩塌，愤怒情绪强。",
+   "url": "https://s.weibo.com/weibo?q=17岁女孩汤泉馆过夜遭陌生男爬床",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:17岁女孩汤泉馆过夜遭陌生男爬床",
+   "batch_window": 10
+  },
+  {
+   "key": "长生被儿子嫌弃是傻子",
+   "title": "长生被儿子嫌弃是傻子",
+   "rating": "A",
+   "score": 83.0,
+   "angle": "从‘被嫌弃’切入老年认知障碍的残酷现实，解析家庭照护的隐性成本",
+   "hook_reason": "反常识亲情撕裂，戳中养老焦虑与代际冲突",
+   "url": "https://s.weibo.com/weibo?q=长生被儿子嫌弃是傻子",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:长生被儿子嫌弃是傻子",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -26591,7 +26617,8 @@
   "whywerebanningai",
   "敌人看到它得多绝望啊",
   "适当提高城乡居民基础养老金",
-  "特朗普g20晚宴语出惊人"
+  "特朗普g20晚宴语出惊人",
+  "jaredkushnerhackedphonerevealsse0f8a9d16"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29555,7 +29582,8 @@
   "e:whywerebanningai": "Why We're Banning AI",
   "e:敌人看到它得多绝望啊": "“敌人看到它得多绝望啊”",
   "e:适当提高城乡居民基础养老金": "适当提高城乡居民基础养老金",
-  "e:特朗普g20晚宴语出惊人": "特朗普G20晚宴语出惊人"
+  "e:特朗普g20晚宴语出惊人": "特朗普G20晚宴语出惊人",
+  "e:jaredkushnerhackedphonerevealssecretnego": "Jared Kushner Hacked Phone Reveals Secret Negotiations, Millions in Transactions"
  },
  "a_seen": {
   "多家央国企股价跌入1元区国资委出手": {
@@ -29593,8 +29621,44 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:怎么看中国首条8英寸90nm硅光量产线正式通线外媒称中国找到无需euv的ai算力"
+  },
+  "谭秦东入职两天因舆情被辞退": {
+   "key": "谭秦东入职两天因舆情被辞退",
+   "title": "谭秦东入职两天因舆情被辞退",
+   "rating": "A",
+   "score": 84.5,
+   "angle": "深度解析‘入职即辞退’背后的法律边界与舆情反噬效应，揭示企业危机管理的漏洞",
+   "hook_reason": "入职两天被辞退，反转剧情极具争议性，激发读者对职场规则的质疑",
+   "url": "https://s.weibo.com/weibo?q=谭秦东入职两天因舆情被辞退",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:谭秦东入职两天因舆情被辞退"
+  },
+  "17岁女孩汤泉馆过夜遭陌生男爬床": {
+   "key": "17岁女孩汤泉馆过夜遭陌生男爬床",
+   "title": "17岁女孩汤泉馆过夜遭陌生男爬床",
+   "rating": "A",
+   "score": 83.5,
+   "angle": "聚焦场所安保漏洞与未成年人保护盲区，警示公众安全。",
+   "hook_reason": "未成年少女深夜遇袭，安全感崩塌，愤怒情绪强。",
+   "url": "https://s.weibo.com/weibo?q=17岁女孩汤泉馆过夜遭陌生男爬床",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:17岁女孩汤泉馆过夜遭陌生男爬床"
+  },
+  "长生被儿子嫌弃是傻子": {
+   "key": "长生被儿子嫌弃是傻子",
+   "title": "长生被儿子嫌弃是傻子",
+   "rating": "A",
+   "score": 83.0,
+   "angle": "从‘被嫌弃’切入老年认知障碍的残酷现实，解析家庭照护的隐性成本",
+   "hook_reason": "反常识亲情撕裂，戳中养老焦虑与代际冲突",
+   "url": "https://s.weibo.com/weibo?q=长生被儿子嫌弃是傻子",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:长生被儿子嫌弃是傻子"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
