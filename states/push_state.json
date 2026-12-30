@@ -14999,19 +14999,6 @@
    "batch_window": 22
   },
   {
-   "key": "elilillyceopushesbackondarioamod9cba7fd0",
-   "title": "Eli Lilly CEO pushes back on Dario Amodei's ludicrous medical claims",
-   "rating": "A",
-   "score": 75.1,
-   "angle": "解析Eli Lilly CEO言论背后的AI医疗泡沫争议",
-   "hook_reason": "医药巨子正面回怼AI大佬，跨界打脸引发围观",
-   "url": "https://garymarcus.substack.com/p/breaking-eli-lilly-ceo-becomes-latest",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:elilillyceopushesbackondarioamodeisludic",
-   "batch_window": 23
-  },
-  {
    "key": "黄仁勋留下了哪些难题",
    "title": "黄仁勋留下了哪些难题",
    "rating": "A",
@@ -26627,7 +26614,8 @@
   "用8元电话套餐怎么成了低端客户",
   "长生被儿子嫌弃是傻子",
   "华为今年销售收入预计超1万亿",
-  "aiartistcrashspotifybiggestaiact8adf2ad8"
+  "aiartistcrashspotifybiggestaiact8adf2ad8",
+  "elilillyceopushesbackondarioamod9cba7fd0"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29601,7 +29589,8 @@
   "e:用8元电话套餐怎么成了低端客户": "用8元电话套餐怎么成了“低端客户”",
   "e:长生被儿子嫌弃是傻子": "长生被儿子嫌弃是傻子",
   "e:华为今年销售收入预计超1万亿": "华为今年销售收入预计超1万亿",
-  "e:aiartistcrashspotifybiggestaiactslost68o": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months"
+  "e:aiartistcrashspotifybiggestaiactslost68o": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+  "e:elilillyceopushesbackondarioamodeisludic": "Eli Lilly CEO pushes back on Dario Amodei's ludicrous medical claims"
  },
  "a_seen": {
   "多家央国企股价跌入1元区国资委出手": {
@@ -29786,5 +29775,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
