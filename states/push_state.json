@@ -23618,19 +23618,6 @@
    "batch_window": 12
   },
   {
-   "key": "鸿茅药酒礼盒标价10485元",
-   "title": "鸿茅药酒礼盒标价10485元",
-   "rating": "A",
-   "score": 88.0,
-   "angle": "扒开鸿茅药酒营销套路，盘点那些让中产买单的‘新中产陷阱’。",
-   "hook_reason": "天价药酒触碰消费公平底线，极易引发大众对‘智商税’的愤怒讨论。",
-   "url": "https://s.weibo.com/weibo?q=鸿茅药酒礼盒标价10485元",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:鸿茅药酒礼盒标价10485元",
-   "batch_window": 13
-  },
-  {
    "key": "openai基金会提前完成10亿美元拨款承诺目标已拨付三分之一资金",
    "title": "OpenAI基金会提前完成10亿美元拨款承诺目标，已拨付三分之一资金",
    "rating": "A",
@@ -23642,6 +23629,19 @@
    "breaking": true,
    "event_id": "e:openai基金会提前完成10亿美元拨款承诺目标已拨付三分之一资金",
    "batch_window": 13
+  },
+  {
+   "key": "新机发布会直接报国补价",
+   "title": "新机发布会直接报国补价",
+   "rating": "A",
+   "score": 43.0,
+   "angle": "新机发布会现场直接亮出国补后价格，科技圈炸了，这届国补终于打到了消费者心巴上",
+   "hook_reason": "国补直接落地，消费者最关心的降价实锤来了",
+   "url": "https://s.weibo.com/weibo?q=新机发布会直接报国补价",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:新机发布会直接报国补价",
+   "batch_window": 14
   }
  ],
  "pushed": [
@@ -26673,7 +26673,8 @@
   "jaredkushnerhackedphonerevealsse0f8a9d16",
   "谭秦东入职两天因舆情被辞退",
   "女子欠赌债找71岁智力残疾老人当老伴",
-  "特朗普涉台表态让民进党跌落悬崖"
+  "特朗普涉台表态让民进党跌落悬崖",
+  "鸿茅药酒礼盒标价10485元"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29641,7 +29642,8 @@
   "e:jaredkushnerhackedphonerevealssecretnego": "Jared Kushner Hacked Phone Reveals Secret Negotiations, Millions in Transactions",
   "e:谭秦东入职两天因舆情被辞退": "谭秦东入职两天因舆情被辞退",
   "e:女子欠赌债找71岁智力残疾老人当老伴": "女子欠赌债找71岁智力残疾老人当老伴",
-  "e:特朗普涉台表态让民进党跌落悬崖": "特朗普涉台表态让民进党“跌落悬崖”"
+  "e:特朗普涉台表态让民进党跌落悬崖": "特朗普涉台表态让民进党“跌落悬崖”",
+  "e:鸿茅药酒礼盒标价10485元": "鸿茅药酒礼盒标价10485元"
  },
  "a_seen": {
   "多家央国企股价跌入1元区国资委出手": {
@@ -29799,8 +29801,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:openai基金会提前完成10亿美元拨款承诺目标已拨付三分之一资金"
+  },
+  "新机发布会直接报国补价": {
+   "key": "新机发布会直接报国补价",
+   "title": "新机发布会直接报国补价",
+   "rating": "A",
+   "score": 43.0,
+   "angle": "新机发布会现场直接亮出国补后价格，科技圈炸了，这届国补终于打到了消费者心巴上",
+   "hook_reason": "国补直接落地，消费者最关心的降价实锤来了",
+   "url": "https://s.weibo.com/weibo?q=新机发布会直接报国补价",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:新机发布会直接报国补价"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 13
+ "a_pushed_window": 14
 }
