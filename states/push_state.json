@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-30",
  "a_pending": [
   {
@@ -17911,19 +17911,6 @@
    "batch_window": 19
   },
   {
-   "key": "工信部公示小米新su7ultra",
-   "title": "工信部公示小米新SU7Ultra",
-   "rating": "A",
-   "score": 75.08,
-   "angle": "解析SU7Ultra参数背后的技术突破与小米高端化战略的生死局。",
-   "hook_reason": "小米SU7Ultra工信部公示，性能怪兽即将落地，新能源圈炸了。",
-   "url": "https://s.weibo.com/weibo?q=工信部公示小米新SU7Ultra",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:工信部公示小米新su7ultra",
-   "batch_window": 2
-  },
-  {
    "key": "rumorsswirlingthatlabsmighthavec863d47bb",
    "title": "Rumors swirling that labs might have cracked Factoring in P",
    "rating": "A",
@@ -26615,7 +26602,8 @@
   "长生被儿子嫌弃是傻子",
   "华为今年销售收入预计超1万亿",
   "aiartistcrashspotifybiggestaiact8adf2ad8",
-  "elilillyceopushesbackondarioamod9cba7fd0"
+  "elilillyceopushesbackondarioamod9cba7fd0",
+  "工信部公示小米新su7ultra"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29590,7 +29578,8 @@
   "e:长生被儿子嫌弃是傻子": "长生被儿子嫌弃是傻子",
   "e:华为今年销售收入预计超1万亿": "华为今年销售收入预计超1万亿",
   "e:aiartistcrashspotifybiggestaiactslost68o": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-  "e:elilillyceopushesbackondarioamodeisludic": "Eli Lilly CEO pushes back on Dario Amodei's ludicrous medical claims"
+  "e:elilillyceopushesbackondarioamodeisludic": "Eli Lilly CEO pushes back on Dario Amodei's ludicrous medical claims",
+  "e:工信部公示小米新su7ultra": "工信部公示小米新SU7Ultra"
  },
  "a_seen": {
   "多家央国企股价跌入1元区国资委出手": {
@@ -29775,5 +29764,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
