@@ -23486,19 +23486,6 @@
    "breaking": true,
    "event_id": "e:新机发布会直接报国补价",
    "batch_window": 14
-  },
-  {
-   "key": "spacexcovertlyusedanthropicaitotraingrok",
-   "title": "SpaceX covertly used Anthropic AI to train Grok",
-   "rating": "A",
-   "score": 76.5,
-   "angle": "拆解SpaceX与Anthropic争议，透视AI巨头资源争夺战",
-   "hook_reason": "马斯克用SpaceX偷训Grok引战，巨头AI内斗",
-   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:spacexcovertlyusedanthropicaitotraingrok",
-   "batch_window": 4
   }
  ],
  "pushed": [
@@ -26555,7 +26542,8 @@
   "媒体曝张一鸣称字节不应依赖蒸馏应长期自主研发追上第一梯队还需三四年目前差距和核心难点在哪",
   "西安震感",
   "howllmsworkanintuitiveandvisualguide",
-  "厉娜的工作联系方式变了"
+  "厉娜的工作联系方式变了",
+  "spacexcovertlyusedanthropicaitotraingrok"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29548,7 +29536,8 @@
   "e:媒体曝张一鸣称字节不应依赖蒸馏应长期自主研发追上第一梯队还需三四年目前差距和核心": "媒体曝张一鸣称字节不应依赖蒸馏，应长期自主研发，「追上第一梯队还需三四年」，目前差距和核心难点在哪？",
   "e:西安震感": "西安震感",
   "e:howllmsworkanintuitiveandvisualguide": "How LLMs work, an intuitive and visual guide",
-  "e:厉娜的工作联系方式变了": "厉娜的工作联系方式变了"
+  "e:厉娜的工作联系方式变了": "厉娜的工作联系方式变了",
+  "e:spacexcovertlyusedanthropicaitotraingrok": "SpaceX covertly used Anthropic AI to train Grok"
  },
  "a_seen": {
   "howllmsworkanintuitiveandvisualguide": {
@@ -29567,9 +29556,9 @@
    "key": "spacexcovertlyusedanthropicaitotraingrok",
    "title": "SpaceX covertly used Anthropic AI to train Grok",
    "rating": "A",
-   "score": 76.5,
-   "angle": "拆解SpaceX与Anthropic争议，透视AI巨头资源争夺战",
-   "hook_reason": "马斯克用SpaceX偷训Grok引战，巨头AI内斗",
+   "score": 75.6,
+   "angle": "独家揭秘：SpaceX如何用Anthropic训练Grok，马斯克AI帝国扩张内幕",
+   "hook_reason": "马斯克背刺AI同行，商业帝国暗战揭秘",
    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
    "track": "科技",
    "breaking": true,
@@ -29577,5 +29566,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 4
+ "a_pushed_window": 5
 }
