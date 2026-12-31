@@ -23436,19 +23436,6 @@
    "batch_window": 14
   },
   {
-   "key": "长鑫科技闯入无人区",
-   "title": "长鑫科技闯入“无人区”",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "深度解析长鑫科技在DRAM领域的技术突围，及其对全球半导体格局的冲击。",
-   "hook_reason": "国产存储芯片突破技术封锁，引发民族自豪感与科技自信。",
-   "url": "https://www.toutiao.com/trending/7724410462921621567/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:长鑫科技闯入无人区",
-   "batch_window": 9
-  },
-  {
    "key": "策划小米su7对撞测试博主获刑",
    "title": "策划小米SU7对撞测试博主获刑",
    "rating": "A",
@@ -26534,7 +26521,8 @@
   "passkeysarenotatrap",
   "汪峰发长文谈儿女",
   "amazonisguttingitsaidivisionafteb951f455",
-  "查颈椎被医生建议顺便查脑子"
+  "查颈椎被医生建议顺便查脑子",
+  "长鑫科技闯入无人区"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29532,7 +29520,8 @@
   "e:passkeysarenotatrap": "Passkeys are not a trap",
   "e:汪峰发长文谈儿女": "汪峰发长文谈儿女",
   "e:amazonisguttingitsaidivisionaftersustain": "Amazon Is Gutting Its AI Division After Sustained Failure",
-  "e:查颈椎被医生建议顺便查脑子": "查颈椎被医生建议顺便查脑子"
+  "e:查颈椎被医生建议顺便查脑子": "查颈椎被医生建议顺便查脑子",
+  "e:长鑫科技闯入无人区": "长鑫科技闯入“无人区”"
  },
  "a_seen": {
   "howllmsworkanintuitiveandvisualguide": {
@@ -29597,5 +29586,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
