@@ -23304,6 +23304,19 @@
    "breaking": true,
    "event_id": "e:马斯克称grok5已超越所有公开模型",
    "batch_window": 12
+  },
+  {
+   "key": "grok5",
+   "title": "Grok 5",
+   "rating": "A",
+   "score": 75.85,
+   "angle": "Grok 5首发表现与行业格局影响",
+   "hook_reason": "xAI新模型Grok 5登顶热议，AI圈大新闻",
+   "url": "https://spacexsi.com/news/grok-5",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:grok5",
+   "batch_window": 6
   }
  ],
  "pushed": [
@@ -29451,6 +29464,18 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:mostfrontierlabsaretrackingyouandyoucann"
+  },
+  "grok5": {
+   "key": "grok5",
+   "title": "Grok 5",
+   "rating": "A",
+   "score": 75.85,
+   "angle": "Grok 5首发表现与行业格局影响",
+   "hook_reason": "xAI新模型Grok 5登顶热议，AI圈大新闻",
+   "url": "https://spacexsi.com/news/grok-5",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:grok5"
   }
  },
  "breaking_count": 10,
