@@ -22175,19 +22175,6 @@
    "batch_window": 12
   },
   {
-   "key": "如何评价anthropic公布数百条ai生物学猜想并配套1亿美元资助科学家验证",
-   "title": "如何评价 Anthropic 公布数百条 AI 生物学猜想，并配套 1 亿美元资助科学家验证？",
-   "rating": "A",
-   "score": 74.51,
-   "angle": "解析Anthropic 1亿美元资助验证AI猜想，探讨AI驱动科学发现的商业与产业落地逻辑",
-   "hook_reason": "1亿美元资助验证AI猜想，颠覆传统科研范式，利益相关。",
-   "url": "https://www.zhihu.com/question/2117063508026249260",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:如何评价anthropic公布数百条ai生物学猜想并配套1亿美元资助科学家验证",
-   "batch_window": 13
-  },
-  {
    "key": "微信回应安卓版本可被攻破",
    "title": "微信回应“安卓版本可被攻破”",
    "rating": "A",
@@ -26516,7 +26503,8 @@
   "aianalysisofctscansfinds429ofpat19de7155",
   "人社局回应小学无薪酬招跟岗教师",
   "影石高管炮轰大疆",
-  "代体检卖家称1天收入可达七八万"
+  "代体检卖家称1天收入可达七八万",
+  "如何评价anthropic公布数百条ai生物学猜想并配套1亿美元资助科学家验证"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29522,7 +29510,8 @@
   "e:aianalysisofctscansfinds429ofpatientshav": "AI analysis of CT scans finds 42.9% of patients have coronary inflammation",
   "e:人社局回应小学无薪酬招跟岗教师": "人社局回应小学无薪酬招跟岗教师",
   "e:影石高管炮轰大疆": "影石高管炮轰大疆",
-  "e:代体检卖家称1天收入可达七八万": "代体检卖家称1天收入可达七八万"
+  "e:代体检卖家称1天收入可达七八万": "代体检卖家称1天收入可达七八万",
+  "e:如何评价anthropic公布数百条ai生物学猜想并配套1亿美元资助科学家验证": "如何评价 Anthropic 公布数百条 AI 生物学猜想，并配套 1 亿美元资助科学家验证？"
  },
  "a_seen": {
   "howllmsworkanintuitiveandvisualguide": {
@@ -29659,5 +29648,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 17
+ "a_pushed_window": 18
 }
