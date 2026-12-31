@@ -23436,19 +23436,6 @@
    "batch_window": 14
   },
   {
-   "key": "策划小米su7对撞测试博主获刑",
-   "title": "策划小米SU7对撞测试博主获刑",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "小米SU7测试博主涉刑案，科技自媒体边界与车企舆情应对引行业反思",
-   "hook_reason": "博主策划小米SU7对撞测试竟获刑，科技圈罕见司法案件引热议",
-   "url": "https://s.weibo.com/weibo?q=策划小米SU7对撞测试博主获刑",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:策划小米su7对撞测试博主获刑",
-   "batch_window": 9
-  },
-  {
    "key": "31国发言仅一国完全支持美国",
    "title": "31国发言 仅一国完全支持美国",
    "rating": "A",
@@ -26522,7 +26509,8 @@
   "汪峰发长文谈儿女",
   "amazonisguttingitsaidivisionafteb951f455",
   "查颈椎被医生建议顺便查脑子",
-  "长鑫科技闯入无人区"
+  "长鑫科技闯入无人区",
+  "策划小米su7对撞测试博主获刑"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29521,7 +29509,8 @@
   "e:汪峰发长文谈儿女": "汪峰发长文谈儿女",
   "e:amazonisguttingitsaidivisionaftersustain": "Amazon Is Gutting Its AI Division After Sustained Failure",
   "e:查颈椎被医生建议顺便查脑子": "查颈椎被医生建议顺便查脑子",
-  "e:长鑫科技闯入无人区": "长鑫科技闯入“无人区”"
+  "e:长鑫科技闯入无人区": "长鑫科技闯入“无人区”",
+  "e:策划小米su7对撞测试博主获刑": "策划小米SU7对撞测试博主获刑"
  },
  "a_seen": {
   "howllmsworkanintuitiveandvisualguide": {
@@ -29586,5 +29575,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
