@@ -1,7 +1,7 @@
 {
- "date": "2026-12-31",
- "daily_done": true,
- "alert_date": "2026-12-31",
+ "date": "2027-01-01",
+ "daily_done": false,
+ "alert_date": "2027-01-01",
  "a_pending": [
   {
    "key": "曾预警金融危机的whitney称美国经济有暗伤ai投资热恐是纸牌屋",
@@ -21304,19 +21304,6 @@
    "batch_window": 20
   },
   {
-   "key": "特斯拉fsd终于要进中国了",
-   "title": "特斯拉FSD终于要进中国了",
-   "rating": "A",
-   "score": 74.09,
-   "angle": "深度解析FSD入华的技术合规壁垒及国产智驾面临的生死存亡挑战",
-   "hook_reason": "特斯拉FSD落地中国，颠覆国内智能驾驶格局",
-   "url": "https://s.weibo.com/weibo?q=特斯拉FSD终于要进中国了",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:特斯拉fsd终于要进中国了",
-   "batch_window": 21
-  },
-  {
    "key": "调整消费税",
    "title": "调整消费税",
    "rating": "A",
@@ -26457,7 +26444,18 @@
   "腾讯全员投身ai时代",
   "如何评价minimax发布的模型m4",
   "国防部批驳抹黑中国日剧",
-  "最强厄尔尼诺将如何影响中国"
+  "最强厄尔尼诺将如何影响中国",
+  "chatgptdesktopuploadslocalcodewi752ac517",
+  "肖战ending美成啥样了",
+  "鞠婧祎公主切少女暴君",
+  "goodenoughlocalinferenceonmac",
+  "jdcomtotrain100kengineerstorunrobotsremotely",
+  "香料航空继续寻求最高550亿印度卢比的融资",
+  "马斯克炮轰纽约时报",
+  "贝儿难听",
+  "湖南卫视杀疯了",
+  "新西兰率先迈入2027年",
+  "特斯拉fsd终于要进中国了"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29469,154 +29467,33 @@
   "e:腾讯全员投身ai时代": "腾讯全员投身AI时代",
   "e:如何评价minimax发布的模型m4": "如何评价Minimax 发布的模型 M4？",
   "e:国防部批驳抹黑中国日剧": "国防部批驳抹黑中国日剧",
-  "e:最强厄尔尼诺将如何影响中国": "最强厄尔尼诺将如何影响中国"
+  "e:最强厄尔尼诺将如何影响中国": "最强厄尔尼诺将如何影响中国",
+  "e:chatgptdesktopuploadslocalcodewithtraini": "ChatGPT Desktop uploads local code with training and analytics off",
+  "e:肖战ending美成啥样了": "肖战ending美成啥样了",
+  "e:鞠婧祎公主切少女暴君": "鞠婧祎公主切 少女暴君",
+  "e:goodenoughlocalinferenceonmac": "\"Good Enough\" Local Inference on Mac",
+  "e:jdcomtotrain100kengineerstorunrobotsremo": "JD.com to train 100k engineers to run robots remotely",
+  "e:香料航空继续寻求最高550亿印度卢比的融资": "香料航空继续寻求最高550亿印度卢比的融资。",
+  "e:马斯克炮轰纽约时报": "马斯克炮轰纽约时报",
+  "e:贝儿难听": "贝儿 难听",
+  "e:湖南卫视杀疯了": "湖南卫视杀疯了",
+  "e:新西兰率先迈入2027年": "新西兰率先迈入2027年",
+  "e:特斯拉fsd终于要进中国了": "特斯拉FSD终于要进中国了"
  },
  "a_seen": {
-  "howllmsworkanintuitiveandvisualguide": {
-   "key": "howllmsworkanintuitiveandvisualguide",
-   "title": "How LLMs work, an intuitive and visual guide",
+  "chatgptdesktopuploadslocalcodewi752ac517": {
+   "key": "chatgptdesktopuploadslocalcodewi752ac517",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
    "rating": "A",
-   "score": 76.5,
-   "angle": "从HackerNews热帖切入，用图解化视角拆解LLM核心机制，科普技术普惠",
-   "hook_reason": "用极简视觉拆解大模型底层逻辑，满足技术好奇心。",
-   "url": "https://www.jonathanlhuang.com/llms/",
+   "score": 80.5,
+   "angle": "拆解桌面版ChatGPT默认行为：训练与分析关闭仍上传代码，隐私承诺与实现的落差",
+   "hook_reason": "隐私开关形同虚设，本地代码被上传，用户安全感被击穿",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
    "track": "科技",
    "breaking": true,
-   "event_id": "e:howllmsworkanintuitiveandvisualguide"
-  },
-  "spacexcovertlyusedanthropicaitotraingrok": {
-   "key": "spacexcovertlyusedanthropicaitotraingrok",
-   "title": "SpaceX covertly used Anthropic AI to train Grok",
-   "rating": "A",
-   "score": 75.6,
-   "angle": "独家揭秘：SpaceX如何用Anthropic训练Grok，马斯克AI帝国扩张内幕",
-   "hook_reason": "马斯克背刺AI同行，商业帝国暗战揭秘",
-   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:spacexcovertlyusedanthropicaitotraingrok"
-  },
-  "长鑫科技闯入无人区": {
-   "key": "长鑫科技闯入无人区",
-   "title": "长鑫科技闯入“无人区”",
-   "rating": "A",
-   "score": 81.8,
-   "angle": "长鑫科技在“无人区”的技术突围：从跟随到领跑，解析国产存储硬实力",
-   "hook_reason": "国产存储芯片突破封锁，打破垄断，民族自豪感强",
-   "url": "https://www.toutiao.com/trending/7724410462921621567/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:长鑫科技闯入无人区"
-  },
-  "策划小米su7对撞测试博主获刑": {
-   "key": "策划小米su7对撞测试博主获刑",
-   "title": "策划小米SU7对撞测试博主获刑",
-   "rating": "A",
-   "score": 87.95,
-   "angle": "揭秘策划事故背后的流量黑产与法律红线",
-   "hook_reason": "博主策划车祸还获刑，颠覆认知，悬念拉满",
-   "url": "https://s.weibo.com/weibo?q=策划小米SU7对撞测试博主获刑",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:策划小米su7对撞测试博主获刑"
-  },
-  "31国发言仅一国完全支持美国": {
-   "key": "31国发言仅一国完全支持美国",
-   "title": "31国发言 仅一国完全支持美国",
-   "rating": "A",
-   "score": 87.75,
-   "angle": "深挖31国背后的利益博弈，解析为何多数国家保持中立或反对，反映国际风向转变。",
-   "hook_reason": "31国仅1国支持，强烈反差戳中民众对国际局势及国家立场的关切。",
-   "url": "https://www.toutiao.com/trending/7724346368914882594/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:31国发言仅一国完全支持美国"
-  },
-  "怎么看纽约时报曝grok秘密蒸馏claude模型超一年马斯克爆粗回应": {
-   "key": "怎么看纽约时报曝grok秘密蒸馏claude模型超一年马斯克爆粗回应",
-   "title": "怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？",
-   "rating": "A",
-   "score": 69.09,
-   "angle": "扒开“蒸馏”黑幕：为何巨头互相指控？马斯克爆粗背后的技术焦虑与商业博弈",
-   "hook_reason": "巨头互相指控蒸馏，马斯克爆粗，吃瓜与干货并存",
-   "url": "https://www.zhihu.com/question/2121886807457521907",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:怎么看纽约时报曝grok秘密蒸馏claude模型超一年马斯克爆粗回应"
-  },
-  "如何评价清华近10届特奖公开论文核查报告479有严重问题236开源代码与正文矛盾": {
-   "key": "如何评价清华近10届特奖公开论文核查报告479有严重问题236开源代码与正文矛盾",
-   "title": "如何评价清华近10届特奖公开论文核查报告：47.9%有严重问题，23.6%开源代码与正文矛盾？",
-   "rating": "A",
-   "score": 79.5,
-   "angle": "拆解47.9%论文问题与23.6%代码矛盾，剖析名校学术生态危机",
-   "hook_reason": "47.9%特奖论文有严重问题，学术光环与硬核数据冲突",
-   "url": "https://www.zhihu.com/question/2121661885879788240",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:如何评价清华近10届特奖公开论文核查报告479有严重问题236开源代码与正文矛盾"
-  },
-  "车主喊话李斌回应十年前承诺": {
-   "key": "车主喊话李斌回应十年前承诺",
-   "title": "车主喊话李斌回应十年前承诺",
-   "rating": "A",
-   "score": 45.05,
-   "angle": "复盘十年前承诺，解析蔚来早期营销陷阱与当前品牌危机",
-   "hook_reason": "昔日承诺未兑现，车主公开喊话打脸企业家",
-   "url": "https://s.weibo.com/weibo?q=车主喊话李斌回应十年前承诺",
-   "track": "大咖发言",
-   "breaking": true,
-   "event_id": "e:车主喊话李斌回应十年前承诺"
-  },
-  "马斯克称grok5已超越所有公开模型": {
-   "key": "马斯克称grok5已超越所有公开模型",
-   "title": "马斯克称Grok5已超越所有公开模型",
-   "rating": "A",
-   "score": 44.4,
-   "angle": "拆解Grok5技术突破与马斯克营销话术背后的竞争格局",
-   "hook_reason": "马斯克豪言登顶，AI圈炸锅",
-   "url": "https://s.weibo.com/weibo?q=马斯克称Grok5已超越所有公开模型",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:马斯克称grok5已超越所有公开模型"
-  },
-  "影石高管炮轰大疆": {
-   "key": "影石高管炮轰大疆",
-   "title": "影石高管炮轰大疆",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "影石与大疆高管互撕背后：国产影像硬件双雄的生死博弈与江湖恩怨",
-   "hook_reason": "影石高管公开炮轰大疆，科技巨头高管罕见互撕，冲突性极强，吸引吃瓜群众",
-   "url": "https://s.weibo.com/weibo?q=影石高管炮轰大疆",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:影石高管炮轰大疆"
-  },
-  "代体检卖家称1天收入可达七八万": {
-   "key": "代体检卖家称1天收入可达七八万",
-   "title": "代体检卖家称1天收入可达七八万",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "深挖代体检背后黑色产业链与监管真空",
-   "hook_reason": "揭秘灰色产业链，高收入反差引发好奇",
-   "url": "https://s.weibo.com/weibo?q=代体检卖家称1天收入可达七八万",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:代体检卖家称1天收入可达七八万"
-  },
-  "腾讯全员投身ai时代": {
-   "key": "腾讯全员投身ai时代",
-   "title": "腾讯全员投身AI时代",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "腾讯全员押注AI，普通员工是受害者还是受益者？",
-   "hook_reason": "互联网巨头战略转向，员工命运与AI浪潮深度绑定。",
-   "url": "https://s.weibo.com/weibo?q=腾讯全员投身AI时代",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:腾讯全员投身ai时代"
+   "event_id": "e:chatgptdesktopuploadslocalcodewithtraini"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 23
+ "a_pushed_window": 0
 }
