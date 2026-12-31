@@ -23449,19 +23449,6 @@
    "batch_window": 12
   },
   {
-   "key": "影石高管炮轰大疆",
-   "title": "影石高管炮轰大疆",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "影石与大疆高管互撕背后：国产影像硬件双雄的生死博弈与江湖恩怨",
-   "hook_reason": "影石高管公开炮轰大疆，科技巨头高管罕见互撕，冲突性极强，吸引吃瓜群众",
-   "url": "https://s.weibo.com/weibo?q=影石高管炮轰大疆",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:影石高管炮轰大疆",
-   "batch_window": 15
-  },
-  {
    "key": "代体检卖家称1天收入可达七八万",
    "title": "代体检卖家称1天收入可达七八万",
    "rating": "A",
@@ -26540,7 +26527,8 @@
   "31国发言仅一国完全支持美国",
   "如何评价清华近10届特奖公开论文核查报告479有严重问题236开源代码与正文矛盾",
   "aianalysisofctscansfinds429ofpat19de7155",
-  "人社局回应小学无薪酬招跟岗教师"
+  "人社局回应小学无薪酬招跟岗教师",
+  "影石高管炮轰大疆"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29544,7 +29532,8 @@
   "e:31国发言仅一国完全支持美国": "31国发言 仅一国完全支持美国",
   "e:如何评价清华近10届特奖公开论文核查报告479有严重问题236开源代码与正文矛盾": "如何评价清华近10届特奖公开论文核查报告：47.9%有严重问题，23.6%开源代码与正文矛盾？",
   "e:aianalysisofctscansfinds429ofpatientshav": "AI analysis of CT scans finds 42.9% of patients have coronary inflammation",
-  "e:人社局回应小学无薪酬招跟岗教师": "人社局回应小学无薪酬招跟岗教师"
+  "e:人社局回应小学无薪酬招跟岗教师": "人社局回应小学无薪酬招跟岗教师",
+  "e:影石高管炮轰大疆": "影石高管炮轰大疆"
  },
  "a_seen": {
   "howllmsworkanintuitiveandvisualguide": {
@@ -29681,5 +29670,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 15
+ "a_pushed_window": 16
 }
