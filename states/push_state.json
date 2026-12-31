@@ -12789,19 +12789,6 @@
    "batch_window": 16
   },
   {
-   "key": "最强厄尔尼诺将如何影响中国",
-   "title": "最强厄尔尼诺将如何影响中国",
-   "rating": "A",
-   "score": 74.33,
-   "angle": "最强厄尔尼诺历史对比+今年中国气温/农作物/水电/物价影响链拆解",
-   "hook_reason": "超强厄尔尼诺直击民生，气温/农业/水价人人相关",
-   "url": "https://search.bilibili.com/all?keyword=最强厄尔尼诺将如何影响中国",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:最强厄尔尼诺将如何影响中国",
-   "batch_window": 18
-  },
-  {
    "key": "曝短剧顶流刘念涉嫌刑事犯罪遭调查",
    "title": "曝短剧顶流刘念涉嫌刑事犯罪遭调查",
    "rating": "A",
@@ -26469,7 +26456,8 @@
   "openaiannualisedrevenues20blesstddcb5d8c",
   "腾讯全员投身ai时代",
   "如何评价minimax发布的模型m4",
-  "国防部批驳抹黑中国日剧"
+  "国防部批驳抹黑中国日剧",
+  "最强厄尔尼诺将如何影响中国"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29480,7 +29468,8 @@
   "e:openaiannualisedrevenues20blessthanprevi": "OpenAI annualised revenues $20B less than previously signalled",
   "e:腾讯全员投身ai时代": "腾讯全员投身AI时代",
   "e:如何评价minimax发布的模型m4": "如何评价Minimax 发布的模型 M4？",
-  "e:国防部批驳抹黑中国日剧": "国防部批驳抹黑中国日剧"
+  "e:国防部批驳抹黑中国日剧": "国防部批驳抹黑中国日剧",
+  "e:最强厄尔尼诺将如何影响中国": "最强厄尔尼诺将如何影响中国"
  },
  "a_seen": {
   "howllmsworkanintuitiveandvisualguide": {
@@ -29629,5 +29618,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
