@@ -7823,19 +7823,6 @@
    "batch_window": 6
   },
   {
-   "key": "aianalysisofctscansfinds429ofpat19de7155",
-   "title": "AI analysis of CT scans finds 42.9% of patients have coronary inflammation",
-   "rating": "A",
-   "score": 74.6,
-   "angle": "AI技术揭示隐藏健康风险，42.9%无症状人群存在冠状动脉炎症，颠覆'没症状=健康'认知",
-   "hook_reason": "AI体检发现近半数人心脏有隐患，人人自危的健康冲击",
-   "url": "https://www.biograph.com/newsroom/biograph-completes-first-u.s.-study-with-caristo-diagnostics%E2%80%99-ai-powered-coronary-inflammation-detection-finding-risk-in-over-42-of-asymptomatic-patients",
-   "track": "社会热点",
-   "breaking": false,
-   "event_id": "e:aianalysisofctscansfinds429ofpatientshav",
-   "batch_window": 7
-  },
-  {
    "key": "震区酒店前台整个房子抖起来了",
    "title": "震区酒店前台：整个房子抖起来了",
    "rating": "A",
@@ -26538,7 +26525,8 @@
   "长鑫科技闯入无人区",
   "策划小米su7对撞测试博主获刑",
   "31国发言仅一国完全支持美国",
-  "如何评价清华近10届特奖公开论文核查报告479有严重问题236开源代码与正文矛盾"
+  "如何评价清华近10届特奖公开论文核查报告479有严重问题236开源代码与正文矛盾",
+  "aianalysisofctscansfinds429ofpat19de7155"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29540,7 +29528,8 @@
   "e:长鑫科技闯入无人区": "长鑫科技闯入“无人区”",
   "e:策划小米su7对撞测试博主获刑": "策划小米SU7对撞测试博主获刑",
   "e:31国发言仅一国完全支持美国": "31国发言 仅一国完全支持美国",
-  "e:如何评价清华近10届特奖公开论文核查报告479有严重问题236开源代码与正文矛盾": "如何评价清华近10届特奖公开论文核查报告：47.9%有严重问题，23.6%开源代码与正文矛盾？"
+  "e:如何评价清华近10届特奖公开论文核查报告479有严重问题236开源代码与正文矛盾": "如何评价清华近10届特奖公开论文核查报告：47.9%有严重问题，23.6%开源代码与正文矛盾？",
+  "e:aianalysisofctscansfinds429ofpatientshav": "AI analysis of CT scans finds 42.9% of patients have coronary inflammation"
  },
  "a_seen": {
   "howllmsworkanintuitiveandvisualguide": {
@@ -29653,5 +29642,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 13
+ "a_pushed_window": 14
 }
