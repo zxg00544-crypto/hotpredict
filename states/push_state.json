@@ -23304,19 +23304,6 @@
    "breaking": true,
    "event_id": "e:马斯克称grok5已超越所有公开模型",
    "batch_window": 12
-  },
-  {
-   "key": "grok5",
-   "title": "Grok 5",
-   "rating": "A",
-   "score": 75.85,
-   "angle": "Grok 5首发表现与行业格局影响",
-   "hook_reason": "xAI新模型Grok 5登顶热议，AI圈大新闻",
-   "url": "https://spacexsi.com/news/grok-5",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:grok5",
-   "batch_window": 6
   }
  ],
  "pushed": [
@@ -26409,7 +26396,8 @@
   "如何看待刚炒完黎曼猜想的anthropic在美股借黄仁勋回归反弹时独自下跌黄仁勋与达里奥有何竞合",
   "mostfrontierlabsaretrackingyouanc55ec997",
   "李彦宏ai的最终价值在应用层",
-  "颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不端吗"
+  "颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不端吗",
+  "grok5"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29438,7 +29426,8 @@
   "e:如何看待刚炒完黎曼猜想的anthropic在美股借黄仁勋回归反弹时独自下跌黄仁勋": "如何看待刚炒完黎曼猜想的Anthropic，在美股借黄仁勋回归反弹时独自下跌？黄仁勋与达里奥有何竞合？",
   "e:mostfrontierlabsaretrackingyouandyoucann": "Most frontier labs are tracking you, and you cannot stop them",
   "e:李彦宏ai的最终价值在应用层": "李彦宏：AI的最终价值在应用层",
-  "e:颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不": "颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？"
+  "e:颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不": "颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？",
+  "e:grok5": "Grok 5"
  },
  "a_seen": {
   "chatgptdesktopuploadslocalcodewi752ac517": {
@@ -29479,5 +29468,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 6
+ "a_pushed_window": 7
 }
