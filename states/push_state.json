@@ -23460,6 +23460,19 @@
    "breaking": true,
    "event_id": "e:影石高管炮轰大疆",
    "batch_window": 15
+  },
+  {
+   "key": "代体检卖家称1天收入可达七八万",
+   "title": "代体检卖家称1天收入可达七八万",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "深挖代体检背后黑色产业链与监管真空",
+   "hook_reason": "揭秘灰色产业链，高收入反差引发好奇",
+   "url": "https://s.weibo.com/weibo?q=代体检卖家称1天收入可达七八万",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:代体检卖家称1天收入可达七八万",
+   "batch_window": 15
   }
  ],
  "pushed": [
@@ -29653,6 +29666,18 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:影石高管炮轰大疆"
+  },
+  "代体检卖家称1天收入可达七八万": {
+   "key": "代体检卖家称1天收入可达七八万",
+   "title": "代体检卖家称1天收入可达七八万",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "深挖代体检背后黑色产业链与监管真空",
+   "hook_reason": "揭秘灰色产业链，高收入反差引发好奇",
+   "url": "https://s.weibo.com/weibo?q=代体检卖家称1天收入可达七八万",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:代体检卖家称1天收入可达七八万"
   }
  },
  "breaking_count": 10,
