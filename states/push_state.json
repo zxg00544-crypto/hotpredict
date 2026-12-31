@@ -23436,17 +23436,56 @@
    "batch_window": 14
   },
   {
-   "key": "31国发言仅一国完全支持美国",
-   "title": "31国发言 仅一国完全支持美国",
+   "key": "怎么看纽约时报曝grok秘密蒸馏claude模型超一年马斯克爆粗回应",
+   "title": "怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？",
    "rating": "A",
-   "score": 88.5,
-   "angle": "剖析美国外交孤立的深层原因及对中国地缘政治的潜在影响",
-   "hook_reason": "31国仅1国支持美国，极化格局引发强烈情绪与立场共鸣",
-   "url": "https://www.toutiao.com/trending/7724346368914882594/",
-   "track": "社会热点",
+   "score": 69.09,
+   "angle": "扒开“蒸馏”黑幕：为何巨头互相指控？马斯克爆粗背后的技术焦虑与商业博弈",
+   "hook_reason": "巨头互相指控蒸馏，马斯克爆粗，吃瓜与干货并存",
+   "url": "https://www.zhihu.com/question/2121886807457521907",
+   "track": "科技",
    "breaking": true,
-   "event_id": "e:31国发言仅一国完全支持美国",
-   "batch_window": 9
+   "event_id": "e:怎么看纽约时报曝grok秘密蒸馏claude模型超一年马斯克爆粗回应",
+   "batch_window": 12
+  },
+  {
+   "key": "如何评价清华近10届特奖公开论文核查报告479有严重问题236开源代码与正文矛盾",
+   "title": "如何评价清华近10届特奖公开论文核查报告：47.9%有严重问题，23.6%开源代码与正文矛盾？",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "拆解47.9%论文问题与23.6%代码矛盾，剖析名校学术生态危机",
+   "hook_reason": "47.9%特奖论文有严重问题，学术光环与硬核数据冲突",
+   "url": "https://www.zhihu.com/question/2121661885879788240",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何评价清华近10届特奖公开论文核查报告479有严重问题236开源代码与正文矛盾",
+   "batch_window": 12
+  },
+  {
+   "key": "车主喊话李斌回应十年前承诺",
+   "title": "车主喊话李斌回应十年前承诺",
+   "rating": "A",
+   "score": 45.05,
+   "angle": "复盘十年前承诺，解析蔚来早期营销陷阱与当前品牌危机",
+   "hook_reason": "昔日承诺未兑现，车主公开喊话打脸企业家",
+   "url": "https://s.weibo.com/weibo?q=车主喊话李斌回应十年前承诺",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:车主喊话李斌回应十年前承诺",
+   "batch_window": 12
+  },
+  {
+   "key": "马斯克称grok5已超越所有公开模型",
+   "title": "马斯克称Grok5已超越所有公开模型",
+   "rating": "A",
+   "score": 44.4,
+   "angle": "拆解Grok5技术突破与马斯克营销话术背后的竞争格局",
+   "hook_reason": "马斯克豪言登顶，AI圈炸锅",
+   "url": "https://s.weibo.com/weibo?q=马斯克称Grok5已超越所有公开模型",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克称grok5已超越所有公开模型",
+   "batch_window": 12
   }
  ],
  "pushed": [
@@ -26510,7 +26549,8 @@
   "amazonisguttingitsaidivisionafteb951f455",
   "查颈椎被医生建议顺便查脑子",
   "长鑫科技闯入无人区",
-  "策划小米su7对撞测试博主获刑"
+  "策划小米su7对撞测试博主获刑",
+  "31国发言仅一国完全支持美国"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29510,7 +29550,8 @@
   "e:amazonisguttingitsaidivisionaftersustain": "Amazon Is Gutting Its AI Division After Sustained Failure",
   "e:查颈椎被医生建议顺便查脑子": "查颈椎被医生建议顺便查脑子",
   "e:长鑫科技闯入无人区": "长鑫科技闯入“无人区”",
-  "e:策划小米su7对撞测试博主获刑": "策划小米SU7对撞测试博主获刑"
+  "e:策划小米su7对撞测试博主获刑": "策划小米SU7对撞测试博主获刑",
+  "e:31国发言仅一国完全支持美国": "31国发言 仅一国完全支持美国"
  },
  "a_seen": {
   "howllmsworkanintuitiveandvisualguide": {
@@ -29572,8 +29613,56 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:31国发言仅一国完全支持美国"
+  },
+  "怎么看纽约时报曝grok秘密蒸馏claude模型超一年马斯克爆粗回应": {
+   "key": "怎么看纽约时报曝grok秘密蒸馏claude模型超一年马斯克爆粗回应",
+   "title": "怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？",
+   "rating": "A",
+   "score": 69.09,
+   "angle": "扒开“蒸馏”黑幕：为何巨头互相指控？马斯克爆粗背后的技术焦虑与商业博弈",
+   "hook_reason": "巨头互相指控蒸馏，马斯克爆粗，吃瓜与干货并存",
+   "url": "https://www.zhihu.com/question/2121886807457521907",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:怎么看纽约时报曝grok秘密蒸馏claude模型超一年马斯克爆粗回应"
+  },
+  "如何评价清华近10届特奖公开论文核查报告479有严重问题236开源代码与正文矛盾": {
+   "key": "如何评价清华近10届特奖公开论文核查报告479有严重问题236开源代码与正文矛盾",
+   "title": "如何评价清华近10届特奖公开论文核查报告：47.9%有严重问题，23.6%开源代码与正文矛盾？",
+   "rating": "A",
+   "score": 79.5,
+   "angle": "拆解47.9%论文问题与23.6%代码矛盾，剖析名校学术生态危机",
+   "hook_reason": "47.9%特奖论文有严重问题，学术光环与硬核数据冲突",
+   "url": "https://www.zhihu.com/question/2121661885879788240",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何评价清华近10届特奖公开论文核查报告479有严重问题236开源代码与正文矛盾"
+  },
+  "车主喊话李斌回应十年前承诺": {
+   "key": "车主喊话李斌回应十年前承诺",
+   "title": "车主喊话李斌回应十年前承诺",
+   "rating": "A",
+   "score": 45.05,
+   "angle": "复盘十年前承诺，解析蔚来早期营销陷阱与当前品牌危机",
+   "hook_reason": "昔日承诺未兑现，车主公开喊话打脸企业家",
+   "url": "https://s.weibo.com/weibo?q=车主喊话李斌回应十年前承诺",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:车主喊话李斌回应十年前承诺"
+  },
+  "马斯克称grok5已超越所有公开模型": {
+   "key": "马斯克称grok5已超越所有公开模型",
+   "title": "马斯克称Grok5已超越所有公开模型",
+   "rating": "A",
+   "score": 44.4,
+   "angle": "拆解Grok5技术突破与马斯克营销话术背后的竞争格局",
+   "hook_reason": "马斯克豪言登顶，AI圈炸锅",
+   "url": "https://s.weibo.com/weibo?q=马斯克称Grok5已超越所有公开模型",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克称grok5已超越所有公开模型"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
