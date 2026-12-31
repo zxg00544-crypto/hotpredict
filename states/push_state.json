@@ -23330,19 +23330,6 @@
    "breaking": true,
    "event_id": "e:马斯克称grok5已超越所有公开模型",
    "batch_window": 12
-  },
-  {
-   "key": "mostfrontierlabsaretrackingyouanc55ec997",
-   "title": "Most frontier labs are tracking you, and you cannot stop them",
-   "rating": "A",
-   "score": 75.9,
-   "angle": "揭秘AI巨头监控手段，解析用户隐私困境与反抗可能性",
-   "hook_reason": "前沿AI实验室监控用户数据，隐私失控令人不安",
-   "url": "https://awfulaitools.com/blog",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:mostfrontierlabsaretrackingyouandyoucann",
-   "batch_window": 3
   }
  ],
  "pushed": [
@@ -26432,7 +26419,8 @@
   "特斯拉fsd终于要进中国了",
   "没回消息遭辞退老师加班证据900张",
   "雷军apec现场挨个发名片",
-  "如何看待刚炒完黎曼猜想的anthropic在美股借黄仁勋回归反弹时独自下跌黄仁勋与达里奥有何竞合"
+  "如何看待刚炒完黎曼猜想的anthropic在美股借黄仁勋回归反弹时独自下跌黄仁勋与达里奥有何竞合",
+  "mostfrontierlabsaretrackingyouanc55ec997"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29458,7 +29446,8 @@
   "e:特斯拉fsd终于要进中国了": "特斯拉FSD终于要进中国了",
   "e:没回消息遭辞退老师加班证据900张": "没回消息遭辞退老师加班证据900张",
   "e:雷军apec现场挨个发名片": "雷军APEC现场挨个发名片",
-  "e:如何看待刚炒完黎曼猜想的anthropic在美股借黄仁勋回归反弹时独自下跌黄仁勋": "如何看待刚炒完黎曼猜想的Anthropic，在美股借黄仁勋回归反弹时独自下跌？黄仁勋与达里奥有何竞合？"
+  "e:如何看待刚炒完黎曼猜想的anthropic在美股借黄仁勋回归反弹时独自下跌黄仁勋": "如何看待刚炒完黎曼猜想的Anthropic，在美股借黄仁勋回归反弹时独自下跌？黄仁勋与达里奥有何竞合？",
+  "e:mostfrontierlabsaretrackingyouandyoucann": "Most frontier labs are tracking you, and you cannot stop them"
  },
  "a_seen": {
   "chatgptdesktopuploadslocalcodewi752ac517": {
@@ -29487,5 +29476,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 3
+ "a_pushed_window": 4
 }
