@@ -9942,19 +9942,6 @@
    "batch_window": 7
   },
   {
-   "key": "amazonisguttingitsaidivisionafteb951f455",
-   "title": "Amazon Is Gutting Its AI Division After Sustained Failure",
-   "rating": "A",
-   "score": 74.65,
-   "angle": "亚马逊AI战略溃败启示录：千亿投入打水漂，大厂如何避免AI军备竞赛陷阱？",
-   "hook_reason": "亚马逊豪掷千亿美元做AI却惨败关停，科技巨头这次栽了",
-   "url": "https://futurism.com/artificial-intelligence/amazon-ai-division-failure-nova",
-   "track": "科技",
-   "breaking": false,
-   "event_id": "e:amazonisguttingitsaidivisionaftersustain",
-   "batch_window": 7
-  },
-  {
    "key": "韩国表示多家大型金融投资公司于昨日遭到黑客攻击",
    "title": "韩国表示，多家大型金融投资公司于昨日遭到黑客攻击。",
    "rating": "A",
@@ -26519,7 +26506,8 @@
   "厉娜的工作联系方式变了",
   "spacexcovertlyusedanthropicaitotraingrok",
   "passkeysarenotatrap",
-  "汪峰发长文谈儿女"
+  "汪峰发长文谈儿女",
+  "amazonisguttingitsaidivisionafteb951f455"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29515,7 +29503,8 @@
   "e:厉娜的工作联系方式变了": "厉娜的工作联系方式变了",
   "e:spacexcovertlyusedanthropicaitotraingrok": "SpaceX covertly used Anthropic AI to train Grok",
   "e:passkeysarenotatrap": "Passkeys are not a trap",
-  "e:汪峰发长文谈儿女": "汪峰发长文谈儿女"
+  "e:汪峰发长文谈儿女": "汪峰发长文谈儿女",
+  "e:amazonisguttingitsaidivisionaftersustain": "Amazon Is Gutting Its AI Division After Sustained Failure"
  },
  "a_seen": {
   "howllmsworkanintuitiveandvisualguide": {
@@ -29544,5 +29533,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
