@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "daily_done": false,
+ "daily_done": true,
  "alert_date": "2026-12-31",
  "a_pending": [
   {
@@ -19406,19 +19406,6 @@
    "batch_window": 23
   },
   {
-   "key": "如何评价minimax发布的模型m4",
-   "title": "如何评价Minimax 发布的模型 M4？",
-   "rating": "A",
-   "score": 74.5,
-   "angle": "深度解析Minimax M4架构创新，对比竞品性能，预测对AI行业格局的重塑",
-   "hook_reason": "国产模型冲击全球榜首，颠覆认知的技术突破",
-   "url": "https://www.zhihu.com/question/2111840738552047329",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:如何评价minimax发布的模型m4",
-   "batch_window": 1
-  },
-  {
    "key": "智元机器人最新估值超600亿",
    "title": "智元机器人最新估值超600亿",
    "rating": "A",
@@ -26493,7 +26480,8 @@
   "代体检卖家称1天收入可达七八万",
   "如何评价anthropic公布数百条ai生物学猜想并配套1亿美元资助科学家验证",
   "openaiannualisedrevenues20blesstddcb5d8c",
-  "腾讯全员投身ai时代"
+  "腾讯全员投身ai时代",
+  "如何评价minimax发布的模型m4"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29502,7 +29490,8 @@
   "e:代体检卖家称1天收入可达七八万": "代体检卖家称1天收入可达七八万",
   "e:如何评价anthropic公布数百条ai生物学猜想并配套1亿美元资助科学家验证": "如何评价 Anthropic 公布数百条 AI 生物学猜想，并配套 1 亿美元资助科学家验证？",
   "e:openaiannualisedrevenues20blessthanprevi": "OpenAI annualised revenues $20B less than previously signalled",
-  "e:腾讯全员投身ai时代": "腾讯全员投身AI时代"
+  "e:腾讯全员投身ai时代": "腾讯全员投身AI时代",
+  "e:如何评价minimax发布的模型m4": "如何评价Minimax 发布的模型 M4？"
  },
  "a_seen": {
   "howllmsworkanintuitiveandvisualguide": {
@@ -29651,5 +29640,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 20
+ "a_pushed_window": 21
 }
