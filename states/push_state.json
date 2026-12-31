@@ -23421,19 +23421,6 @@
    "breaking": true,
    "event_id": "e:马斯克称grok5已超越所有公开模型",
    "batch_window": 12
-  },
-  {
-   "key": "腾讯全员投身ai时代",
-   "title": "腾讯全员投身AI时代",
-   "rating": "A",
-   "score": 90.5,
-   "angle": "腾讯全员押注AI，普通员工是受害者还是受益者？",
-   "hook_reason": "互联网巨头战略转向，员工命运与AI浪潮深度绑定。",
-   "url": "https://s.weibo.com/weibo?q=腾讯全员投身AI时代",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:腾讯全员投身ai时代",
-   "batch_window": 19
   }
  ],
  "pushed": [
@@ -26505,7 +26492,8 @@
   "影石高管炮轰大疆",
   "代体检卖家称1天收入可达七八万",
   "如何评价anthropic公布数百条ai生物学猜想并配套1亿美元资助科学家验证",
-  "openaiannualisedrevenues20blesstddcb5d8c"
+  "openaiannualisedrevenues20blesstddcb5d8c",
+  "腾讯全员投身ai时代"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29513,7 +29501,8 @@
   "e:影石高管炮轰大疆": "影石高管炮轰大疆",
   "e:代体检卖家称1天收入可达七八万": "代体检卖家称1天收入可达七八万",
   "e:如何评价anthropic公布数百条ai生物学猜想并配套1亿美元资助科学家验证": "如何评价 Anthropic 公布数百条 AI 生物学猜想，并配套 1 亿美元资助科学家验证？",
-  "e:openaiannualisedrevenues20blessthanprevi": "OpenAI annualised revenues $20B less than previously signalled"
+  "e:openaiannualisedrevenues20blessthanprevi": "OpenAI annualised revenues $20B less than previously signalled",
+  "e:腾讯全员投身ai时代": "腾讯全员投身AI时代"
  },
  "a_seen": {
   "howllmsworkanintuitiveandvisualguide": {
@@ -29662,5 +29651,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 19
+ "a_pushed_window": 20
 }
