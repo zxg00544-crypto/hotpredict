@@ -23371,19 +23371,6 @@
    "batch_window": 9
   },
   {
-   "key": "英伟达2026年市值蒸发252万亿美元",
-   "title": "英伟达2026年市值蒸发2.52万亿美元",
-   "rating": "A",
-   "score": 78.4,
-   "angle": "拆解2.5万亿市值蒸发背后的AI泡沫破裂信号，复盘英伟达估值逻辑失效瞬间。",
-   "hook_reason": "一天2.5万亿蒸发，比沙特GDP还高，科技神话破灭。",
-   "url": "https://www.toutiao.com/trending/7725637223227346442/",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:英伟达2026年市值蒸发252万亿美元",
-   "batch_window": 10
-  },
-  {
    "key": "雷军回应小米汽车2026年销量超43万",
    "title": "雷军回应小米汽车2026年销量超43万",
    "rating": "A",
@@ -23447,6 +23434,32 @@
    "breaking": true,
    "event_id": "e:小米汽车2026年交付量",
    "batch_window": 11
+  },
+  {
+   "key": "129万抗癌针进医保降价超100万",
+   "title": "129万抗癌针进医保 降价超100万",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "129万变医保价：谁在买单？抗癌药降价背后的医保博弈与患者福音",
+   "hook_reason": "天价药进医保，直接关乎生死与钱包，情绪极强",
+   "url": "https://www.baidu.com/s?wd=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:129万抗癌针进医保降价超100万",
+   "batch_window": 13
+  },
+  {
+   "key": "法院裁定恒大地产集团破产哪些信息值得关注那些欠下的债款该怎么办",
+   "title": "法院裁定恒大地产集团破产，哪些信息值得关注？那些欠下的债款该怎么办？",
+   "rating": "A",
+   "score": 78.65,
+   "angle": "深度解析破产清算流程，剖析债务清偿顺序及对银行、供应商、购房者资产的真实影响",
+   "hook_reason": "恒大正式破产，债权人能否拿回钱？影响深远",
+   "url": "https://www.zhihu.com/question/2122256564686025614",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:法院裁定恒大地产集团破产哪些信息值得关注那些欠下的债款该怎么办",
+   "batch_window": 13
   }
  ],
  "pushed": [
@@ -26545,7 +26558,8 @@
   "地平线单月282万颗超英伟达",
   "honesterrorsorfraudaiauditsofsci5688c652",
   "新年贺词里提到哪些事",
-  "chattitlesandlocationdataerroneod2dfa86b"
+  "chattitlesandlocationdataerroneod2dfa86b",
+  "英伟达2026年市值蒸发252万亿美元"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29580,7 +29594,8 @@
   "e:地平线单月282万颗超英伟达": "地平线单月28.2万颗超英伟达",
   "e:honesterrorsorfraudaiauditsofscientificp": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
   "e:新年贺词里提到哪些事": "新年贺词里提到哪些事",
-  "e:chattitlesandlocationdataerroneouslyshar": "Chat titles and location data erroneously shared with fraud prevention provider"
+  "e:chattitlesandlocationdataerroneouslyshar": "Chat titles and location data erroneously shared with fraud prevention provider",
+  "e:英伟达2026年市值蒸发252万亿美元": "英伟达2026年市值蒸发2.52万亿美元"
  },
  "a_seen": {
   "chatgptdesktopuploadslocalcodewi752ac517": {
@@ -29810,8 +29825,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:chattitlesandlocationdataerroneouslyshar"
+  },
+  "129万抗癌针进医保降价超100万": {
+   "key": "129万抗癌针进医保降价超100万",
+   "title": "129万抗癌针进医保 降价超100万",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "129万变医保价：谁在买单？抗癌药降价背后的医保博弈与患者福音",
+   "hook_reason": "天价药进医保，直接关乎生死与钱包，情绪极强",
+   "url": "https://www.baidu.com/s?wd=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:129万抗癌针进医保降价超100万"
+  },
+  "法院裁定恒大地产集团破产哪些信息值得关注那些欠下的债款该怎么办": {
+   "key": "法院裁定恒大地产集团破产哪些信息值得关注那些欠下的债款该怎么办",
+   "title": "法院裁定恒大地产集团破产，哪些信息值得关注？那些欠下的债款该怎么办？",
+   "rating": "A",
+   "score": 78.65,
+   "angle": "深度解析破产清算流程，剖析债务清偿顺序及对银行、供应商、购房者资产的真实影响",
+   "hook_reason": "恒大正式破产，债权人能否拿回钱？影响深远",
+   "url": "https://www.zhihu.com/question/2122256564686025614",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:法院裁定恒大地产集团破产哪些信息值得关注那些欠下的债款该怎么办"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 12
+ "a_pushed_window": 13
 }
