@@ -23473,6 +23473,32 @@
    "breaking": true,
    "event_id": "e:马斯克机器人ai真正难题在于海量视觉信息的实时处理",
    "batch_window": 1
+  },
+  {
+   "key": "tellhntraviscishuttingdownbyjuly2027",
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "rating": "A",
+   "score": 70.97,
+   "angle": "TravisCI倒闭背后的SaaS基础设施脆弱性与迁移指南",
+   "hook_reason": "CI基础设施巨变，开发者需紧急迁移",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:tellhntraviscishuttingdownbyjuly2027",
+   "batch_window": 4
+  },
+  {
+   "key": "英国海军称一艘油轮在霍尔木兹海峡被炮弹击中",
+   "title": "英国海军称，一艘油轮在霍尔木兹海峡被炮弹击中。",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "突发地缘风险落地，复盘油轮遇袭对国际油价、航运保险及全球供应链的连锁冲击。",
+   "hook_reason": "霍尔木兹海峡遇袭，直击全球能源咽喉，油价与避险情绪将剧烈波动。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheutu0024667.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英国海军称一艘油轮在霍尔木兹海峡被炮弹击中",
+   "batch_window": 4
   }
  ],
  "pushed": [
@@ -29708,6 +29734,30 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:trellis3"
+  },
+  "tellhntraviscishuttingdownbyjuly2027": {
+   "key": "tellhntraviscishuttingdownbyjuly2027",
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "rating": "A",
+   "score": 70.97,
+   "angle": "TravisCI倒闭背后的SaaS基础设施脆弱性与迁移指南",
+   "hook_reason": "CI基础设施巨变，开发者需紧急迁移",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:tellhntraviscishuttingdownbyjuly2027"
+  },
+  "英国海军称一艘油轮在霍尔木兹海峡被炮弹击中": {
+   "key": "英国海军称一艘油轮在霍尔木兹海峡被炮弹击中",
+   "title": "英国海军称，一艘油轮在霍尔木兹海峡被炮弹击中。",
+   "rating": "A",
+   "score": 46.8,
+   "angle": "突发地缘风险落地，复盘油轮遇袭对国际油价、航运保险及全球供应链的连锁冲击。",
+   "hook_reason": "霍尔木兹海峡遇袭，直击全球能源咽喉，油价与避险情绪将剧烈波动。",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheutu0024667.d.html",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英国海军称一艘油轮在霍尔木兹海峡被炮弹击中"
   }
  },
  "breaking_count": 10,
