@@ -23293,19 +23293,6 @@
    "batch_window": 12
   },
   {
-   "key": "tattlehnopus55isaggressivlycheckinglicenses",
-   "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-   "rating": "A",
-   "score": 75.7,
-   "angle": "深挖 AI 巨头对开源合规的收紧策略，及对其生态的影响",
-   "hook_reason": "AI 巨头 Opus 5.5 激进检查开源许可证，引发社区震动",
-   "url": "https://news.ycombinator.com/item?id=51139671",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:tattlehnopus55isaggressivlycheckinglicen",
-   "batch_window": 9
-  },
-  {
    "key": "马斯克转发semianalysis创始人帖文否认grok5蒸馏自anthropic模型",
    "title": "马斯克转发SemiAnalysis创始人帖文，否认Grok 5“蒸馏”自Anthropic模型",
    "rating": "A",
@@ -26633,7 +26620,8 @@
   "特朗普称没听说伊朗多地爆炸",
   "比亚迪2026年销售超460万辆",
   "35亿台iphone或面临威胁",
-  "哈梅内伊遇害更多内幕披露亲信被查"
+  "哈梅内伊遇害更多内幕披露亲信被查",
+  "tattlehnopus55isaggressivlycheckinglicenses"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29678,7 +29666,8 @@
   "e:特朗普称没听说伊朗多地爆炸": "特朗普称没听说伊朗多地爆炸",
   "e:比亚迪2026年销售超460万辆": "比亚迪2026年销售超460万辆",
   "e:35亿台iphone或面临威胁": "3.5亿台iPhone或面临威胁",
-  "e:哈梅内伊遇害更多内幕披露亲信被查": "哈梅内伊遇害更多内幕披露 亲信被查"
+  "e:哈梅内伊遇害更多内幕披露亲信被查": "哈梅内伊遇害更多内幕披露 亲信被查",
+  "e:tattlehnopus55isaggressivlycheckinglicen": "Tattle HN: Opus 5.5 is aggressivly checking licenses"
  },
  "a_seen": {
   "chatgptdesktopuploadslocalcodewi752ac517": {
@@ -30103,5 +30092,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 22
+ "a_pushed_window": 23
 }
