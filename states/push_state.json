@@ -23436,19 +23436,6 @@
    "batch_window": 11
   },
   {
-   "key": "129万抗癌针进医保降价超100万",
-   "title": "129万抗癌针进医保 降价超100万",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "129万变医保价：谁在买单？抗癌药降价背后的医保博弈与患者福音",
-   "hook_reason": "天价药进医保，直接关乎生死与钱包，情绪极强",
-   "url": "https://www.baidu.com/s?wd=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:129万抗癌针进医保降价超100万",
-   "batch_window": 13
-  },
-  {
    "key": "法院裁定恒大地产集团破产哪些信息值得关注那些欠下的债款该怎么办",
    "title": "法院裁定恒大地产集团破产，哪些信息值得关注？那些欠下的债款该怎么办？",
    "rating": "A",
@@ -23460,6 +23447,45 @@
    "breaking": true,
    "event_id": "e:法院裁定恒大地产集团破产哪些信息值得关注那些欠下的债款该怎么办",
    "batch_window": 13
+  },
+  {
+   "key": "安徽卫视跨年主持人演员观众都是ai",
+   "title": "安徽卫视跨年主持人演员观众都是AI",
+   "rating": "A",
+   "score": 89.5,
+   "angle": "AI虚拟人全面渗透演艺行业，探讨技术对就业与真实性的冲击",
+   "hook_reason": "主持人观众全是AI，虚拟人抢饭碗，颠覆认知",
+   "url": "https://s.weibo.com/weibo?q=安徽卫视跨年主持人演员观众都是AI",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:安徽卫视跨年主持人演员观众都是ai",
+   "batch_window": 14
+  },
+  {
+   "key": "特斯拉第三代人形机器人optimus亮相能全自动踢球抬沙发这一代机器人属于什么水平的",
+   "title": "特斯拉第三代人形机器人Optimus亮相，能全自动踢球、抬沙发，这一代机器人属于什么水平的？",
+   "rating": "A",
+   "score": 80.0,
+   "angle": "揭秘特斯拉Optimus代际跨越：从实验室到家庭，机器人革命离你多远？",
+   "hook_reason": "马斯克造人形机器人能踢球抬沙发，AI实体化震撼",
+   "url": "https://www.zhihu.com/question/2122285328727925292",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特斯拉第三代人形机器人optimus亮相能全自动踢球抬沙发这一代机器人属于什么水",
+   "batch_window": 14
+  },
+  {
+   "key": "特朗普跨年夜称和中国关系非常好",
+   "title": "特朗普跨年夜称和中国关系非常好",
+   "rating": "A",
+   "score": 68.8,
+   "angle": "深度解读特朗普跨年夜‘示好’言论背后的政治算计与市场博弈。",
+   "hook_reason": "元首突然改口，打破常规外交预期，引发全网好奇。",
+   "url": "https://www.toutiao.com/trending/7725699708210908712/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:特朗普跨年夜称和中国关系非常好",
+   "batch_window": 14
   }
  ],
  "pushed": [
@@ -26559,7 +26585,8 @@
   "honesterrorsorfraudaiauditsofsci5688c652",
   "新年贺词里提到哪些事",
   "chattitlesandlocationdataerroneod2dfa86b",
-  "英伟达2026年市值蒸发252万亿美元"
+  "英伟达2026年市值蒸发252万亿美元",
+  "129万抗癌针进医保降价超100万"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29595,7 +29622,8 @@
   "e:honesterrorsorfraudaiauditsofscientificp": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
   "e:新年贺词里提到哪些事": "新年贺词里提到哪些事",
   "e:chattitlesandlocationdataerroneouslyshar": "Chat titles and location data erroneously shared with fraud prevention provider",
-  "e:英伟达2026年市值蒸发252万亿美元": "英伟达2026年市值蒸发2.52万亿美元"
+  "e:英伟达2026年市值蒸发252万亿美元": "英伟达2026年市值蒸发2.52万亿美元",
+  "e:129万抗癌针进医保降价超100万": "129万抗癌针进医保 降价超100万"
  },
  "a_seen": {
   "chatgptdesktopuploadslocalcodewi752ac517": {
@@ -29849,8 +29877,44 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:法院裁定恒大地产集团破产哪些信息值得关注那些欠下的债款该怎么办"
+  },
+  "安徽卫视跨年主持人演员观众都是ai": {
+   "key": "安徽卫视跨年主持人演员观众都是ai",
+   "title": "安徽卫视跨年主持人演员观众都是AI",
+   "rating": "A",
+   "score": 89.5,
+   "angle": "AI虚拟人全面渗透演艺行业，探讨技术对就业与真实性的冲击",
+   "hook_reason": "主持人观众全是AI，虚拟人抢饭碗，颠覆认知",
+   "url": "https://s.weibo.com/weibo?q=安徽卫视跨年主持人演员观众都是AI",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:安徽卫视跨年主持人演员观众都是ai"
+  },
+  "特斯拉第三代人形机器人optimus亮相能全自动踢球抬沙发这一代机器人属于什么水平的": {
+   "key": "特斯拉第三代人形机器人optimus亮相能全自动踢球抬沙发这一代机器人属于什么水平的",
+   "title": "特斯拉第三代人形机器人Optimus亮相，能全自动踢球、抬沙发，这一代机器人属于什么水平的？",
+   "rating": "A",
+   "score": 80.0,
+   "angle": "揭秘特斯拉Optimus代际跨越：从实验室到家庭，机器人革命离你多远？",
+   "hook_reason": "马斯克造人形机器人能踢球抬沙发，AI实体化震撼",
+   "url": "https://www.zhihu.com/question/2122285328727925292",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:特斯拉第三代人形机器人optimus亮相能全自动踢球抬沙发这一代机器人属于什么水"
+  },
+  "特朗普跨年夜称和中国关系非常好": {
+   "key": "特朗普跨年夜称和中国关系非常好",
+   "title": "特朗普跨年夜称和中国关系非常好",
+   "rating": "A",
+   "score": 68.8,
+   "angle": "深度解读特朗普跨年夜‘示好’言论背后的政治算计与市场博弈。",
+   "hook_reason": "元首突然改口，打破常规外交预期，引发全网好奇。",
+   "url": "https://www.toutiao.com/trending/7725699708210908712/",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:特朗普跨年夜称和中国关系非常好"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 13
+ "a_pushed_window": 14
 }
