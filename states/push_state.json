@@ -15168,19 +15168,6 @@
    "batch_window": 21
   },
   {
-   "key": "出口暴涨1166国产新顶流爆单",
-   "title": "出口暴涨116.6%！国产新顶流爆单",
-   "rating": "A",
-   "score": 73.89,
-   "angle": "从出口数据透视内需外销结构，分析国货出海的底层逻辑与市场机遇",
-   "hook_reason": "出口数据116.6%暴涨，国货逆袭爆单，民族自豪与财富效应拉满",
-   "url": "https://www.baidu.com/s?wd=%E5%87%BA%E5%8F%A3%E6%9A%B4%E6%B6%A8116.6%25%EF%BC%81%E5%9B%BD%E4%BA%A7%E6%96%B0%E9%A1%B6%E6%B5%81%E7%88%86%E5%8D%95&sa=fyb_news&rsv_dl=fyb_news",
-   "track": "财经",
-   "breaking": true,
-   "event_id": "e:出口暴涨1166国产新顶流爆单",
-   "batch_window": 22
-  },
-  {
    "key": "伊朗警告地区国家若为美国和以色列针对德黑兰的军事行动提供任何协助相关国家须对",
    "title": "伊朗警告地区国家，若为美国和以色列针对德黑兰的军事行动提供任何协助，相关国家须对",
    "rating": "A",
@@ -23486,6 +23473,19 @@
    "breaking": true,
    "event_id": "e:马斯克机器人ai真正难题在于海量视觉信息的实时处理",
    "batch_window": 1
+  },
+  {
+   "key": "trellis3",
+   "title": "TRELLIS.3",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "解析微软TRELLIS.3技术亮点及开源生态影响",
+   "hook_reason": "微软开源新模型登顶HN，科技圈炸裂",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:trellis3",
+   "batch_window": 3
   }
  ],
  "pushed": [
@@ -26608,7 +26608,8 @@
   "古巴官员美国政府流传的无人机照片属实",
   "马斯克纠正对中国一错误认知",
   "比亚迪吉利奇瑞集体发布声明",
-  "光刻机被抢疯了"
+  "光刻机被抢疯了",
+  "出口暴涨1166国产新顶流爆单"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29667,7 +29668,8 @@
   "e:古巴官员美国政府流传的无人机照片属实": "古巴官员：美国政府流传的无人机照片属实。",
   "e:马斯克纠正对中国一错误认知": "马斯克纠正对中国一错误认知",
   "e:比亚迪吉利奇瑞集体发布声明": "比亚迪吉利奇瑞集体发布声明",
-  "e:光刻机被抢疯了": "光刻机被抢疯了"
+  "e:光刻机被抢疯了": "光刻机被抢疯了",
+  "e:出口暴涨1166国产新顶流爆单": "出口暴涨116.6%！国产新顶流爆单"
  },
  "a_seen": {
   "蔡磊称三年前就该离开": {
@@ -29705,8 +29707,20 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:马斯克机器人ai真正难题在于海量视觉信息的实时处理"
+  },
+  "trellis3": {
+   "key": "trellis3",
+   "title": "TRELLIS.3",
+   "rating": "A",
+   "score": 75.95,
+   "angle": "解析微软TRELLIS.3技术亮点及开源生态影响",
+   "hook_reason": "微软开源新模型登顶HN，科技圈炸裂",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:trellis3"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 2
+ "a_pushed_window": 3
 }
