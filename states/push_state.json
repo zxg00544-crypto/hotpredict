@@ -23293,19 +23293,6 @@
    "batch_window": 12
   },
   {
-   "key": "honesterrorsorfraudaiauditsofsci5688c652",
-   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-   "rating": "A",
-   "score": 77.0,
-   "angle": "聚焦AI审计论文的边界与争议，探讨科技伦理在学术界的落地挑战。",
-   "hook_reason": "AI查学术造假？技术与伦理的双重冲突，颠覆科研圈认知。",
-   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:honesterrorsorfraudaiauditsofscientificp",
-   "batch_window": 8
-  },
-  {
    "key": "tattlehnopus55isaggressivlycheckinglicenses",
    "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
    "rating": "A",
@@ -23382,6 +23369,58 @@
    "breaking": true,
    "event_id": "e:openai称突破理论物理",
    "batch_window": 9
+  },
+  {
+   "key": "英伟达2026年市值蒸发252万亿美元",
+   "title": "英伟达2026年市值蒸发2.52万亿美元",
+   "rating": "A",
+   "score": 78.4,
+   "angle": "拆解2.5万亿市值蒸发背后的AI泡沫破裂信号，复盘英伟达估值逻辑失效瞬间。",
+   "hook_reason": "一天2.5万亿蒸发，比沙特GDP还高，科技神话破灭。",
+   "url": "https://www.toutiao.com/trending/7725637223227346442/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英伟达2026年市值蒸发252万亿美元",
+   "batch_window": 10
+  },
+  {
+   "key": "新年贺词里提到哪些事",
+   "title": "新年贺词里提到哪些事",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "拆解贺词中高频新词，解读明年哪些行业将获国家资源倾斜",
+   "hook_reason": "国家最高领导层新年定调，关乎未来五年政策风向与个人机遇",
+   "url": "https://www.toutiao.com/article/7725493072708010496",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:新年贺词里提到哪些事",
+   "batch_window": 10
+  },
+  {
+   "key": "雷军回应小米汽车2026年销量超43万",
+   "title": "雷军回应小米汽车2026年销量超43万",
+   "rating": "A",
+   "score": 43.55,
+   "angle": "深度拆解雷军回应话术与43万销量含金量，分析小米汽车2026年真实处境",
+   "hook_reason": "雷军亲自回应销量争议，大佬下场自带巨大流量与讨论度",
+   "url": "https://s.weibo.com/weibo?q=雷军回应小米汽车2026年销量超43万",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:雷军回应小米汽车2026年销量超43万",
+   "batch_window": 10
+  },
+  {
+   "key": "腾讯混元合作论文因数据污染撤稿",
+   "title": "腾讯混元合作论文因数据污染撤稿",
+   "rating": "A",
+   "score": 64.5,
+   "angle": "扒皮腾讯混元撤稿内幕：是技术缺陷还是学术造假？",
+   "hook_reason": "大厂AI翻车，数据造假实锤，颠覆科技圈认知",
+   "url": "https://s.weibo.com/weibo?q=腾讯混元合作论文因数据污染撤稿",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:腾讯混元合作论文因数据污染撤稿",
+   "batch_window": 10
   }
  ],
  "pushed": [
@@ -26477,7 +26516,8 @@
   "颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不端吗",
   "grok5",
   "中国科学家首次用中国大模型攻克世界级数学难题如何理解这一成果的意义",
-  "地平线单月282万颗超英伟达"
+  "地平线单月282万颗超英伟达",
+  "honesterrorsorfraudaiauditsofsci5688c652"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29509,7 +29549,8 @@
   "e:颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不": "颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？",
   "e:grok5": "Grok 5",
   "e:中国科学家首次用中国大模型攻克世界级数学难题如何理解这一成果的意义": "中国科学家首次用中国大模型攻克世界级数学难题，如何理解这一成果的意义？",
-  "e:地平线单月282万颗超英伟达": "地平线单月28.2万颗超英伟达"
+  "e:地平线单月282万颗超英伟达": "地平线单月28.2万颗超英伟达",
+  "e:honesterrorsorfraudaiauditsofscientificp": "Honest errors or fraud? AI audits of scientific papers raise host of questions"
  },
  "a_seen": {
   "chatgptdesktopuploadslocalcodewi752ac517": {
@@ -29643,8 +29684,56 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:openai称突破理论物理"
+  },
+  "英伟达2026年市值蒸发252万亿美元": {
+   "key": "英伟达2026年市值蒸发252万亿美元",
+   "title": "英伟达2026年市值蒸发2.52万亿美元",
+   "rating": "A",
+   "score": 78.4,
+   "angle": "拆解2.5万亿市值蒸发背后的AI泡沫破裂信号，复盘英伟达估值逻辑失效瞬间。",
+   "hook_reason": "一天2.5万亿蒸发，比沙特GDP还高，科技神话破灭。",
+   "url": "https://www.toutiao.com/trending/7725637223227346442/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:英伟达2026年市值蒸发252万亿美元"
+  },
+  "新年贺词里提到哪些事": {
+   "key": "新年贺词里提到哪些事",
+   "title": "新年贺词里提到哪些事",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "拆解贺词中高频新词，解读明年哪些行业将获国家资源倾斜",
+   "hook_reason": "国家最高领导层新年定调，关乎未来五年政策风向与个人机遇",
+   "url": "https://www.toutiao.com/article/7725493072708010496",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:新年贺词里提到哪些事"
+  },
+  "雷军回应小米汽车2026年销量超43万": {
+   "key": "雷军回应小米汽车2026年销量超43万",
+   "title": "雷军回应小米汽车2026年销量超43万",
+   "rating": "A",
+   "score": 43.55,
+   "angle": "深度拆解雷军回应话术与43万销量含金量，分析小米汽车2026年真实处境",
+   "hook_reason": "雷军亲自回应销量争议，大佬下场自带巨大流量与讨论度",
+   "url": "https://s.weibo.com/weibo?q=雷军回应小米汽车2026年销量超43万",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:雷军回应小米汽车2026年销量超43万"
+  },
+  "腾讯混元合作论文因数据污染撤稿": {
+   "key": "腾讯混元合作论文因数据污染撤稿",
+   "title": "腾讯混元合作论文因数据污染撤稿",
+   "rating": "A",
+   "score": 64.5,
+   "angle": "扒皮腾讯混元撤稿内幕：是技术缺陷还是学术造假？",
+   "hook_reason": "大厂AI翻车，数据造假实锤，颠覆科技圈认知",
+   "url": "https://s.weibo.com/weibo?q=腾讯混元合作论文因数据污染撤稿",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:腾讯混元合作论文因数据污染撤稿"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 9
+ "a_pushed_window": 10
 }
