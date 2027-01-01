@@ -23447,6 +23447,19 @@
    "breaking": true,
    "event_id": "e:小米汽车2026年交付量",
    "batch_window": 11
+  },
+  {
+   "key": "chattitlesandlocationdataerroneod2dfa86b",
+   "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+   "rating": "A",
+   "score": 79.0,
+   "angle": "AI 巨头数据合规黑洞：Claude 误送隐私至第三方，信任危机何时休",
+   "hook_reason": "Claude 泄露聊天标题和定位，隐私大翻车",
+   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:chattitlesandlocationdataerroneouslyshar",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -29765,10 +29778,10 @@
    "key": "特斯拉第三代人形机器人亮相",
    "title": "特斯拉第三代人形机器人亮相",
    "rating": "A",
-   "score": 46.75,
-   "angle": "特斯拉人形机器人量产倒计时，谁将是下一个蓝领终结者？",
-   "hook_reason": "颠覆认知，AI 机器人或取代人类",
-   "url": "https://www.toutiao.com/trending/7725547183935619622/",
+   "score": 87.7,
+   "angle": "三代进化复盘：从概念到实用，特斯拉如何定义下一代劳动力革命？",
+   "hook_reason": "马斯克最新硬件秀，人形机器人量产前夜，科技圈顶流关注",
+   "url": "https://s.weibo.com/weibo?q=特斯拉第三代人形机器人亮相",
    "track": "科技",
    "breaking": true,
    "event_id": "e:特斯拉第三代人形机器人亮相"
@@ -29796,6 +29809,18 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:小米汽车2026年交付量"
+  },
+  "chattitlesandlocationdataerroneod2dfa86b": {
+   "key": "chattitlesandlocationdataerroneod2dfa86b",
+   "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+   "rating": "A",
+   "score": 79.0,
+   "angle": "AI 巨头数据合规黑洞：Claude 误送隐私至第三方，信任危机何时休",
+   "hook_reason": "Claude 泄露聊天标题和定位，隐私大翻车",
+   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:chattitlesandlocationdataerroneouslyshar"
   }
  },
  "breaking_count": 10,
