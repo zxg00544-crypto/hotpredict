@@ -23499,6 +23499,45 @@
    "breaking": true,
    "event_id": "e:长江存储ipo审核中止",
    "batch_window": 20
+  },
+  {
+   "key": "35亿台iphone或面临威胁",
+   "title": "3.5亿台iPhone或面临威胁",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "深度解析iPhone潜在威胁技术细节，预测苹果官方回应及对果粉的影响",
+   "hook_reason": "3.5亿台存量手机可能面临系统崩溃或安全漏洞，用户恐慌感强",
+   "url": "https://s.weibo.com/weibo?q=3.5亿台iPhone或面临威胁",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:35亿台iphone或面临威胁",
+   "batch_window": 20
+  },
+  {
+   "key": "哈梅内伊遇害更多内幕披露亲信被查",
+   "title": "哈梅内伊遇害更多内幕披露 亲信被查",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "从亲信被查切入，解析伊朗权力结构震荡及地缘政治连锁反应",
+   "hook_reason": "最高领袖遭袭内幕，权力斗争悬念拉满",
+   "url": "https://www.toutiao.com/trending/7725280914133008410/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:哈梅内伊遇害更多内幕披露亲信被查",
+   "batch_window": 20
+  },
+  {
+   "key": "2027全球股市推演",
+   "title": "2027全球股市推演",
+   "rating": "A",
+   "score": 55.61,
+   "angle": "梳理2027关键变量：AI产业周期、利率拐点与地缘格局对全球股债的冲击路径",
+   "hook_reason": "未来股市涨跌牵动散户神经，推演结论具猎奇与实用价值",
+   "url": "https://s.weibo.com/weibo?q=2027全球股市推演",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:2027全球股市推演",
+   "batch_window": 20
   }
  ],
  "pushed": [
@@ -30015,13 +30054,49 @@
    "key": "长江存储ipo审核中止",
    "title": "长江存储IPO审核中止",
    "rating": "A",
-   "score": 42.9,
-   "angle": "深度解析审核中止的短期/长期影响：是技术性瑕疵还是系统性风险？对半导体国产替代叙事意味着什么？",
-   "hook_reason": "国产存储芯片龙头IPO受阻，背后涉及中美科技博弈与资本市场逻辑",
+   "score": 91.5,
+   "angle": "深挖审核中止背后的监管逻辑与供应链安全考量",
+   "hook_reason": "国产芯片龙头IPO生变，财经圈必争之地",
    "url": "https://s.weibo.com/weibo?q=长江存储IPO审核中止",
    "track": "财经",
    "breaking": true,
    "event_id": "e:长江存储ipo审核中止"
+  },
+  "35亿台iphone或面临威胁": {
+   "key": "35亿台iphone或面临威胁",
+   "title": "3.5亿台iPhone或面临威胁",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "深度解析iPhone潜在威胁技术细节，预测苹果官方回应及对果粉的影响",
+   "hook_reason": "3.5亿台存量手机可能面临系统崩溃或安全漏洞，用户恐慌感强",
+   "url": "https://s.weibo.com/weibo?q=3.5亿台iPhone或面临威胁",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:35亿台iphone或面临威胁"
+  },
+  "哈梅内伊遇害更多内幕披露亲信被查": {
+   "key": "哈梅内伊遇害更多内幕披露亲信被查",
+   "title": "哈梅内伊遇害更多内幕披露 亲信被查",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "从亲信被查切入，解析伊朗权力结构震荡及地缘政治连锁反应",
+   "hook_reason": "最高领袖遭袭内幕，权力斗争悬念拉满",
+   "url": "https://www.toutiao.com/trending/7725280914133008410/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:哈梅内伊遇害更多内幕披露亲信被查"
+  },
+  "2027全球股市推演": {
+   "key": "2027全球股市推演",
+   "title": "2027全球股市推演",
+   "rating": "A",
+   "score": 55.61,
+   "angle": "梳理2027关键变量：AI产业周期、利率拐点与地缘格局对全球股债的冲击路径",
+   "hook_reason": "未来股市涨跌牵动散户神经，推演结论具猎奇与实用价值",
+   "url": "https://s.weibo.com/weibo?q=2027全球股市推演",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:2027全球股市推演"
   }
  },
  "breaking_count": 10,
