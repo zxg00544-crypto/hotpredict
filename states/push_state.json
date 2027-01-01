@@ -4755,19 +4755,6 @@
    "batch_window": 17
   },
   {
-   "key": "中国科学家首次用中国大模型攻克世界级数学难题如何理解这一成果的意义",
-   "title": "中国科学家首次用中国大模型攻克世界级数学难题，如何理解这一成果的意义？",
-   "rating": "A",
-   "score": 73.99,
-   "angle": "从'中国AI里程碑'切入，解读大模型在基础科学领域的突破意义与未来想象",
-   "hook_reason": "中国AI首次攻克世界数学难题，民族自豪感与技术突破双重爆点",
-   "url": "https://www.zhihu.com/question/2094035039738488688",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:中国科学家首次用中国大模型攻克世界级数学难题如何理解这一成果的意义",
-   "batch_window": 18
-  },
-  {
    "key": "微软总裁布拉德史密斯驳斥了万斯关于签证欺诈的指控称副总统的说法完全离谱",
    "title": "微软总裁布拉德·史密斯驳斥了万斯关于签证欺诈的指控，称副总统的说法“完全离谱”。",
    "rating": "A",
@@ -23304,6 +23291,32 @@
    "breaking": true,
    "event_id": "e:马斯克称grok5已超越所有公开模型",
    "batch_window": 12
+  },
+  {
+   "key": "honesterrorsorfraudaiauditsofsci5688c652",
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "rating": "A",
+   "score": 77.0,
+   "angle": "聚焦AI审计论文的边界与争议，探讨科技伦理在学术界的落地挑战。",
+   "hook_reason": "AI查学术造假？技术与伦理的双重冲突，颠覆科研圈认知。",
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:honesterrorsorfraudaiauditsofscientificp",
+   "batch_window": 8
+  },
+  {
+   "key": "地平线单月282万颗超英伟达",
+   "title": "地平线单月28.2万颗超英伟达",
+   "rating": "A",
+   "score": 90.0,
+   "angle": "解析地平线销量逆袭背后的车端芯片国产化逻辑",
+   "hook_reason": "国产芯片单月销量首次超越行业巨头，颠覆认知",
+   "url": "https://s.weibo.com/weibo?q=地平线单月28.2万颗超英伟达",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:地平线单月282万颗超英伟达",
+   "batch_window": 8
   }
  ],
  "pushed": [
@@ -26397,7 +26410,8 @@
   "mostfrontierlabsaretrackingyouanc55ec997",
   "李彦宏ai的最终价值在应用层",
   "颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不端吗",
-  "grok5"
+  "grok5",
+  "中国科学家首次用中国大模型攻克世界级数学难题如何理解这一成果的意义"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29427,7 +29441,8 @@
   "e:mostfrontierlabsaretrackingyouandyoucann": "Most frontier labs are tracking you, and you cannot stop them",
   "e:李彦宏ai的最终价值在应用层": "李彦宏：AI的最终价值在应用层",
   "e:颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不": "颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？",
-  "e:grok5": "Grok 5"
+  "e:grok5": "Grok 5",
+  "e:中国科学家首次用中国大模型攻克世界级数学难题如何理解这一成果的意义": "中国科学家首次用中国大模型攻克世界级数学难题，如何理解这一成果的意义？"
  },
  "a_seen": {
   "chatgptdesktopuploadslocalcodewi752ac517": {
@@ -29465,8 +29480,32 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:grok5"
+  },
+  "honesterrorsorfraudaiauditsofsci5688c652": {
+   "key": "honesterrorsorfraudaiauditsofsci5688c652",
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "rating": "A",
+   "score": 77.0,
+   "angle": "聚焦AI审计论文的边界与争议，探讨科技伦理在学术界的落地挑战。",
+   "hook_reason": "AI查学术造假？技术与伦理的双重冲突，颠覆科研圈认知。",
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:honesterrorsorfraudaiauditsofscientificp"
+  },
+  "地平线单月282万颗超英伟达": {
+   "key": "地平线单月282万颗超英伟达",
+   "title": "地平线单月28.2万颗超英伟达",
+   "rating": "A",
+   "score": 90.0,
+   "angle": "解析地平线销量逆袭背后的车端芯片国产化逻辑",
+   "hook_reason": "国产芯片单月销量首次超越行业巨头，颠覆认知",
+   "url": "https://s.weibo.com/weibo?q=地平线单月28.2万颗超英伟达",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:地平线单月282万颗超英伟达"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 7
+ "a_pushed_window": 8
 }
