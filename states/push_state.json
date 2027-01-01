@@ -23306,17 +23306,82 @@
    "batch_window": 8
   },
   {
-   "key": "地平线单月282万颗超英伟达",
-   "title": "地平线单月28.2万颗超英伟达",
+   "key": "tattlehnopus55isaggressivlycheckinglicenses",
+   "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
    "rating": "A",
-   "score": 90.0,
-   "angle": "解析地平线销量逆袭背后的车端芯片国产化逻辑",
-   "hook_reason": "国产芯片单月销量首次超越行业巨头，颠覆认知",
-   "url": "https://s.weibo.com/weibo?q=地平线单月28.2万颗超英伟达",
+   "score": 75.7,
+   "angle": "深挖 AI 巨头对开源合规的收紧策略，及对其生态的影响",
+   "hook_reason": "AI 巨头 Opus 5.5 激进检查开源许可证，引发社区震动",
+   "url": "https://news.ycombinator.com/item?id=51139671",
    "track": "科技",
    "breaking": true,
-   "event_id": "e:地平线单月282万颗超英伟达",
-   "batch_window": 8
+   "event_id": "e:tattlehnopus55isaggressivlycheckinglicen",
+   "batch_window": 9
+  },
+  {
+   "key": "马斯克转发semianalysis创始人帖文否认grok5蒸馏自anthropic模型",
+   "title": "马斯克转发SemiAnalysis创始人帖文，否认Grok 5“蒸馏”自Anthropic模型",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "揭秘模型蒸馏黑产，AI巨头技术博弈与信任危机",
+   "hook_reason": "AI巨头互撕实锤？马斯克硬核反驳模型蒸馏",
+   "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhawan4410259.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克转发semianalysis创始人帖文否认grok5蒸馏自anthropi",
+   "batch_window": 9
+  },
+  {
+   "key": "如何看待12月31日长江存储科创板ipo中止审核",
+   "title": "如何看待12月31日长江存储科创板IPO中止审核？",
+   "rating": "A",
+   "score": 42.95,
+   "angle": "剖析IPO中止背后的供应链、地缘政治与资本博弈逻辑",
+   "hook_reason": "国产存储龙头IPO突现中止，打破预期引发行业震动",
+   "url": "https://www.zhihu.com/question/2122053218972848710",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何看待12月31日长江存储科创板ipo中止审核",
+   "batch_window": 9
+  },
+  {
+   "key": "法院裁定恒大地产集团破产",
+   "title": "法院裁定：恒大地产集团破产",
+   "rating": "A",
+   "score": 58.08,
+   "angle": "恒大破产标志着房地产旧周期终结，分析对上下游及金融系统的具体冲击",
+   "hook_reason": "恒大正式破产，中国房地产最大危机迎来定局，影响深远",
+   "url": "https://www.toutiao.com/trending/7725624267743694387/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:法院裁定恒大地产集团破产",
+   "batch_window": 9
+  },
+  {
+   "key": "怎样看待腾讯新年全员信表扬各大事业群唯独pcg缺席强调ai时代将组织重构减少管理层级",
+   "title": "怎样看待腾讯「新年全员信」表扬各大事业群，唯独 PCG 缺席，强调AI 时代将组织重构、减少管理层级？",
+   "rating": "A",
+   "score": 43.15,
+   "angle": "解码腾讯新年信：PCG缺席背后的AI组织重构逻辑",
+   "hook_reason": "巨头裁员降权信号，职场焦虑拉满",
+   "url": "https://www.zhihu.com/question/2121975079169016096",
+   "track": "行业趋势",
+   "breaking": true,
+   "event_id": "e:怎样看待腾讯新年全员信表扬各大事业群唯独pcg缺席强调ai时代将组织重构减少管理",
+   "batch_window": 9
+  },
+  {
+   "key": "openai称突破理论物理",
+   "title": "OpenAI称突破理论物理",
+   "rating": "A",
+   "score": 40.8,
+   "angle": "OpenAI从代码生成迈向科学发现，AI成为科学家？",
+   "hook_reason": "AI首次宣称突破理论物理，颠覆认知，引发技术奇点讨论",
+   "url": "https://search.bilibili.com/all?keyword=OpenAI称突破理论物理",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openai称突破理论物理",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -26411,7 +26476,8 @@
   "李彦宏ai的最终价值在应用层",
   "颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不端吗",
   "grok5",
-  "中国科学家首次用中国大模型攻克世界级数学难题如何理解这一成果的意义"
+  "中国科学家首次用中国大模型攻克世界级数学难题如何理解这一成果的意义",
+  "地平线单月282万颗超英伟达"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29442,7 +29508,8 @@
   "e:李彦宏ai的最终价值在应用层": "李彦宏：AI的最终价值在应用层",
   "e:颜宁团队nature论文遭pubpeer质疑380个数值完全一致有可能涉及学术不": "颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？",
   "e:grok5": "Grok 5",
-  "e:中国科学家首次用中国大模型攻克世界级数学难题如何理解这一成果的意义": "中国科学家首次用中国大模型攻克世界级数学难题，如何理解这一成果的意义？"
+  "e:中国科学家首次用中国大模型攻克世界级数学难题如何理解这一成果的意义": "中国科学家首次用中国大模型攻克世界级数学难题，如何理解这一成果的意义？",
+  "e:地平线单月282万颗超英伟达": "地平线单月28.2万颗超英伟达"
  },
  "a_seen": {
   "chatgptdesktopuploadslocalcodewi752ac517": {
@@ -29504,8 +29571,80 @@
    "track": "科技",
    "breaking": true,
    "event_id": "e:地平线单月282万颗超英伟达"
+  },
+  "tattlehnopus55isaggressivlycheckinglicenses": {
+   "key": "tattlehnopus55isaggressivlycheckinglicenses",
+   "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+   "rating": "A",
+   "score": 75.7,
+   "angle": "深挖 AI 巨头对开源合规的收紧策略，及对其生态的影响",
+   "hook_reason": "AI 巨头 Opus 5.5 激进检查开源许可证，引发社区震动",
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:tattlehnopus55isaggressivlycheckinglicen"
+  },
+  "马斯克转发semianalysis创始人帖文否认grok5蒸馏自anthropic模型": {
+   "key": "马斯克转发semianalysis创始人帖文否认grok5蒸馏自anthropic模型",
+   "title": "马斯克转发SemiAnalysis创始人帖文，否认Grok 5“蒸馏”自Anthropic模型",
+   "rating": "A",
+   "score": 46.85,
+   "angle": "揭秘模型蒸馏黑产，AI巨头技术博弈与信任危机",
+   "hook_reason": "AI巨头互撕实锤？马斯克硬核反驳模型蒸馏",
+   "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhawan4410259.d.html",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:马斯克转发semianalysis创始人帖文否认grok5蒸馏自anthropi"
+  },
+  "如何看待12月31日长江存储科创板ipo中止审核": {
+   "key": "如何看待12月31日长江存储科创板ipo中止审核",
+   "title": "如何看待12月31日长江存储科创板IPO中止审核？",
+   "rating": "A",
+   "score": 42.95,
+   "angle": "剖析IPO中止背后的供应链、地缘政治与资本博弈逻辑",
+   "hook_reason": "国产存储龙头IPO突现中止，打破预期引发行业震动",
+   "url": "https://www.zhihu.com/question/2122053218972848710",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:如何看待12月31日长江存储科创板ipo中止审核"
+  },
+  "法院裁定恒大地产集团破产": {
+   "key": "法院裁定恒大地产集团破产",
+   "title": "法院裁定：恒大地产集团破产",
+   "rating": "A",
+   "score": 58.08,
+   "angle": "恒大破产标志着房地产旧周期终结，分析对上下游及金融系统的具体冲击",
+   "hook_reason": "恒大正式破产，中国房地产最大危机迎来定局，影响深远",
+   "url": "https://www.toutiao.com/trending/7725624267743694387/",
+   "track": "财经",
+   "breaking": true,
+   "event_id": "e:法院裁定恒大地产集团破产"
+  },
+  "怎样看待腾讯新年全员信表扬各大事业群唯独pcg缺席强调ai时代将组织重构减少管理层级": {
+   "key": "怎样看待腾讯新年全员信表扬各大事业群唯独pcg缺席强调ai时代将组织重构减少管理层级",
+   "title": "怎样看待腾讯「新年全员信」表扬各大事业群，唯独 PCG 缺席，强调AI 时代将组织重构、减少管理层级？",
+   "rating": "A",
+   "score": 43.15,
+   "angle": "解码腾讯新年信：PCG缺席背后的AI组织重构逻辑",
+   "hook_reason": "巨头裁员降权信号，职场焦虑拉满",
+   "url": "https://www.zhihu.com/question/2121975079169016096",
+   "track": "行业趋势",
+   "breaking": true,
+   "event_id": "e:怎样看待腾讯新年全员信表扬各大事业群唯独pcg缺席强调ai时代将组织重构减少管理"
+  },
+  "openai称突破理论物理": {
+   "key": "openai称突破理论物理",
+   "title": "OpenAI称突破理论物理",
+   "rating": "A",
+   "score": 40.8,
+   "angle": "OpenAI从代码生成迈向科学发现，AI成为科学家？",
+   "hook_reason": "AI首次宣称突破理论物理，颠覆认知，引发技术奇点讨论",
+   "url": "https://search.bilibili.com/all?keyword=OpenAI称突破理论物理",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:openai称突破理论物理"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 8
+ "a_pushed_window": 9
 }
