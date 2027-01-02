@@ -23514,19 +23514,6 @@
    "batch_window": 8
   },
   {
-   "key": "伊朗称美以袭击招致毁灭性回应",
-   "title": "伊朗称美以袭击招致毁灭性回应",
-   "rating": "A",
-   "score": 92.0,
-   "angle": "解析美以伊三方博弈深层逻辑，及对中国能源安全与全球供应链的潜在冲击。",
-   "hook_reason": "中东突发冲突引发全球震动，地缘政治博弈升级。",
-   "url": "https://www.toutiao.com/trending/7725991932534459923/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:伊朗称美以袭击招致毁灭性回应",
-   "batch_window": 9
-  },
-  {
    "key": "导师称论文ai感太重取消预答辩",
    "title": "导师称论文AI感太重取消预答辩",
    "rating": "A",
@@ -23616,6 +23603,58 @@
    "breaking": true,
    "event_id": "e:特朗普宣称打击伊朗十分成功",
    "batch_window": 11
+  },
+  {
+   "key": "美国以色列再袭伊朗为何是现在",
+   "title": "美国以色列再袭伊朗 为何是现在",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "解析美以选择此时行动的军事与地缘政治深层逻辑",
+   "hook_reason": "美以突袭伊朗，突发战争新闻，读者极度关注局势走向。",
+   "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BB%A5%E8%89%B2%E5%88%97%E5%86%8D%E8%A2%AD%E4%BC%8A%E6%9C%97+%E4%B8%BA%E4%BD%95%E6%98%AF%E7%8E%B0%E5%9C%A8&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:美国以色列再袭伊朗为何是现在",
+   "batch_window": 12
+  },
+  {
+   "key": "iphoneair2机身加厚",
+   "title": "iPhoneAir2机身加厚",
+   "rating": "A",
+   "score": 77.3,
+   "angle": "解析iPhone Air 2加厚设计背后的技术取舍与市场信号",
+   "hook_reason": "iPhone新机型核心参数反转，果粉必看",
+   "url": "https://s.weibo.com/weibo?q=iPhoneAir2机身加厚",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:iphoneair2机身加厚",
+   "batch_window": 12
+  },
+  {
+   "key": "沈腾贾玲疯了",
+   "title": "沈腾贾玲疯了",
+   "rating": "A",
+   "score": 61.62,
+   "angle": "扒一扒沈腾贾玲这波“发疯”是因为新电影还是综艺新企划",
+   "hook_reason": "两大喜剧顶流罕见“发疯”，反差感极强，引发吃瓜欲",
+   "url": "https://s.weibo.com/weibo?q=沈腾贾玲疯了",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:沈腾贾玲疯了",
+   "batch_window": 12
+  },
+  {
+   "key": "伊朗自杀无人机冲向美军基地",
+   "title": "伊朗自杀无人机冲向美军基地",
+   "rating": "A",
+   "score": 44.75,
+   "angle": "从军事科技角度分析无人机战技战术及其国际影响",
+   "hook_reason": "中东局势紧张，军事科技冲突引发广泛关注",
+   "url": "https://s.weibo.com/weibo?q=伊朗自杀无人机冲向美军基地",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:伊朗自杀无人机冲向美军基地",
+   "batch_window": 12
   }
  ],
  "pushed": [
@@ -26747,7 +26786,8 @@
   "特朗普下令对伊朗发动大规模空袭",
   "国际油价暴涨",
   "以色列试图刺杀伊朗最高领袖",
-  "美以袭击目标包括多名伊朗高官住宅"
+  "美以袭击目标包括多名伊朗高官住宅",
+  "伊朗称美以袭击招致毁灭性回应"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29815,7 +29855,8 @@
   "e:特朗普下令对伊朗发动大规模空袭": "特朗普下令对伊朗发动大规模空袭",
   "e:国际油价暴涨": "国际油价暴涨",
   "e:以色列试图刺杀伊朗最高领袖": "以色列试图刺杀伊朗最高领袖",
-  "e:美以袭击目标包括多名伊朗高官住宅": "美以袭击目标包括多名伊朗高官住宅"
+  "e:美以袭击目标包括多名伊朗高官住宅": "美以袭击目标包括多名伊朗高官住宅",
+  "e:伊朗称美以袭击招致毁灭性回应": "伊朗称美以袭击招致毁灭性回应"
  },
  "a_seen": {
   "蔡磊称三年前就该离开": {
@@ -30081,8 +30122,56 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:特朗普宣称打击伊朗十分成功"
+  },
+  "美国以色列再袭伊朗为何是现在": {
+   "key": "美国以色列再袭伊朗为何是现在",
+   "title": "美国以色列再袭伊朗 为何是现在",
+   "rating": "A",
+   "score": 92.0,
+   "angle": "解析美以选择此时行动的军事与地缘政治深层逻辑",
+   "hook_reason": "美以突袭伊朗，突发战争新闻，读者极度关注局势走向。",
+   "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BB%A5%E8%89%B2%E5%88%97%E5%86%8D%E8%A2%AD%E4%BC%8A%E6%9C%97+%E4%B8%BA%E4%BD%95%E6%98%AF%E7%8E%B0%E5%9C%A8&sa=fyb_news&rsv_dl=fyb_news",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:美国以色列再袭伊朗为何是现在"
+  },
+  "iphoneair2机身加厚": {
+   "key": "iphoneair2机身加厚",
+   "title": "iPhoneAir2机身加厚",
+   "rating": "A",
+   "score": 77.3,
+   "angle": "解析iPhone Air 2加厚设计背后的技术取舍与市场信号",
+   "hook_reason": "iPhone新机型核心参数反转，果粉必看",
+   "url": "https://s.weibo.com/weibo?q=iPhoneAir2机身加厚",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:iphoneair2机身加厚"
+  },
+  "沈腾贾玲疯了": {
+   "key": "沈腾贾玲疯了",
+   "title": "沈腾贾玲疯了",
+   "rating": "A",
+   "score": 61.62,
+   "angle": "扒一扒沈腾贾玲这波“发疯”是因为新电影还是综艺新企划",
+   "hook_reason": "两大喜剧顶流罕见“发疯”，反差感极强，引发吃瓜欲",
+   "url": "https://s.weibo.com/weibo?q=沈腾贾玲疯了",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:沈腾贾玲疯了"
+  },
+  "伊朗自杀无人机冲向美军基地": {
+   "key": "伊朗自杀无人机冲向美军基地",
+   "title": "伊朗自杀无人机冲向美军基地",
+   "rating": "A",
+   "score": 44.75,
+   "angle": "从军事科技角度分析无人机战技战术及其国际影响",
+   "hook_reason": "中东局势紧张，军事科技冲突引发广泛关注",
+   "url": "https://s.weibo.com/weibo?q=伊朗自杀无人机冲向美军基地",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:伊朗自杀无人机冲向美军基地"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 11
+ "a_pushed_window": 12
 }
