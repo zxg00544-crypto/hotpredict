@@ -23538,6 +23538,45 @@
    "breaking": true,
    "event_id": "e:伊朗称美以袭击招致毁灭性回应",
    "batch_window": 9
+  },
+  {
+   "key": "导师称论文ai感太重取消预答辩",
+   "title": "导师称论文AI感太重取消预答辩",
+   "rating": "A",
+   "score": 85.0,
+   "angle": "AI生成内容在学术界的边界：技术便利与学术诚信的冲突及监管趋势",
+   "hook_reason": "AI写论文翻车，导师怒拒预答辩，直击学生与职场焦虑",
+   "url": "https://s.weibo.com/weibo?q=导师称论文AI感太重取消预答辩",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:导师称论文ai感太重取消预答辩",
+   "batch_window": 9
+  },
+  {
+   "key": "手机国补退出后部分机型降价千元如何看待这一现象",
+   "title": "手机国补退出后，部分机型降价千元，如何看待这一现象?",
+   "rating": "A",
+   "score": 78.8,
+   "angle": "国补退坡引发市场变局：分析千元降价背后是厂商让利保份额还是消费力透支的危机",
+   "hook_reason": "国补退出致手机大降价，消费者钱包直接相关，涉及补贴退坡经济账",
+   "url": "https://www.zhihu.com/question/2122291834911208614",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:手机国补退出后部分机型降价千元如何看待这一现象",
+   "batch_window": 9
+  },
+  {
+   "key": "迪拜传出巨大爆炸声",
+   "title": "迪拜传出巨大爆炸声",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "拆解爆炸背后地缘博弈与对中国游客、能源市场的影响",
+   "hook_reason": "中东突发爆炸，关乎安全与地缘，读者急需了解真相与影响",
+   "url": "https://s.weibo.com/weibo?q=迪拜传出巨大爆炸声",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:迪拜传出巨大爆炸声",
+   "batch_window": 9
   }
  ],
  "pushed": [
@@ -29915,6 +29954,42 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:以色列试图刺杀伊朗最高领袖"
+  },
+  "导师称论文ai感太重取消预答辩": {
+   "key": "导师称论文ai感太重取消预答辩",
+   "title": "导师称论文AI感太重取消预答辩",
+   "rating": "A",
+   "score": 85.0,
+   "angle": "AI生成内容在学术界的边界：技术便利与学术诚信的冲突及监管趋势",
+   "hook_reason": "AI写论文翻车，导师怒拒预答辩，直击学生与职场焦虑",
+   "url": "https://s.weibo.com/weibo?q=导师称论文AI感太重取消预答辩",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:导师称论文ai感太重取消预答辩"
+  },
+  "手机国补退出后部分机型降价千元如何看待这一现象": {
+   "key": "手机国补退出后部分机型降价千元如何看待这一现象",
+   "title": "手机国补退出后，部分机型降价千元，如何看待这一现象?",
+   "rating": "A",
+   "score": 78.8,
+   "angle": "国补退坡引发市场变局：分析千元降价背后是厂商让利保份额还是消费力透支的危机",
+   "hook_reason": "国补退出致手机大降价，消费者钱包直接相关，涉及补贴退坡经济账",
+   "url": "https://www.zhihu.com/question/2122291834911208614",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:手机国补退出后部分机型降价千元如何看待这一现象"
+  },
+  "迪拜传出巨大爆炸声": {
+   "key": "迪拜传出巨大爆炸声",
+   "title": "迪拜传出巨大爆炸声",
+   "rating": "A",
+   "score": 90.5,
+   "angle": "拆解爆炸背后地缘博弈与对中国游客、能源市场的影响",
+   "hook_reason": "中东突发爆炸，关乎安全与地缘，读者急需了解真相与影响",
+   "url": "https://s.weibo.com/weibo?q=迪拜传出巨大爆炸声",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:迪拜传出巨大爆炸声"
   }
  },
  "breaking_count": 10,
