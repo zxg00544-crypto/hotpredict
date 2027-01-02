@@ -23514,19 +23514,6 @@
    "batch_window": 8
   },
   {
-   "key": "导师称论文ai感太重取消预答辩",
-   "title": "导师称论文AI感太重取消预答辩",
-   "rating": "A",
-   "score": 85.0,
-   "angle": "AI生成内容在学术界的边界：技术便利与学术诚信的冲突及监管趋势",
-   "hook_reason": "AI写论文翻车，导师怒拒预答辩，直击学生与职场焦虑",
-   "url": "https://s.weibo.com/weibo?q=导师称论文AI感太重取消预答辩",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:导师称论文ai感太重取消预答辩",
-   "batch_window": 9
-  },
-  {
    "key": "手机国补退出后部分机型降价千元如何看待这一现象",
    "title": "手机国补退出后，部分机型降价千元，如何看待这一现象?",
    "rating": "A",
@@ -23616,6 +23603,19 @@
    "breaking": true,
    "event_id": "e:以色列声称伊朗最高领袖已身亡",
    "batch_window": 13
+  },
+  {
+   "key": "茅于轼先生离世享年98岁他有哪些经济学成就",
+   "title": "茅于轼先生离世，享年 98 岁，他有哪些经济学成就？",
+   "rating": "A",
+   "score": 84.0,
+   "angle": "茅于轼：从“老茅”到时代注脚，他如何用最通俗的语言讲最硬的经济学逻辑？",
+   "hook_reason": "98岁经济学泰斗离世，回顾其市场化改革贡献与争议，引发代际共鸣与记忆杀",
+   "url": "https://www.zhihu.com/question/2122693505202124771",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:茅于轼先生离世享年98岁他有哪些经济学成就",
+   "batch_window": 17
   }
  ],
  "pushed": [
@@ -26752,7 +26752,8 @@
   "美国以色列再袭伊朗为何是现在",
   "迪拜传出巨大爆炸声",
   "美军向伊朗投放了炸弹之母",
-  "2026inllmstheyearoftoolsinaloop"
+  "2026inllmstheyearoftoolsinaloop",
+  "导师称论文ai感太重取消预答辩"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29825,7 +29826,8 @@
   "e:美国以色列再袭伊朗为何是现在": "美国以色列再袭伊朗 为何是现在",
   "e:迪拜传出巨大爆炸声": "迪拜传出巨大爆炸声",
   "e:美军向伊朗投放了炸弹之母": "美军向伊朗投放了“炸弹之母”",
-  "e:2026inllmstheyearoftoolsinaloop": "2026 in LLMs: The year of tools in a loop"
+  "e:2026inllmstheyearoftoolsinaloop": "2026 in LLMs: The year of tools in a loop",
+  "e:导师称论文ai感太重取消预答辩": "导师称论文AI感太重取消预答辩"
  },
  "a_seen": {
   "蔡磊称三年前就该离开": {
@@ -30151,8 +30153,20 @@
    "track": "财经",
    "breaking": true,
    "event_id": "e:以色列声称伊朗最高领袖已身亡"
+  },
+  "茅于轼先生离世享年98岁他有哪些经济学成就": {
+   "key": "茅于轼先生离世享年98岁他有哪些经济学成就",
+   "title": "茅于轼先生离世，享年 98 岁，他有哪些经济学成就？",
+   "rating": "A",
+   "score": 84.0,
+   "angle": "茅于轼：从“老茅”到时代注脚，他如何用最通俗的语言讲最硬的经济学逻辑？",
+   "hook_reason": "98岁经济学泰斗离世，回顾其市场化改革贡献与争议，引发代际共鸣与记忆杀",
+   "url": "https://www.zhihu.com/question/2122693505202124771",
+   "track": "大咖发言",
+   "breaking": true,
+   "event_id": "e:茅于轼先生离世享年98岁他有哪些经济学成就"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 16
+ "a_pushed_window": 17
 }
