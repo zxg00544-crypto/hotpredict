@@ -23553,19 +23553,6 @@
    "batch_window": 10
   },
   {
-   "key": "2026inllmstheyearoftoolsinaloop",
-   "title": "2026 in LLMs: The year of tools in a loop",
-   "rating": "A",
-   "score": 86.0,
-   "angle": "深度解读 2026 年 LLM“工具循环”新范式：从聊天机器人到自主执行引擎的质变",
-   "hook_reason": "Simon Willison 预言 2026 年 LLM 核心范式将彻底转向工具循环，引发技术圈热议",
-   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-   "track": "科技",
-   "breaking": true,
-   "event_id": "e:2026inllmstheyearoftoolsinaloop",
-   "batch_window": 11
-  },
-  {
    "key": "特朗普宣称打击伊朗十分成功",
    "title": "特朗普宣称打击伊朗“十分成功”",
    "rating": "A",
@@ -26764,7 +26751,8 @@
   "伊朗称美以袭击招致毁灭性回应",
   "美国以色列再袭伊朗为何是现在",
   "迪拜传出巨大爆炸声",
-  "美军向伊朗投放了炸弹之母"
+  "美军向伊朗投放了炸弹之母",
+  "2026inllmstheyearoftoolsinaloop"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29836,7 +29824,8 @@
   "e:伊朗称美以袭击招致毁灭性回应": "伊朗称美以袭击招致毁灭性回应",
   "e:美国以色列再袭伊朗为何是现在": "美国以色列再袭伊朗 为何是现在",
   "e:迪拜传出巨大爆炸声": "迪拜传出巨大爆炸声",
-  "e:美军向伊朗投放了炸弹之母": "美军向伊朗投放了“炸弹之母”"
+  "e:美军向伊朗投放了炸弹之母": "美军向伊朗投放了“炸弹之母”",
+  "e:2026inllmstheyearoftoolsinaloop": "2026 in LLMs: The year of tools in a loop"
  },
  "a_seen": {
   "蔡磊称三年前就该离开": {
@@ -30165,5 +30154,5 @@
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 15
+ "a_pushed_window": 16
 }
