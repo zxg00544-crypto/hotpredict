@@ -23566,19 +23566,6 @@
    "batch_window": 9
   },
   {
-   "key": "美以袭击目标包括多名伊朗高官住宅",
-   "title": "美以袭击目标包括多名伊朗高官住宅",
-   "rating": "A",
-   "score": 92.5,
-   "angle": "聚焦美以行动对中东地缘政治的即时冲击，分析对全球能源及市场情绪的非线性传导路径。",
-   "hook_reason": "突发袭击高官住宅，国际局势剧烈动荡，恐慌与好奇驱动高点击。",
-   "url": "https://www.toutiao.com/trending/7726006318292766259/",
-   "track": "社会热点",
-   "breaking": true,
-   "event_id": "e:美以袭击目标包括多名伊朗高官住宅",
-   "batch_window": 10
-  },
-  {
    "key": "美军向伊朗投放了炸弹之母",
    "title": "美军向伊朗投放了“炸弹之母”",
    "rating": "A",
@@ -23603,6 +23590,32 @@
    "breaking": true,
    "event_id": "e:一夜之间伊朗发生了什么",
    "batch_window": 10
+  },
+  {
+   "key": "2026inllmstheyearoftoolsinaloop",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "rating": "A",
+   "score": 86.0,
+   "angle": "深度解读 2026 年 LLM“工具循环”新范式：从聊天机器人到自主执行引擎的质变",
+   "hook_reason": "Simon Willison 预言 2026 年 LLM 核心范式将彻底转向工具循环，引发技术圈热议",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:2026inllmstheyearoftoolsinaloop",
+   "batch_window": 11
+  },
+  {
+   "key": "特朗普宣称打击伊朗十分成功",
+   "title": "特朗普宣称打击伊朗“十分成功”",
+   "rating": "A",
+   "score": 65.51,
+   "angle": "解读特朗普‘成功打击’言论背后的政治意图及对市场避险情绪的短期冲击",
+   "hook_reason": "特朗普重磅表态，地缘政治突变，直接影响全球局势",
+   "url": "https://www.toutiao.com/trending/7725276969285255168/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:特朗普宣称打击伊朗十分成功",
+   "batch_window": 11
   }
  ],
  "pushed": [
@@ -26733,7 +26746,8 @@
   "乘联分会称2026年18月中国占世界汽车份额回落至32背后原因有哪些",
   "特朗普下令对伊朗发动大规模空袭",
   "国际油价暴涨",
-  "以色列试图刺杀伊朗最高领袖"
+  "以色列试图刺杀伊朗最高领袖",
+  "美以袭击目标包括多名伊朗高官住宅"
  ],
  "pushed_events": {
   "e:余承东余总转发文案": "余承东 余总转发文案",
@@ -29800,7 +29814,8 @@
   "e:乘联分会称2026年18月中国占世界汽车份额回落至32背后原因有哪些": "乘联分会称 2026 年 1-8 月中国占世界汽车份额回落至 32%，背后原因有哪些？",
   "e:特朗普下令对伊朗发动大规模空袭": "特朗普下令对伊朗发动大规模空袭",
   "e:国际油价暴涨": "国际油价暴涨",
-  "e:以色列试图刺杀伊朗最高领袖": "以色列试图刺杀伊朗最高领袖"
+  "e:以色列试图刺杀伊朗最高领袖": "以色列试图刺杀伊朗最高领袖",
+  "e:美以袭击目标包括多名伊朗高官住宅": "美以袭击目标包括多名伊朗高官住宅"
  },
  "a_seen": {
   "蔡磊称三年前就该离开": {
@@ -30042,8 +30057,32 @@
    "track": "社会热点",
    "breaking": true,
    "event_id": "e:一夜之间伊朗发生了什么"
+  },
+  "2026inllmstheyearoftoolsinaloop": {
+   "key": "2026inllmstheyearoftoolsinaloop",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "rating": "A",
+   "score": 86.0,
+   "angle": "深度解读 2026 年 LLM“工具循环”新范式：从聊天机器人到自主执行引擎的质变",
+   "hook_reason": "Simon Willison 预言 2026 年 LLM 核心范式将彻底转向工具循环，引发技术圈热议",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "track": "科技",
+   "breaking": true,
+   "event_id": "e:2026inllmstheyearoftoolsinaloop"
+  },
+  "特朗普宣称打击伊朗十分成功": {
+   "key": "特朗普宣称打击伊朗十分成功",
+   "title": "特朗普宣称打击伊朗“十分成功”",
+   "rating": "A",
+   "score": 65.51,
+   "angle": "解读特朗普‘成功打击’言论背后的政治意图及对市场避险情绪的短期冲击",
+   "hook_reason": "特朗普重磅表态，地缘政治突变，直接影响全球局势",
+   "url": "https://www.toutiao.com/trending/7725276969285255168/",
+   "track": "社会热点",
+   "breaking": true,
+   "event_id": "e:特朗普宣称打击伊朗十分成功"
   }
  },
  "breaking_count": 10,
- "a_pushed_window": 10
+ "a_pushed_window": 11
 }
